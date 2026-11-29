@@ -1,0 +1,5 @@
+active = [True, True, True, True, True]
+points = [9, 9, 6, 6, 3]
+played = [3, 2, 2, 3, 2]
+met = [[False, True, False, False, False], [True, False, False, False, False], [False, False, False, True, False], [False, False, True, False, False], [False, False, False, False, False]]
+court_free = [True, False, True]

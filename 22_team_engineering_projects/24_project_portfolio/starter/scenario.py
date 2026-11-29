@@ -1,0 +1,10 @@
+enabled = [True, True, True, True]
+done = [False, False, False, False]
+base_cost = [3, 3, 4, 2]
+surcharge = [1, 0, 1, 0]
+hours = [3, 2, 4, 2]
+benefits = [8, 7, 12, 4]
+prereqs = [[], [0], [], []]
+conflicts = [[2, 3]]
+budget = 8
+time_budget = 6

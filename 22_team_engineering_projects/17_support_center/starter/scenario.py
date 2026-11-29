@@ -1,0 +1,8 @@
+ids = [101, 102, 103, 104, 105]
+types = [1, 2, 1, 1, 2]
+severity = [2, 3, 3, 1, 2]
+age = [5, 0, 4, 20, 1]
+duration = [4, 6, 5, 3, 2]
+open_flags = [True, True, True, True, True]
+skills = [1, 2, 1]
+free = [7, 6, 4]
