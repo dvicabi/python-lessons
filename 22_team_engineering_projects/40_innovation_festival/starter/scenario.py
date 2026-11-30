@@ -1,0 +1,12 @@
+active = [True, True, True]
+sizes = [4, 3, 5]
+equipment_need = [2, 2, 3]
+values = [8, 7, 10]
+speaker = [1, 1, 2]
+allowed_slots = [[0, 1], [0], [0, 1]]
+caps = [4, 6]
+room_free = [[True, True], [True, True]]
+room_price = [2, 3]
+equipment_free = [3, 3]
+budget = 9
+speaker_bookings = []

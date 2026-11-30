@@ -1,0 +1,7 @@
+pending = [True, True, True, True]
+subject = [1, 1, 2, 1]
+priority = [3, 2, 4, 1]
+learner_slots = [[0, 1], [0], [1, 0], [0, 1]]
+mentor_subject = [1, 1, 2]
+mentor_slots = [[True, True], [True, False], [False, True]]
+quota = [2, 1, 1]
