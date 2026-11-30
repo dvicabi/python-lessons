@@ -1,8 +1,12 @@
 # פתרונות לדוגמה | פעולות חשבון
 
-כל פתרון הוא דרך אחת בלבד. השוו את ההתנהגות לקלט ולדרישות, לא את מבנה הקוד.
+כל פתרון הוא דרך אחת בלבד.
+
+השוו את ההתנהגות לקלט ולדרישות, לא את מבנה הקוד.
 
 ## 01. שלוש פעולות חשבון: קופה
+
+**קוד הפתרון:**
 
 ```python
 a = int(input())
@@ -12,14 +16,14 @@ print("Difference:", a - b)
 print("Product:", a * b)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 12
 7
 ```
 
-פלט:
+**פלט:**
 
 ```text
 Sum: 19
@@ -27,14 +31,14 @@ Difference: 5
 Product: 84
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 -2
 5
 ```
 
-פלט:
+**פלט:**
 
 ```text
 Sum: 3
@@ -46,6 +50,8 @@ Product: -10
 
 ## 02. מאזן הכנסות והוצאות
 
+**קוד הפתרון:**
+
 ```python
 income = int(input())
 expense = int(input())
@@ -54,28 +60,28 @@ print(left, expense * 2)
 print(left + expense)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 19
 4
 ```
 
-פלט:
+**פלט:**
 
 ```text
 15 8
 19
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 5
 8
 ```
 
-פלט:
+**פלט:**
 
 ```text
 -3 16
@@ -86,6 +92,8 @@ print(left + expense)
 
 ## 03. ממוצע שלם
 
+**קוד הפתרון:**
+
 ```python
 a = int(input())
 b = int(input())
@@ -95,7 +103,7 @@ print(total)
 print(total // 3, total % 3)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 25
@@ -103,14 +111,14 @@ print(total // 3, total % 3)
 2
 ```
 
-פלט:
+**פלט:**
 
 ```text
 33
 11 0
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 3
@@ -118,7 +126,7 @@ print(total // 3, total % 3)
 3
 ```
 
-פלט:
+**פלט:**
 
 ```text
 9
@@ -128,6 +136,8 @@ print(total // 3, total % 3)
 ---
 
 ## 04. סדר פעולות
+
+**קוד הפתרון:**
 
 ```python
 a = int(input())
@@ -139,7 +149,7 @@ print(x, y)
 print(x - y)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 34
@@ -147,14 +157,14 @@ print(x - y)
 4
 ```
 
-פלט:
+**פלט:**
 
 ```text
 172 70
 102
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 3
@@ -162,7 +172,7 @@ print(x - y)
 1
 ```
 
-פלט:
+**פלט:**
 
 ```text
 5 5
@@ -173,6 +183,8 @@ print(x - y)
 
 ## 05. חלוקה לארגזים: קופה
 
+**קוד הפתרון:**
+
 ```python
 units = int(input())
 capacity = int(input())
@@ -180,28 +192,28 @@ print("Full:", units // capacity)
 print("Left:", units % capacity)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 87
 7
 ```
 
-פלט:
+**פלט:**
 
 ```text
 Full: 12
 Left: 3
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 84
 7
 ```
 
-פלט:
+**פלט:**
 
 ```text
 Full: 12
@@ -212,6 +224,8 @@ Left: 0
 
 ## 06. חלוקת מדבקות
 
+**קוד הפתרון:**
+
 ```python
 stickers = int(input())
 students = int(input())
@@ -220,28 +234,28 @@ print(each, stickers % students)
 print(each * students)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 81
 4
 ```
 
-פלט:
+**פלט:**
 
 ```text
 20 1
 80
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 3
 8
 ```
 
-פלט:
+**פלט:**
 
 ```text
 0 3
@@ -252,6 +266,8 @@ print(each * students)
 
 ## 07. הרכב שטרות ומטבעות
 
+**קוד הפתרון:**
+
 ```python
 amount = int(input())
 notes = amount // 20
@@ -260,25 +276,25 @@ coins = rest // 5
 print(notes, coins, rest % 5)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 97
 ```
 
-פלט:
+**פלט:**
 
 ```text
 4 3 2
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 40
 ```
 
-פלט:
+**פלט:**
 
 ```text
 2 0 0
@@ -288,31 +304,33 @@ print(notes, coins, rest % 5)
 
 ## 08. שני שלבי אריזה
 
+**קוד הפתרון:**
+
 ```python
 items = int(input())
 trays = items // 6
 print(trays // 4, trays % 4, items % 6)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 90
 ```
 
-פלט:
+**פלט:**
 
 ```text
 3 3 0
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 24
 ```
 
-פלט:
+**פלט:**
 
 ```text
 1 0 0
@@ -321,6 +339,8 @@ print(trays // 4, trays % 4, items % 6)
 ---
 
 ## 09. עלות הזמנה: קופה
+
+**קוד הפתרון:**
 
 ```python
 price = int(input())
@@ -331,7 +351,7 @@ print("Subtotal:", subtotal)
 print("Total:", subtotal + fee)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 12
@@ -339,14 +359,14 @@ print("Total:", subtotal + fee)
 3
 ```
 
-פלט:
+**פלט:**
 
 ```text
 Subtotal: 84
 Total: 87
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 10
@@ -354,7 +374,7 @@ Total: 87
 5
 ```
 
-פלט:
+**פלט:**
 
 ```text
 Subtotal: 0
@@ -364,6 +384,8 @@ Total: 5
 ---
 
 ## 10. שתי שורות בקופה
+
+**קוד הפתרון:**
 
 ```python
 p1 = int(input())
@@ -376,7 +398,7 @@ print(a, b)
 print(a + b)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 19
@@ -385,14 +407,14 @@ print(a + b)
 2
 ```
 
-פלט:
+**פלט:**
 
 ```text
 76 10
 86
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 10
@@ -401,7 +423,7 @@ print(a + b)
 1
 ```
 
-פלט:
+**פלט:**
 
 ```text
 0 7
@@ -412,6 +434,8 @@ print(a + b)
 
 ## 11. הנחה לכל יחידה
 
+**קוד הפתרון:**
+
 ```python
 price = int(input())
 qty = int(input())
@@ -421,7 +445,7 @@ off = discount * qty
 print(gross, off, gross - off)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 25
@@ -429,13 +453,13 @@ print(gross, off, gross - off)
 2
 ```
 
-פלט:
+**פלט:**
 
 ```text
 150 12 138
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 10
@@ -443,7 +467,7 @@ print(gross, off, gross - off)
 3
 ```
 
-פלט:
+**פלט:**
 
 ```text
 0 0 0
@@ -452,6 +476,8 @@ print(gross, off, gross - off)
 ---
 
 ## 12. השוואת דמי משלוח
+
+**קוד הפתרון:**
 
 ```python
 price = int(input())
@@ -465,7 +491,7 @@ print(subtotal)
 print(a, b, a - b)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 34
@@ -474,14 +500,14 @@ print(a, b, a - b)
 4
 ```
 
-פלט:
+**פלט:**
 
 ```text
 68
 77 72 5
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 5
@@ -490,7 +516,7 @@ print(a, b, a - b)
 2
 ```
 
-פלט:
+**פלט:**
 
 ```text
 15
@@ -501,6 +527,8 @@ print(a, b, a - b)
 
 ## 13. זמן בדקות: קופה
 
+**קוד הפתרון:**
+
 ```python
 minutes = int(input())
 hours = minutes // 60
@@ -509,26 +537,26 @@ print(hours, left)
 print("Check:", hours * 60 + left)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 727
 ```
 
-פלט:
+**פלט:**
 
 ```text
 12 7
 Check: 727
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 60
 ```
 
-פלט:
+**פלט:**
 
 ```text
 1 0
@@ -539,32 +567,34 @@ Check: 60
 
 ## 14. ימים ושעות
 
+**קוד הפתרון:**
+
 ```python
 hours = int(input())
 print(hours // 24, hours % 24)
 print(hours * 60)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 49
 ```
 
-פלט:
+**פלט:**
 
 ```text
 2 1
 2940
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 24
 ```
 
-פלט:
+**פלט:**
 
 ```text
 1 0
@@ -575,32 +605,34 @@ print(hours * 60)
 
 ## 15. המרה משניות
 
+**קוד הפתרון:**
+
 ```python
 seconds = int(input())
 print(seconds // 60, seconds % 60)
 print(seconds // 15)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 125
 ```
 
-פלט:
+**פלט:**
 
 ```text
 2 5
 8
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 60
 ```
 
-פלט:
+**פלט:**
 
 ```text
 1 0
@@ -611,6 +643,8 @@ print(seconds // 15)
 
 ## 16. שעון משמרת
 
+**קוד הפתרון:**
+
 ```python
 start = int(input())
 duration = int(input())
@@ -618,27 +652,27 @@ end_hour = start + duration
 print(end_hour % 24, end_hour // 24)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 22
 5
 ```
 
-פלט:
+**פלט:**
 
 ```text
 3 1
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 0
 48
 ```
 
-פלט:
+**פלט:**
 
 ```text
 0 2
@@ -648,6 +682,8 @@ print(end_hour % 24, end_hour // 24)
 
 ## 17. שטח והיקף: קופה
 
+**קוד הפתרון:**
+
 ```python
 length = int(input())
 width = int(input())
@@ -656,14 +692,14 @@ print("Perimeter:", 2 * (length + width))
 print("Square:", length ** 2)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 12
 7
 ```
 
-פלט:
+**פלט:**
 
 ```text
 Area: 84
@@ -671,14 +707,14 @@ Perimeter: 38
 Square: 144
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 5
 5
 ```
 
-פלט:
+**פלט:**
 
 ```text
 Area: 25
@@ -690,6 +726,8 @@ Square: 25
 
 ## 18. שטח מסגרת
 
+**קוד הפתרון:**
+
 ```python
 length = int(input())
 width = int(input())
@@ -699,7 +737,7 @@ outside = (length + border * 2) * (width + border * 2)
 print(inside, outside, outside - inside)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 19
@@ -707,13 +745,13 @@ print(inside, outside, outside - inside)
 2
 ```
 
-פלט:
+**פלט:**
 
 ```text
 76 184 108
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 5
@@ -721,7 +759,7 @@ print(inside, outside, outside - inside)
 0
 ```
 
-פלט:
+**פלט:**
 
 ```text
 25 25 0
@@ -731,6 +769,8 @@ print(inside, outside, outside - inside)
 
 ## 19. נפח ושטח פנים
 
+**קוד הפתרון:**
+
 ```python
 a = int(input())
 b = int(input())
@@ -739,7 +779,7 @@ print(a * b * c)
 print(2 * (a * b + a * c + b * c))
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 25
@@ -747,14 +787,14 @@ print(2 * (a * b + a * c + b * c))
 2
 ```
 
-פלט:
+**פלט:**
 
 ```text
 300
 424
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 1
@@ -762,7 +802,7 @@ print(2 * (a * b + a * c + b * c))
 1
 ```
 
-פלט:
+**פלט:**
 
 ```text
 1
@@ -773,6 +813,8 @@ print(2 * (a * b + a * c + b * c))
 
 ## 20. הגדלת ריבוע
 
+**קוד הפתרון:**
+
 ```python
 side = int(input())
 extra = int(input())
@@ -781,27 +823,27 @@ next_area = (side + extra) ** 2
 print(old_area, next_area, next_area - old_area)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 34
 4
 ```
 
-פלט:
+**פלט:**
 
 ```text
 1156 1444 288
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 5
 0
 ```
 
-פלט:
+**פלט:**
 
 ```text
 25 25 0
@@ -810,6 +852,8 @@ print(old_area, next_area, next_area - old_area)
 ---
 
 ## 21. פירוק מספר: קופה
+
+**קוד הפתרון:**
 
 ```python
 number = int(input())
@@ -821,26 +865,26 @@ print(hundreds, tens, ones)
 print("Sum:", hundreds + tens + ones)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 256
 ```
 
-פלט:
+**פלט:**
 
 ```text
 2 5 6
 Sum: 13
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 909
 ```
 
-פלט:
+**פלט:**
 
 ```text
 9 0 9
@@ -850,6 +894,8 @@ Sum: 18
 ---
 
 ## 22. מספר בן ארבע ספרות
+
+**קוד הפתרון:**
 
 ```python
 n = int(input())
@@ -863,26 +909,26 @@ print(a, b, c, d)
 print(a + b + c + d, a + d)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 1974
 ```
 
-פלט:
+**פלט:**
 
 ```text
 1 9 7 4
 21 5
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 9009
 ```
 
-פלט:
+**פלט:**
 
 ```text
 9 0 0 9
@@ -892,6 +938,8 @@ print(a + b + c + d, a + d)
 ---
 
 ## 23. היפוך ספרות
+
+**קוד הפתרון:**
 
 ```python
 n = int(input())
@@ -903,25 +951,25 @@ reverse = c * 100 + b * 10 + a
 print(reverse, n - reverse)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 625
 ```
 
-פלט:
+**פלט:**
 
 ```text
 526 99
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 120
 ```
 
-פלט:
+**פלט:**
 
 ```text
 21 99
@@ -930,6 +978,8 @@ print(reverse, n - reverse)
 ---
 
 ## 24. החלפת ספרות חיצוניות
+
+**קוד הפתרון:**
 
 ```python
 n = int(input())
@@ -941,25 +991,25 @@ result = last * 1000 + middle * 10 + first
 print(result, first + last)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 3497
 ```
 
-פלט:
+**פלט:**
 
 ```text
 7493 10
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 1000
 ```
 
-פלט:
+**פלט:**
 
 ```text
 1 1
@@ -968,6 +1018,8 @@ print(result, first + last)
 ---
 
 ## 25. עיגול חבילות: קופה
+
+**קוד הפתרון:**
 
 ```python
 items = int(input())
@@ -978,28 +1030,28 @@ print("Packs:", packs)
 print("Empty:", packs * capacity - items)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 87
 7
 ```
 
-פלט:
+**פלט:**
 
 ```text
 Packs: 13
 Empty: 4
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 84
 7
 ```
 
-פלט:
+**פלט:**
 
 ```text
 Packs: 12
@@ -1010,6 +1062,8 @@ Empty: 0
 
 ## 26. הקצאת שולחנות
 
+**קוד הפתרון:**
+
 ```python
 guests = int(input())
 cap = int(input())
@@ -1018,27 +1072,27 @@ tables = rounded // cap
 print(tables, guests // cap, tables * cap - guests)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 81
 4
 ```
 
-פלט:
+**פלט:**
 
 ```text
 21 20 3
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 0
 6
 ```
 
-פלט:
+**פלט:**
 
 ```text
 0 0 0
@@ -1047,6 +1101,8 @@ print(tables, guests // cap, tables * cap - guests)
 ---
 
 ## 27. תכנון אוטובוסים קטנים
+
+**קוד הפתרון:**
 
 ```python
 people = int(input())
@@ -1058,7 +1114,7 @@ small = rounded // small_cap
 print(left, small, small * small_cap - left)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 125
@@ -1066,13 +1122,13 @@ print(left, small, small * small_cap - left)
 12
 ```
 
-פלט:
+**פלט:**
 
 ```text
 45 4 3
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 80
@@ -1080,7 +1136,7 @@ print(left, small, small * small_cap - left)
 10
 ```
 
-פלט:
+**פלט:**
 
 ```text
 0 0 0
@@ -1089,6 +1145,8 @@ print(left, small, small * small_cap - left)
 ---
 
 ## 28. דפים וחבילות
+
+**קוד הפתרון:**
 
 ```python
 pages = int(input())
@@ -1100,27 +1158,27 @@ packs = rounded // cap
 print(sheets, packs, packs * cap - sheets)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 69
 10
 ```
 
-פלט:
+**פלט:**
 
 ```text
 35 4 5
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 20
 5
 ```
 
-פלט:
+**פלט:**
 
 ```text
 10 2 0
@@ -1129,6 +1187,8 @@ print(sheets, packs, packs * cap - sheets)
 ---
 
 ## 29. תקציב וחיסכון: קופה
+
+**קוד הפתרון:**
 
 ```python
 budget = int(input())
@@ -1141,7 +1201,7 @@ print("Left:", left)
 print("Extra:", left // price)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 99
@@ -1149,7 +1209,7 @@ print("Extra:", left // price)
 7
 ```
 
-פלט:
+**פלט:**
 
 ```text
 Spent: 84
@@ -1157,7 +1217,7 @@ Left: 15
 Extra: 1
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 40
@@ -1165,7 +1225,7 @@ Extra: 1
 4
 ```
 
-פלט:
+**פלט:**
 
 ```text
 Spent: 40
@@ -1177,6 +1237,8 @@ Extra: 0
 
 ## 30. יכולת רכישה
 
+**קוד הפתרון:**
+
 ```python
 budget = int(input())
 price = int(input())
@@ -1186,7 +1248,7 @@ maximum = budget // price
 print(left, maximum, maximum - qty)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 100
@@ -1194,13 +1256,13 @@ print(left, maximum, maximum - qty)
 4
 ```
 
-פלט:
+**פלט:**
 
 ```text
 24 5 1
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 40
@@ -1208,7 +1270,7 @@ print(left, maximum, maximum - qty)
 4
 ```
 
-פלט:
+**פלט:**
 
 ```text
 0 4 0
@@ -1217,6 +1279,8 @@ print(left, maximum, maximum - qty)
 ---
 
 ## 31. חיסכון ליעד
+
+**קוד הפתרון:**
 
 ```python
 initial = int(input())
@@ -1229,7 +1293,7 @@ rounded = left + monthly - 1
 print(total, left, rounded // monthly)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 25
@@ -1238,13 +1302,13 @@ print(total, left, rounded // monthly)
 50
 ```
 
-פלט:
+**פלט:**
 
 ```text
 37 13 3
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 0
@@ -1253,7 +1317,7 @@ print(total, left, rounded // monthly)
 10
 ```
 
-פלט:
+**פלט:**
 
 ```text
 10 0 0
@@ -1262,6 +1326,8 @@ print(total, left, rounded // monthly)
 ---
 
 ## 32. תקציב לשלוש הוצאות
+
+**קוד הפתרון:**
 
 ```python
 budget = int(input())
@@ -1274,7 +1340,7 @@ print(spent, left)
 print(left // 4, left % 4)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 100
@@ -1283,14 +1349,14 @@ print(left // 4, left % 4)
 4
 ```
 
-פלט:
+**פלט:**
 
 ```text
 47 53
 13 1
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 10
@@ -1299,7 +1365,7 @@ print(left // 4, left % 4)
 5
 ```
 
-פלט:
+**פלט:**
 
 ```text
 10 0
@@ -1310,6 +1376,8 @@ print(left // 4, left % 4)
 
 ## 33. שלושה ציונים משוקללים: קופה
 
+**קוד הפתרון:**
+
 ```python
 a = int(input())
 b = int(input())
@@ -1319,7 +1387,7 @@ print(weighted)
 print(weighted // 10, weighted % 10)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 72
@@ -1327,14 +1395,14 @@ print(weighted // 10, weighted % 10)
 83
 ```
 
-פלט:
+**פלט:**
 
 ```text
 790
 79 0
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 100
@@ -1342,7 +1410,7 @@ print(weighted // 10, weighted % 10)
 100
 ```
 
-פלט:
+**פלט:**
 
 ```text
 1000
@@ -1353,6 +1421,8 @@ print(weighted // 10, weighted % 10)
 
 ## 34. ציון בשני משקלים
 
+**קוד הפתרון:**
+
 ```python
 exam = int(input())
 work = int(input())
@@ -1361,28 +1431,28 @@ print(weighted)
 print(weighted // 10, weighted % 10)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 89
 74
 ```
 
-פלט:
+**פלט:**
 
 ```text
 845
 84 5
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 100
 100
 ```
 
-פלט:
+**פלט:**
 
 ```text
 1000
@@ -1392,6 +1462,8 @@ print(weighted // 10, weighted % 10)
 ---
 
 ## 35. ארבעה ציונים
+
+**קוד הפתרון:**
 
 ```python
 a = int(input())
@@ -1403,7 +1475,7 @@ print(a + b + c + d)
 print(weighted // 10, weighted % 10)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 85
@@ -1412,14 +1484,14 @@ print(weighted // 10, weighted % 10)
 70
 ```
 
-פלט:
+**פלט:**
 
 ```text
 323
 79 3
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 100
@@ -1428,7 +1500,7 @@ print(weighted // 10, weighted % 10)
 100
 ```
 
-פלט:
+**פלט:**
 
 ```text
 400
@@ -1439,6 +1511,8 @@ print(weighted // 10, weighted % 10)
 
 ## 36. אחוז הצלחה
 
+**קוד הפתרון:**
+
 ```python
 success = int(input())
 tries = int(input())
@@ -1447,28 +1521,28 @@ print(numerator // tries, numerator % tries)
 print(tries - success)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 9
 14
 ```
 
-פלט:
+**פלט:**
 
 ```text
 64 4
 5
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 0
 5
 ```
 
-פלט:
+**פלט:**
 
 ```text
 0 0
@@ -1478,6 +1552,8 @@ print(tries - success)
 ---
 
 ## 37. מעקב מלאי רב-שלבי: קופה
+
+**קוד הפתרון:**
 
 ```python
 initial = int(input())
@@ -1492,7 +1568,7 @@ print(stock // capacity, stock % capacity)
 print("Check:", stock + sold - received)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 84
@@ -1501,7 +1577,7 @@ print("Check:", stock + sold - received)
 7
 ```
 
-פלט:
+**פלט:**
 
 ```text
 Received: 96
@@ -1510,7 +1586,7 @@ Stock: 75
 Check: 84
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 10
@@ -1519,7 +1595,7 @@ Check: 84
 4
 ```
 
-פלט:
+**פלט:**
 
 ```text
 Received: 15
@@ -1531,6 +1607,8 @@ Check: 10
 ---
 
 ## 38. מאזן מחסן
+
+**קוד הפתרון:**
 
 ```python
 initial = int(input())
@@ -1546,7 +1624,7 @@ stock -= outgoing
 print(stock, stock + outgoing - incoming)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 19
@@ -1556,14 +1634,14 @@ print(stock, stock + outgoing - incoming)
 2
 ```
 
-פלט:
+**פלט:**
 
 ```text
 9 5 28
 23 19
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 10
@@ -1573,7 +1651,7 @@ print(stock, stock + outgoing - incoming)
 7
 ```
 
-פלט:
+**פלט:**
 
 ```text
 0 10 10
@@ -1584,6 +1662,8 @@ print(stock, stock + outgoing - incoming)
 
 ## 39. ייצור ואריזה
 
+**קוד הפתרון:**
+
 ```python
 material = int(input())
 per_item = int(input())
@@ -1593,7 +1673,7 @@ print(made, material % per_item)
 print(made // capacity, made % capacity)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 150
@@ -1601,14 +1681,14 @@ print(made // capacity, made % capacity)
 7
 ```
 
-פלט:
+**פלט:**
 
 ```text
 25 0
 3 4
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 10
@@ -1616,7 +1696,7 @@ print(made // capacity, made % capacity)
 2
 ```
 
-פלט:
+**פלט:**
 
 ```text
 3 1
@@ -1626,6 +1706,8 @@ print(made // capacity, made % capacity)
 ---
 
 ## 40. תכנון נסיעות
+
+**קוד הפתרון:**
 
 ```python
 distance = int(input())
@@ -1640,7 +1722,7 @@ print(round_trip * trips, used, left)
 print(left // per_trip)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 34
@@ -1649,14 +1731,14 @@ print(left // per_trip)
 200
 ```
 
-פלט:
+**פלט:**
 
 ```text
 136 136 64
 0
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 10
@@ -1665,9 +1747,13 @@ print(left // per_trip)
 40
 ```
 
-פלט:
+**פלט:**
 
 ```text
 0 0 40
 1
 ```
+
+---
+
+[חזרה לתרגילים](README.md) · [חזרה למאגר](../README.md)

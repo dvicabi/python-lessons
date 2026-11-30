@@ -1,8 +1,12 @@
 # פתרונות לדוגמה | מחלקות ואובייקטים
 
-כל פתרון הוא דרך אחת בלבד. השוו את ההתנהגות לקלט ולדרישות, לא את מבנה הקוד.
+כל פתרון הוא דרך אחת בלבד.
+
+השוו את ההתנהגות לקלט ולדרישות, לא את מבנה הקוד.
 
 ## 01. יצירת אובייקטים נפרדים א
+
+**קוד הפתרון:**
 
 ```python
 class Product:
@@ -19,9 +23,9 @@ a.stock += 3
 print(a.name, a.stock, b.name, b.stock)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 A 4 B 9
@@ -31,6 +35,8 @@ A 7 B 9
 ---
 
 ## 02. יצירת אובייקטים נפרדים ב
+
+**קוד הפתרון:**
 
 ```python
 class Product:
@@ -47,9 +53,9 @@ a.stock += 5
 print(a.name, a.stock, b.name, b.stock)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 A 6 B 12
@@ -59,6 +65,8 @@ A 11 B 12
 ---
 
 ## 03. שתי הפניות לאותו אובייקט א
+
+**קוד הפתרון:**
 
 ```python
 class Device:
@@ -74,9 +82,9 @@ print(first.energy, alias.energy, second.energy)
 print(first is alias, first is second)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 6 6 4
@@ -86,6 +94,8 @@ True False
 ---
 
 ## 04. שתי הפניות לאותו אובייקט ב
+
+**קוד הפתרון:**
 
 ```python
 class Device:
@@ -101,9 +111,9 @@ print(first.energy, alias.energy, second.energy)
 print(first is alias, first is second)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 7 7 6
@@ -113,6 +123,8 @@ True False
 ---
 
 ## 05. רשימה של אובייקטים א
+
+**קוד הפתרון:**
 
 ```python
 class Item:
@@ -130,9 +142,9 @@ for item in items:
 print("Total:", total)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 4
@@ -144,6 +156,8 @@ Total: 16
 ---
 
 ## 06. רשימה של אובייקטים ב
+
+**קוד הפתרון:**
 
 ```python
 class Item:
@@ -161,9 +175,9 @@ for item in items:
 print("Total:", total)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 6
@@ -175,6 +189,8 @@ Total: 23
 ---
 
 ## 07. מאפיין שאינו משותף א
+
+**קוד הפתרון:**
 
 ```python
 class Bag:
@@ -190,9 +206,9 @@ second.contents.append(4)
 print(first.contents, second.contents)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 [4, 9, 13] [3]
@@ -202,6 +218,8 @@ print(first.contents, second.contents)
 ---
 
 ## 08. מאפיין שאינו משותף ב
+
+**קוד הפתרון:**
 
 ```python
 class Bag:
@@ -217,9 +235,9 @@ second.contents.append(6)
 print(first.contents, second.contents)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 [6, 12, 18] [5]
@@ -229,6 +247,8 @@ print(first.contents, second.contents)
 ---
 
 ## 09. חיפוש אובייקט ושינוי מבוקר א
+
+**קוד הפתרון:**
 
 ```python
 class Box:
@@ -252,9 +272,9 @@ for box in boxes:
 print(remaining)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 OK
@@ -264,6 +284,8 @@ OK
 ---
 
 ## 10. חיפוש אובייקט ושינוי מבוקר ב
+
+**קוד הפתרון:**
 
 ```python
 class Box:
@@ -287,11 +309,15 @@ for box in boxes:
 print(remaining)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 OK
 [6, 7, 5]
 ```
+
+---
+
+[חזרה לתרגילים](README.md) · [חזרה למאגר](../../README.md)

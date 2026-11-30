@@ -1,8 +1,12 @@
 # פתרונות לדוגמה | משתנים ומחרוזות
 
-כל פתרון הוא דרך אחת בלבד. השוו את ההתנהגות לקלט ולדרישות, לא את מבנה הקוד.
+כל פתרון הוא דרך אחת בלבד.
+
+השוו את ההתנהגות לקלט ולדרישות, לא את מבנה הקוד.
 
 ## 01. כרטיס תלמיד: Dana
+
+**קוד הפתרון:**
 
 ```python
 name = "Dana"
@@ -13,9 +17,9 @@ print("Age:", age)
 print("Course:", course)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Name: Dana
@@ -27,6 +31,8 @@ Course: Math
 
 ## 02. כרטיס תלמיד: Noam
 
+**קוד הפתרון:**
+
 ```python
 name = "Noam"
 age = 16
@@ -36,9 +42,9 @@ print("Age:", age)
 print("Course:", course)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Name: Noam
@@ -50,6 +56,8 @@ Course: Python
 
 ## 03. כרטיס תלמיד: Yael
 
+**קוד הפתרון:**
+
 ```python
 name = "Yael"
 age = 14
@@ -59,9 +67,9 @@ print("Age:", age)
 print("Course:", course)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Name: Yael
@@ -73,6 +81,8 @@ Course: Art
 
 ## 04. כרטיס תלמיד: Amit
 
+**קוד הפתרון:**
+
 ```python
 name = "Amit"
 age = 17
@@ -82,9 +92,9 @@ print("Age:", age)
 print("Course:", course)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Name: Amit
@@ -96,6 +106,8 @@ Course: Science
 
 ## 05. שם מלא וקוד
 
+**קוד הפתרון:**
+
 ```python
 first = "Dana"
 last = "Math"
@@ -105,9 +117,9 @@ print(full_name)
 print("Code:", code)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Dana Math
@@ -118,6 +130,8 @@ Code: 15
 
 ## 06. שם מלא וקוד
 
+**קוד הפתרון:**
+
 ```python
 first = "Noam"
 last = "Python"
@@ -127,9 +141,9 @@ print(full_name)
 print("Code:", code)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Noam Python
@@ -140,6 +154,8 @@ Code: 16
 
 ## 07. שם מלא וקוד
 
+**קוד הפתרון:**
+
 ```python
 first = "Yael"
 last = "Art"
@@ -149,9 +165,9 @@ print(full_name)
 print("Code:", code)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Yael Art
@@ -162,6 +178,8 @@ Code: 14
 
 ## 08. שם מלא וקוד
 
+**קוד הפתרון:**
+
 ```python
 first = "Amit"
 last = "Science"
@@ -171,9 +189,9 @@ print(full_name)
 print("Code:", code)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Amit Science
@@ -184,6 +202,8 @@ Code: 17
 
 ## 09. עדכון ציון
 
+**קוד הפתרון:**
+
 ```python
 grade = 82
 old = grade
@@ -193,9 +213,9 @@ print("After:", grade)
 print("Change:", grade - old)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Before: 82
@@ -207,6 +227,8 @@ Change: 5
 
 ## 10. עדכון ציון
 
+**קוד הפתרון:**
+
 ```python
 grade = 91
 old = grade
@@ -216,9 +238,9 @@ print("After:", grade)
 print("Change:", grade - old)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Before: 91
@@ -230,6 +252,8 @@ Change: 3
 
 ## 11. עדכון ציון
 
+**קוד הפתרון:**
+
 ```python
 grade = 76
 old = grade
@@ -239,9 +263,9 @@ print("After:", grade)
 print("Change:", grade - old)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Before: 76
@@ -253,6 +277,8 @@ Change: 8
 
 ## 12. עדכון ציון
 
+**קוד הפתרון:**
+
 ```python
 grade = 88
 old = grade
@@ -262,9 +288,9 @@ print("After:", grade)
 print("Change:", grade - old)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Before: 88
@@ -276,6 +302,8 @@ Change: 2
 
 ## 13. החלפה בין משתנים
 
+**קוד הפתרון:**
+
 ```python
 left = 15
 right = 82
@@ -286,9 +314,9 @@ right = temp
 print(left, right)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 15 82
@@ -298,6 +326,8 @@ print(left, right)
 ---
 
 ## 14. החלפה בין משתנים
+
+**קוד הפתרון:**
 
 ```python
 left = 16
@@ -309,9 +339,9 @@ right = temp
 print(left, right)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 16 91
@@ -321,6 +351,8 @@ print(left, right)
 ---
 
 ## 15. החלפה בין משתנים
+
+**קוד הפתרון:**
 
 ```python
 left = 14
@@ -332,9 +364,9 @@ right = temp
 print(left, right)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 14 76
@@ -344,6 +376,8 @@ print(left, right)
 ---
 
 ## 16. החלפה בין משתנים
+
+**קוד הפתרון:**
 
 ```python
 left = 17
@@ -355,9 +389,9 @@ right = temp
 print(left, right)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 17 88
@@ -368,6 +402,8 @@ print(left, right)
 
 ## 17. תווית משתמש
 
+**קוד הפתרון:**
+
 ```python
 username = input()
 department = input()
@@ -376,28 +412,28 @@ print(tag)
 print("Length:", len(tag))
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 Dana
 Math
 ```
 
-פלט:
+**פלט:**
 
 ```text
 Dana@Math
 Length: 9
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 Al
 IT
 ```
 
-פלט:
+**פלט:**
 
 ```text
 Al@IT
@@ -408,6 +444,8 @@ Length: 5
 
 ## 18. כתובת פנימית
 
+**קוד הפתרון:**
+
 ```python
 department = input()
 name = input()
@@ -415,28 +453,28 @@ print(department + "/" + name)
 print(len(department), len(name))
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 IT
 Noam
 ```
 
-פלט:
+**פלט:**
 
 ```text
 IT/Noam
 2 4
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 A
 B
 ```
 
-פלט:
+**פלט:**
 
 ```text
 A/B
@@ -447,6 +485,8 @@ A/B
 
 ## 19. תגית בסוגריים
 
+**קוד הפתרון:**
+
 ```python
 name = input()
 code = input()
@@ -455,28 +495,28 @@ print(tag)
 print(len(tag))
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 Dana
 09
 ```
 
-פלט:
+**פלט:**
 
 ```text
 [09] Dana
 9
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 Al
 X
 ```
 
-פלט:
+**פלט:**
 
 ```text
 [X] Al
@@ -487,6 +527,8 @@ X
 
 ## 20. כתובת תחנה
 
+**קוד הפתרון:**
+
 ```python
 city = input()
 station = input()
@@ -496,7 +538,7 @@ print(address)
 print(len(address), len(code))
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 Haifa
@@ -504,14 +546,14 @@ North
 07
 ```
 
-פלט:
+**פלט:**
 
 ```text
 Haifa:North#07
 14 2
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 A
@@ -519,7 +561,7 @@ B
 123
 ```
 
-פלט:
+**פלט:**
 
 ```text
 A:B#123
@@ -530,6 +572,8 @@ A:B#123
 
 ## 21. שכפול מחרוזת
 
+**קוד הפתרון:**
+
 ```python
 symbol = input()
 count = int(input())
@@ -538,28 +582,28 @@ print("|" + line + "|")
 print(len(line))
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 D
 5
 ```
 
-פלט:
+**פלט:**
 
 ```text
 |DDDDD|
 5
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 #
 4
 ```
 
-פלט:
+**פלט:**
 
 ```text
 |####|
@@ -570,6 +614,8 @@ D
 
 ## 22. שני פסי טעינה
 
+**קוד הפתרון:**
+
 ```python
 symbol = input()
 count = int(input())
@@ -579,28 +625,28 @@ print(first, len(first), sep=":")
 print(second, len(second), sep=":")
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 *
 3
 ```
 
-פלט:
+**פלט:**
 
 ```text
 ***:3
 ******:6
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 +
 1
 ```
 
-פלט:
+**פלט:**
 
 ```text
 +:1
@@ -610,6 +656,8 @@ print(second, len(second), sep=":")
 ---
 
 ## 23. מסגרת מחוזקת
+
+**קוד הפתרון:**
 
 ```python
 symbol = input()
@@ -621,7 +669,7 @@ print(line)
 print(len(line))
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 #
@@ -629,14 +677,14 @@ print(len(line))
 OK
 ```
 
-פלט:
+**פלט:**
 
 ```text
 ##OK##
 6
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 =
@@ -644,7 +692,7 @@ OK
 Go
 ```
 
-פלט:
+**פלט:**
 
 ```text
 ===Go===
@@ -655,6 +703,8 @@ Go
 
 ## 24. פסים עם מפריד
 
+**קוד הפתרון:**
+
 ```python
 symbol = input()
 a = int(input())
@@ -664,7 +714,7 @@ print(line)
 print(len(line))
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 -
@@ -672,14 +722,14 @@ print(len(line))
 5
 ```
 
-פלט:
+**פלט:**
 
 ```text
 --|-----
 8
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 *
@@ -687,7 +737,7 @@ print(len(line))
 2
 ```
 
-פלט:
+**פלט:**
 
 ```text
 *|**
@@ -698,6 +748,8 @@ print(len(line))
 
 ## 25. גישה לתווים
 
+**קוד הפתרון:**
+
 ```python
 word = input()
 last = len(word) - 1
@@ -705,26 +757,26 @@ print(word[0], word[1], word[last])
 print(len(word))
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 Math
 ```
 
-פלט:
+**פלט:**
 
 ```text
 M a h
 4
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 ABC
 ```
 
-פלט:
+**פלט:**
 
 ```text
 A B C
@@ -735,6 +787,8 @@ A B C
 
 ## 26. תו אמצעי
 
+**קוד הפתרון:**
+
 ```python
 word = input()
 length = len(word)
@@ -742,25 +796,25 @@ mid = length // 2
 print(word[mid], mid)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 PythonX
 ```
 
-פלט:
+**פלט:**
 
 ```text
 h 3
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 ABCDE
 ```
 
-פלט:
+**פלט:**
 
 ```text
 C 2
@@ -770,6 +824,8 @@ C 2
 
 ## 27. צופן קצוות
 
+**קוד הפתרון:**
+
 ```python
 first = input()
 second = input()
@@ -778,27 +834,27 @@ code = first[last] + second[0] + "-" + first[0]
 print(code)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 Math
 Code
 ```
 
-פלט:
+**פלט:**
 
 ```text
 hC-M
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 AB
 XY
 ```
 
-פלט:
+**פלט:**
 
 ```text
 BX-A
@@ -808,6 +864,8 @@ BX-A
 
 ## 28. מיקומי תווים
 
+**קוד הפתרון:**
+
 ```python
 word = input()
 last = len(word) - 1
@@ -815,26 +873,26 @@ print(word[last], word[last - 1], word[0], word[1])
 print(len(word))
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 Science
 ```
 
-פלט:
+**פלט:**
 
 ```text
 e c S c
 7
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 ABCD
 ```
 
-פלט:
+**פלט:**
 
 ```text
 D C A B
@@ -844,6 +902,8 @@ D C A B
 ---
 
 ## 29. שמירת צילום מצב
+
+**קוד הפתרון:**
 
 ```python
 label = "Math"
@@ -856,9 +916,9 @@ print(old_label, old_points)
 print(label, points)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Math 82
@@ -868,6 +928,8 @@ Math-NEW 87
 ---
 
 ## 30. שמירת צילום מצב
+
+**קוד הפתרון:**
 
 ```python
 label = "Python"
@@ -880,9 +942,9 @@ print(old_label, old_points)
 print(label, points)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Python 91
@@ -892,6 +954,8 @@ Python-NEW 94
 ---
 
 ## 31. שמירת צילום מצב
+
+**קוד הפתרון:**
 
 ```python
 label = "Art"
@@ -904,9 +968,9 @@ print(old_label, old_points)
 print(label, points)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Art 76
@@ -916,6 +980,8 @@ Art-NEW 84
 ---
 
 ## 32. שמירת צילום מצב
+
+**קוד הפתרון:**
 
 ```python
 label = "Science"
@@ -928,9 +994,9 @@ print(old_label, old_points)
 print(label, points)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Science 88
@@ -940,6 +1006,8 @@ Science-NEW 90
 ---
 
 ## 33. שלוש תחנות
+
+**קוד הפתרון:**
 
 ```python
 a = "Dana"
@@ -953,9 +1021,9 @@ a = temp
 print(a, b, c)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Dana Math END
@@ -965,6 +1033,8 @@ END Dana Math
 ---
 
 ## 34. שלוש תחנות
+
+**קוד הפתרון:**
 
 ```python
 a = "Noam"
@@ -978,9 +1048,9 @@ a = temp
 print(a, b, c)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Noam Python END
@@ -990,6 +1060,8 @@ END Noam Python
 ---
 
 ## 35. שלוש תחנות
+
+**קוד הפתרון:**
 
 ```python
 a = "Yael"
@@ -1003,9 +1075,9 @@ a = temp
 print(a, b, c)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Yael Art END
@@ -1015,6 +1087,8 @@ END Yael Art
 ---
 
 ## 36. שלוש תחנות
+
+**קוד הפתרון:**
 
 ```python
 a = "Amit"
@@ -1028,9 +1102,9 @@ a = temp
 print(a, b, c)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Amit Science END
@@ -1040,6 +1114,8 @@ END Amit Science
 ---
 
 ## 37. תעודת זיהוי מורכבת
+
+**קוד הפתרון:**
 
 ```python
 name = input()
@@ -1051,7 +1127,7 @@ print("Code:", code)
 print(course, name, len(code))
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 Dana
@@ -1059,14 +1135,14 @@ Math
 15
 ```
 
-פלט:
+**פלט:**
 
 ```text
 Code: Dh-15
 Math Dana 5
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 Or
@@ -1074,7 +1150,7 @@ CS
 007
 ```
 
-פלט:
+**פלט:**
 
 ```text
 Code: OS-007
@@ -1084,6 +1160,8 @@ CS Or 6
 ---
 
 ## 38. קוד מחלקה ותלמיד
+
+**קוד הפתרון:**
 
 ```python
 department = input()
@@ -1095,7 +1173,7 @@ print(code)
 print(len(code))
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 Python
@@ -1103,14 +1181,14 @@ Noam
 17
 ```
 
-פלט:
+**פלט:**
 
 ```text
 Py:m17
 6
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 IT
@@ -1118,7 +1196,7 @@ Al
 007
 ```
 
-פלט:
+**פלט:**
 
 ```text
 IT:l007
@@ -1129,6 +1207,8 @@ IT:l007
 
 ## 39. תווית דו צדדית
 
+**קוד הפתרון:**
+
 ```python
 word = input()
 symbol = input()
@@ -1138,28 +1218,28 @@ print(label)
 print(last)
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 Code
 *
 ```
 
-פלט:
+**פלט:**
 
 ```text
 C*Code*e
 3
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 AB
 -
 ```
 
-פלט:
+**פלט:**
 
 ```text
 A-AB-B
@@ -1170,6 +1250,8 @@ A-AB-B
 
 ## 40. מזהה משני שמות
 
+**קוד הפתרון:**
+
 ```python
 first = input()
 second = input()
@@ -1179,7 +1261,7 @@ print(code)
 print(len(first) + len(second))
 ```
 
-דוגמה 1: קלט
+**דוגמה 1: קלט**
 
 ```text
 Amit
@@ -1187,14 +1269,14 @@ Science
 17
 ```
 
-פלט:
+**פלט:**
 
 ```text
 mc-17
 11
 ```
 
-דוגמה 2: קלט
+**דוגמה 2: קלט**
 
 ```text
 Or
@@ -1202,9 +1284,13 @@ CS
 007
 ```
 
-פלט:
+**פלט:**
 
 ```text
 rS-007
 4
 ```
+
+---
+
+[חזרה לתרגילים](README.md) · [חזרה למאגר](../README.md)

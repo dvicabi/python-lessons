@@ -1,8 +1,12 @@
 # פתרונות לדוגמה | פונקציות עם רשימות
 
-כל פתרון הוא דרך אחת בלבד. השוו את ההתנהגות לקלט ולדרישות, לא את מבנה הקוד.
+כל פתרון הוא דרך אחת בלבד.
+
+השוו את ההתנהגות לקלט ולדרישות, לא את מבנה הקוד.
 
 ## 41. פעולת סינון א
+
+**קוד הפתרון:**
 
 ```python
 def filter_values(numbers, limit):
@@ -19,9 +23,9 @@ print(filter_values([], 3))
 print(numbers)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 [3, 5, 4, 5]
@@ -33,6 +37,8 @@ print(numbers)
 ---
 
 ## 42. פעולת סינון ב
+
+**קוד הפתרון:**
 
 ```python
 def filter_values(numbers, limit):
@@ -49,9 +55,9 @@ print(filter_values([], 4))
 print(numbers)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 [4, 7, 6, 6]
@@ -63,6 +69,8 @@ print(numbers)
 ---
 
 ## 43. פעולת סינון ג
+
+**קוד הפתרון:**
 
 ```python
 def filter_values(numbers, limit):
@@ -79,9 +87,9 @@ print(filter_values([], 5))
 print(numbers)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 [5, 9, 8, 7]
@@ -93,6 +101,8 @@ print(numbers)
 ---
 
 ## 44. פעולת סינון ד
+
+**קוד הפתרון:**
 
 ```python
 def filter_values(numbers, limit):
@@ -109,9 +119,9 @@ print(filter_values([], 6))
 print(numbers)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 [6, 11, 10, 8]
@@ -123,6 +133,8 @@ print(numbers)
 ---
 
 ## 45. עדכון במקום א
+
+**קוד הפתרון:**
 
 ```python
 def add_bonus(numbers, bonus):
@@ -139,9 +151,9 @@ print(numbers)
 print(add_bonus([], 2))
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 3
@@ -152,6 +164,8 @@ print(add_bonus([], 2))
 ---
 
 ## 46. עדכון במקום ב
+
+**קוד הפתרון:**
 
 ```python
 def add_bonus(numbers, bonus):
@@ -168,9 +182,9 @@ print(numbers)
 print(add_bonus([], 3))
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 3
@@ -181,6 +195,8 @@ print(add_bonus([], 3))
 ---
 
 ## 47. עדכון במקום ג
+
+**קוד הפתרון:**
 
 ```python
 def add_bonus(numbers, bonus):
@@ -197,9 +213,9 @@ print(numbers)
 print(add_bonus([], 4))
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 3
@@ -210,6 +226,8 @@ print(add_bonus([], 4))
 ---
 
 ## 48. עדכון במקום ד
+
+**קוד הפתרון:**
 
 ```python
 def add_bonus(numbers, bonus):
@@ -226,9 +244,9 @@ print(numbers)
 print(add_bonus([], 5))
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 3
@@ -239,6 +257,8 @@ print(add_bonus([], 5))
 ---
 
 ## 49. ספירת מופעים באמצעות פעולות א
+
+**קוד הפתרון:**
 
 ```python
 def count_value(numbers, target):
@@ -261,9 +281,9 @@ print(summarize([3, 5, 3, 2, 5]))
 print(summarize([]))
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 [[3, 2], [5, 2], [2, 1]]
@@ -273,6 +293,8 @@ print(summarize([]))
 ---
 
 ## 50. ספירת מופעים באמצעות פעולות ב
+
+**קוד הפתרון:**
 
 ```python
 def count_value(numbers, target):
@@ -295,9 +317,9 @@ print(summarize([4, 7, 4, 3, 7]))
 print(summarize([]))
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 [[4, 2], [7, 2], [3, 1]]
@@ -307,6 +329,8 @@ print(summarize([]))
 ---
 
 ## 51. ספירת מופעים באמצעות פעולות ג
+
+**קוד הפתרון:**
 
 ```python
 def count_value(numbers, target):
@@ -329,9 +353,9 @@ print(summarize([5, 9, 5, 4, 9]))
 print(summarize([]))
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 [[5, 2], [9, 2], [4, 1]]
@@ -341,6 +365,8 @@ print(summarize([]))
 ---
 
 ## 52. ספירת מופעים באמצעות פעולות ד
+
+**קוד הפתרון:**
 
 ```python
 def count_value(numbers, target):
@@ -363,9 +389,9 @@ print(summarize([6, 11, 6, 5, 11]))
 print(summarize([]))
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 [[6, 2], [11, 2], [5, 1]]
@@ -375,6 +401,8 @@ print(summarize([]))
 ---
 
 ## 53. פעולה על מטריצה א
+
+**קוד הפתרון:**
 
 ```python
 def row_score(row, limit):
@@ -396,9 +424,9 @@ print(matrix_scores(matrix, 5))
 print(matrix)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 [8, 8, 8]
@@ -409,6 +437,8 @@ print(matrix)
 ---
 
 ## 54. פעולה על מטריצה ב
+
+**קוד הפתרון:**
 
 ```python
 def row_score(row, limit):
@@ -430,9 +460,9 @@ print(matrix_scores(matrix, 7))
 print(matrix)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 [11, 11, 11]
@@ -443,6 +473,8 @@ print(matrix)
 ---
 
 ## 55. פעולה על מטריצה ג
+
+**קוד הפתרון:**
 
 ```python
 def row_score(row, limit):
@@ -464,9 +496,9 @@ print(matrix_scores(matrix, 9))
 print(matrix)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 [14, 14, 14]
@@ -477,6 +509,8 @@ print(matrix)
 ---
 
 ## 56. פעולה על מטריצה ד
+
+**קוד הפתרון:**
 
 ```python
 def row_score(row, limit):
@@ -498,9 +532,9 @@ print(matrix_scores(matrix, 11))
 print(matrix)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 [17, 17, 17]
@@ -511,6 +545,8 @@ print(matrix)
 ---
 
 ## 57. העתקה עמוקה ועדכון א
+
+**קוד הפתרון:**
 
 ```python
 def copy_matrix(matrix):
@@ -533,9 +569,9 @@ print(update_diagonal(matrix, 2))
 print(matrix)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 [[5, 5, 2], [5, 4, 3], [2, 3, 7]]
@@ -545,6 +581,8 @@ print(matrix)
 ---
 
 ## 58. העתקה עמוקה ועדכון ב
+
+**קוד הפתרון:**
 
 ```python
 def copy_matrix(matrix):
@@ -567,9 +605,9 @@ print(update_diagonal(matrix, 3))
 print(matrix)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 [[7, 7, 3], [7, 6, 4], [3, 4, 10]]
@@ -579,6 +617,8 @@ print(matrix)
 ---
 
 ## 59. העתקה עמוקה ועדכון ג
+
+**קוד הפתרון:**
 
 ```python
 def copy_matrix(matrix):
@@ -601,9 +641,9 @@ print(update_diagonal(matrix, 4))
 print(matrix)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 [[9, 9, 4], [9, 8, 5], [4, 5, 13]]
@@ -613,6 +653,8 @@ print(matrix)
 ---
 
 ## 60. העתקה עמוקה ועדכון ד
+
+**קוד הפתרון:**
 
 ```python
 def copy_matrix(matrix):
@@ -635,11 +677,15 @@ print(update_diagonal(matrix, 5))
 print(matrix)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 [[11, 11, 5], [11, 10, 6], [5, 6, 16]]
 [[6, 11, 5], [11, 5, 6], [5, 6, 11]]
 ```
+
+---
+
+[חזרה לתרגילים](README.md) · [חזרה למאגר](../../README.md)

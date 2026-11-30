@@ -1,8 +1,12 @@
 # פתרונות לדוגמה | מאפייני מחלקה ומתודות מיוחדות
 
-כל פתרון הוא דרך אחת בלבד. השוו את ההתנהגות לקלט ולדרישות, לא את מבנה הקוד.
+כל פתרון הוא דרך אחת בלבד.
+
+השוו את ההתנהגות לקלט ולדרישות, לא את מבנה הקוד.
 
 ## 21. מאפיין מחלקה לספירת מופעים א
+
+**קוד הפתרון:**
 
 ```python
 class Ticket:
@@ -19,9 +23,9 @@ third = Ticket(3)
 print(Ticket.total, third.code)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 2 4 9
@@ -31,6 +35,8 @@ print(Ticket.total, third.code)
 ---
 
 ## 22. מאפיין מחלקה לספירת מופעים ב
+
+**קוד הפתרון:**
 
 ```python
 class Ticket:
@@ -47,9 +53,9 @@ third = Ticket(5)
 print(Ticket.total, third.code)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 2 6 12
@@ -59,6 +65,8 @@ print(Ticket.total, third.code)
 ---
 
 ## 23. classmethod להגדרת תעריף א
+
+**קוד הפתרון:**
 
 ```python
 class Service:
@@ -81,9 +89,9 @@ Service.set_rate(5)
 print(first.cost(), second.cost())
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 12 27
@@ -93,6 +101,8 @@ print(first.cost(), second.cost())
 ---
 
 ## 24. classmethod להגדרת תעריף ב
+
+**קוד הפתרון:**
 
 ```python
 class Service:
@@ -115,9 +125,9 @@ Service.set_rate(7)
 print(first.cost(), second.cost())
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 30 60
@@ -127,6 +137,8 @@ print(first.cost(), second.cost())
 ---
 
 ## 25. property לחישוב ערך נגזר א
+
+**קוד הפתרון:**
 
 ```python
 class Rectangle:
@@ -144,9 +156,9 @@ rect.width = 7
 print(rect.area)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 36
@@ -156,6 +168,8 @@ print(rect.area)
 ---
 
 ## 26. property לחישוב ערך נגזר ב
+
+**קוד הפתרון:**
 
 ```python
 class Rectangle:
@@ -173,9 +187,9 @@ rect.width = 11
 print(rect.area)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 72
@@ -185,6 +199,8 @@ print(rect.area)
 ---
 
 ## 27. מתודות __str__ ו-__len__ א
+
+**קוד הפתרון:**
 
 ```python
 class QueueBox:
@@ -208,9 +224,9 @@ queue.add(3)
 print(queue, len(queue))
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Queue: 2 2
@@ -220,6 +236,8 @@ Queue: 3 3
 ---
 
 ## 28. מתודות __str__ ו-__len__ ב
+
+**קוד הפתרון:**
 
 ```python
 class QueueBox:
@@ -243,9 +261,9 @@ queue.add(5)
 print(queue, len(queue))
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 Queue: 2 2
@@ -255,6 +273,8 @@ Queue: 3 3
 ---
 
 ## 29. מתודה מיוחדת להשוואה א
+
+**קוד הפתרון:**
 
 ```python
 class Score:
@@ -272,9 +292,9 @@ c.points = 7
 print(a < c)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 True False False
@@ -284,6 +304,8 @@ True
 ---
 
 ## 30. מתודה מיוחדת להשוואה ב
+
+**קוד הפתרון:**
 
 ```python
 class Score:
@@ -301,11 +323,15 @@ c.points = 11
 print(a < c)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 True False False
 True
 ```
+
+---
+
+[חזרה לתרגילים](README.md) · [חזרה למאגר](../../README.md)

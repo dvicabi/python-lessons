@@ -1,8 +1,12 @@
 # פתרונות לדוגמה | בנאים ומתודות
 
-כל פתרון הוא דרך אחת בלבד. השוו את ההתנהגות לקלט ולדרישות, לא את מבנה הקוד.
+כל פתרון הוא דרך אחת בלבד.
+
+השוו את ההתנהגות לקלט ולדרישות, לא את מבנה הקוד.
 
 ## 11. בנאי ותצוגה א
+
+**קוד הפתרון:**
 
 ```python
 class Meter:
@@ -19,9 +23,9 @@ print(first.report())
 print(second.report())
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 ['M1', 4]
@@ -31,6 +35,8 @@ print(second.report())
 ---
 
 ## 12. בנאי ותצוגה ב
+
+**קוד הפתרון:**
 
 ```python
 class Meter:
@@ -47,9 +53,9 @@ print(first.report())
 print(second.report())
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 ['M1', 6]
@@ -59,6 +65,8 @@ print(second.report())
 ---
 
 ## 13. מכסה ושינוי מצב א
+
+**קוד הפתרון:**
 
 ```python
 class Wallet:
@@ -76,9 +84,9 @@ for qty in [3, 9, 6, 0]:
     print(wallet.spend(qty), wallet.balance)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 True 6
@@ -90,6 +98,8 @@ False 0
 ---
 
 ## 14. מכסה ושינוי מצב ב
+
+**קוד הפתרון:**
 
 ```python
 class Wallet:
@@ -107,9 +117,9 @@ for qty in [5, 12, 7, 0]:
     print(wallet.spend(qty), wallet.balance)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 True 7
@@ -121,6 +131,8 @@ False 0
 ---
 
 ## 15. מונה מוגבל א
+
+**קוד הפתרון:**
 
 ```python
 class Counter:
@@ -145,9 +157,9 @@ counter.reset()
 print(counter.value)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 True 4
@@ -159,6 +171,8 @@ True 1
 ---
 
 ## 16. מונה מוגבל ב
+
+**קוד הפתרון:**
 
 ```python
 class Counter:
@@ -183,9 +197,9 @@ counter.reset()
 print(counter.value)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 True 6
@@ -197,6 +211,8 @@ True 1
 ---
 
 ## 17. הרכבה בין אובייקטים א
+
+**קוד הפתרון:**
 
 ```python
 class Product:
@@ -226,9 +242,9 @@ for qty in [4, 9, 5]:
     print(register.sell(product, qty), product.stock, register.revenue)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 True 5 12
@@ -239,6 +255,8 @@ True 0 27
 ---
 
 ## 18. הרכבה בין אובייקטים ב
+
+**קוד הפתרון:**
 
 ```python
 class Product:
@@ -268,9 +286,9 @@ for qty in [6, 12, 6]:
     print(register.sell(product, qty), product.stock, register.revenue)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 True 6 30
@@ -281,6 +299,8 @@ True 0 60
 ---
 
 ## 19. ניהול אוסף אובייקטים א
+
+**קוד הפתרון:**
 
 ```python
 class Task:
@@ -312,9 +332,9 @@ print(planner.choose(tasks), planner.free)
 print(planner.choose(tasks), planner.free)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 13 6
@@ -324,6 +344,8 @@ print(planner.choose(tasks), planner.free)
 ---
 
 ## 20. ניהול אוסף אובייקטים ב
+
+**קוד הפתרון:**
 
 ```python
 class Task:
@@ -355,11 +377,15 @@ print(planner.choose(tasks), planner.free)
 print(planner.choose(tasks), planner.free)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 13 7
 13 2
 ```
+
+---
+
+[חזרה לתרגילים](README.md) · [חזרה למאגר](../../README.md)

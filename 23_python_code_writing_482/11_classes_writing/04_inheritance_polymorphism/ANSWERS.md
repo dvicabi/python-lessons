@@ -1,8 +1,12 @@
 # פתרונות לדוגמה | ירושה ופולימורפיזם
 
-כל פתרון הוא דרך אחת בלבד. השוו את ההתנהגות לקלט ולדרישות, לא את מבנה הקוד.
+כל פתרון הוא דרך אחת בלבד.
+
+השוו את ההתנהגות לקלט ולדרישות, לא את מבנה הקוד.
 
 ## 31. ירושה ודריסת מתודה א
+
+**קוד הפתרון:**
 
 ```python
 class Device:
@@ -22,9 +26,9 @@ print(a.name, a.power())
 print(b.name, b.power())
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 A 4
@@ -34,6 +38,8 @@ B 9
 ---
 
 ## 32. ירושה ודריסת מתודה ב
+
+**קוד הפתרון:**
 
 ```python
 class Device:
@@ -53,9 +59,9 @@ print(a.name, a.power())
 print(b.name, b.power())
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 A 6
@@ -65,6 +71,8 @@ B 12
 ---
 
 ## 33. בנאי של מחלקת בסיס באמצעות super א
+
+**קוד הפתרון:**
 
 ```python
 class Product:
@@ -88,9 +96,9 @@ b = DiscountProduct("B", 9, 3)
 print(a.total(4), b.total(4))
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 36 24
@@ -99,6 +107,8 @@ print(a.total(4), b.total(4))
 ---
 
 ## 34. בנאי של מחלקת בסיס באמצעות super ב
+
+**קוד הפתרון:**
 
 ```python
 class Product:
@@ -122,9 +132,9 @@ b = DiscountProduct("B", 12, 5)
 print(a.total(6), b.total(6))
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 72 42
@@ -133,6 +143,8 @@ print(a.total(6), b.total(6))
 ---
 
 ## 35. פולימורפיזם ברשימת אובייקטים א
+
+**קוד הפתרון:**
 
 ```python
 class Task:
@@ -155,9 +167,9 @@ for task in tasks:
 print("Total:", total)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 4
@@ -169,6 +181,8 @@ Total: 34
 ---
 
 ## 36. פולימורפיזם ברשימת אובייקטים ב
+
+**קוד הפתרון:**
 
 ```python
 class Task:
@@ -191,9 +205,9 @@ for task in tasks:
 print("Total:", total)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 6
@@ -205,6 +219,8 @@ Total: 71
 ---
 
 ## 37. הרחבת מתודה עם super א
+
+**קוד הפתרון:**
 
 ```python
 class Report:
@@ -229,9 +245,9 @@ second.points = 4
 print(first.score(), second.score())
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 8 21
@@ -241,6 +257,8 @@ print(first.score(), second.score())
 ---
 
 ## 38. הרחבת מתודה עם super ב
+
+**קוד הפתרון:**
 
 ```python
 class Report:
@@ -265,9 +283,9 @@ second.points = 6
 print(first.score(), second.score())
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 12 29
@@ -277,6 +295,8 @@ print(first.score(), second.score())
 ---
 
 ## 39. מערכת רכיבים עם ירושה א
+
+**קוד הפתרון:**
 
 ```python
 class Account:
@@ -311,9 +331,9 @@ for row in [[0, 4], [1, 4], [1, 9], [2, 1], [1, 0]]:
     print(manager.process(row[0], row[1]), a.balance, b.balance)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 True 5 9
@@ -326,6 +346,8 @@ False 5 2
 ---
 
 ## 40. מערכת רכיבים עם ירושה ב
+
+**קוד הפתרון:**
 
 ```python
 class Account:
@@ -360,9 +382,9 @@ for row in [[0, 6], [1, 6], [1, 12], [2, 1], [1, 0]]:
     print(manager.process(row[0], row[1]), a.balance, b.balance)
 ```
 
-דוגמה 1
+**דוגמה 1**
 
-פלט:
+**פלט:**
 
 ```text
 True 6 12
@@ -371,3 +393,7 @@ False 6 1
 False 6 1
 False 6 1
 ```
+
+---
+
+[חזרה לתרגילים](README.md) · [חזרה למאגר](../../README.md)
