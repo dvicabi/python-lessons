@@ -1,4 +1,4 @@
-"""Verify the commented example solutions or student-written exercise files."""
+"""Verify Markdown example solutions or student-written Python files."""
 import argparse
 import ast
 import json
@@ -7,8 +7,8 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parent
-START = "# >>> EXAMPLE SOLUTION"
-END = "# <<< END EXAMPLE SOLUTION"
+START = "<!-- EXAMPLE SOLUTION START -->"
+END = "<!-- EXAMPLE SOLUTION END -->"
 FORBIDDEN = (ast.Break, ast.Continue, ast.Dict, ast.Set, ast.Tuple,
              ast.DictComp, ast.SetComp, ast.Import, ast.ImportFrom)
 
@@ -21,15 +21,14 @@ def extract_solution(path):
     last = lines.index(END)
     if last <= first:
         raise ValueError("Invalid solution markers")
-    result = []
-    for line in lines[first + 1:last]:
-        if line == "#":
-            result.append("")
-        elif line.startswith("# "):
-            result.append(line[2:])
-        else:
-            raise ValueError("Example must remain commented")
-    code = "\n".join(result) + "\n"
+    block = lines[first + 1:last]
+    while block and not block[0].strip():
+        block.pop(0)
+    while block and not block[-1].strip():
+        block.pop()
+    if len(block) < 3 or block[0] != "```python" or block[-1] != "```":
+        raise ValueError("Expected one fenced Python solution")
+    code = "\n".join(block[1:-1]) + "\n"
     if not code.strip():
         raise ValueError("Empty example solution")
     return code
@@ -73,30 +72,40 @@ def check_syntax(code, relative):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--student", action="store_true",
-                        help="Run your own executable code, not the commented reference")
+    parser.add_argument("--student", metavar="PY_FILE",
+                        help="Run your Python solution file against one Markdown exercise")
     parser.add_argument("target", nargs="?", default="",
-                        help="Relative topic or exercise path")
+                        help="Relative topic or Markdown exercise path")
     args = parser.parse_args()
     target = args.target.replace("\\", "/").strip("/")
+    if args.student and not target:
+        try:
+            target = Path(args.student).resolve().relative_to(ROOT).with_suffix(".md").as_posix()
+        except ValueError:
+            parser.error("Supply the Markdown exercise path after your student file")
+    if target.endswith(".py"):
+        target = target[:-3] + ".md"
     records = []
     for case_file in sorted(ROOT.rglob("cases.json")):
         records.extend(json.loads(case_file.read_text(encoding="utf-8")))
     names = [row["file"] for row in records]
     actual_files = sorted(p.relative_to(ROOT).as_posix()
-                          for p in ROOT.rglob("exercise_*.py"))
+                          for p in ROOT.rglob("exercise_*.md"))
     if sorted(names) != actual_files or len(names) != 482:
         raise SystemExit("Exercise files and cases.json are not in agreement")
     selected = [row for row in records
                 if not target or row["file"] == target or row["file"].startswith(target + "/")]
     if not selected:
         raise SystemExit("No exercises match the requested target")
+    if args.student and len(selected) != 1:
+        parser.error("Student mode requires exactly one exercise")
     passed = 0
     failed = 0
     for row in selected:
         path = ROOT / row["file"]
         try:
-            code = path.read_text(encoding="utf-8") if args.student else extract_solution(path)
+            code = (Path(args.student).read_text(encoding="utf-8")
+                    if args.student else extract_solution(path))
             check_syntax(code, row["file"])
             for number, case in enumerate(row["examples"], 1):
                 run = subprocess.run([sys.executable, "-c", code],

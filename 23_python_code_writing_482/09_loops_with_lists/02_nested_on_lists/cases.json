@@ -1,6 +1,6 @@
 [
   {
-    "file": "09_loops_with_lists/02_nested_on_lists/exercise_21.py",
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_21.md",
     "title": "סכום זוגות א",
     "examples": [
       {
@@ -10,7 +10,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/02_nested_on_lists/exercise_22.py",
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_22.md",
     "title": "סכום זוגות ב",
     "examples": [
       {
@@ -20,7 +20,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/02_nested_on_lists/exercise_23.py",
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_23.md",
     "title": "סכום זוגות ג",
     "examples": [
       {
@@ -30,7 +30,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/02_nested_on_lists/exercise_24.py",
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_24.md",
     "title": "סכום זוגות ד",
     "examples": [
       {
@@ -40,7 +40,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/02_nested_on_lists/exercise_25.py",
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_25.md",
     "title": "הסרת כפילויות ושכיחות א",
     "examples": [
       {
@@ -50,7 +50,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/02_nested_on_lists/exercise_26.py",
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_26.md",
     "title": "הסרת כפילויות ושכיחות ב",
     "examples": [
       {
@@ -60,7 +60,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/02_nested_on_lists/exercise_27.py",
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_27.md",
     "title": "הסרת כפילויות ושכיחות ג",
     "examples": [
       {
@@ -70,7 +70,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/02_nested_on_lists/exercise_28.py",
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_28.md",
     "title": "הסרת כפילויות ושכיחות ד",
     "examples": [
       {
@@ -80,7 +80,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/02_nested_on_lists/exercise_29.py",
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_29.md",
     "title": "חיתוך שתי רשימות א",
     "examples": [
       {
@@ -90,7 +90,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/02_nested_on_lists/exercise_30.py",
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_30.md",
     "title": "חיתוך שתי רשימות ב",
     "examples": [
       {
@@ -100,7 +100,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/02_nested_on_lists/exercise_31.py",
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_31.md",
     "title": "חיתוך שתי רשימות ג",
     "examples": [
       {
@@ -110,7 +110,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/02_nested_on_lists/exercise_32.py",
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_32.md",
     "title": "חיתוך שתי רשימות ד",
     "examples": [
       {
@@ -120,7 +120,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/02_nested_on_lists/exercise_33.py",
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_33.md",
     "title": "דירוג אינדקסים יציב א",
     "examples": [
       {
@@ -130,7 +130,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/02_nested_on_lists/exercise_34.py",
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_34.md",
     "title": "דירוג אינדקסים יציב ב",
     "examples": [
       {
@@ -140,7 +140,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/02_nested_on_lists/exercise_35.py",
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_35.md",
     "title": "דירוג אינדקסים יציב ג",
     "examples": [
       {
@@ -150,7 +150,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/02_nested_on_lists/exercise_36.py",
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_36.md",
     "title": "דירוג אינדקסים יציב ד",
     "examples": [
       {
@@ -160,7 +160,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/02_nested_on_lists/exercise_37.py",
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_37.md",
     "title": "הקצאת משימות א",
     "examples": [
       {
@@ -170,7 +170,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/02_nested_on_lists/exercise_38.py",
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_38.md",
     "title": "הקצאת משימות ב",
     "examples": [
       {
@@ -180,7 +180,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/02_nested_on_lists/exercise_39.py",
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_39.md",
     "title": "הקצאת משימות ג",
     "examples": [
       {
@@ -190,7 +190,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/02_nested_on_lists/exercise_40.py",
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_40.md",
     "title": "הקצאת משימות ד",
     "examples": [
       {

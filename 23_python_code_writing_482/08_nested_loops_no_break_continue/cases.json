@@ -1,6 +1,6 @@
 [
   {
-    "file": "08_nested_loops_no_break_continue/exercise_01.py",
+    "file": "08_nested_loops_no_break_continue/exercise_01.md",
     "title": "טבלת מכפלות א",
     "examples": [
       {
@@ -14,7 +14,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_02.py",
+    "file": "08_nested_loops_no_break_continue/exercise_02.md",
     "title": "טבלת מכפלות ב",
     "examples": [
       {
@@ -28,7 +28,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_03.py",
+    "file": "08_nested_loops_no_break_continue/exercise_03.md",
     "title": "טבלת מכפלות ג",
     "examples": [
       {
@@ -42,7 +42,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_04.py",
+    "file": "08_nested_loops_no_break_continue/exercise_04.md",
     "title": "טבלת מכפלות ד",
     "examples": [
       {
@@ -56,7 +56,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_05.py",
+    "file": "08_nested_loops_no_break_continue/exercise_05.md",
     "title": "משולש מספרים א",
     "examples": [
       {
@@ -70,7 +70,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_06.py",
+    "file": "08_nested_loops_no_break_continue/exercise_06.md",
     "title": "משולש מספרים ב",
     "examples": [
       {
@@ -84,7 +84,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_07.py",
+    "file": "08_nested_loops_no_break_continue/exercise_07.md",
     "title": "משולש מספרים ג",
     "examples": [
       {
@@ -98,7 +98,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_08.py",
+    "file": "08_nested_loops_no_break_continue/exercise_08.md",
     "title": "משולש מספרים ד",
     "examples": [
       {
@@ -112,7 +112,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_09.py",
+    "file": "08_nested_loops_no_break_continue/exercise_09.md",
     "title": "זוגות חוקיים א",
     "examples": [
       {
@@ -126,7 +126,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_10.py",
+    "file": "08_nested_loops_no_break_continue/exercise_10.md",
     "title": "זוגות חוקיים ב",
     "examples": [
       {
@@ -140,7 +140,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_11.py",
+    "file": "08_nested_loops_no_break_continue/exercise_11.md",
     "title": "זוגות חוקיים ג",
     "examples": [
       {
@@ -154,7 +154,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_12.py",
+    "file": "08_nested_loops_no_break_continue/exercise_12.md",
     "title": "זוגות חוקיים ד",
     "examples": [
       {
@@ -168,7 +168,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_13.py",
+    "file": "08_nested_loops_no_break_continue/exercise_13.md",
     "title": "מספרים ראשוניים עד גבול א",
     "examples": [
       {
@@ -182,7 +182,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_14.py",
+    "file": "08_nested_loops_no_break_continue/exercise_14.md",
     "title": "מספרים ראשוניים עד גבול ב",
     "examples": [
       {
@@ -196,7 +196,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_15.py",
+    "file": "08_nested_loops_no_break_continue/exercise_15.md",
     "title": "מספרים ראשוניים עד גבול ג",
     "examples": [
       {
@@ -210,7 +210,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_16.py",
+    "file": "08_nested_loops_no_break_continue/exercise_16.md",
     "title": "מספרים ראשוניים עד גבול ד",
     "examples": [
       {
@@ -224,7 +224,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_17.py",
+    "file": "08_nested_loops_no_break_continue/exercise_17.md",
     "title": "מדידות לפי משמרת א",
     "examples": [
       {
@@ -238,7 +238,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_18.py",
+    "file": "08_nested_loops_no_break_continue/exercise_18.md",
     "title": "מדידות לפי משמרת ב",
     "examples": [
       {
@@ -252,7 +252,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_19.py",
+    "file": "08_nested_loops_no_break_continue/exercise_19.md",
     "title": "מדידות לפי משמרת ג",
     "examples": [
       {
@@ -266,7 +266,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_20.py",
+    "file": "08_nested_loops_no_break_continue/exercise_20.md",
     "title": "מדידות לפי משמרת ד",
     "examples": [
       {
@@ -280,7 +280,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_21.py",
+    "file": "08_nested_loops_no_break_continue/exercise_21.md",
     "title": "חלוקת עומסים א",
     "examples": [
       {
@@ -294,7 +294,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_22.py",
+    "file": "08_nested_loops_no_break_continue/exercise_22.md",
     "title": "חלוקת עומסים ב",
     "examples": [
       {
@@ -308,7 +308,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_23.py",
+    "file": "08_nested_loops_no_break_continue/exercise_23.md",
     "title": "חלוקת עומסים ג",
     "examples": [
       {
@@ -322,7 +322,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_24.py",
+    "file": "08_nested_loops_no_break_continue/exercise_24.md",
     "title": "חלוקת עומסים ד",
     "examples": [
       {
@@ -336,7 +336,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_25.py",
+    "file": "08_nested_loops_no_break_continue/exercise_25.md",
     "title": "סריקה במרחב תלת-ממדי א",
     "examples": [
       {
@@ -350,7 +350,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_26.py",
+    "file": "08_nested_loops_no_break_continue/exercise_26.md",
     "title": "סריקה במרחב תלת-ממדי ב",
     "examples": [
       {
@@ -364,7 +364,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_27.py",
+    "file": "08_nested_loops_no_break_continue/exercise_27.md",
     "title": "סריקה במרחב תלת-ממדי ג",
     "examples": [
       {
@@ -378,7 +378,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_28.py",
+    "file": "08_nested_loops_no_break_continue/exercise_28.md",
     "title": "סריקה במרחב תלת-ממדי ד",
     "examples": [
       {
@@ -392,7 +392,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_29.py",
+    "file": "08_nested_loops_no_break_continue/exercise_29.md",
     "title": "תכנון מארזים א",
     "examples": [
       {
@@ -410,7 +410,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_30.py",
+    "file": "08_nested_loops_no_break_continue/exercise_30.md",
     "title": "תכנון מארזים ב",
     "examples": [
       {
@@ -428,7 +428,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_31.py",
+    "file": "08_nested_loops_no_break_continue/exercise_31.md",
     "title": "תכנון מארזים ג",
     "examples": [
       {
@@ -446,7 +446,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_32.py",
+    "file": "08_nested_loops_no_break_continue/exercise_32.md",
     "title": "תכנון מארזים ד",
     "examples": [
       {
@@ -464,7 +464,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_33.py",
+    "file": "08_nested_loops_no_break_continue/exercise_33.md",
     "title": "רצף ימים עם מגבלה א",
     "examples": [
       {
@@ -478,7 +478,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_34.py",
+    "file": "08_nested_loops_no_break_continue/exercise_34.md",
     "title": "רצף ימים עם מגבלה ב",
     "examples": [
       {
@@ -492,7 +492,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_35.py",
+    "file": "08_nested_loops_no_break_continue/exercise_35.md",
     "title": "רצף ימים עם מגבלה ג",
     "examples": [
       {
@@ -506,7 +506,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_36.py",
+    "file": "08_nested_loops_no_break_continue/exercise_36.md",
     "title": "רצף ימים עם מגבלה ד",
     "examples": [
       {
@@ -520,7 +520,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_37.py",
+    "file": "08_nested_loops_no_break_continue/exercise_37.md",
     "title": "בחירת תוכנית משלושה משאבים א",
     "examples": [
       {
@@ -534,7 +534,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_38.py",
+    "file": "08_nested_loops_no_break_continue/exercise_38.md",
     "title": "בחירת תוכנית משלושה משאבים ב",
     "examples": [
       {
@@ -548,7 +548,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_39.py",
+    "file": "08_nested_loops_no_break_continue/exercise_39.md",
     "title": "בחירת תוכנית משלושה משאבים ג",
     "examples": [
       {
@@ -562,7 +562,7 @@
     ]
   },
   {
-    "file": "08_nested_loops_no_break_continue/exercise_40.py",
+    "file": "08_nested_loops_no_break_continue/exercise_40.md",
     "title": "בחירת תוכנית משלושה משאבים ד",
     "examples": [
       {

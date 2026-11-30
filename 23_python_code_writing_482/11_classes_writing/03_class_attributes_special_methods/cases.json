@@ -1,6 +1,6 @@
 [
   {
-    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_21.py",
+    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_21.md",
     "title": "מאפיין מחלקה לספירת מופעים א",
     "examples": [
       {
@@ -10,7 +10,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_22.py",
+    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_22.md",
     "title": "מאפיין מחלקה לספירת מופעים ב",
     "examples": [
       {
@@ -20,7 +20,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_23.py",
+    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_23.md",
     "title": "classmethod להגדרת תעריף א",
     "examples": [
       {
@@ -30,7 +30,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_24.py",
+    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_24.md",
     "title": "classmethod להגדרת תעריף ב",
     "examples": [
       {
@@ -40,7 +40,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_25.py",
+    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_25.md",
     "title": "property לחישוב ערך נגזר א",
     "examples": [
       {
@@ -50,7 +50,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_26.py",
+    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_26.md",
     "title": "property לחישוב ערך נגזר ב",
     "examples": [
       {
@@ -60,7 +60,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_27.py",
+    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_27.md",
     "title": "מתודות __str__ ו-__len__ א",
     "examples": [
       {
@@ -70,7 +70,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_28.py",
+    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_28.md",
     "title": "מתודות __str__ ו-__len__ ב",
     "examples": [
       {
@@ -80,7 +80,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_29.py",
+    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_29.md",
     "title": "מתודה מיוחדת להשוואה א",
     "examples": [
       {
@@ -90,7 +90,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_30.py",
+    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_30.md",
     "title": "מתודה מיוחדת להשוואה ב",
     "examples": [
       {

@@ -1,6 +1,6 @@
 [
   {
-    "file": "10_functions_writing/02_arguments_returns_scope/exercise_21.py",
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_21.md",
     "title": "פרמטר ברירת מחדל א",
     "examples": [
       {
@@ -10,7 +10,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/02_arguments_returns_scope/exercise_22.py",
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_22.md",
     "title": "פרמטר ברירת מחדל ב",
     "examples": [
       {
@@ -20,7 +20,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/02_arguments_returns_scope/exercise_23.py",
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_23.md",
     "title": "פרמטר ברירת מחדל ג",
     "examples": [
       {
@@ -30,7 +30,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/02_arguments_returns_scope/exercise_24.py",
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_24.md",
     "title": "פרמטר ברירת מחדל ד",
     "examples": [
       {
@@ -40,7 +40,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/02_arguments_returns_scope/exercise_25.py",
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_25.md",
     "title": "משתנה מקומי א",
     "examples": [
       {
@@ -50,7 +50,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/02_arguments_returns_scope/exercise_26.py",
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_26.md",
     "title": "משתנה מקומי ב",
     "examples": [
       {
@@ -60,7 +60,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/02_arguments_returns_scope/exercise_27.py",
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_27.md",
     "title": "משתנה מקומי ג",
     "examples": [
       {
@@ -70,7 +70,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/02_arguments_returns_scope/exercise_28.py",
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_28.md",
     "title": "משתנה מקומי ד",
     "examples": [
       {
@@ -80,7 +80,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/02_arguments_returns_scope/exercise_29.py",
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_29.md",
     "title": "מנגנון צבירה גלובלי א",
     "examples": [
       {
@@ -90,7 +90,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/02_arguments_returns_scope/exercise_30.py",
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_30.md",
     "title": "מנגנון צבירה גלובלי ב",
     "examples": [
       {
@@ -100,7 +100,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/02_arguments_returns_scope/exercise_31.py",
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_31.md",
     "title": "מנגנון צבירה גלובלי ג",
     "examples": [
       {
@@ -110,7 +110,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/02_arguments_returns_scope/exercise_32.py",
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_32.md",
     "title": "מנגנון צבירה גלובלי ד",
     "examples": [
       {
@@ -120,7 +120,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/02_arguments_returns_scope/exercise_33.py",
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_33.md",
     "title": "פעולה אנונימית קצרה א",
     "examples": [
       {
@@ -130,7 +130,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/02_arguments_returns_scope/exercise_34.py",
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_34.md",
     "title": "פעולה אנונימית קצרה ב",
     "examples": [
       {
@@ -140,7 +140,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/02_arguments_returns_scope/exercise_35.py",
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_35.md",
     "title": "פעולה אנונימית קצרה ג",
     "examples": [
       {
@@ -150,7 +150,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/02_arguments_returns_scope/exercise_36.py",
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_36.md",
     "title": "פעולה אנונימית קצרה ד",
     "examples": [
       {
@@ -160,7 +160,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/02_arguments_returns_scope/exercise_37.py",
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_37.md",
     "title": "סגירה פנימית ו-nonlocal א",
     "examples": [
       {
@@ -170,7 +170,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/02_arguments_returns_scope/exercise_38.py",
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_38.md",
     "title": "סגירה פנימית ו-nonlocal ב",
     "examples": [
       {
@@ -180,7 +180,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/02_arguments_returns_scope/exercise_39.py",
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_39.md",
     "title": "סגירה פנימית ו-nonlocal ג",
     "examples": [
       {
@@ -190,7 +190,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/02_arguments_returns_scope/exercise_40.py",
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_40.md",
     "title": "סגירה פנימית ו-nonlocal ד",
     "examples": [
       {

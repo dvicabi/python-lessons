@@ -1,6 +1,6 @@
 [
   {
-    "file": "04_conditions/exercise_01.py",
+    "file": "04_conditions/exercise_01.md",
     "title": "בדיקת סף: חנות",
     "examples": [
       {
@@ -14,7 +14,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_02.py",
+    "file": "04_conditions/exercise_02.md",
     "title": "בדיקת סף: מעבדה",
     "examples": [
       {
@@ -28,7 +28,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_03.py",
+    "file": "04_conditions/exercise_03.md",
     "title": "בדיקת סף: מחסן",
     "examples": [
       {
@@ -42,7 +42,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_04.py",
+    "file": "04_conditions/exercise_04.md",
     "title": "בדיקת סף: חניון",
     "examples": [
       {
@@ -56,7 +56,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_05.py",
+    "file": "04_conditions/exercise_05.md",
     "title": "טווח חוקי: חנות",
     "examples": [
       {
@@ -74,7 +74,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_06.py",
+    "file": "04_conditions/exercise_06.md",
     "title": "טווח חוקי: מעבדה",
     "examples": [
       {
@@ -92,7 +92,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_07.py",
+    "file": "04_conditions/exercise_07.md",
     "title": "טווח חוקי: מחסן",
     "examples": [
       {
@@ -110,7 +110,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_08.py",
+    "file": "04_conditions/exercise_08.md",
     "title": "טווח חוקי: חניון",
     "examples": [
       {
@@ -128,7 +128,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_09.py",
+    "file": "04_conditions/exercise_09.md",
     "title": "חלוקה עם כלל כפול: חנות",
     "examples": [
       {
@@ -146,7 +146,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_10.py",
+    "file": "04_conditions/exercise_10.md",
     "title": "חלוקה עם כלל כפול: מעבדה",
     "examples": [
       {
@@ -164,7 +164,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_11.py",
+    "file": "04_conditions/exercise_11.md",
     "title": "חלוקה עם כלל כפול: מחסן",
     "examples": [
       {
@@ -182,7 +182,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_12.py",
+    "file": "04_conditions/exercise_12.md",
     "title": "חלוקה עם כלל כפול: חניון",
     "examples": [
       {
@@ -200,7 +200,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_13.py",
+    "file": "04_conditions/exercise_13.md",
     "title": "הנחה לפי כמות: חנות",
     "examples": [
       {
@@ -214,7 +214,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_14.py",
+    "file": "04_conditions/exercise_14.md",
     "title": "הנחה לפי כמות: מעבדה",
     "examples": [
       {
@@ -228,7 +228,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_15.py",
+    "file": "04_conditions/exercise_15.md",
     "title": "הנחה לפי כמות: מחסן",
     "examples": [
       {
@@ -242,7 +242,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_16.py",
+    "file": "04_conditions/exercise_16.md",
     "title": "הנחה לפי כמות: חניון",
     "examples": [
       {
@@ -256,7 +256,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_17.py",
+    "file": "04_conditions/exercise_17.md",
     "title": "בחירה בין ספקים: חנות",
     "examples": [
       {
@@ -274,7 +274,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_18.py",
+    "file": "04_conditions/exercise_18.md",
     "title": "בחירה בין ספקים: מעבדה",
     "examples": [
       {
@@ -292,7 +292,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_19.py",
+    "file": "04_conditions/exercise_19.md",
     "title": "בחירה בין ספקים: מחסן",
     "examples": [
       {
@@ -310,7 +310,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_20.py",
+    "file": "04_conditions/exercise_20.md",
     "title": "בחירה בין ספקים: חניון",
     "examples": [
       {
@@ -328,7 +328,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_21.py",
+    "file": "04_conditions/exercise_21.md",
     "title": "מכירת יחידות: חנות",
     "examples": [
       {
@@ -346,7 +346,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_22.py",
+    "file": "04_conditions/exercise_22.md",
     "title": "מכירת יחידות: מעבדה",
     "examples": [
       {
@@ -364,7 +364,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_23.py",
+    "file": "04_conditions/exercise_23.md",
     "title": "מכירת יחידות: מחסן",
     "examples": [
       {
@@ -382,7 +382,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_24.py",
+    "file": "04_conditions/exercise_24.md",
     "title": "מכירת יחידות: חניון",
     "examples": [
       {
@@ -400,7 +400,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_25.py",
+    "file": "04_conditions/exercise_25.md",
     "title": "מדידת חריגה: חנות",
     "examples": [
       {
@@ -418,7 +418,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_26.py",
+    "file": "04_conditions/exercise_26.md",
     "title": "מדידת חריגה: מעבדה",
     "examples": [
       {
@@ -436,7 +436,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_27.py",
+    "file": "04_conditions/exercise_27.md",
     "title": "מדידת חריגה: מחסן",
     "examples": [
       {
@@ -454,7 +454,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_28.py",
+    "file": "04_conditions/exercise_28.md",
     "title": "מדידת חריגה: חניון",
     "examples": [
       {
@@ -472,7 +472,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_29.py",
+    "file": "04_conditions/exercise_29.md",
     "title": "דירוג שלוש מועמדות: חנות",
     "examples": [
       {
@@ -490,7 +490,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_30.py",
+    "file": "04_conditions/exercise_30.md",
     "title": "דירוג שלוש מועמדות: מעבדה",
     "examples": [
       {
@@ -508,7 +508,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_31.py",
+    "file": "04_conditions/exercise_31.md",
     "title": "דירוג שלוש מועמדות: מחסן",
     "examples": [
       {
@@ -526,7 +526,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_32.py",
+    "file": "04_conditions/exercise_32.md",
     "title": "דירוג שלוש מועמדות: חניון",
     "examples": [
       {
@@ -544,7 +544,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_33.py",
+    "file": "04_conditions/exercise_33.md",
     "title": "עלות מדורגת: חנות",
     "examples": [
       {
@@ -562,7 +562,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_34.py",
+    "file": "04_conditions/exercise_34.md",
     "title": "עלות מדורגת: מעבדה",
     "examples": [
       {
@@ -580,7 +580,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_35.py",
+    "file": "04_conditions/exercise_35.md",
     "title": "עלות מדורגת: מחסן",
     "examples": [
       {
@@ -598,7 +598,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_36.py",
+    "file": "04_conditions/exercise_36.md",
     "title": "עלות מדורגת: חניון",
     "examples": [
       {
@@ -616,7 +616,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_37.py",
+    "file": "04_conditions/exercise_37.md",
     "title": "בחירת תוכנית: חנות",
     "examples": [
       {
@@ -634,7 +634,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_38.py",
+    "file": "04_conditions/exercise_38.md",
     "title": "בחירת תוכנית: מעבדה",
     "examples": [
       {
@@ -652,7 +652,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_39.py",
+    "file": "04_conditions/exercise_39.md",
     "title": "בחירת תוכנית: מחסן",
     "examples": [
       {
@@ -670,7 +670,7 @@
     ]
   },
   {
-    "file": "04_conditions/exercise_40.py",
+    "file": "04_conditions/exercise_40.md",
     "title": "בחירת תוכנית: חניון",
     "examples": [
       {

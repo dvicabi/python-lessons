@@ -1,6 +1,6 @@
 [
   {
-    "file": "11_classes_writing/02_init_methods/exercise_11.py",
+    "file": "11_classes_writing/02_init_methods/exercise_11.md",
     "title": "בנאי ותצוגה א",
     "examples": [
       {
@@ -10,7 +10,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/02_init_methods/exercise_12.py",
+    "file": "11_classes_writing/02_init_methods/exercise_12.md",
     "title": "בנאי ותצוגה ב",
     "examples": [
       {
@@ -20,7 +20,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/02_init_methods/exercise_13.py",
+    "file": "11_classes_writing/02_init_methods/exercise_13.md",
     "title": "מכסה ושינוי מצב א",
     "examples": [
       {
@@ -30,7 +30,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/02_init_methods/exercise_14.py",
+    "file": "11_classes_writing/02_init_methods/exercise_14.md",
     "title": "מכסה ושינוי מצב ב",
     "examples": [
       {
@@ -40,7 +40,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/02_init_methods/exercise_15.py",
+    "file": "11_classes_writing/02_init_methods/exercise_15.md",
     "title": "מונה מוגבל א",
     "examples": [
       {
@@ -50,7 +50,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/02_init_methods/exercise_16.py",
+    "file": "11_classes_writing/02_init_methods/exercise_16.md",
     "title": "מונה מוגבל ב",
     "examples": [
       {
@@ -60,7 +60,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/02_init_methods/exercise_17.py",
+    "file": "11_classes_writing/02_init_methods/exercise_17.md",
     "title": "הרכבה בין אובייקטים א",
     "examples": [
       {
@@ -70,7 +70,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/02_init_methods/exercise_18.py",
+    "file": "11_classes_writing/02_init_methods/exercise_18.md",
     "title": "הרכבה בין אובייקטים ב",
     "examples": [
       {
@@ -80,7 +80,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/02_init_methods/exercise_19.py",
+    "file": "11_classes_writing/02_init_methods/exercise_19.md",
     "title": "ניהול אוסף אובייקטים א",
     "examples": [
       {
@@ -90,7 +90,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/02_init_methods/exercise_20.py",
+    "file": "11_classes_writing/02_init_methods/exercise_20.md",
     "title": "ניהול אוסף אובייקטים ב",
     "examples": [
       {

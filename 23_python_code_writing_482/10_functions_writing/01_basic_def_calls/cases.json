@@ -1,6 +1,6 @@
 [
   {
-    "file": "10_functions_writing/01_basic_def_calls/exercise_01.py",
+    "file": "10_functions_writing/01_basic_def_calls/exercise_01.md",
     "title": "פעולה שמדפיסה הודעה א",
     "examples": [
       {
@@ -10,7 +10,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/01_basic_def_calls/exercise_02.py",
+    "file": "10_functions_writing/01_basic_def_calls/exercise_02.md",
     "title": "פעולה שמדפיסה הודעה ב",
     "examples": [
       {
@@ -20,7 +20,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/01_basic_def_calls/exercise_03.py",
+    "file": "10_functions_writing/01_basic_def_calls/exercise_03.md",
     "title": "פעולה שמדפיסה הודעה ג",
     "examples": [
       {
@@ -30,7 +30,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/01_basic_def_calls/exercise_04.py",
+    "file": "10_functions_writing/01_basic_def_calls/exercise_04.md",
     "title": "פעולה שמדפיסה הודעה ד",
     "examples": [
       {
@@ -40,7 +40,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/01_basic_def_calls/exercise_05.py",
+    "file": "10_functions_writing/01_basic_def_calls/exercise_05.md",
     "title": "פעולה מחזירה תוצאה א",
     "examples": [
       {
@@ -50,7 +50,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/01_basic_def_calls/exercise_06.py",
+    "file": "10_functions_writing/01_basic_def_calls/exercise_06.md",
     "title": "פעולה מחזירה תוצאה ב",
     "examples": [
       {
@@ -60,7 +60,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/01_basic_def_calls/exercise_07.py",
+    "file": "10_functions_writing/01_basic_def_calls/exercise_07.md",
     "title": "פעולה מחזירה תוצאה ג",
     "examples": [
       {
@@ -70,7 +70,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/01_basic_def_calls/exercise_08.py",
+    "file": "10_functions_writing/01_basic_def_calls/exercise_08.md",
     "title": "פעולה מחזירה תוצאה ד",
     "examples": [
       {
@@ -80,7 +80,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/01_basic_def_calls/exercise_09.py",
+    "file": "10_functions_writing/01_basic_def_calls/exercise_09.md",
     "title": "פעולת החלטה א",
     "examples": [
       {
@@ -90,7 +90,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/01_basic_def_calls/exercise_10.py",
+    "file": "10_functions_writing/01_basic_def_calls/exercise_10.md",
     "title": "פעולת החלטה ב",
     "examples": [
       {
@@ -100,7 +100,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/01_basic_def_calls/exercise_11.py",
+    "file": "10_functions_writing/01_basic_def_calls/exercise_11.md",
     "title": "פעולת החלטה ג",
     "examples": [
       {
@@ -110,7 +110,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/01_basic_def_calls/exercise_12.py",
+    "file": "10_functions_writing/01_basic_def_calls/exercise_12.md",
     "title": "פעולת החלטה ד",
     "examples": [
       {
@@ -120,7 +120,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/01_basic_def_calls/exercise_13.py",
+    "file": "10_functions_writing/01_basic_def_calls/exercise_13.md",
     "title": "שימוש חוזר בשתי פעולות א",
     "examples": [
       {
@@ -134,7 +134,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/01_basic_def_calls/exercise_14.py",
+    "file": "10_functions_writing/01_basic_def_calls/exercise_14.md",
     "title": "שימוש חוזר בשתי פעולות ב",
     "examples": [
       {
@@ -148,7 +148,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/01_basic_def_calls/exercise_15.py",
+    "file": "10_functions_writing/01_basic_def_calls/exercise_15.md",
     "title": "שימוש חוזר בשתי פעולות ג",
     "examples": [
       {
@@ -162,7 +162,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/01_basic_def_calls/exercise_16.py",
+    "file": "10_functions_writing/01_basic_def_calls/exercise_16.md",
     "title": "שימוש חוזר בשתי פעולות ד",
     "examples": [
       {
@@ -176,7 +176,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/01_basic_def_calls/exercise_17.py",
+    "file": "10_functions_writing/01_basic_def_calls/exercise_17.md",
     "title": "פעולה לעיבוד רצף א",
     "examples": [
       {
@@ -190,7 +190,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/01_basic_def_calls/exercise_18.py",
+    "file": "10_functions_writing/01_basic_def_calls/exercise_18.md",
     "title": "פעולה לעיבוד רצף ב",
     "examples": [
       {
@@ -204,7 +204,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/01_basic_def_calls/exercise_19.py",
+    "file": "10_functions_writing/01_basic_def_calls/exercise_19.md",
     "title": "פעולה לעיבוד רצף ג",
     "examples": [
       {
@@ -218,7 +218,7 @@
     ]
   },
   {
-    "file": "10_functions_writing/01_basic_def_calls/exercise_20.py",
+    "file": "10_functions_writing/01_basic_def_calls/exercise_20.md",
     "title": "פעולה לעיבוד רצף ד",
     "examples": [
       {

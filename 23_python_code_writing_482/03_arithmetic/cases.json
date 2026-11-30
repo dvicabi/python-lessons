@@ -1,6 +1,6 @@
 [
   {
-    "file": "03_arithmetic/exercise_01.py",
+    "file": "03_arithmetic/exercise_01.md",
     "title": "שלוש פעולות חשבון: קופה",
     "examples": [
       {
@@ -14,7 +14,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_02.py",
+    "file": "03_arithmetic/exercise_02.md",
     "title": "מאזן הכנסות והוצאות",
     "examples": [
       {
@@ -28,7 +28,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_03.py",
+    "file": "03_arithmetic/exercise_03.md",
     "title": "ממוצע שלם",
     "examples": [
       {
@@ -42,7 +42,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_04.py",
+    "file": "03_arithmetic/exercise_04.md",
     "title": "סדר פעולות",
     "examples": [
       {
@@ -56,7 +56,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_05.py",
+    "file": "03_arithmetic/exercise_05.md",
     "title": "חלוקה לארגזים: קופה",
     "examples": [
       {
@@ -70,7 +70,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_06.py",
+    "file": "03_arithmetic/exercise_06.md",
     "title": "חלוקת מדבקות",
     "examples": [
       {
@@ -84,7 +84,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_07.py",
+    "file": "03_arithmetic/exercise_07.md",
     "title": "הרכב שטרות ומטבעות",
     "examples": [
       {
@@ -98,7 +98,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_08.py",
+    "file": "03_arithmetic/exercise_08.md",
     "title": "שני שלבי אריזה",
     "examples": [
       {
@@ -112,7 +112,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_09.py",
+    "file": "03_arithmetic/exercise_09.md",
     "title": "עלות הזמנה: קופה",
     "examples": [
       {
@@ -126,7 +126,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_10.py",
+    "file": "03_arithmetic/exercise_10.md",
     "title": "שתי שורות בקופה",
     "examples": [
       {
@@ -140,7 +140,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_11.py",
+    "file": "03_arithmetic/exercise_11.md",
     "title": "הנחה לכל יחידה",
     "examples": [
       {
@@ -154,7 +154,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_12.py",
+    "file": "03_arithmetic/exercise_12.md",
     "title": "השוואת דמי משלוח",
     "examples": [
       {
@@ -168,7 +168,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_13.py",
+    "file": "03_arithmetic/exercise_13.md",
     "title": "זמן בדקות: קופה",
     "examples": [
       {
@@ -182,7 +182,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_14.py",
+    "file": "03_arithmetic/exercise_14.md",
     "title": "ימים ושעות",
     "examples": [
       {
@@ -196,7 +196,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_15.py",
+    "file": "03_arithmetic/exercise_15.md",
     "title": "המרה משניות",
     "examples": [
       {
@@ -210,7 +210,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_16.py",
+    "file": "03_arithmetic/exercise_16.md",
     "title": "שעון משמרת",
     "examples": [
       {
@@ -224,7 +224,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_17.py",
+    "file": "03_arithmetic/exercise_17.md",
     "title": "שטח והיקף: קופה",
     "examples": [
       {
@@ -238,7 +238,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_18.py",
+    "file": "03_arithmetic/exercise_18.md",
     "title": "שטח מסגרת",
     "examples": [
       {
@@ -252,7 +252,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_19.py",
+    "file": "03_arithmetic/exercise_19.md",
     "title": "נפח ושטח פנים",
     "examples": [
       {
@@ -266,7 +266,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_20.py",
+    "file": "03_arithmetic/exercise_20.md",
     "title": "הגדלת ריבוע",
     "examples": [
       {
@@ -280,7 +280,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_21.py",
+    "file": "03_arithmetic/exercise_21.md",
     "title": "פירוק מספר: קופה",
     "examples": [
       {
@@ -294,7 +294,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_22.py",
+    "file": "03_arithmetic/exercise_22.md",
     "title": "מספר בן ארבע ספרות",
     "examples": [
       {
@@ -308,7 +308,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_23.py",
+    "file": "03_arithmetic/exercise_23.md",
     "title": "היפוך ספרות",
     "examples": [
       {
@@ -322,7 +322,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_24.py",
+    "file": "03_arithmetic/exercise_24.md",
     "title": "החלפת ספרות חיצוניות",
     "examples": [
       {
@@ -336,7 +336,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_25.py",
+    "file": "03_arithmetic/exercise_25.md",
     "title": "עיגול חבילות: קופה",
     "examples": [
       {
@@ -350,7 +350,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_26.py",
+    "file": "03_arithmetic/exercise_26.md",
     "title": "הקצאת שולחנות",
     "examples": [
       {
@@ -364,7 +364,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_27.py",
+    "file": "03_arithmetic/exercise_27.md",
     "title": "תכנון אוטובוסים קטנים",
     "examples": [
       {
@@ -378,7 +378,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_28.py",
+    "file": "03_arithmetic/exercise_28.md",
     "title": "דפים וחבילות",
     "examples": [
       {
@@ -392,7 +392,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_29.py",
+    "file": "03_arithmetic/exercise_29.md",
     "title": "תקציב וחיסכון: קופה",
     "examples": [
       {
@@ -406,7 +406,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_30.py",
+    "file": "03_arithmetic/exercise_30.md",
     "title": "יכולת רכישה",
     "examples": [
       {
@@ -420,7 +420,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_31.py",
+    "file": "03_arithmetic/exercise_31.md",
     "title": "חיסכון ליעד",
     "examples": [
       {
@@ -434,7 +434,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_32.py",
+    "file": "03_arithmetic/exercise_32.md",
     "title": "תקציב לשלוש הוצאות",
     "examples": [
       {
@@ -448,7 +448,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_33.py",
+    "file": "03_arithmetic/exercise_33.md",
     "title": "שלושה ציונים משוקללים: קופה",
     "examples": [
       {
@@ -462,7 +462,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_34.py",
+    "file": "03_arithmetic/exercise_34.md",
     "title": "ציון בשני משקלים",
     "examples": [
       {
@@ -476,7 +476,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_35.py",
+    "file": "03_arithmetic/exercise_35.md",
     "title": "ארבעה ציונים",
     "examples": [
       {
@@ -490,7 +490,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_36.py",
+    "file": "03_arithmetic/exercise_36.md",
     "title": "אחוז הצלחה",
     "examples": [
       {
@@ -504,7 +504,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_37.py",
+    "file": "03_arithmetic/exercise_37.md",
     "title": "מעקב מלאי רב-שלבי: קופה",
     "examples": [
       {
@@ -518,7 +518,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_38.py",
+    "file": "03_arithmetic/exercise_38.md",
     "title": "מאזן מחסן",
     "examples": [
       {
@@ -532,7 +532,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_39.py",
+    "file": "03_arithmetic/exercise_39.md",
     "title": "ייצור ואריזה",
     "examples": [
       {
@@ -546,7 +546,7 @@
     ]
   },
   {
-    "file": "03_arithmetic/exercise_40.py",
+    "file": "03_arithmetic/exercise_40.md",
     "title": "תכנון נסיעות",
     "examples": [
       {

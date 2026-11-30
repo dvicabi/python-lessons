@@ -1,6 +1,6 @@
 [
   {
-    "file": "05_while/exercise_01.py",
+    "file": "05_while/exercise_01.md",
     "title": "ספירה מתקדמת: חנות",
     "examples": [
       {
@@ -14,7 +14,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_02.py",
+    "file": "05_while/exercise_02.md",
     "title": "ספירה מתקדמת: מעבדה",
     "examples": [
       {
@@ -28,7 +28,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_03.py",
+    "file": "05_while/exercise_03.md",
     "title": "ספירה מתקדמת: מחסן",
     "examples": [
       {
@@ -42,7 +42,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_04.py",
+    "file": "05_while/exercise_04.md",
     "title": "ספירה מתקדמת: חניון",
     "examples": [
       {
@@ -56,7 +56,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_05.py",
+    "file": "05_while/exercise_05.md",
     "title": "ספירה לאחור: חנות",
     "examples": [
       {
@@ -70,7 +70,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_06.py",
+    "file": "05_while/exercise_06.md",
     "title": "ספירה לאחור: מעבדה",
     "examples": [
       {
@@ -84,7 +84,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_07.py",
+    "file": "05_while/exercise_07.md",
     "title": "ספירה לאחור: מחסן",
     "examples": [
       {
@@ -98,7 +98,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_08.py",
+    "file": "05_while/exercise_08.md",
     "title": "ספירה לאחור: חניון",
     "examples": [
       {
@@ -112,7 +112,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_09.py",
+    "file": "05_while/exercise_09.md",
     "title": "צבירת ערכים: חנות",
     "examples": [
       {
@@ -126,7 +126,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_10.py",
+    "file": "05_while/exercise_10.md",
     "title": "צבירת ערכים: מעבדה",
     "examples": [
       {
@@ -140,7 +140,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_11.py",
+    "file": "05_while/exercise_11.md",
     "title": "צבירת ערכים: מחסן",
     "examples": [
       {
@@ -154,7 +154,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_12.py",
+    "file": "05_while/exercise_12.md",
     "title": "צבירת ערכים: חניון",
     "examples": [
       {
@@ -168,7 +168,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_13.py",
+    "file": "05_while/exercise_13.md",
     "title": "הגעה ליעד: חנות",
     "examples": [
       {
@@ -182,7 +182,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_14.py",
+    "file": "05_while/exercise_14.md",
     "title": "הגעה ליעד: מעבדה",
     "examples": [
       {
@@ -196,7 +196,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_15.py",
+    "file": "05_while/exercise_15.md",
     "title": "הגעה ליעד: מחסן",
     "examples": [
       {
@@ -210,7 +210,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_16.py",
+    "file": "05_while/exercise_16.md",
     "title": "הגעה ליעד: חניון",
     "examples": [
       {
@@ -224,7 +224,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_17.py",
+    "file": "05_while/exercise_17.md",
     "title": "עיבוד עד סימן סיום: חנות",
     "examples": [
       {
@@ -238,7 +238,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_18.py",
+    "file": "05_while/exercise_18.md",
     "title": "עיבוד עד סימן סיום: מעבדה",
     "examples": [
       {
@@ -252,7 +252,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_19.py",
+    "file": "05_while/exercise_19.md",
     "title": "עיבוד עד סימן סיום: מחסן",
     "examples": [
       {
@@ -266,7 +266,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_20.py",
+    "file": "05_while/exercise_20.md",
     "title": "עיבוד עד סימן סיום: חניון",
     "examples": [
       {
@@ -280,7 +280,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_21.py",
+    "file": "05_while/exercise_21.md",
     "title": "פירוק ספרות: חנות",
     "examples": [
       {
@@ -294,7 +294,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_22.py",
+    "file": "05_while/exercise_22.md",
     "title": "פירוק ספרות: מעבדה",
     "examples": [
       {
@@ -308,7 +308,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_23.py",
+    "file": "05_while/exercise_23.md",
     "title": "פירוק ספרות: מחסן",
     "examples": [
       {
@@ -322,7 +322,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_24.py",
+    "file": "05_while/exercise_24.md",
     "title": "פירוק ספרות: חניון",
     "examples": [
       {
@@ -336,7 +336,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_25.py",
+    "file": "05_while/exercise_25.md",
     "title": "מלאי מתכלה: חנות",
     "examples": [
       {
@@ -350,7 +350,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_26.py",
+    "file": "05_while/exercise_26.md",
     "title": "מלאי מתכלה: מעבדה",
     "examples": [
       {
@@ -364,7 +364,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_27.py",
+    "file": "05_while/exercise_27.md",
     "title": "מלאי מתכלה: מחסן",
     "examples": [
       {
@@ -378,7 +378,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_28.py",
+    "file": "05_while/exercise_28.md",
     "title": "מלאי מתכלה: חניון",
     "examples": [
       {
@@ -392,7 +392,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_29.py",
+    "file": "05_while/exercise_29.md",
     "title": "רצף הצלחות: חנות",
     "examples": [
       {
@@ -406,7 +406,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_30.py",
+    "file": "05_while/exercise_30.md",
     "title": "רצף הצלחות: מעבדה",
     "examples": [
       {
@@ -420,7 +420,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_31.py",
+    "file": "05_while/exercise_31.md",
     "title": "רצף הצלחות: מחסן",
     "examples": [
       {
@@ -434,7 +434,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_32.py",
+    "file": "05_while/exercise_32.md",
     "title": "רצף הצלחות: חניון",
     "examples": [
       {
@@ -448,7 +448,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_33.py",
+    "file": "05_while/exercise_33.md",
     "title": "תור טיפול: חנות",
     "examples": [
       {
@@ -462,7 +462,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_34.py",
+    "file": "05_while/exercise_34.md",
     "title": "תור טיפול: מעבדה",
     "examples": [
       {
@@ -476,7 +476,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_35.py",
+    "file": "05_while/exercise_35.md",
     "title": "תור טיפול: מחסן",
     "examples": [
       {
@@ -490,7 +490,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_36.py",
+    "file": "05_while/exercise_36.md",
     "title": "תור טיפול: חניון",
     "examples": [
       {
@@ -504,7 +504,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_37.py",
+    "file": "05_while/exercise_37.md",
     "title": "חיפוש ראשון בתנאי: חנות",
     "examples": [
       {
@@ -518,7 +518,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_38.py",
+    "file": "05_while/exercise_38.md",
     "title": "חיפוש ראשון בתנאי: מעבדה",
     "examples": [
       {
@@ -532,7 +532,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_39.py",
+    "file": "05_while/exercise_39.md",
     "title": "חיפוש ראשון בתנאי: מחסן",
     "examples": [
       {
@@ -546,7 +546,7 @@
     ]
   },
   {
-    "file": "05_while/exercise_40.py",
+    "file": "05_while/exercise_40.md",
     "title": "חיפוש ראשון בתנאי: חניון",
     "examples": [
       {

@@ -1,6 +1,6 @@
 [
   {
-    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_31.py",
+    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_31.md",
     "title": "ירושה ודריסת מתודה א",
     "examples": [
       {
@@ -10,7 +10,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_32.py",
+    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_32.md",
     "title": "ירושה ודריסת מתודה ב",
     "examples": [
       {
@@ -20,7 +20,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_33.py",
+    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_33.md",
     "title": "בנאי של מחלקת בסיס באמצעות super א",
     "examples": [
       {
@@ -30,7 +30,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_34.py",
+    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_34.md",
     "title": "בנאי של מחלקת בסיס באמצעות super ב",
     "examples": [
       {
@@ -40,7 +40,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_35.py",
+    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_35.md",
     "title": "פולימורפיזם ברשימת אובייקטים א",
     "examples": [
       {
@@ -50,7 +50,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_36.py",
+    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_36.md",
     "title": "פולימורפיזם ברשימת אובייקטים ב",
     "examples": [
       {
@@ -60,7 +60,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_37.py",
+    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_37.md",
     "title": "הרחבת מתודה עם super א",
     "examples": [
       {
@@ -70,7 +70,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_38.py",
+    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_38.md",
     "title": "הרחבת מתודה עם super ב",
     "examples": [
       {
@@ -80,7 +80,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_39.py",
+    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_39.md",
     "title": "מערכת רכיבים עם ירושה א",
     "examples": [
       {
@@ -90,7 +90,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_40.py",
+    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_40.md",
     "title": "מערכת רכיבים עם ירושה ב",
     "examples": [
       {

@@ -1,6 +1,6 @@
 [
   {
-    "file": "06_for/exercise_01.py",
+    "file": "06_for/exercise_01.md",
     "title": "טווח בכפולות: חנות",
     "examples": [
       {
@@ -14,7 +14,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_02.py",
+    "file": "06_for/exercise_02.md",
     "title": "טווח בכפולות: מעבדה",
     "examples": [
       {
@@ -28,7 +28,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_03.py",
+    "file": "06_for/exercise_03.md",
     "title": "טווח בכפולות: מחסן",
     "examples": [
       {
@@ -42,7 +42,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_04.py",
+    "file": "06_for/exercise_04.md",
     "title": "טווח בכפולות: חניון",
     "examples": [
       {
@@ -56,7 +56,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_05.py",
+    "file": "06_for/exercise_05.md",
     "title": "סכום טווח: חנות",
     "examples": [
       {
@@ -70,7 +70,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_06.py",
+    "file": "06_for/exercise_06.md",
     "title": "סכום טווח: מעבדה",
     "examples": [
       {
@@ -84,7 +84,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_07.py",
+    "file": "06_for/exercise_07.md",
     "title": "סכום טווח: מחסן",
     "examples": [
       {
@@ -98,7 +98,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_08.py",
+    "file": "06_for/exercise_08.md",
     "title": "סכום טווח: חניון",
     "examples": [
       {
@@ -112,7 +112,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_09.py",
+    "file": "06_for/exercise_09.md",
     "title": "סכום משוקלל: חנות",
     "examples": [
       {
@@ -126,7 +126,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_10.py",
+    "file": "06_for/exercise_10.md",
     "title": "סכום משוקלל לפי זוגיות",
     "examples": [
       {
@@ -140,7 +140,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_11.py",
+    "file": "06_for/exercise_11.md",
     "title": "סכום משוקלל לפי סף",
     "examples": [
       {
@@ -154,7 +154,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_12.py",
+    "file": "06_for/exercise_12.md",
     "title": "סכום משוקלל הפוך",
     "examples": [
       {
@@ -168,7 +168,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_13.py",
+    "file": "06_for/exercise_13.md",
     "title": "קיצון ראשון: חנות",
     "examples": [
       {
@@ -182,7 +182,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_14.py",
+    "file": "06_for/exercise_14.md",
     "title": "קיצון ראשון: מעבדה",
     "examples": [
       {
@@ -196,7 +196,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_15.py",
+    "file": "06_for/exercise_15.md",
     "title": "קיצון ראשון: מחסן",
     "examples": [
       {
@@ -210,7 +210,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_16.py",
+    "file": "06_for/exercise_16.md",
     "title": "קיצון ראשון: חניון",
     "examples": [
       {
@@ -224,7 +224,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_17.py",
+    "file": "06_for/exercise_17.md",
     "title": "מכפלה מצטברת: חנות",
     "examples": [
       {
@@ -238,7 +238,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_18.py",
+    "file": "06_for/exercise_18.md",
     "title": "מכפלה מצטברת: מעבדה",
     "examples": [
       {
@@ -252,7 +252,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_19.py",
+    "file": "06_for/exercise_19.md",
     "title": "מכפלה מצטברת: מחסן",
     "examples": [
       {
@@ -266,7 +266,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_20.py",
+    "file": "06_for/exercise_20.md",
     "title": "מכפלה מצטברת: חניון",
     "examples": [
       {
@@ -280,7 +280,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_21.py",
+    "file": "06_for/exercise_21.md",
     "title": "סכום לסירוגין: חנות",
     "examples": [
       {
@@ -294,7 +294,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_22.py",
+    "file": "06_for/exercise_22.md",
     "title": "סכום לסירוגין: מעבדה",
     "examples": [
       {
@@ -308,7 +308,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_23.py",
+    "file": "06_for/exercise_23.md",
     "title": "סכום לסירוגין: מחסן",
     "examples": [
       {
@@ -322,7 +322,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_24.py",
+    "file": "06_for/exercise_24.md",
     "title": "סכום לסירוגין: חניון",
     "examples": [
       {
@@ -336,7 +336,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_25.py",
+    "file": "06_for/exercise_25.md",
     "title": "סיווג מדידות: חנות",
     "examples": [
       {
@@ -350,7 +350,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_26.py",
+    "file": "06_for/exercise_26.md",
     "title": "סיווג מדידות: מעבדה",
     "examples": [
       {
@@ -364,7 +364,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_27.py",
+    "file": "06_for/exercise_27.md",
     "title": "סיווג מדידות: מחסן",
     "examples": [
       {
@@ -378,7 +378,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_28.py",
+    "file": "06_for/exercise_28.md",
     "title": "סיווג מדידות: חניון",
     "examples": [
       {
@@ -392,7 +392,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_29.py",
+    "file": "06_for/exercise_29.md",
     "title": "צבירת מלאי מוגבל: חנות",
     "examples": [
       {
@@ -406,7 +406,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_30.py",
+    "file": "06_for/exercise_30.md",
     "title": "צבירת מלאי מוגבל: מעבדה",
     "examples": [
       {
@@ -420,7 +420,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_31.py",
+    "file": "06_for/exercise_31.md",
     "title": "צבירת מלאי מוגבל: מחסן",
     "examples": [
       {
@@ -434,7 +434,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_32.py",
+    "file": "06_for/exercise_32.md",
     "title": "צבירת מלאי מוגבל: חניון",
     "examples": [
       {
@@ -448,7 +448,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_33.py",
+    "file": "06_for/exercise_33.md",
     "title": "השוואה בין רצפים: חנות",
     "examples": [
       {
@@ -462,7 +462,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_34.py",
+    "file": "06_for/exercise_34.md",
     "title": "השוואה בין רצפים: מעבדה",
     "examples": [
       {
@@ -476,7 +476,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_35.py",
+    "file": "06_for/exercise_35.md",
     "title": "השוואה בין רצפים: מחסן",
     "examples": [
       {
@@ -490,7 +490,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_36.py",
+    "file": "06_for/exercise_36.md",
     "title": "השוואה בין רצפים: חניון",
     "examples": [
       {
@@ -504,7 +504,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_37.py",
+    "file": "06_for/exercise_37.md",
     "title": "דוח תפעולי: חנות",
     "examples": [
       {
@@ -518,7 +518,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_38.py",
+    "file": "06_for/exercise_38.md",
     "title": "דוח תפעולי: מעבדה",
     "examples": [
       {
@@ -532,7 +532,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_39.py",
+    "file": "06_for/exercise_39.md",
     "title": "דוח תפעולי: מחסן",
     "examples": [
       {
@@ -546,7 +546,7 @@
     ]
   },
   {
-    "file": "06_for/exercise_40.py",
+    "file": "06_for/exercise_40.md",
     "title": "דוח תפעולי: חניון",
     "examples": [
       {

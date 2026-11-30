@@ -1,6 +1,6 @@
 [
   {
-    "file": "11_classes_writing/01_classes_objects/exercise_01.py",
+    "file": "11_classes_writing/01_classes_objects/exercise_01.md",
     "title": "יצירת אובייקטים נפרדים א",
     "examples": [
       {
@@ -10,7 +10,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/01_classes_objects/exercise_02.py",
+    "file": "11_classes_writing/01_classes_objects/exercise_02.md",
     "title": "יצירת אובייקטים נפרדים ב",
     "examples": [
       {
@@ -20,7 +20,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/01_classes_objects/exercise_03.py",
+    "file": "11_classes_writing/01_classes_objects/exercise_03.md",
     "title": "שתי הפניות לאותו אובייקט א",
     "examples": [
       {
@@ -30,7 +30,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/01_classes_objects/exercise_04.py",
+    "file": "11_classes_writing/01_classes_objects/exercise_04.md",
     "title": "שתי הפניות לאותו אובייקט ב",
     "examples": [
       {
@@ -40,7 +40,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/01_classes_objects/exercise_05.py",
+    "file": "11_classes_writing/01_classes_objects/exercise_05.md",
     "title": "רשימה של אובייקטים א",
     "examples": [
       {
@@ -50,7 +50,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/01_classes_objects/exercise_06.py",
+    "file": "11_classes_writing/01_classes_objects/exercise_06.md",
     "title": "רשימה של אובייקטים ב",
     "examples": [
       {
@@ -60,7 +60,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/01_classes_objects/exercise_07.py",
+    "file": "11_classes_writing/01_classes_objects/exercise_07.md",
     "title": "מאפיין שאינו משותף א",
     "examples": [
       {
@@ -70,7 +70,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/01_classes_objects/exercise_08.py",
+    "file": "11_classes_writing/01_classes_objects/exercise_08.md",
     "title": "מאפיין שאינו משותף ב",
     "examples": [
       {
@@ -80,7 +80,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/01_classes_objects/exercise_09.py",
+    "file": "11_classes_writing/01_classes_objects/exercise_09.md",
     "title": "חיפוש אובייקט ושינוי מבוקר א",
     "examples": [
       {
@@ -90,7 +90,7 @@
     ]
   },
   {
-    "file": "11_classes_writing/01_classes_objects/exercise_10.py",
+    "file": "11_classes_writing/01_classes_objects/exercise_10.md",
     "title": "חיפוש אובייקט ושינוי מבוקר ב",
     "examples": [
       {

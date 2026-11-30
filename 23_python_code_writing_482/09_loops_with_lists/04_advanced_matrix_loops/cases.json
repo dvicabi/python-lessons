@@ -1,6 +1,6 @@
 [
   {
-    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_61.py",
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_61.md",
     "title": "השוואת שורות לפי עמודות א",
     "examples": [
       {
@@ -10,7 +10,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_62.py",
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_62.md",
     "title": "השוואת שורות לפי עמודות ב",
     "examples": [
       {
@@ -20,7 +20,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_63.py",
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_63.md",
     "title": "השוואת שורות לפי עמודות ג",
     "examples": [
       {
@@ -30,7 +30,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_64.py",
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_64.md",
     "title": "השוואת שורות לפי עמודות ד",
     "examples": [
       {
@@ -40,7 +40,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_65.py",
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_65.md",
     "title": "כפל מטריצות א",
     "examples": [
       {
@@ -50,7 +50,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_66.py",
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_66.md",
     "title": "כפל מטריצות ב",
     "examples": [
       {
@@ -60,7 +60,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_67.py",
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_67.md",
     "title": "כפל מטריצות ג",
     "examples": [
       {
@@ -70,7 +70,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_68.py",
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_68.md",
     "title": "כפל מטריצות ד",
     "examples": [
       {
@@ -80,7 +80,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_69.py",
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_69.md",
     "title": "סריקת רצפים באורכים שונים א",
     "examples": [
       {
@@ -90,7 +90,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_70.py",
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_70.md",
     "title": "סריקת רצפים באורכים שונים ב",
     "examples": [
       {
@@ -100,7 +100,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_71.py",
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_71.md",
     "title": "סריקת רצפים באורכים שונים ג",
     "examples": [
       {
@@ -110,7 +110,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_72.py",
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_72.md",
     "title": "סריקת רצפים באורכים שונים ד",
     "examples": [
       {
@@ -120,7 +120,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_73.py",
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_73.md",
     "title": "השוואת חלונות ריבועיים א",
     "examples": [
       {
@@ -130,7 +130,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_74.py",
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_74.md",
     "title": "השוואת חלונות ריבועיים ב",
     "examples": [
       {
@@ -140,7 +140,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_75.py",
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_75.md",
     "title": "השוואת חלונות ריבועיים ג",
     "examples": [
       {
@@ -150,7 +150,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_76.py",
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_76.md",
     "title": "השוואת חלונות ריבועיים ד",
     "examples": [
       {
@@ -160,7 +160,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_77.py",
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_77.md",
     "title": "איזון משאבים בין שורות א",
     "examples": [
       {
@@ -170,7 +170,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_78.py",
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_78.md",
     "title": "איזון משאבים בין שורות ב",
     "examples": [
       {
@@ -180,7 +180,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_79.py",
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_79.md",
     "title": "איזון משאבים בין שורות ג",
     "examples": [
       {
@@ -190,7 +190,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_80.py",
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_80.md",
     "title": "איזון משאבים בין שורות ד",
     "examples": [
       {

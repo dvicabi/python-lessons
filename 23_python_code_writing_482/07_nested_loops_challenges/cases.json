@@ -1,6 +1,6 @@
 [
   {
-    "file": "07_nested_loops_challenges/exercise_01.py",
+    "file": "07_nested_loops_challenges/exercise_01.md",
     "title": "אתגר גמר: חיפוש הרכב עודף",
     "examples": [
       {
@@ -18,7 +18,7 @@
     ]
   },
   {
-    "file": "07_nested_loops_challenges/exercise_02.py",
+    "file": "07_nested_loops_challenges/exercise_02.md",
     "title": "אתגר גמר: תכנון ייצור שלוש חלופות",
     "examples": [
       {

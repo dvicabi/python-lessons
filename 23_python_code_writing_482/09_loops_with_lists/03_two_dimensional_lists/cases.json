@@ -1,6 +1,6 @@
 [
   {
-    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_41.py",
+    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_41.md",
     "title": "סיכום שורות א",
     "examples": [
       {
@@ -10,7 +10,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_42.py",
+    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_42.md",
     "title": "סיכום שורות ב",
     "examples": [
       {
@@ -20,7 +20,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_43.py",
+    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_43.md",
     "title": "סיכום שורות ג",
     "examples": [
       {
@@ -30,7 +30,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_44.py",
+    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_44.md",
     "title": "סיכום שורות ד",
     "examples": [
       {
@@ -40,7 +40,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_45.py",
+    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_45.md",
     "title": "סיכום עמודות א",
     "examples": [
       {
@@ -50,7 +50,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_46.py",
+    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_46.md",
     "title": "סיכום עמודות ב",
     "examples": [
       {
@@ -60,7 +60,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_47.py",
+    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_47.md",
     "title": "סיכום עמודות ג",
     "examples": [
       {
@@ -70,7 +70,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_48.py",
+    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_48.md",
     "title": "סיכום עמודות ד",
     "examples": [
       {
@@ -80,7 +80,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_49.py",
+    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_49.md",
     "title": "מטריצת סימון א",
     "examples": [
       {
@@ -90,7 +90,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_50.py",
+    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_50.md",
     "title": "מטריצת סימון ב",
     "examples": [
       {
@@ -100,7 +100,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_51.py",
+    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_51.md",
     "title": "מטריצת סימון ג",
     "examples": [
       {
@@ -110,7 +110,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_52.py",
+    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_52.md",
     "title": "מטריצת סימון ד",
     "examples": [
       {
@@ -120,7 +120,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_53.py",
+    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_53.md",
     "title": "אלכסונים ושינוי תאים א",
     "examples": [
       {
@@ -130,7 +130,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_54.py",
+    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_54.md",
     "title": "אלכסונים ושינוי תאים ב",
     "examples": [
       {
@@ -140,7 +140,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_55.py",
+    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_55.md",
     "title": "אלכסונים ושינוי תאים ג",
     "examples": [
       {
@@ -150,7 +150,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_56.py",
+    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_56.md",
     "title": "אלכסונים ושינוי תאים ד",
     "examples": [
       {
@@ -160,7 +160,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_57.py",
+    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_57.md",
     "title": "רצף פנוי בשורה א",
     "examples": [
       {
@@ -170,7 +170,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_58.py",
+    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_58.md",
     "title": "רצף פנוי בשורה ב",
     "examples": [
       {
@@ -180,7 +180,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_59.py",
+    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_59.md",
     "title": "רצף פנוי בשורה ג",
     "examples": [
       {
@@ -190,7 +190,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_60.py",
+    "file": "09_loops_with_lists/03_two_dimensional_lists/exercise_60.md",
     "title": "רצף פנוי בשורה ד",
     "examples": [
       {

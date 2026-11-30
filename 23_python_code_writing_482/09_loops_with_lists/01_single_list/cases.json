@@ -1,6 +1,6 @@
 [
   {
-    "file": "09_loops_with_lists/01_single_list/exercise_01.py",
+    "file": "09_loops_with_lists/01_single_list/exercise_01.md",
     "title": "סינון וצבירה א",
     "examples": [
       {
@@ -10,7 +10,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/01_single_list/exercise_02.py",
+    "file": "09_loops_with_lists/01_single_list/exercise_02.md",
     "title": "סינון וצבירה ב",
     "examples": [
       {
@@ -20,7 +20,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/01_single_list/exercise_03.py",
+    "file": "09_loops_with_lists/01_single_list/exercise_03.md",
     "title": "סינון וצבירה ג",
     "examples": [
       {
@@ -30,7 +30,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/01_single_list/exercise_04.py",
+    "file": "09_loops_with_lists/01_single_list/exercise_04.md",
     "title": "סינון וצבירה ד",
     "examples": [
       {
@@ -40,7 +40,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/01_single_list/exercise_05.py",
+    "file": "09_loops_with_lists/01_single_list/exercise_05.md",
     "title": "עדכון לפי אינדקס א",
     "examples": [
       {
@@ -50,7 +50,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/01_single_list/exercise_06.py",
+    "file": "09_loops_with_lists/01_single_list/exercise_06.md",
     "title": "עדכון לפי אינדקס ב",
     "examples": [
       {
@@ -60,7 +60,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/01_single_list/exercise_07.py",
+    "file": "09_loops_with_lists/01_single_list/exercise_07.md",
     "title": "עדכון לפי אינדקס ג",
     "examples": [
       {
@@ -70,7 +70,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/01_single_list/exercise_08.py",
+    "file": "09_loops_with_lists/01_single_list/exercise_08.md",
     "title": "עדכון לפי אינדקס ד",
     "examples": [
       {
@@ -80,7 +80,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/01_single_list/exercise_09.py",
+    "file": "09_loops_with_lists/01_single_list/exercise_09.md",
     "title": "שיא וערך ראשון א",
     "examples": [
       {
@@ -90,7 +90,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/01_single_list/exercise_10.py",
+    "file": "09_loops_with_lists/01_single_list/exercise_10.md",
     "title": "שיא וערך ראשון ב",
     "examples": [
       {
@@ -100,7 +100,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/01_single_list/exercise_11.py",
+    "file": "09_loops_with_lists/01_single_list/exercise_11.md",
     "title": "שיא וערך ראשון ג",
     "examples": [
       {
@@ -110,7 +110,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/01_single_list/exercise_12.py",
+    "file": "09_loops_with_lists/01_single_list/exercise_12.md",
     "title": "שיא וערך ראשון ד",
     "examples": [
       {
@@ -120,7 +120,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/01_single_list/exercise_13.py",
+    "file": "09_loops_with_lists/01_single_list/exercise_13.md",
     "title": "סכום רץ עם תקרה א",
     "examples": [
       {
@@ -130,7 +130,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/01_single_list/exercise_14.py",
+    "file": "09_loops_with_lists/01_single_list/exercise_14.md",
     "title": "סכום רץ עם תקרה ב",
     "examples": [
       {
@@ -140,7 +140,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/01_single_list/exercise_15.py",
+    "file": "09_loops_with_lists/01_single_list/exercise_15.md",
     "title": "סכום רץ עם תקרה ג",
     "examples": [
       {
@@ -150,7 +150,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/01_single_list/exercise_16.py",
+    "file": "09_loops_with_lists/01_single_list/exercise_16.md",
     "title": "סכום רץ עם תקרה ד",
     "examples": [
       {
@@ -160,7 +160,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/01_single_list/exercise_17.py",
+    "file": "09_loops_with_lists/01_single_list/exercise_17.md",
     "title": "רצף ערכים מתאימים א",
     "examples": [
       {
@@ -170,7 +170,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/01_single_list/exercise_18.py",
+    "file": "09_loops_with_lists/01_single_list/exercise_18.md",
     "title": "רצף ערכים מתאימים ב",
     "examples": [
       {
@@ -180,7 +180,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/01_single_list/exercise_19.py",
+    "file": "09_loops_with_lists/01_single_list/exercise_19.md",
     "title": "רצף ערכים מתאימים ג",
     "examples": [
       {
@@ -190,7 +190,7 @@
     ]
   },
   {
-    "file": "09_loops_with_lists/01_single_list/exercise_20.py",
+    "file": "09_loops_with_lists/01_single_list/exercise_20.md",
     "title": "רצף ערכים מתאימים ד",
     "examples": [
       {

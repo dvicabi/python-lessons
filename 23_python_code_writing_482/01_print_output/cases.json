@@ -1,6 +1,6 @@
 [
   {
-    "file": "01_print_output/exercise_01.py",
+    "file": "01_print_output/exercise_01.md",
     "title": "שלט תחנה: TRAIN",
     "examples": [
       {
@@ -10,7 +10,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_02.py",
+    "file": "01_print_output/exercise_02.md",
     "title": "שלט תחנה: BUS",
     "examples": [
       {
@@ -20,7 +20,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_03.py",
+    "file": "01_print_output/exercise_03.md",
     "title": "שלט תחנה: FLIGHT",
     "examples": [
       {
@@ -30,7 +30,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_04.py",
+    "file": "01_print_output/exercise_04.md",
     "title": "שלט תחנה: FERRY",
     "examples": [
       {
@@ -40,7 +40,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_05.py",
+    "file": "01_print_output/exercise_05.md",
     "title": "הצגת שלושה ערכים: TRAIN",
     "examples": [
       {
@@ -50,7 +50,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_06.py",
+    "file": "01_print_output/exercise_06.md",
     "title": "הצגת שלושה ערכים: BUS",
     "examples": [
       {
@@ -60,7 +60,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_07.py",
+    "file": "01_print_output/exercise_07.md",
     "title": "הצגת שלושה ערכים: FLIGHT",
     "examples": [
       {
@@ -70,7 +70,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_08.py",
+    "file": "01_print_output/exercise_08.md",
     "title": "הצגת שלושה ערכים: FERRY",
     "examples": [
       {
@@ -80,7 +80,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_09.py",
+    "file": "01_print_output/exercise_09.md",
     "title": "חיבור חלקי הודעה: TRAIN",
     "examples": [
       {
@@ -90,7 +90,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_10.py",
+    "file": "01_print_output/exercise_10.md",
     "title": "חיבור חלקי הודעה: BUS",
     "examples": [
       {
@@ -100,7 +100,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_11.py",
+    "file": "01_print_output/exercise_11.md",
     "title": "חיבור חלקי הודעה: FLIGHT",
     "examples": [
       {
@@ -110,7 +110,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_12.py",
+    "file": "01_print_output/exercise_12.md",
     "title": "חיבור חלקי הודעה: FERRY",
     "examples": [
       {
@@ -120,7 +120,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_13.py",
+    "file": "01_print_output/exercise_13.md",
     "title": "קוד זיהוי: TRAIN",
     "examples": [
       {
@@ -130,7 +130,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_14.py",
+    "file": "01_print_output/exercise_14.md",
     "title": "קוד זיהוי: BUS",
     "examples": [
       {
@@ -140,7 +140,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_15.py",
+    "file": "01_print_output/exercise_15.md",
     "title": "קוד זיהוי: FLIGHT",
     "examples": [
       {
@@ -150,7 +150,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_16.py",
+    "file": "01_print_output/exercise_16.md",
     "title": "קוד זיהוי: FERRY",
     "examples": [
       {
@@ -160,7 +160,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_17.py",
+    "file": "01_print_output/exercise_17.md",
     "title": "דוח דו-שורי: TRAIN",
     "examples": [
       {
@@ -170,7 +170,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_18.py",
+    "file": "01_print_output/exercise_18.md",
     "title": "דוח דו-שורי: BUS",
     "examples": [
       {
@@ -180,7 +180,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_19.py",
+    "file": "01_print_output/exercise_19.md",
     "title": "דוח דו-שורי: FLIGHT",
     "examples": [
       {
@@ -190,7 +190,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_20.py",
+    "file": "01_print_output/exercise_20.md",
     "title": "דוח דו-שורי: FERRY",
     "examples": [
       {
@@ -200,7 +200,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_21.py",
+    "file": "01_print_output/exercise_21.md",
     "title": "פס טעינה: TRAIN",
     "examples": [
       {
@@ -210,7 +210,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_22.py",
+    "file": "01_print_output/exercise_22.md",
     "title": "פס טעינה: BUS",
     "examples": [
       {
@@ -220,7 +220,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_23.py",
+    "file": "01_print_output/exercise_23.md",
     "title": "פס טעינה: FLIGHT",
     "examples": [
       {
@@ -230,7 +230,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_24.py",
+    "file": "01_print_output/exercise_24.md",
     "title": "פס טעינה: FERRY",
     "examples": [
       {
@@ -240,7 +240,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_25.py",
+    "file": "01_print_output/exercise_25.md",
     "title": "כרטיס עם רווח: TRAIN",
     "examples": [
       {
@@ -250,7 +250,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_26.py",
+    "file": "01_print_output/exercise_26.md",
     "title": "כרטיס עם רווח: BUS",
     "examples": [
       {
@@ -260,7 +260,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_27.py",
+    "file": "01_print_output/exercise_27.md",
     "title": "כרטיס עם רווח: FLIGHT",
     "examples": [
       {
@@ -270,7 +270,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_28.py",
+    "file": "01_print_output/exercise_28.md",
     "title": "כרטיס עם רווח: FERRY",
     "examples": [
       {
@@ -280,7 +280,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_29.py",
+    "file": "01_print_output/exercise_29.md",
     "title": "טבלת טקסט: TRAIN",
     "examples": [
       {
@@ -290,7 +290,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_30.py",
+    "file": "01_print_output/exercise_30.md",
     "title": "טבלת טקסט: BUS",
     "examples": [
       {
@@ -300,7 +300,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_31.py",
+    "file": "01_print_output/exercise_31.md",
     "title": "טבלת טקסט: FLIGHT",
     "examples": [
       {
@@ -310,7 +310,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_32.py",
+    "file": "01_print_output/exercise_32.md",
     "title": "טבלת טקסט: FERRY",
     "examples": [
       {
@@ -320,7 +320,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_33.py",
+    "file": "01_print_output/exercise_33.md",
     "title": "מסך סטטוס משולב: TRAIN",
     "examples": [
       {
@@ -330,7 +330,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_34.py",
+    "file": "01_print_output/exercise_34.md",
     "title": "מסך סטטוס משולב: BUS",
     "examples": [
       {
@@ -340,7 +340,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_35.py",
+    "file": "01_print_output/exercise_35.md",
     "title": "מסך סטטוס משולב: FLIGHT",
     "examples": [
       {
@@ -350,7 +350,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_36.py",
+    "file": "01_print_output/exercise_36.md",
     "title": "מסך סטטוס משולב: FERRY",
     "examples": [
       {
@@ -360,7 +360,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_37.py",
+    "file": "01_print_output/exercise_37.md",
     "title": "דוח מסכם: TRAIN",
     "examples": [
       {
@@ -370,7 +370,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_38.py",
+    "file": "01_print_output/exercise_38.md",
     "title": "דוח מסכם: BUS",
     "examples": [
       {
@@ -380,7 +380,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_39.py",
+    "file": "01_print_output/exercise_39.md",
     "title": "דוח מסכם: FLIGHT",
     "examples": [
       {
@@ -390,7 +390,7 @@
     ]
   },
   {
-    "file": "01_print_output/exercise_40.py",
+    "file": "01_print_output/exercise_40.md",
     "title": "דוח מסכם: FERRY",
     "examples": [
       {
