@@ -1,0 +1,562 @@
+[
+  {
+    "file": "06_for/exercise_01.py",
+    "title": "טווח בכפולות: חנות",
+    "examples": [
+      {
+        "input": "4\n",
+        "output": "3\n6\n9\n12\nDONE\n"
+      },
+      {
+        "input": "0\n",
+        "output": "DONE\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_02.py",
+    "title": "טווח בכפולות: מעבדה",
+    "examples": [
+      {
+        "input": "4\n",
+        "output": "2\n4\n6\n8\nDONE\n"
+      },
+      {
+        "input": "0\n",
+        "output": "DONE\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_03.py",
+    "title": "טווח בכפולות: מחסן",
+    "examples": [
+      {
+        "input": "4\n",
+        "output": "4\n8\n12\n16\nDONE\n"
+      },
+      {
+        "input": "0\n",
+        "output": "DONE\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_04.py",
+    "title": "טווח בכפולות: חניון",
+    "examples": [
+      {
+        "input": "4\n",
+        "output": "5\n10\n15\n20\nDONE\n"
+      },
+      {
+        "input": "0\n",
+        "output": "DONE\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_05.py",
+    "title": "סכום טווח: חנות",
+    "examples": [
+      {
+        "input": "16\n",
+        "output": "5 45\n"
+      },
+      {
+        "input": "0\n",
+        "output": "0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_06.py",
+    "title": "סכום טווח: מעבדה",
+    "examples": [
+      {
+        "input": "11\n",
+        "output": "5 30\n"
+      },
+      {
+        "input": "0\n",
+        "output": "0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_07.py",
+    "title": "סכום טווח: מחסן",
+    "examples": [
+      {
+        "input": "21\n",
+        "output": "5 60\n"
+      },
+      {
+        "input": "0\n",
+        "output": "0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_08.py",
+    "title": "סכום טווח: חניון",
+    "examples": [
+      {
+        "input": "26\n",
+        "output": "5 75\n"
+      },
+      {
+        "input": "0\n",
+        "output": "0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_09.py",
+    "title": "סכום משוקלל: חנות",
+    "examples": [
+      {
+        "input": "4\n10\n-3\n5\n20\n",
+        "output": "105 1\n"
+      },
+      {
+        "input": "0\n",
+        "output": "0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_10.py",
+    "title": "סכום משוקלל לפי זוגיות",
+    "examples": [
+      {
+        "input": "4\n6\n-2\n4\n15\n",
+        "output": "59 2\n"
+      },
+      {
+        "input": "0\n",
+        "output": "0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_11.py",
+    "title": "סכום משוקלל לפי סף",
+    "examples": [
+      {
+        "input": "4\n12\n-4\n8\n30\n",
+        "output": "88 2\n"
+      },
+      {
+        "input": "0\n",
+        "output": "0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_12.py",
+    "title": "סכום משוקלל הפוך",
+    "examples": [
+      {
+        "input": "4\n8\n-5\n6\n18\n",
+        "output": "47 27\n"
+      },
+      {
+        "input": "0\n",
+        "output": "0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_13.py",
+    "title": "קיצון ראשון: חנות",
+    "examples": [
+      {
+        "input": "4\n10\n20\n20\n9\n",
+        "output": "20 1 3\n"
+      },
+      {
+        "input": "3\n-5\n-2\n-4\n",
+        "output": "-2 1 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_14.py",
+    "title": "קיצון ראשון: מעבדה",
+    "examples": [
+      {
+        "input": "4\n6\n15\n15\n5\n",
+        "output": "15 1 3\n"
+      },
+      {
+        "input": "3\n-5\n-2\n-4\n",
+        "output": "-2 1 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_15.py",
+    "title": "קיצון ראשון: מחסן",
+    "examples": [
+      {
+        "input": "4\n12\n30\n30\n11\n",
+        "output": "30 1 3\n"
+      },
+      {
+        "input": "3\n-5\n-2\n-4\n",
+        "output": "-2 1 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_16.py",
+    "title": "קיצון ראשון: חניון",
+    "examples": [
+      {
+        "input": "4\n8\n18\n18\n7\n",
+        "output": "18 1 3\n"
+      },
+      {
+        "input": "3\n-5\n-2\n-4\n",
+        "output": "-2 1 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_17.py",
+    "title": "מכפלה מצטברת: חנות",
+    "examples": [
+      {
+        "input": "5\n",
+        "output": "1 1\n2 2\n3 6\n4 24\n5 120\nFINAL 360\n"
+      },
+      {
+        "input": "0\n",
+        "output": "FINAL 3\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_18.py",
+    "title": "מכפלה מצטברת: מעבדה",
+    "examples": [
+      {
+        "input": "5\n",
+        "output": "1 1\n2 2\n3 6\n4 24\n5 120\nFINAL 240\n"
+      },
+      {
+        "input": "0\n",
+        "output": "FINAL 2\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_19.py",
+    "title": "מכפלה מצטברת: מחסן",
+    "examples": [
+      {
+        "input": "5\n",
+        "output": "1 1\n2 2\n3 6\n4 24\n5 120\nFINAL 480\n"
+      },
+      {
+        "input": "0\n",
+        "output": "FINAL 4\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_20.py",
+    "title": "מכפלה מצטברת: חניון",
+    "examples": [
+      {
+        "input": "5\n",
+        "output": "1 1\n2 2\n3 6\n4 24\n5 120\nFINAL 600\n"
+      },
+      {
+        "input": "0\n",
+        "output": "FINAL 5\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_21.py",
+    "title": "סכום לסירוגין: חנות",
+    "examples": [
+      {
+        "input": "4\n10\n3\n5\n20\n",
+        "output": "30\n27\n42\n22\nFINAL 22\n"
+      },
+      {
+        "input": "0\n",
+        "output": "FINAL 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_22.py",
+    "title": "סכום לסירוגין: מעבדה",
+    "examples": [
+      {
+        "input": "4\n6\n2\n4\n15\n",
+        "output": "12\n10\n18\n3\nFINAL 3\n"
+      },
+      {
+        "input": "0\n",
+        "output": "FINAL 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_23.py",
+    "title": "סכום לסירוגין: מחסן",
+    "examples": [
+      {
+        "input": "4\n12\n4\n8\n30\n",
+        "output": "48\n44\n76\n46\nFINAL 46\n"
+      },
+      {
+        "input": "0\n",
+        "output": "FINAL 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_24.py",
+    "title": "סכום לסירוגין: חניון",
+    "examples": [
+      {
+        "input": "4\n8\n5\n6\n18\n",
+        "output": "40\n35\n65\n47\nFINAL 47\n"
+      },
+      {
+        "input": "0\n",
+        "output": "FINAL 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_25.py",
+    "title": "סיווג מדידות: חנות",
+    "examples": [
+      {
+        "input": "5\n9\n10\n20\n21\n0\n",
+        "output": "2 2 1\nTrue\n"
+      },
+      {
+        "input": "0\n",
+        "output": "0 0 0\nTrue\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_26.py",
+    "title": "סיווג מדידות: מעבדה",
+    "examples": [
+      {
+        "input": "5\n5\n6\n15\n16\n0\n",
+        "output": "2 2 1\nTrue\n"
+      },
+      {
+        "input": "0\n",
+        "output": "0 0 0\nTrue\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_27.py",
+    "title": "סיווג מדידות: מחסן",
+    "examples": [
+      {
+        "input": "5\n11\n12\n30\n31\n0\n",
+        "output": "2 2 1\nTrue\n"
+      },
+      {
+        "input": "0\n",
+        "output": "0 0 0\nTrue\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_28.py",
+    "title": "סיווג מדידות: חניון",
+    "examples": [
+      {
+        "input": "5\n7\n8\n18\n19\n0\n",
+        "output": "2 2 1\nTrue\n"
+      },
+      {
+        "input": "0\n",
+        "output": "0 0 0\nTrue\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_29.py",
+    "title": "צבירת מלאי מוגבל: חנות",
+    "examples": [
+      {
+        "input": "4\n10\n20\n10\n-20\n-1\n",
+        "output": "NO 10\nOK 20\nOK 0\nNO 0\n2 0\n"
+      },
+      {
+        "input": "0\n0\n",
+        "output": "0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_30.py",
+    "title": "צבירת מלאי מוגבל: מעבדה",
+    "examples": [
+      {
+        "input": "4\n6\n15\n9\n-15\n-1\n",
+        "output": "NO 6\nOK 15\nOK 0\nNO 0\n2 0\n"
+      },
+      {
+        "input": "0\n0\n",
+        "output": "0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_31.py",
+    "title": "צבירת מלאי מוגבל: מחסן",
+    "examples": [
+      {
+        "input": "4\n12\n30\n18\n-30\n-1\n",
+        "output": "NO 12\nOK 30\nOK 0\nNO 0\n2 0\n"
+      },
+      {
+        "input": "0\n0\n",
+        "output": "0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_32.py",
+    "title": "צבירת מלאי מוגבל: חניון",
+    "examples": [
+      {
+        "input": "4\n8\n18\n10\n-18\n-1\n",
+        "output": "NO 8\nOK 18\nOK 0\nNO 0\n2 0\n"
+      },
+      {
+        "input": "0\n0\n",
+        "output": "0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_33.py",
+    "title": "השוואה בין רצפים: חנות",
+    "examples": [
+      {
+        "input": "5\n10\n13\n14\n14\n10\n",
+        "output": "1 1 1\n"
+      },
+      {
+        "input": "1\n4\n",
+        "output": "0 0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_34.py",
+    "title": "השוואה בין רצפים: מעבדה",
+    "examples": [
+      {
+        "input": "5\n6\n8\n9\n9\n6\n",
+        "output": "1 1 1\n"
+      },
+      {
+        "input": "1\n4\n",
+        "output": "0 0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_35.py",
+    "title": "השוואה בין רצפים: מחסן",
+    "examples": [
+      {
+        "input": "5\n12\n16\n17\n17\n12\n",
+        "output": "1 1 1\n"
+      },
+      {
+        "input": "1\n4\n",
+        "output": "0 0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_36.py",
+    "title": "השוואה בין רצפים: חניון",
+    "examples": [
+      {
+        "input": "5\n8\n13\n14\n14\n8\n",
+        "output": "1 1 1\n"
+      },
+      {
+        "input": "1\n4\n",
+        "output": "0 0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_37.py",
+    "title": "דוח תפעולי: חנות",
+    "examples": [
+      {
+        "input": "4\n10\n10\n20\n19\n20\n20\n0\n9\n",
+        "output": "OK 0\nNO\nOK 0\nNO\n30 20\n"
+      },
+      {
+        "input": "0\n",
+        "output": "0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_38.py",
+    "title": "דוח תפעולי: מעבדה",
+    "examples": [
+      {
+        "input": "4\n6\n6\n15\n14\n15\n15\n0\n9\n",
+        "output": "OK 0\nNO\nOK 0\nNO\n21 15\n"
+      },
+      {
+        "input": "0\n",
+        "output": "0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_39.py",
+    "title": "דוח תפעולי: מחסן",
+    "examples": [
+      {
+        "input": "4\n12\n12\n30\n29\n30\n30\n0\n9\n",
+        "output": "OK 0\nNO\nOK 0\nNO\n42 30\n"
+      },
+      {
+        "input": "0\n",
+        "output": "0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "06_for/exercise_40.py",
+    "title": "דוח תפעולי: חניון",
+    "examples": [
+      {
+        "input": "4\n8\n8\n18\n17\n18\n18\n0\n9\n",
+        "output": "OK 0\nNO\nOK 0\nNO\n26 18\n"
+      },
+      {
+        "input": "0\n",
+        "output": "0 0\n"
+      }
+    ]
+  }
+]

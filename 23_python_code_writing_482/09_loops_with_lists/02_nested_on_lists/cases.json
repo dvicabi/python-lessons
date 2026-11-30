@@ -1,0 +1,202 @@
+[
+  {
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_21.py",
+    "title": "סכום זוגות א",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[0, 1], [0, 2], [0, 4], [0, 5], [1, 2], [1, 3], [1, 4], [1, 5], [2, 3], [2, 4], [2, 5], [3, 4], [3, 5], [4, 5]]\n14\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_22.py",
+    "title": "סכום זוגות ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[0, 2], [0, 3], [0, 4], [0, 5], [1, 2], [2, 3], [2, 4], [2, 5], [3, 5], [4, 5]]\n10\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_23.py",
+    "title": "סכום זוגות ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[0, 1], [0, 3], [1, 2], [1, 3], [1, 4], [1, 5], [2, 3], [3, 4], [3, 5]]\n9\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_24.py",
+    "title": "סכום זוגות ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[0, 2], [0, 3], [0, 5], [1, 2], [2, 3], [2, 4], [2, 5], [3, 5]]\n8\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_25.py",
+    "title": "הסרת כפילויות ושכיחות א",
+    "examples": [
+      {
+        "input": "",
+        "output": "[3, 8, 5, 2, 7]\n[1, 2, 1, 1, 1]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_26.py",
+    "title": "הסרת כפילויות ושכיחות ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "[6, 1, 9, 4, 3]\n[2, 1, 1, 1, 1]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_27.py",
+    "title": "הסרת כפילויות ושכיחות ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "[2, 11, 4, 8, 5]\n[2, 1, 1, 1, 1]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_28.py",
+    "title": "הסרת כפילויות ושכיחות ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "[7, 3, 12, 6, 1]\n[2, 1, 1, 1, 1]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_29.py",
+    "title": "חיתוך שתי רשימות א",
+    "examples": [
+      {
+        "input": "",
+        "output": "[3, 5, 2]\n3\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_30.py",
+    "title": "חיתוך שתי רשימות ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "[6, 9, 3]\n2\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_31.py",
+    "title": "חיתוך שתי רשימות ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "[2, 4]\n3\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_32.py",
+    "title": "חיתוך שתי רשימות ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "[7, 12]\n3\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_33.py",
+    "title": "דירוג אינדקסים יציב א",
+    "examples": [
+      {
+        "input": "",
+        "output": "[1, 5, 4, 2, 0, 3]\n[8, 8, 7, 5, 3, 2]\n[3, 8, 5, 2, 7, 8]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_34.py",
+    "title": "דירוג אינדקסים יציב ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "[2, 0, 5, 3, 4, 1]\n[9, 6, 6, 4, 3, 1]\n[6, 1, 9, 4, 3, 6]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_35.py",
+    "title": "דירוג אינדקסים יציב ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "[1, 3, 4, 2, 0, 5]\n[11, 8, 5, 4, 2, 2]\n[2, 11, 4, 8, 5, 2]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_36.py",
+    "title": "דירוג אינדקסים יציב ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "[2, 0, 5, 3, 1, 4]\n[12, 7, 7, 6, 3, 1]\n[7, 3, 12, 6, 1, 7]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_37.py",
+    "title": "הקצאת משימות א",
+    "examples": [
+      {
+        "input": "",
+        "output": "[2, 0, 1, 2, -1, -1]\n[0, 5, 1]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_38.py",
+    "title": "הקצאת משימות ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "[2, 2, 0, 1, 1, -1]\n[0, 4, 0]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_39.py",
+    "title": "הקצאת משימות ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "[2, 1, 2, 0, -1, 0]\n[0, 1, 2]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/02_nested_on_lists/exercise_40.py",
+    "title": "הקצאת משימות ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "[2, 0, 1, 0, 1, -1]\n[2, 0, 2]\n"
+      }
+    ]
+  }
+]

@@ -1,0 +1,234 @@
+[
+  {
+    "file": "10_functions_writing/01_basic_def_calls/exercise_01.py",
+    "title": "פעולה שמדפיסה הודעה א",
+    "examples": [
+      {
+        "input": "",
+        "output": "A UNITS: 3\nB UNITS: 5\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/01_basic_def_calls/exercise_02.py",
+    "title": "פעולה שמדפיסה הודעה ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "A UNITS: 4\nB UNITS: 7\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/01_basic_def_calls/exercise_03.py",
+    "title": "פעולה שמדפיסה הודעה ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "A UNITS: 5\nB UNITS: 9\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/01_basic_def_calls/exercise_04.py",
+    "title": "פעולה שמדפיסה הודעה ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "A UNITS: 6\nB UNITS: 11\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/01_basic_def_calls/exercise_05.py",
+    "title": "פעולה מחזירה תוצאה א",
+    "examples": [
+      {
+        "input": "",
+        "output": "17\n2\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/01_basic_def_calls/exercise_06.py",
+    "title": "פעולה מחזירה תוצאה ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "31\n3\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/01_basic_def_calls/exercise_07.py",
+    "title": "פעולה מחזירה תוצאה ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "49\n4\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/01_basic_def_calls/exercise_08.py",
+    "title": "פעולה מחזירה תוצאה ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "71\n5\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/01_basic_def_calls/exercise_09.py",
+    "title": "פעולת החלטה א",
+    "examples": [
+      {
+        "input": "",
+        "output": "True\nTrue\nFalse\nFalse\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/01_basic_def_calls/exercise_10.py",
+    "title": "פעולת החלטה ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "True\nTrue\nFalse\nFalse\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/01_basic_def_calls/exercise_11.py",
+    "title": "פעולת החלטה ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "True\nTrue\nFalse\nFalse\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/01_basic_def_calls/exercise_12.py",
+    "title": "פעולת החלטה ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "True\nTrue\nFalse\nFalse\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/01_basic_def_calls/exercise_13.py",
+    "title": "שימוש חוזר בשתי פעולות א",
+    "examples": [
+      {
+        "input": "3\n5\n",
+        "output": "6\n11\n"
+      },
+      {
+        "input": "0\n2\n",
+        "output": "0\n2\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/01_basic_def_calls/exercise_14.py",
+    "title": "שימוש חוזר בשתי פעולות ב",
+    "examples": [
+      {
+        "input": "4\n7\n",
+        "output": "12\n19\n"
+      },
+      {
+        "input": "0\n2\n",
+        "output": "0\n2\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/01_basic_def_calls/exercise_15.py",
+    "title": "שימוש חוזר בשתי פעולות ג",
+    "examples": [
+      {
+        "input": "5\n9\n",
+        "output": "20\n29\n"
+      },
+      {
+        "input": "0\n2\n",
+        "output": "0\n2\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/01_basic_def_calls/exercise_16.py",
+    "title": "שימוש חוזר בשתי פעולות ד",
+    "examples": [
+      {
+        "input": "6\n11\n",
+        "output": "30\n41\n"
+      },
+      {
+        "input": "0\n2\n",
+        "output": "0\n2\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/01_basic_def_calls/exercise_17.py",
+    "title": "פעולה לעיבוד רצף א",
+    "examples": [
+      {
+        "input": "4\n5\n3\n2\n5\n0\n",
+        "output": "8\n6\n11\n9\nFINAL 9\n"
+      },
+      {
+        "input": "0\n0\n",
+        "output": "FINAL 0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/01_basic_def_calls/exercise_18.py",
+    "title": "פעולה לעיבוד רצף ב",
+    "examples": [
+      {
+        "input": "4\n7\n4\n3\n7\n0\n",
+        "output": "11\n8\n15\n12\nFINAL 12\n"
+      },
+      {
+        "input": "0\n0\n",
+        "output": "FINAL 0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/01_basic_def_calls/exercise_19.py",
+    "title": "פעולה לעיבוד רצף ג",
+    "examples": [
+      {
+        "input": "4\n9\n5\n4\n9\n0\n",
+        "output": "14\n10\n19\n15\nFINAL 15\n"
+      },
+      {
+        "input": "0\n0\n",
+        "output": "FINAL 0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/01_basic_def_calls/exercise_20.py",
+    "title": "פעולה לעיבוד רצף ד",
+    "examples": [
+      {
+        "input": "4\n11\n6\n5\n11\n0\n",
+        "output": "17\n12\n23\n18\nFINAL 18\n"
+      },
+      {
+        "input": "0\n0\n",
+        "output": "FINAL 0\n"
+      }
+    ]
+  }
+]

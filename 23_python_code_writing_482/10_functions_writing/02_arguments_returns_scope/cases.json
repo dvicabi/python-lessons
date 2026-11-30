@@ -1,0 +1,202 @@
+[
+  {
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_21.py",
+    "title": "פרמטר ברירת מחדל א",
+    "examples": [
+      {
+        "input": "",
+        "output": "6\n15\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_22.py",
+    "title": "פרמטר ברירת מחדל ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "12\n28\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_23.py",
+    "title": "פרמטר ברירת מחדל ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "20\n45\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_24.py",
+    "title": "פרמטר ברירת מחדל ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "30\n66\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_25.py",
+    "title": "משתנה מקומי א",
+    "examples": [
+      {
+        "input": "",
+        "output": "7\n5\n8\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_26.py",
+    "title": "משתנה מקומי ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "10\n7\n11\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_27.py",
+    "title": "משתנה מקומי ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "13\n9\n14\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_28.py",
+    "title": "משתנה מקומי ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "16\n11\n17\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_29.py",
+    "title": "מנגנון צבירה גלובלי א",
+    "examples": [
+      {
+        "input": "",
+        "output": "8\n10\n10\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_30.py",
+    "title": "מנגנון צבירה גלובלי ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "11\n14\n14\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_31.py",
+    "title": "מנגנון צבירה גלובלי ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "14\n18\n18\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_32.py",
+    "title": "מנגנון צבירה גלובלי ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "17\n22\n22\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_33.py",
+    "title": "פעולה אנונימית קצרה א",
+    "examples": [
+      {
+        "input": "",
+        "output": "3\n9\n13\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_34.py",
+    "title": "פעולה אנונימית קצרה ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "4\n16\n25\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_35.py",
+    "title": "פעולה אנונימית קצרה ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "5\n25\n41\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_36.py",
+    "title": "פעולה אנונימית קצרה ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "6\n36\n61\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_37.py",
+    "title": "סגירה פנימית ו-nonlocal א",
+    "examples": [
+      {
+        "input": "",
+        "output": "5\n8\n10\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_38.py",
+    "title": "סגירה פנימית ו-nonlocal ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "7\n11\n14\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_39.py",
+    "title": "סגירה פנימית ו-nonlocal ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "9\n14\n18\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/02_arguments_returns_scope/exercise_40.py",
+    "title": "סגירה פנימית ו-nonlocal ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "11\n17\n22\n"
+      }
+    ]
+  }
+]

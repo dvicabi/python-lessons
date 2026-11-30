@@ -1,0 +1,402 @@
+[
+  {
+    "file": "01_print_output/exercise_01.py",
+    "title": "שלט תחנה: TRAIN",
+    "examples": [
+      {
+        "input": "",
+        "output": "TRAIN\nDestination: North\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_02.py",
+    "title": "שלט תחנה: BUS",
+    "examples": [
+      {
+        "input": "",
+        "output": "BUS\nDestination: East\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_03.py",
+    "title": "שלט תחנה: FLIGHT",
+    "examples": [
+      {
+        "input": "",
+        "output": "FLIGHT\nDestination: West\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_04.py",
+    "title": "שלט תחנה: FERRY",
+    "examples": [
+      {
+        "input": "",
+        "output": "FERRY\nDestination: South\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_05.py",
+    "title": "הצגת שלושה ערכים: TRAIN",
+    "examples": [
+      {
+        "input": "",
+        "output": "TRAIN A 7\nREADY\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_06.py",
+    "title": "הצגת שלושה ערכים: BUS",
+    "examples": [
+      {
+        "input": "",
+        "output": "BUS B 12\nREADY\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_07.py",
+    "title": "הצגת שלושה ערכים: FLIGHT",
+    "examples": [
+      {
+        "input": "",
+        "output": "FLIGHT C 24\nREADY\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_08.py",
+    "title": "הצגת שלושה ערכים: FERRY",
+    "examples": [
+      {
+        "input": "",
+        "output": "FERRY D 35\nREADY\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_09.py",
+    "title": "חיבור חלקי הודעה: TRAIN",
+    "examples": [
+      {
+        "input": "",
+        "output": "TRAIN: 7\nEND\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_10.py",
+    "title": "חיבור חלקי הודעה: BUS",
+    "examples": [
+      {
+        "input": "",
+        "output": "BUS: 12\nEND\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_11.py",
+    "title": "חיבור חלקי הודעה: FLIGHT",
+    "examples": [
+      {
+        "input": "",
+        "output": "FLIGHT: 24\nEND\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_12.py",
+    "title": "חיבור חלקי הודעה: FERRY",
+    "examples": [
+      {
+        "input": "",
+        "output": "FERRY: 35\nEND\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_13.py",
+    "title": "קוד זיהוי: TRAIN",
+    "examples": [
+      {
+        "input": "",
+        "output": "A-7-9\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_14.py",
+    "title": "קוד זיהוי: BUS",
+    "examples": [
+      {
+        "input": "",
+        "output": "B/12/14\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_15.py",
+    "title": "קוד זיהוי: FLIGHT",
+    "examples": [
+      {
+        "input": "",
+        "output": "C|24|26\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_16.py",
+    "title": "קוד זיהוי: FERRY",
+    "examples": [
+      {
+        "input": "",
+        "output": "D:35:37\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_17.py",
+    "title": "דוח דו-שורי: TRAIN",
+    "examples": [
+      {
+        "input": "",
+        "output": "TRAIN | North\nID=7\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_18.py",
+    "title": "דוח דו-שורי: BUS",
+    "examples": [
+      {
+        "input": "",
+        "output": "BUS | East\nID=12\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_19.py",
+    "title": "דוח דו-שורי: FLIGHT",
+    "examples": [
+      {
+        "input": "",
+        "output": "FLIGHT | West\nID=24\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_20.py",
+    "title": "דוח דו-שורי: FERRY",
+    "examples": [
+      {
+        "input": "",
+        "output": "FERRY | South\nID=35\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_21.py",
+    "title": "פס טעינה: TRAIN",
+    "examples": [
+      {
+        "input": "",
+        "output": "TRAIN\n**** DONE\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_22.py",
+    "title": "פס טעינה: BUS",
+    "examples": [
+      {
+        "input": "",
+        "output": "BUS\n#### DONE\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_23.py",
+    "title": "פס טעינה: FLIGHT",
+    "examples": [
+      {
+        "input": "",
+        "output": "FLIGHT\n++++ DONE\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_24.py",
+    "title": "פס טעינה: FERRY",
+    "examples": [
+      {
+        "input": "",
+        "output": "FERRY\n==== DONE\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_25.py",
+    "title": "כרטיס עם רווח: TRAIN",
+    "examples": [
+      {
+        "input": "",
+        "output": "TRAIN\n\nName: North\nCode: A7\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_26.py",
+    "title": "כרטיס עם רווח: BUS",
+    "examples": [
+      {
+        "input": "",
+        "output": "BUS\n\nName: East\nCode: B12\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_27.py",
+    "title": "כרטיס עם רווח: FLIGHT",
+    "examples": [
+      {
+        "input": "",
+        "output": "FLIGHT\n\nName: West\nCode: C24\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_28.py",
+    "title": "כרטיס עם רווח: FERRY",
+    "examples": [
+      {
+        "input": "",
+        "output": "FERRY\n\nName: South\nCode: D35\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_29.py",
+    "title": "טבלת טקסט: TRAIN",
+    "examples": [
+      {
+        "input": "",
+        "output": "TRAIN\nA|7|8\nA|9|10\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_30.py",
+    "title": "טבלת טקסט: BUS",
+    "examples": [
+      {
+        "input": "",
+        "output": "BUS\nB|12|13\nB|14|15\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_31.py",
+    "title": "טבלת טקסט: FLIGHT",
+    "examples": [
+      {
+        "input": "",
+        "output": "FLIGHT\nC|24|25\nC|26|27\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_32.py",
+    "title": "טבלת טקסט: FERRY",
+    "examples": [
+      {
+        "input": "",
+        "output": "FERRY\nD|35|36\nD|37|38\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_33.py",
+    "title": "מסך סטטוס משולב: TRAIN",
+    "examples": [
+      {
+        "input": "",
+        "output": "[TRAIN] 7-8 / North\nSTATUS: OK\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_34.py",
+    "title": "מסך סטטוס משולב: BUS",
+    "examples": [
+      {
+        "input": "",
+        "output": "[BUS] 12-13 / East\nSTATUS: OK\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_35.py",
+    "title": "מסך סטטוס משולב: FLIGHT",
+    "examples": [
+      {
+        "input": "",
+        "output": "[FLIGHT] 24-25 / West\nSTATUS: OK\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_36.py",
+    "title": "מסך סטטוס משולב: FERRY",
+    "examples": [
+      {
+        "input": "",
+        "output": "[FERRY] 35-36 / South\nSTATUS: OK\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_37.py",
+    "title": "דוח מסכם: TRAIN",
+    "examples": [
+      {
+        "input": "",
+        "output": "+=TRAIN=+\n| A:7 | North |\n+-READY-+\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_38.py",
+    "title": "דוח מסכם: BUS",
+    "examples": [
+      {
+        "input": "",
+        "output": "+=BUS=+\n| B:12 | East |\n+-READY-+\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_39.py",
+    "title": "דוח מסכם: FLIGHT",
+    "examples": [
+      {
+        "input": "",
+        "output": "+=FLIGHT=+\n| C:24 | West |\n+-READY-+\n"
+      }
+    ]
+  },
+  {
+    "file": "01_print_output/exercise_40.py",
+    "title": "דוח מסכם: FERRY",
+    "examples": [
+      {
+        "input": "",
+        "output": "+=FERRY=+\n| D:35 | South |\n+-READY-+\n"
+      }
+    ]
+  }
+]

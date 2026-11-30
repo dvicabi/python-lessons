@@ -1,0 +1,202 @@
+[
+  {
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_61.py",
+    "title": "השוואת שורות לפי עמודות א",
+    "examples": [
+      {
+        "input": "",
+        "output": "[2, 3, 0]\n5\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_62.py",
+    "title": "השוואת שורות לפי עמודות ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "[3, 0, 1]\n4\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_63.py",
+    "title": "השוואת שורות לפי עמודות ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "[2, 2, 0]\n4\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_64.py",
+    "title": "השוואת שורות לפי עמודות ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "[2, 0, 1]\n3\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_65.py",
+    "title": "כפל מטריצות א",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[13, 14, 21], [18, 11, 22], [8, 8, 11]]\n35\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_66.py",
+    "title": "כפל מטריצות ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[33, 19, 12], [22, 15, 15], [21, 14, 21]]\n69\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_67.py",
+    "title": "כפל מטריצות ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[18, 19, 48], [16, 37, 22], [12, 22, 26]]\n81\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_68.py",
+    "title": "כפל מטריצות ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[67, 38, 27], [41, 31, 12], [40, 32, 42]]\n140\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_69.py",
+    "title": "סריקת רצפים באורכים שונים א",
+    "examples": [
+      {
+        "input": "",
+        "output": "[2, 4, 3]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_70.py",
+    "title": "סריקת רצפים באורכים שונים ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "[0, 2, 3]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_71.py",
+    "title": "סריקת רצפים באורכים שונים ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "[0, 3, 3]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_72.py",
+    "title": "סריקת רצפים באורכים שונים ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "[0, 2, 3]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_73.py",
+    "title": "השוואת חלונות ריבועיים א",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[0, 0, 20], [0, 1, 28], [1, 0, 15], [1, 1, 22]]\n[0, 1, 28]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_74.py",
+    "title": "השוואת חלונות ריבועיים ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[0, 0, 14], [0, 1, 19], [1, 0, 15], [1, 1, 20]]\n[1, 1, 20]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_75.py",
+    "title": "השוואת חלונות ריבועיים ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[0, 0, 26], [0, 1, 22], [1, 0, 23], [1, 1, 15]]\n[0, 0, 26]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_76.py",
+    "title": "השוואת חלונות ריבועיים ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[0, 0, 17], [0, 1, 23], [1, 0, 19], [1, 1, 22]]\n[0, 1, 23]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_77.py",
+    "title": "איזון משאבים בין שורות א",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[3, 7, 5], [2, 7, 7], [2, 5, 4]]\n[[3, 6, 5], [2, 7, 6], [2, 6, 5]]\nMoves: 4\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_78.py",
+    "title": "איזון משאבים בין שורות ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[5, 2, 8], [4, 3, 7], [4, 4, 6]]\n[[5, 3, 7], [4, 3, 7], [4, 3, 7]]\n[[5, 3, 7], [4, 3, 7], [4, 3, 7]]\nMoves: 5\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_79.py",
+    "title": "איזון משאבים בין שורות ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[3, 10, 3], [7, 6, 3], [4, 6, 2]]\n[[4, 9, 3], [6, 7, 3], [4, 6, 2]]\n[[5, 8, 3], [5, 7, 3], [4, 7, 2]]\n[[5, 8, 3], [5, 7, 3], [4, 7, 2]]\nMoves: 7\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/04_advanced_matrix_loops/exercise_80.py",
+    "title": "איזון משאבים בין שורות ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[6, 3, 11], [6, 2, 8], [6, 6, 7]]\n[[6, 3, 10], [6, 3, 8], [6, 5, 8]]\n[[6, 4, 9], [6, 3, 9], [6, 4, 8]]\n[[6, 4, 9], [6, 3, 9], [6, 4, 8]]\n[[6, 4, 9], [6, 3, 9], [6, 4, 8]]\nMoves: 7\n"
+      }
+    ]
+  }
+]

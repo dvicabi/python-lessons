@@ -1,0 +1,202 @@
+[
+  {
+    "file": "09_loops_with_lists/01_single_list/exercise_01.py",
+    "title": "סינון וצבירה א",
+    "examples": [
+      {
+        "input": "",
+        "output": "[8, 5, 7, 8]\n4 28\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/01_single_list/exercise_02.py",
+    "title": "סינון וצבירה ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "[6, 9, 6]\n3 21\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/01_single_list/exercise_03.py",
+    "title": "סינון וצבירה ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "[11, 8]\n2 19\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/01_single_list/exercise_04.py",
+    "title": "סינון וצבירה ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "[7, 12, 7]\n3 26\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/01_single_list/exercise_05.py",
+    "title": "עדכון לפי אינדקס א",
+    "examples": [
+      {
+        "input": "",
+        "output": "[3, 8, 5, 2, 7, 8]\n[6, 4, 10, -2, 14, 4]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/01_single_list/exercise_06.py",
+    "title": "עדכון לפי אינדקס ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "[6, 1, 9, 4, 3, 6]\n[18, -4, 27, -1, 9, 1]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/01_single_list/exercise_07.py",
+    "title": "עדכון לפי אינדקס ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "[2, 11, 4, 8, 5, 2]\n[8, 5, 16, 2, 20, -4]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/01_single_list/exercise_08.py",
+    "title": "עדכון לפי אינדקס ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "[7, 3, 12, 6, 1, 7]\n[35, -4, 60, -1, 5, 0]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/01_single_list/exercise_09.py",
+    "title": "שיא וערך ראשון א",
+    "examples": [
+      {
+        "input": "",
+        "output": "8 1 2\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/01_single_list/exercise_10.py",
+    "title": "שיא וערך ראשון ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "9 2 1\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/01_single_list/exercise_11.py",
+    "title": "שיא וערך ראשון ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "11 1 1\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/01_single_list/exercise_12.py",
+    "title": "שיא וערך ראשון ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "12 2 1\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/01_single_list/exercise_13.py",
+    "title": "סכום רץ עם תקרה א",
+    "examples": [
+      {
+        "input": "",
+        "output": "[9, 1, 1, 1, 1, 1]\n[2, 3, 4, 5]\n1\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/01_single_list/exercise_14.py",
+    "title": "סכום רץ עם תקרה ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "[9, 8, 8, 4, 1, 1]\n[2, 5]\n1\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/01_single_list/exercise_15.py",
+    "title": "סכום רץ עם תקרה ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "[16, 5, 1, 1, 1, 1]\n[3, 4, 5]\n1\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/01_single_list/exercise_16.py",
+    "title": "סכום רץ עם תקרה ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "[14, 11, 11, 5, 4, 4]\n[2, 5]\n4\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/01_single_list/exercise_17.py",
+    "title": "רצף ערכים מתאימים א",
+    "examples": [
+      {
+        "input": "",
+        "output": "2 1\n[0, 1, 2, 0, 1, 2]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/01_single_list/exercise_18.py",
+    "title": "רצף ערכים מתאימים ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "1 0\n[1, 0, 1, 0, 0, 1]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/01_single_list/exercise_19.py",
+    "title": "רצף ערכים מתאימים ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "1 1\n[0, 1, 0, 1, 0, 0]\n"
+      }
+    ]
+  },
+  {
+    "file": "09_loops_with_lists/01_single_list/exercise_20.py",
+    "title": "רצף ערכים מתאימים ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "1 0\n[1, 0, 1, 0, 0, 1]\n"
+      }
+    ]
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "file": "11_classes_writing/01_classes_objects/exercise_01.py",
+    "title": "יצירת אובייקטים נפרדים א",
+    "examples": [
+      {
+        "input": "",
+        "output": "A 4 B 9\nA 7 B 9\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/01_classes_objects/exercise_02.py",
+    "title": "יצירת אובייקטים נפרדים ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "A 6 B 12\nA 11 B 12\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/01_classes_objects/exercise_03.py",
+    "title": "שתי הפניות לאותו אובייקט א",
+    "examples": [
+      {
+        "input": "",
+        "output": "6 6 4\nTrue False\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/01_classes_objects/exercise_04.py",
+    "title": "שתי הפניות לאותו אובייקט ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "7 7 6\nTrue False\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/01_classes_objects/exercise_05.py",
+    "title": "רשימה של אובייקטים א",
+    "examples": [
+      {
+        "input": "",
+        "output": "4\n9\n3\nTotal: 16\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/01_classes_objects/exercise_06.py",
+    "title": "רשימה של אובייקטים ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "6\n12\n5\nTotal: 23\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/01_classes_objects/exercise_07.py",
+    "title": "מאפיין שאינו משותף א",
+    "examples": [
+      {
+        "input": "",
+        "output": "[4, 9, 13] [3]\n[4, 9, 13] [3, 4]\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/01_classes_objects/exercise_08.py",
+    "title": "מאפיין שאינו משותף ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "[6, 12, 18] [5]\n[6, 12, 18] [5, 6]\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/01_classes_objects/exercise_09.py",
+    "title": "חיפוש אובייקט ושינוי מבוקר א",
+    "examples": [
+      {
+        "input": "",
+        "output": "OK\n[4, 6, 3]\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/01_classes_objects/exercise_10.py",
+    "title": "חיפוש אובייקט ושינוי מבוקר ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "OK\n[6, 7, 5]\n"
+      }
+    ]
+  }
+]

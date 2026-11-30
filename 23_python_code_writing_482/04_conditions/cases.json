@@ -1,0 +1,690 @@
+[
+  {
+    "file": "04_conditions/exercise_01.py",
+    "title": "בדיקת סף: חנות",
+    "examples": [
+      {
+        "input": "10\n",
+        "output": "ACCEPT\nGap: 0\n"
+      },
+      {
+        "input": "9\n",
+        "output": "DENIED\nGap: -1\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_02.py",
+    "title": "בדיקת סף: מעבדה",
+    "examples": [
+      {
+        "input": "6\n",
+        "output": "ACCEPT\nGap: 0\n"
+      },
+      {
+        "input": "5\n",
+        "output": "DENIED\nGap: -1\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_03.py",
+    "title": "בדיקת סף: מחסן",
+    "examples": [
+      {
+        "input": "12\n",
+        "output": "ACCEPT\nGap: 0\n"
+      },
+      {
+        "input": "11\n",
+        "output": "DENIED\nGap: -1\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_04.py",
+    "title": "בדיקת סף: חניון",
+    "examples": [
+      {
+        "input": "8\n",
+        "output": "ACCEPT\nGap: 0\n"
+      },
+      {
+        "input": "7\n",
+        "output": "DENIED\nGap: -1\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_05.py",
+    "title": "טווח חוקי: חנות",
+    "examples": [
+      {
+        "input": "20\n",
+        "output": "OK\n"
+      },
+      {
+        "input": "21\n",
+        "output": "HIGH\n"
+      },
+      {
+        "input": "9\n",
+        "output": "LOW\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_06.py",
+    "title": "טווח חוקי: מעבדה",
+    "examples": [
+      {
+        "input": "15\n",
+        "output": "OK\n"
+      },
+      {
+        "input": "16\n",
+        "output": "HIGH\n"
+      },
+      {
+        "input": "5\n",
+        "output": "LOW\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_07.py",
+    "title": "טווח חוקי: מחסן",
+    "examples": [
+      {
+        "input": "30\n",
+        "output": "OK\n"
+      },
+      {
+        "input": "31\n",
+        "output": "HIGH\n"
+      },
+      {
+        "input": "11\n",
+        "output": "LOW\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_08.py",
+    "title": "טווח חוקי: חניון",
+    "examples": [
+      {
+        "input": "18\n",
+        "output": "OK\n"
+      },
+      {
+        "input": "19\n",
+        "output": "HIGH\n"
+      },
+      {
+        "input": "7\n",
+        "output": "LOW\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_09.py",
+    "title": "חלוקה עם כלל כפול: חנות",
+    "examples": [
+      {
+        "input": "15\n",
+        "output": "BOTH\n"
+      },
+      {
+        "input": "5\n",
+        "output": "FIRST\n"
+      },
+      {
+        "input": "1\n",
+        "output": "NONE\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_10.py",
+    "title": "חלוקה עם כלל כפול: מעבדה",
+    "examples": [
+      {
+        "input": "8\n",
+        "output": "BOTH\n"
+      },
+      {
+        "input": "4\n",
+        "output": "BOTH\n"
+      },
+      {
+        "input": "1\n",
+        "output": "NONE\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_11.py",
+    "title": "חלוקה עם כלל כפול: מחסן",
+    "examples": [
+      {
+        "input": "32\n",
+        "output": "BOTH\n"
+      },
+      {
+        "input": "8\n",
+        "output": "BOTH\n"
+      },
+      {
+        "input": "1\n",
+        "output": "NONE\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_12.py",
+    "title": "חלוקה עם כלל כפול: חניון",
+    "examples": [
+      {
+        "input": "30\n",
+        "output": "BOTH\n"
+      },
+      {
+        "input": "6\n",
+        "output": "FIRST\n"
+      },
+      {
+        "input": "1\n",
+        "output": "NONE\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_13.py",
+    "title": "הנחה לפי כמות: חנות",
+    "examples": [
+      {
+        "input": "5\n10\n",
+        "output": "50 5 45\n"
+      },
+      {
+        "input": "5\n9\n",
+        "output": "45 0 45\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_14.py",
+    "title": "הנחה לפי כמות: מעבדה",
+    "examples": [
+      {
+        "input": "5\n6\n",
+        "output": "30 4 26\n"
+      },
+      {
+        "input": "5\n5\n",
+        "output": "25 0 25\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_15.py",
+    "title": "הנחה לפי כמות: מחסן",
+    "examples": [
+      {
+        "input": "5\n12\n",
+        "output": "60 8 52\n"
+      },
+      {
+        "input": "5\n11\n",
+        "output": "55 0 55\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_16.py",
+    "title": "הנחה לפי כמות: חניון",
+    "examples": [
+      {
+        "input": "5\n8\n",
+        "output": "40 6 34\n"
+      },
+      {
+        "input": "5\n7\n",
+        "output": "35 0 35\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_17.py",
+    "title": "בחירה בין ספקים: חנות",
+    "examples": [
+      {
+        "input": "8\n20\n6\n21\n",
+        "output": "A 8\n"
+      },
+      {
+        "input": "8\n20\n8\n20\n",
+        "output": "A 8\n"
+      },
+      {
+        "input": "8\n21\n5\n22\n",
+        "output": "NONE\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_18.py",
+    "title": "בחירה בין ספקים: מעבדה",
+    "examples": [
+      {
+        "input": "8\n15\n6\n16\n",
+        "output": "A 8\n"
+      },
+      {
+        "input": "8\n15\n8\n15\n",
+        "output": "A 8\n"
+      },
+      {
+        "input": "8\n16\n5\n17\n",
+        "output": "NONE\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_19.py",
+    "title": "בחירה בין ספקים: מחסן",
+    "examples": [
+      {
+        "input": "8\n30\n6\n31\n",
+        "output": "A 8\n"
+      },
+      {
+        "input": "8\n30\n8\n30\n",
+        "output": "A 8\n"
+      },
+      {
+        "input": "8\n31\n5\n32\n",
+        "output": "NONE\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_20.py",
+    "title": "בחירה בין ספקים: חניון",
+    "examples": [
+      {
+        "input": "8\n18\n6\n19\n",
+        "output": "A 8\n"
+      },
+      {
+        "input": "8\n18\n8\n18\n",
+        "output": "A 8\n"
+      },
+      {
+        "input": "8\n19\n5\n20\n",
+        "output": "NONE\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_21.py",
+    "title": "מכירת יחידות: חנות",
+    "examples": [
+      {
+        "input": "10\n10\n30\n",
+        "output": "OK 0 0\n"
+      },
+      {
+        "input": "10\n10\n29\n",
+        "output": "FUNDS 10 29\n"
+      },
+      {
+        "input": "10\n11\n33\n",
+        "output": "STOCK 10 33\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_22.py",
+    "title": "מכירת יחידות: מעבדה",
+    "examples": [
+      {
+        "input": "6\n6\n12\n",
+        "output": "OK 0 0\n"
+      },
+      {
+        "input": "6\n6\n11\n",
+        "output": "FUNDS 6 11\n"
+      },
+      {
+        "input": "6\n7\n14\n",
+        "output": "STOCK 6 14\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_23.py",
+    "title": "מכירת יחידות: מחסן",
+    "examples": [
+      {
+        "input": "12\n12\n48\n",
+        "output": "OK 0 0\n"
+      },
+      {
+        "input": "12\n12\n47\n",
+        "output": "FUNDS 12 47\n"
+      },
+      {
+        "input": "12\n13\n52\n",
+        "output": "STOCK 12 52\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_24.py",
+    "title": "מכירת יחידות: חניון",
+    "examples": [
+      {
+        "input": "8\n8\n40\n",
+        "output": "OK 0 0\n"
+      },
+      {
+        "input": "8\n8\n39\n",
+        "output": "FUNDS 8 39\n"
+      },
+      {
+        "input": "8\n9\n45\n",
+        "output": "STOCK 8 45\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_25.py",
+    "title": "מדידת חריגה: חנות",
+    "examples": [
+      {
+        "input": "20\n10\n",
+        "output": "ALERT 70\n"
+      },
+      {
+        "input": "21\n0\n",
+        "output": "INVALID\n"
+      },
+      {
+        "input": "0\n0\n",
+        "output": "NORMAL 0\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_26.py",
+    "title": "מדידת חריגה: מעבדה",
+    "examples": [
+      {
+        "input": "15\n6\n",
+        "output": "ALERT 39\n"
+      },
+      {
+        "input": "16\n0\n",
+        "output": "INVALID\n"
+      },
+      {
+        "input": "0\n0\n",
+        "output": "NORMAL 0\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_27.py",
+    "title": "מדידת חריגה: מחסן",
+    "examples": [
+      {
+        "input": "30\n12\n",
+        "output": "ALERT 126\n"
+      },
+      {
+        "input": "31\n0\n",
+        "output": "INVALID\n"
+      },
+      {
+        "input": "0\n0\n",
+        "output": "NORMAL 0\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_28.py",
+    "title": "מדידת חריגה: חניון",
+    "examples": [
+      {
+        "input": "18\n8\n",
+        "output": "ALERT 66\n"
+      },
+      {
+        "input": "19\n0\n",
+        "output": "INVALID\n"
+      },
+      {
+        "input": "0\n0\n",
+        "output": "NORMAL 0\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_29.py",
+    "title": "דירוג שלוש מועמדות: חנות",
+    "examples": [
+      {
+        "input": "10\n20\n20\n",
+        "output": "B 20\n"
+      },
+      {
+        "input": "9\n0\n0\n",
+        "output": "NONE\n"
+      },
+      {
+        "input": "10\n10\n20\n",
+        "output": "C 20\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_30.py",
+    "title": "דירוג שלוש מועמדות: מעבדה",
+    "examples": [
+      {
+        "input": "6\n15\n15\n",
+        "output": "B 15\n"
+      },
+      {
+        "input": "5\n0\n0\n",
+        "output": "NONE\n"
+      },
+      {
+        "input": "6\n6\n15\n",
+        "output": "C 15\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_31.py",
+    "title": "דירוג שלוש מועמדות: מחסן",
+    "examples": [
+      {
+        "input": "12\n30\n30\n",
+        "output": "B 30\n"
+      },
+      {
+        "input": "11\n0\n0\n",
+        "output": "NONE\n"
+      },
+      {
+        "input": "12\n12\n30\n",
+        "output": "C 30\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_32.py",
+    "title": "דירוג שלוש מועמדות: חניון",
+    "examples": [
+      {
+        "input": "8\n18\n18\n",
+        "output": "B 18\n"
+      },
+      {
+        "input": "7\n0\n0\n",
+        "output": "NONE\n"
+      },
+      {
+        "input": "8\n8\n18\n",
+        "output": "C 18\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_33.py",
+    "title": "עלות מדורגת: חנות",
+    "examples": [
+      {
+        "input": "10\n",
+        "output": "Cost: 30\nUnits: 10\n"
+      },
+      {
+        "input": "20\n",
+        "output": "Cost: 80\nUnits: 20\n"
+      },
+      {
+        "input": "23\n",
+        "output": "Cost: 104\nUnits: 23\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_34.py",
+    "title": "עלות מדורגת: מעבדה",
+    "examples": [
+      {
+        "input": "6\n",
+        "output": "Cost: 12\nUnits: 6\n"
+      },
+      {
+        "input": "15\n",
+        "output": "Cost: 48\nUnits: 15\n"
+      },
+      {
+        "input": "18\n",
+        "output": "Cost: 66\nUnits: 18\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_35.py",
+    "title": "עלות מדורגת: מחסן",
+    "examples": [
+      {
+        "input": "12\n",
+        "output": "Cost: 48\nUnits: 12\n"
+      },
+      {
+        "input": "30\n",
+        "output": "Cost: 192\nUnits: 30\n"
+      },
+      {
+        "input": "33\n",
+        "output": "Cost: 228\nUnits: 33\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_36.py",
+    "title": "עלות מדורגת: חניון",
+    "examples": [
+      {
+        "input": "8\n",
+        "output": "Cost: 40\nUnits: 8\n"
+      },
+      {
+        "input": "18\n",
+        "output": "Cost: 100\nUnits: 18\n"
+      },
+      {
+        "input": "21\n",
+        "output": "Cost: 133\nUnits: 21\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_37.py",
+    "title": "בחירת תוכנית: חנות",
+    "examples": [
+      {
+        "input": "20\n20\n10\n20\n",
+        "output": "B 0 0 8\n"
+      },
+      {
+        "input": "20\n19\n10\n20\n",
+        "output": "A 10 9 5\n"
+      },
+      {
+        "input": "9\n10\n10\n20\n",
+        "output": "NONE 9 10 0\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_38.py",
+    "title": "בחירת תוכנית: מעבדה",
+    "examples": [
+      {
+        "input": "20\n15\n10\n20\n",
+        "output": "B 0 0 6\n"
+      },
+      {
+        "input": "20\n14\n10\n20\n",
+        "output": "A 10 8 4\n"
+      },
+      {
+        "input": "9\n6\n10\n20\n",
+        "output": "NONE 9 6 0\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_39.py",
+    "title": "בחירת תוכנית: מחסן",
+    "examples": [
+      {
+        "input": "20\n30\n10\n20\n",
+        "output": "B 0 0 12\n"
+      },
+      {
+        "input": "20\n29\n10\n20\n",
+        "output": "A 10 17 8\n"
+      },
+      {
+        "input": "9\n12\n10\n20\n",
+        "output": "NONE 9 12 0\n"
+      }
+    ]
+  },
+  {
+    "file": "04_conditions/exercise_40.py",
+    "title": "בחירת תוכנית: חניון",
+    "examples": [
+      {
+        "input": "20\n18\n10\n20\n",
+        "output": "B 0 0 11\n"
+      },
+      {
+        "input": "20\n17\n10\n20\n",
+        "output": "A 10 9 6\n"
+      },
+      {
+        "input": "9\n8\n10\n20\n",
+        "output": "NONE 9 8 0\n"
+      }
+    ]
+  }
+]

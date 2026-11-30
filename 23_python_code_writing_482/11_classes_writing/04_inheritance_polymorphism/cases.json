@@ -1,0 +1,102 @@
+[
+  {
+    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_31.py",
+    "title": "ירושה ודריסת מתודה א",
+    "examples": [
+      {
+        "input": "",
+        "output": "A 4\nB 9\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_32.py",
+    "title": "ירושה ודריסת מתודה ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "A 6\nB 12\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_33.py",
+    "title": "בנאי של מחלקת בסיס באמצעות super א",
+    "examples": [
+      {
+        "input": "",
+        "output": "36 24\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_34.py",
+    "title": "בנאי של מחלקת בסיס באמצעות super ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "72 42\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_35.py",
+    "title": "פולימורפיזם ברשימת אובייקטים א",
+    "examples": [
+      {
+        "input": "",
+        "output": "4\n27\n3\nTotal: 34\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_36.py",
+    "title": "פולימורפיזם ברשימת אובייקטים ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "6\n60\n5\nTotal: 71\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_37.py",
+    "title": "הרחבת מתודה עם super א",
+    "examples": [
+      {
+        "input": "",
+        "output": "8 21\n8 11\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_38.py",
+    "title": "הרחבת מתודה עם super ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "12 29\n12 17\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_39.py",
+    "title": "מערכת רכיבים עם ירושה א",
+    "examples": [
+      {
+        "input": "",
+        "output": "True 5 9\nTrue 5 2\nFalse 5 2\nFalse 5 2\nFalse 5 2\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/04_inheritance_polymorphism/exercise_40.py",
+    "title": "מערכת רכיבים עם ירושה ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "True 6 12\nTrue 6 1\nFalse 6 1\nFalse 6 1\nFalse 6 1\n"
+      }
+    ]
+  }
+]

@@ -1,0 +1,562 @@
+[
+  {
+    "file": "03_arithmetic/exercise_01.py",
+    "title": "שלוש פעולות חשבון: קופה",
+    "examples": [
+      {
+        "input": "12\n7\n",
+        "output": "Sum: 19\nDifference: 5\nProduct: 84\n"
+      },
+      {
+        "input": "-2\n5\n",
+        "output": "Sum: 3\nDifference: -7\nProduct: -10\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_02.py",
+    "title": "מאזן הכנסות והוצאות",
+    "examples": [
+      {
+        "input": "19\n4\n",
+        "output": "15 8\n19\n"
+      },
+      {
+        "input": "5\n8\n",
+        "output": "-3 16\n5\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_03.py",
+    "title": "ממוצע שלם",
+    "examples": [
+      {
+        "input": "25\n6\n2\n",
+        "output": "33\n11 0\n"
+      },
+      {
+        "input": "3\n3\n3\n",
+        "output": "9\n3 0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_04.py",
+    "title": "סדר פעולות",
+    "examples": [
+      {
+        "input": "34\n9\n4\n",
+        "output": "172 70\n102\n"
+      },
+      {
+        "input": "3\n2\n1\n",
+        "output": "5 5\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_05.py",
+    "title": "חלוקה לארגזים: קופה",
+    "examples": [
+      {
+        "input": "87\n7\n",
+        "output": "Full: 12\nLeft: 3\n"
+      },
+      {
+        "input": "84\n7\n",
+        "output": "Full: 12\nLeft: 0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_06.py",
+    "title": "חלוקת מדבקות",
+    "examples": [
+      {
+        "input": "81\n4\n",
+        "output": "20 1\n80\n"
+      },
+      {
+        "input": "3\n8\n",
+        "output": "0 3\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_07.py",
+    "title": "הרכב שטרות ומטבעות",
+    "examples": [
+      {
+        "input": "97\n",
+        "output": "4 3 2\n"
+      },
+      {
+        "input": "40\n",
+        "output": "2 0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_08.py",
+    "title": "שני שלבי אריזה",
+    "examples": [
+      {
+        "input": "90\n",
+        "output": "3 3 0\n"
+      },
+      {
+        "input": "24\n",
+        "output": "1 0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_09.py",
+    "title": "עלות הזמנה: קופה",
+    "examples": [
+      {
+        "input": "12\n7\n3\n",
+        "output": "Subtotal: 84\nTotal: 87\n"
+      },
+      {
+        "input": "10\n0\n5\n",
+        "output": "Subtotal: 0\nTotal: 5\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_10.py",
+    "title": "שתי שורות בקופה",
+    "examples": [
+      {
+        "input": "19\n4\n5\n2\n",
+        "output": "76 10\n86\n"
+      },
+      {
+        "input": "10\n0\n7\n1\n",
+        "output": "0 7\n7\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_11.py",
+    "title": "הנחה לכל יחידה",
+    "examples": [
+      {
+        "input": "25\n6\n2\n",
+        "output": "150 12 138\n"
+      },
+      {
+        "input": "10\n0\n3\n",
+        "output": "0 0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_12.py",
+    "title": "השוואת דמי משלוח",
+    "examples": [
+      {
+        "input": "34\n2\n9\n4\n",
+        "output": "68\n77 72 5\n"
+      },
+      {
+        "input": "5\n3\n2\n2\n",
+        "output": "15\n17 17 0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_13.py",
+    "title": "זמן בדקות: קופה",
+    "examples": [
+      {
+        "input": "727\n",
+        "output": "12 7\nCheck: 727\n"
+      },
+      {
+        "input": "60\n",
+        "output": "1 0\nCheck: 60\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_14.py",
+    "title": "ימים ושעות",
+    "examples": [
+      {
+        "input": "49\n",
+        "output": "2 1\n2940\n"
+      },
+      {
+        "input": "24\n",
+        "output": "1 0\n1440\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_15.py",
+    "title": "המרה משניות",
+    "examples": [
+      {
+        "input": "125\n",
+        "output": "2 5\n8\n"
+      },
+      {
+        "input": "60\n",
+        "output": "1 0\n4\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_16.py",
+    "title": "שעון משמרת",
+    "examples": [
+      {
+        "input": "22\n5\n",
+        "output": "3 1\n"
+      },
+      {
+        "input": "0\n48\n",
+        "output": "0 2\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_17.py",
+    "title": "שטח והיקף: קופה",
+    "examples": [
+      {
+        "input": "12\n7\n",
+        "output": "Area: 84\nPerimeter: 38\nSquare: 144\n"
+      },
+      {
+        "input": "5\n5\n",
+        "output": "Area: 25\nPerimeter: 20\nSquare: 25\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_18.py",
+    "title": "שטח מסגרת",
+    "examples": [
+      {
+        "input": "19\n4\n2\n",
+        "output": "76 184 108\n"
+      },
+      {
+        "input": "5\n5\n0\n",
+        "output": "25 25 0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_19.py",
+    "title": "נפח ושטח פנים",
+    "examples": [
+      {
+        "input": "25\n6\n2\n",
+        "output": "300\n424\n"
+      },
+      {
+        "input": "1\n1\n1\n",
+        "output": "1\n6\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_20.py",
+    "title": "הגדלת ריבוע",
+    "examples": [
+      {
+        "input": "34\n4\n",
+        "output": "1156 1444 288\n"
+      },
+      {
+        "input": "5\n0\n",
+        "output": "25 25 0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_21.py",
+    "title": "פירוק מספר: קופה",
+    "examples": [
+      {
+        "input": "256\n",
+        "output": "2 5 6\nSum: 13\n"
+      },
+      {
+        "input": "909\n",
+        "output": "9 0 9\nSum: 18\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_22.py",
+    "title": "מספר בן ארבע ספרות",
+    "examples": [
+      {
+        "input": "1974\n",
+        "output": "1 9 7 4\n21 5\n"
+      },
+      {
+        "input": "9009\n",
+        "output": "9 0 0 9\n18 18\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_23.py",
+    "title": "היפוך ספרות",
+    "examples": [
+      {
+        "input": "625\n",
+        "output": "526 99\n"
+      },
+      {
+        "input": "120\n",
+        "output": "21 99\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_24.py",
+    "title": "החלפת ספרות חיצוניות",
+    "examples": [
+      {
+        "input": "3497\n",
+        "output": "7493 10\n"
+      },
+      {
+        "input": "1000\n",
+        "output": "1 1\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_25.py",
+    "title": "עיגול חבילות: קופה",
+    "examples": [
+      {
+        "input": "87\n7\n",
+        "output": "Packs: 13\nEmpty: 4\n"
+      },
+      {
+        "input": "84\n7\n",
+        "output": "Packs: 12\nEmpty: 0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_26.py",
+    "title": "הקצאת שולחנות",
+    "examples": [
+      {
+        "input": "81\n4\n",
+        "output": "21 20 3\n"
+      },
+      {
+        "input": "0\n6\n",
+        "output": "0 0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_27.py",
+    "title": "תכנון אוטובוסים קטנים",
+    "examples": [
+      {
+        "input": "125\n2\n12\n",
+        "output": "45 4 3\n"
+      },
+      {
+        "input": "80\n2\n10\n",
+        "output": "0 0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_28.py",
+    "title": "דפים וחבילות",
+    "examples": [
+      {
+        "input": "69\n10\n",
+        "output": "35 4 5\n"
+      },
+      {
+        "input": "20\n5\n",
+        "output": "10 2 0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_29.py",
+    "title": "תקציב וחיסכון: קופה",
+    "examples": [
+      {
+        "input": "99\n12\n7\n",
+        "output": "Spent: 84\nLeft: 15\nExtra: 1\n"
+      },
+      {
+        "input": "40\n10\n4\n",
+        "output": "Spent: 40\nLeft: 0\nExtra: 0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_30.py",
+    "title": "יכולת רכישה",
+    "examples": [
+      {
+        "input": "100\n19\n4\n",
+        "output": "24 5 1\n"
+      },
+      {
+        "input": "40\n10\n4\n",
+        "output": "0 4 0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_31.py",
+    "title": "חיסכון ליעד",
+    "examples": [
+      {
+        "input": "25\n6\n2\n50\n",
+        "output": "37 13 3\n"
+      },
+      {
+        "input": "0\n5\n2\n10\n",
+        "output": "10 0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_32.py",
+    "title": "תקציב לשלוש הוצאות",
+    "examples": [
+      {
+        "input": "100\n34\n9\n4\n",
+        "output": "47 53\n13 1\n"
+      },
+      {
+        "input": "10\n2\n3\n5\n",
+        "output": "10 0\n0 0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_33.py",
+    "title": "שלושה ציונים משוקללים: קופה",
+    "examples": [
+      {
+        "input": "72\n77\n83\n",
+        "output": "790\n79 0\n"
+      },
+      {
+        "input": "100\n100\n100\n",
+        "output": "1000\n100 0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_34.py",
+    "title": "ציון בשני משקלים",
+    "examples": [
+      {
+        "input": "89\n74\n",
+        "output": "845\n84 5\n"
+      },
+      {
+        "input": "100\n100\n",
+        "output": "1000\n100 0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_35.py",
+    "title": "ארבעה ציונים",
+    "examples": [
+      {
+        "input": "85\n76\n92\n70\n",
+        "output": "323\n79 3\n"
+      },
+      {
+        "input": "100\n100\n100\n100\n",
+        "output": "400\n100 0\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_36.py",
+    "title": "אחוז הצלחה",
+    "examples": [
+      {
+        "input": "9\n14\n",
+        "output": "64 4\n5\n"
+      },
+      {
+        "input": "0\n5\n",
+        "output": "0 0\n5\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_37.py",
+    "title": "מעקב מלאי רב-שלבי: קופה",
+    "examples": [
+      {
+        "input": "84\n12\n21\n7\n",
+        "output": "Received: 96\nStock: 75\n10 5\nCheck: 84\n"
+      },
+      {
+        "input": "10\n5\n15\n4\n",
+        "output": "Received: 15\nStock: 0\n0 0\nCheck: 10\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_38.py",
+    "title": "מאזן מחסן",
+    "examples": [
+      {
+        "input": "19\n4\n5\n3\n2\n",
+        "output": "9 5 28\n23 19\n"
+      },
+      {
+        "input": "10\n0\n0\n3\n7\n",
+        "output": "0 10 10\n0 10\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_39.py",
+    "title": "ייצור ואריזה",
+    "examples": [
+      {
+        "input": "150\n6\n7\n",
+        "output": "25 0\n3 4\n"
+      },
+      {
+        "input": "10\n3\n2\n",
+        "output": "3 1\n1 1\n"
+      }
+    ]
+  },
+  {
+    "file": "03_arithmetic/exercise_40.py",
+    "title": "תכנון נסיעות",
+    "examples": [
+      {
+        "input": "34\n2\n1\n200\n",
+        "output": "136 136 64\n0\n"
+      },
+      {
+        "input": "10\n0\n2\n40\n",
+        "output": "0 0 40\n1\n"
+      }
+    ]
+  }
+]

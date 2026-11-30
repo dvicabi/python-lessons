@@ -1,0 +1,102 @@
+[
+  {
+    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_21.py",
+    "title": "מאפיין מחלקה לספירת מופעים א",
+    "examples": [
+      {
+        "input": "",
+        "output": "2 4 9\n3 3\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_22.py",
+    "title": "מאפיין מחלקה לספירת מופעים ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "2 6 12\n3 5\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_23.py",
+    "title": "classmethod להגדרת תעריף א",
+    "examples": [
+      {
+        "input": "",
+        "output": "12 27\n20 45\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_24.py",
+    "title": "classmethod להגדרת תעריף ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "30 60\n42 84\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_25.py",
+    "title": "property לחישוב ערך נגזר א",
+    "examples": [
+      {
+        "input": "",
+        "output": "36\n63\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_26.py",
+    "title": "property לחישוב ערך נגזר ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "72\n132\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_27.py",
+    "title": "מתודות __str__ ו-__len__ א",
+    "examples": [
+      {
+        "input": "",
+        "output": "Queue: 2 2\nQueue: 3 3\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_28.py",
+    "title": "מתודות __str__ ו-__len__ ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "Queue: 2 2\nQueue: 3 3\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_29.py",
+    "title": "מתודה מיוחדת להשוואה א",
+    "examples": [
+      {
+        "input": "",
+        "output": "True False False\nTrue\n"
+      }
+    ]
+  },
+  {
+    "file": "11_classes_writing/03_class_attributes_special_methods/exercise_30.py",
+    "title": "מתודה מיוחדת להשוואה ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "True False False\nTrue\n"
+      }
+    ]
+  }
+]

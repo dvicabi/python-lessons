@@ -1,0 +1,202 @@
+[
+  {
+    "file": "10_functions_writing/03_functions_with_lists/exercise_41.py",
+    "title": "פעולת סינון א",
+    "examples": [
+      {
+        "input": "",
+        "output": "[3, 5, 4, 5]\n[]\n[]\n[3, 5, 2, 4, 5]\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/03_functions_with_lists/exercise_42.py",
+    "title": "פעולת סינון ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "[4, 7, 6, 6]\n[]\n[]\n[4, 7, 3, 6, 6]\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/03_functions_with_lists/exercise_43.py",
+    "title": "פעולת סינון ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "[5, 9, 8, 7]\n[]\n[]\n[5, 9, 4, 8, 7]\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/03_functions_with_lists/exercise_44.py",
+    "title": "פעולת סינון ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "[6, 11, 10, 8]\n[]\n[]\n[6, 11, 5, 10, 8]\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/03_functions_with_lists/exercise_45.py",
+    "title": "עדכון במקום א",
+    "examples": [
+      {
+        "input": "",
+        "output": "3\n[5, 5, 4, 4, 7]\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/03_functions_with_lists/exercise_46.py",
+    "title": "עדכון במקום ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "3\n[7, 7, 6, 6, 9]\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/03_functions_with_lists/exercise_47.py",
+    "title": "עדכון במקום ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "3\n[9, 9, 8, 8, 11]\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/03_functions_with_lists/exercise_48.py",
+    "title": "עדכון במקום ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "3\n[11, 11, 10, 10, 13]\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/03_functions_with_lists/exercise_49.py",
+    "title": "ספירת מופעים באמצעות פעולות א",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[3, 2], [5, 2], [2, 1]]\n[]\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/03_functions_with_lists/exercise_50.py",
+    "title": "ספירת מופעים באמצעות פעולות ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[4, 2], [7, 2], [3, 1]]\n[]\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/03_functions_with_lists/exercise_51.py",
+    "title": "ספירת מופעים באמצעות פעולות ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[5, 2], [9, 2], [4, 1]]\n[]\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/03_functions_with_lists/exercise_52.py",
+    "title": "ספירת מופעים באמצעות פעולות ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[6, 2], [11, 2], [5, 1]]\n[]\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/03_functions_with_lists/exercise_53.py",
+    "title": "פעולה על מטריצה א",
+    "examples": [
+      {
+        "input": "",
+        "output": "[8, 8, 8]\n[5, 5, 5]\n[[3, 5, 2], [5, 2, 3], [2, 3, 5]]\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/03_functions_with_lists/exercise_54.py",
+    "title": "פעולה על מטריצה ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "[11, 11, 11]\n[7, 7, 7]\n[[4, 7, 3], [7, 3, 4], [3, 4, 7]]\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/03_functions_with_lists/exercise_55.py",
+    "title": "פעולה על מטריצה ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "[14, 14, 14]\n[9, 9, 9]\n[[5, 9, 4], [9, 4, 5], [4, 5, 9]]\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/03_functions_with_lists/exercise_56.py",
+    "title": "פעולה על מטריצה ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "[17, 17, 17]\n[11, 11, 11]\n[[6, 11, 5], [11, 5, 6], [5, 6, 11]]\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/03_functions_with_lists/exercise_57.py",
+    "title": "העתקה עמוקה ועדכון א",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[5, 5, 2], [5, 4, 3], [2, 3, 7]]\n[[3, 5, 2], [5, 2, 3], [2, 3, 5]]\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/03_functions_with_lists/exercise_58.py",
+    "title": "העתקה עמוקה ועדכון ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[7, 7, 3], [7, 6, 4], [3, 4, 10]]\n[[4, 7, 3], [7, 3, 4], [3, 4, 7]]\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/03_functions_with_lists/exercise_59.py",
+    "title": "העתקה עמוקה ועדכון ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[9, 9, 4], [9, 8, 5], [4, 5, 13]]\n[[5, 9, 4], [9, 4, 5], [4, 5, 9]]\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/03_functions_with_lists/exercise_60.py",
+    "title": "העתקה עמוקה ועדכון ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "[[11, 11, 5], [11, 10, 6], [5, 6, 16]]\n[[6, 11, 5], [11, 5, 6], [5, 6, 11]]\n"
+      }
+    ]
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "file": "10_functions_writing/04_recursion_advanced/exercise_61.py",
+    "title": "רקורסיה: סכום סדרה א",
+    "examples": [
+      {
+        "input": "",
+        "output": "6\n15\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/04_recursion_advanced/exercise_62.py",
+    "title": "רקורסיה: סכום סדרה ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "10\n28\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/04_recursion_advanced/exercise_63.py",
+    "title": "רקורסיה: סכום סדרה ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "15\n45\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/04_recursion_advanced/exercise_64.py",
+    "title": "רקורסיה: סכום סדרה ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "21\n66\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/04_recursion_advanced/exercise_65.py",
+    "title": "רקורסיה: ירידה ועלייה א",
+    "examples": [
+      {
+        "input": "",
+        "output": "DOWN 3\nDOWN 2\nDOWN 1\nBASE\nUP 1\nUP 2\nUP 3\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/04_recursion_advanced/exercise_66.py",
+    "title": "רקורסיה: ירידה ועלייה ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "DOWN 4\nDOWN 3\nDOWN 2\nDOWN 1\nBASE\nUP 1\nUP 2\nUP 3\nUP 4\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/04_recursion_advanced/exercise_67.py",
+    "title": "רקורסיה: ירידה ועלייה ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "DOWN 5\nDOWN 4\nDOWN 3\nDOWN 2\nDOWN 1\nBASE\nUP 1\nUP 2\nUP 3\nUP 4\nUP 5\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/04_recursion_advanced/exercise_68.py",
+    "title": "רקורסיה: ירידה ועלייה ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "DOWN 6\nDOWN 5\nDOWN 4\nDOWN 3\nDOWN 2\nDOWN 1\nBASE\nUP 1\nUP 2\nUP 3\nUP 4\nUP 5\nUP 6\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/04_recursion_advanced/exercise_69.py",
+    "title": "רקורסיה: ספירת ספרות א",
+    "examples": [
+      {
+        "input": "",
+        "output": "4\n1\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/04_recursion_advanced/exercise_70.py",
+    "title": "רקורסיה: ספירת ספרות ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "4\n1\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/04_recursion_advanced/exercise_71.py",
+    "title": "רקורסיה: ספירת ספרות ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "3\n1\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/04_recursion_advanced/exercise_72.py",
+    "title": "רקורסיה: ספירת ספרות ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "3\n1\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/04_recursion_advanced/exercise_73.py",
+    "title": "רקורסיה: סכום מותנה ברשימה א",
+    "examples": [
+      {
+        "input": "",
+        "output": "17\n9\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/04_recursion_advanced/exercise_74.py",
+    "title": "רקורסיה: סכום מותנה ברשימה ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "23\n12\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/04_recursion_advanced/exercise_75.py",
+    "title": "רקורסיה: סכום מותנה ברשימה ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "29\n15\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/04_recursion_advanced/exercise_76.py",
+    "title": "רקורסיה: סכום מותנה ברשימה ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "35\n18\n0\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/04_recursion_advanced/exercise_77.py",
+    "title": "רקורסיה: מסלולים ברשת קטנה א",
+    "examples": [
+      {
+        "input": "",
+        "output": "6\n1\n6\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/04_recursion_advanced/exercise_78.py",
+    "title": "רקורסיה: מסלולים ברשת קטנה ב",
+    "examples": [
+      {
+        "input": "",
+        "output": "10\n1\n10\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/04_recursion_advanced/exercise_79.py",
+    "title": "רקורסיה: מסלולים ברשת קטנה ג",
+    "examples": [
+      {
+        "input": "",
+        "output": "15\n1\n15\n"
+      }
+    ]
+  },
+  {
+    "file": "10_functions_writing/04_recursion_advanced/exercise_80.py",
+    "title": "רקורסיה: מסלולים ברשת קטנה ד",
+    "examples": [
+      {
+        "input": "",
+        "output": "21\n1\n21\n"
+      }
+    ]
+  }
+]

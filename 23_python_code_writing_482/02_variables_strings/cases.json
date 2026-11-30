@@ -1,0 +1,466 @@
+[
+  {
+    "file": "02_variables_strings/exercise_01.py",
+    "title": "כרטיס תלמיד: Dana",
+    "examples": [
+      {
+        "input": "",
+        "output": "Name: Dana\nAge: 15\nCourse: Math\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_02.py",
+    "title": "כרטיס תלמיד: Noam",
+    "examples": [
+      {
+        "input": "",
+        "output": "Name: Noam\nAge: 16\nCourse: Python\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_03.py",
+    "title": "כרטיס תלמיד: Yael",
+    "examples": [
+      {
+        "input": "",
+        "output": "Name: Yael\nAge: 14\nCourse: Art\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_04.py",
+    "title": "כרטיס תלמיד: Amit",
+    "examples": [
+      {
+        "input": "",
+        "output": "Name: Amit\nAge: 17\nCourse: Science\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_05.py",
+    "title": "שם מלא וקוד",
+    "examples": [
+      {
+        "input": "",
+        "output": "Dana Math\nCode: 15\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_06.py",
+    "title": "שם מלא וקוד",
+    "examples": [
+      {
+        "input": "",
+        "output": "Noam Python\nCode: 16\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_07.py",
+    "title": "שם מלא וקוד",
+    "examples": [
+      {
+        "input": "",
+        "output": "Yael Art\nCode: 14\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_08.py",
+    "title": "שם מלא וקוד",
+    "examples": [
+      {
+        "input": "",
+        "output": "Amit Science\nCode: 17\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_09.py",
+    "title": "עדכון ציון",
+    "examples": [
+      {
+        "input": "",
+        "output": "Before: 82\nAfter: 87\nChange: 5\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_10.py",
+    "title": "עדכון ציון",
+    "examples": [
+      {
+        "input": "",
+        "output": "Before: 91\nAfter: 94\nChange: 3\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_11.py",
+    "title": "עדכון ציון",
+    "examples": [
+      {
+        "input": "",
+        "output": "Before: 76\nAfter: 84\nChange: 8\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_12.py",
+    "title": "עדכון ציון",
+    "examples": [
+      {
+        "input": "",
+        "output": "Before: 88\nAfter: 90\nChange: 2\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_13.py",
+    "title": "החלפה בין משתנים",
+    "examples": [
+      {
+        "input": "",
+        "output": "15 82\n82 15\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_14.py",
+    "title": "החלפה בין משתנים",
+    "examples": [
+      {
+        "input": "",
+        "output": "16 91\n91 16\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_15.py",
+    "title": "החלפה בין משתנים",
+    "examples": [
+      {
+        "input": "",
+        "output": "14 76\n76 14\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_16.py",
+    "title": "החלפה בין משתנים",
+    "examples": [
+      {
+        "input": "",
+        "output": "17 88\n88 17\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_17.py",
+    "title": "תווית משתמש",
+    "examples": [
+      {
+        "input": "Dana\nMath\n",
+        "output": "Dana@Math\nLength: 9\n"
+      },
+      {
+        "input": "Al\nIT\n",
+        "output": "Al@IT\nLength: 5\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_18.py",
+    "title": "כתובת פנימית",
+    "examples": [
+      {
+        "input": "IT\nNoam\n",
+        "output": "IT/Noam\n2 4\n"
+      },
+      {
+        "input": "A\nB\n",
+        "output": "A/B\n1 1\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_19.py",
+    "title": "תגית בסוגריים",
+    "examples": [
+      {
+        "input": "Dana\n09\n",
+        "output": "[09] Dana\n9\n"
+      },
+      {
+        "input": "Al\nX\n",
+        "output": "[X] Al\n6\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_20.py",
+    "title": "כתובת תחנה",
+    "examples": [
+      {
+        "input": "Haifa\nNorth\n07\n",
+        "output": "Haifa:North#07\n14 2\n"
+      },
+      {
+        "input": "A\nB\n123\n",
+        "output": "A:B#123\n7 3\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_21.py",
+    "title": "שכפול מחרוזת",
+    "examples": [
+      {
+        "input": "D\n5\n",
+        "output": "|DDDDD|\n5\n"
+      },
+      {
+        "input": "#\n4\n",
+        "output": "|####|\n4\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_22.py",
+    "title": "שני פסי טעינה",
+    "examples": [
+      {
+        "input": "*\n3\n",
+        "output": "***:3\n******:6\n"
+      },
+      {
+        "input": "+\n1\n",
+        "output": "+:1\n++:2\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_23.py",
+    "title": "מסגרת מחוזקת",
+    "examples": [
+      {
+        "input": "#\n2\nOK\n",
+        "output": "##OK##\n6\n"
+      },
+      {
+        "input": "=\n3\nGo\n",
+        "output": "===Go===\n8\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_24.py",
+    "title": "פסים עם מפריד",
+    "examples": [
+      {
+        "input": "-\n2\n5\n",
+        "output": "--|-----\n8\n"
+      },
+      {
+        "input": "*\n1\n2\n",
+        "output": "*|**\n4\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_25.py",
+    "title": "גישה לתווים",
+    "examples": [
+      {
+        "input": "Math\n",
+        "output": "M a h\n4\n"
+      },
+      {
+        "input": "ABC\n",
+        "output": "A B C\n3\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_26.py",
+    "title": "תו אמצעי",
+    "examples": [
+      {
+        "input": "PythonX\n",
+        "output": "h 3\n"
+      },
+      {
+        "input": "ABCDE\n",
+        "output": "C 2\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_27.py",
+    "title": "צופן קצוות",
+    "examples": [
+      {
+        "input": "Math\nCode\n",
+        "output": "hC-M\n"
+      },
+      {
+        "input": "AB\nXY\n",
+        "output": "BX-A\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_28.py",
+    "title": "מיקומי תווים",
+    "examples": [
+      {
+        "input": "Science\n",
+        "output": "e c S c\n7\n"
+      },
+      {
+        "input": "ABCD\n",
+        "output": "D C A B\n4\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_29.py",
+    "title": "שמירת צילום מצב",
+    "examples": [
+      {
+        "input": "",
+        "output": "Math 82\nMath-NEW 87\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_30.py",
+    "title": "שמירת צילום מצב",
+    "examples": [
+      {
+        "input": "",
+        "output": "Python 91\nPython-NEW 94\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_31.py",
+    "title": "שמירת צילום מצב",
+    "examples": [
+      {
+        "input": "",
+        "output": "Art 76\nArt-NEW 84\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_32.py",
+    "title": "שמירת צילום מצב",
+    "examples": [
+      {
+        "input": "",
+        "output": "Science 88\nScience-NEW 90\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_33.py",
+    "title": "שלוש תחנות",
+    "examples": [
+      {
+        "input": "",
+        "output": "Dana Math END\nEND Dana Math\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_34.py",
+    "title": "שלוש תחנות",
+    "examples": [
+      {
+        "input": "",
+        "output": "Noam Python END\nEND Noam Python\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_35.py",
+    "title": "שלוש תחנות",
+    "examples": [
+      {
+        "input": "",
+        "output": "Yael Art END\nEND Yael Art\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_36.py",
+    "title": "שלוש תחנות",
+    "examples": [
+      {
+        "input": "",
+        "output": "Amit Science END\nEND Amit Science\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_37.py",
+    "title": "תעודת זיהוי מורכבת",
+    "examples": [
+      {
+        "input": "Dana\nMath\n15\n",
+        "output": "Code: Dh-15\nMath Dana 5\n"
+      },
+      {
+        "input": "Or\nCS\n007\n",
+        "output": "Code: OS-007\nCS Or 6\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_38.py",
+    "title": "קוד מחלקה ותלמיד",
+    "examples": [
+      {
+        "input": "Python\nNoam\n17\n",
+        "output": "Py:m17\n6\n"
+      },
+      {
+        "input": "IT\nAl\n007\n",
+        "output": "IT:l007\n7\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_39.py",
+    "title": "תווית דו צדדית",
+    "examples": [
+      {
+        "input": "Code\n*\n",
+        "output": "C*Code*e\n3\n"
+      },
+      {
+        "input": "AB\n-\n",
+        "output": "A-AB-B\n1\n"
+      }
+    ]
+  },
+  {
+    "file": "02_variables_strings/exercise_40.py",
+    "title": "מזהה משני שמות",
+    "examples": [
+      {
+        "input": "Amit\nScience\n17\n",
+        "output": "mc-17\n11\n"
+      },
+      {
+        "input": "Or\nCS\n007\n",
+        "output": "rS-007\n4\n"
+      }
+    ]
+  }
+]
