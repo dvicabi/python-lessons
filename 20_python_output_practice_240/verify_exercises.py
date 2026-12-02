@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Run all 562 exercises and compare stdout with their embedded final answer."""
+"""Run all 722 exercises and compare stdout with their embedded final answer."""
 from pathlib import Path
 import subprocess
 import sys
@@ -66,7 +66,7 @@ def main():
     for path, reason in failures:
         print(f"FAIL {path}: {reason}")
     print(f"Checked: {len(exercises)} | Passed: {len(exercises) - len(failures)} | Failed: {len(failures)}")
-    if len(exercises) != 562 or failures:
+    if len(exercises) != 722 or failures:
         raise SystemExit(1)
 
 if __name__ == "__main__":
