@@ -208,10 +208,19 @@ def build_request(request, prior):
 
 
 def prose(value):
-    # Escape HTML in Markdown; keep the existing Hebrew double-newline style.
-    s = html.escape(str(value),quote=False)
-    s = re.sub(r"([.!?]) +(?=[\u0590-\u05ffA-Za-z])",r"\1\n\n",s)
-    return s
+    # Preserve quoted code literals and inline code verbatim. Never insert
+    # paragraph breaks into a sample input/output string.
+    pieces = re.split(r"(\x60+[^\x60\n]*\x60+|'(?:\\.|[^'\\])*'|\"(?:\\.|[^\"\\])*\")", str(value))
+    result = []
+    for i, part in enumerate(pieces):
+        safe = html.escape(part, quote=False)
+        if i % 2:
+            if part.startswith(("'", '"')) and not re.search(r"[\u0590-\u05ff]", part):
+                safe = '<span dir="ltr"><code>' + safe + '</code></span>'
+            result.append(safe)
+        else:
+            result.append(re.sub(r"([.!?]) +(?=[\u0590-\u05ffA-Za-z])", r"\1\n\n", safe))
+    return "".join(result)
 
 
 def block(code, lang="python"):
@@ -252,6 +261,17 @@ def render(exam, track, publication, academic, variant):
             lines += [block(q["starter_code"]),""]
         if q["sample_input"]:
             lines += ["קלט לדוגמה:","",block(q["sample_input"],"text"),""]
+        if academic and exam["config"]["provider"] == "local":
+            # The first named example is a public demonstration, not a hidden test.
+            for test in q["tests"][:1]:
+                if test["name"] == "example":
+                    calls = []
+                    for line in test["code"].splitlines():
+                        if line.startswith("assert ") and " == " in line:
+                            call, expected = line[7:].split(" == ", 1)
+                            calls += [call, "# " + expected, ""]
+                    if calls:
+                        lines += ["### דוגמאות הרצה", "", block("\n".join(calls)), ""]
         lines += ["---",""]
         solution += [head,""]
         if q["kind"]=="trace":

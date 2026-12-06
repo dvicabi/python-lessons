@@ -4,7 +4,149 @@ No code from units 20, 23, or 24 is copied or selected.
 """
 from .catalog import family
 
+
+def advanced_while_item(rng, mode):
+    if mode == 0:
+        number=rng.randint(12345,98765)
+        limit=rng.randint(3,7)
+        initial=rng.randint(1,8)
+        score=initial
+        odd_hits=0
+        # Independent oracle uses the digits in reversed textual order.
+        for digit in map(int,reversed(str(number))):
+            if digit>=limit:
+                score+=digit
+                if digit%2:
+                    odd_hits+=1
+            else:
+                score-=digit
+            if score%4==0:
+                score+=2
+        code=f"""number = {number}
+score = {initial}
+odd_hits = 0
+while number > 0:
+    digit = number % 10
+    if digit >= {limit}:
+        score += digit
+        if digit % 2 == 1:
+            odd_hits += 1
+    else:
+        score -= digit
+    if score % 4 == 0:
+        score += 2
+    number //= 10
+print(score, odd_hits)"""
+        return dict(title="בקרת ספרות ומונה חריגות",
+            context=f"נתון number={number}, score={initial}, odd_hits=0. טפלו בספרות מימין לשמאל באמצעות while וחילוק שלם בלבד. עבור ספרה שגדולה או שווה ל־{limit} הוסיפו את הספרה ל־score; אם היא גם אי זוגית הגדילו odd_hits. ספרה קטנה מהסף מופחתת מהציון. לאחר כל טיפול, אם score מתחלק ב־4 הוסיפו לו 2. הדפיסו score ו־odd_hits. ללא מחרוזות, רשימות, break או continue.",
+            code=code,answer=f"{score} {odd_hits}\n",explanation="ספרת היחידות נבדקת לפני הסרתה. הבדיקה של הציון היא עצמאית ולכן פועלת גם לאחר הפחתה.",
+            hints=["שמרו את שלושת המשתנים בטבלת מעקב.", "חילוק שלם ב־10 מתקדם לספרה הבאה.", "בדקו את הציון אחרי הענף הראשון."],
+            mistakes=["סריקה משמאל לימין משנה את הציון המצטבר.", "בדיקת זוגיות number במקום digit."],
+            alternatives=["אפשר לשמור עותק של number ולבצע את החלוקה על העותק, בלי לשנות את הנתון המקורי."],
+            tests=[("final state",f"assert number == 0\nassert score == {score}\nassert odd_hits == {odd_hits}")])
+    remaining=rng.randint(18,31); limit=rng.randint(5,12)
+    charge=0; large=0; current=remaining
+    while current>0:
+        old=current
+        if old%3==0:
+            charge+=old; large+=int(old>=limit); current=old-3
+        else:
+            current=old-2
+        if current>0 and current%2==0:
+            charge-=1
+    code=f"""remaining = {remaining}
+charge = 0
+large = 0
+while remaining > 0:
+    if remaining % 3 == 0:
+        charge += remaining
+        if remaining >= {limit}:
+            large += 1
+        remaining -= 3
+    else:
+        remaining -= 2
+    if remaining > 0 and remaining % 2 == 0:
+        charge -= 1
+print(charge, large, remaining)"""
+    return dict(title="התקדמות משתנה במלאי",
+        context=f"נתונים remaining={remaining}, charge=0 ו־large=0. כל עוד remaining חיובי, אם הוא מתחלק ב־3 הוסיפו את ערכו ל־charge והגדילו large רק אם הוא לפחות {limit}; לאחר מכן הפחיתו ממנו 3. אחרת הפחיתו ממנו 2. בנפרד, אם הערך המעודכן חיובי וזוגי הפחיתו 1 מ־charge. הדפיסו charge, large ו־remaining. אין להשתמש ב־break או continue.",
+        code=code,answer=f"{charge} {large} {current}\n",explanation="העדכון של remaining תלוי בענף. הבדיקה העצמאית בסוף האיטרציה משתמשת בערך המעודכן.",
+        hints=["בדקו את remaining לפני ואחרי כל איטרציה.", "הבדיקה המקוננת נספרת רק בענף המתחלק ב־3.", "אין לאפס remaining כאשר הוא חוצה את אפס."],
+        mistakes=["שימוש בהפרש קבוע במקום הפחתה לפי הענף.", "בדיקת הזוגיות לפני עדכון remaining."],
+        alternatives=["אפשר לשמור בתחילת האיטרציה decrement שערכו 2 ולעדכן אותו ל־3 בענף המתאים, ואז לבצע את החיסור פעם אחת לפני הבדיקה העצמאית."],
+        tests=[("final state",f"assert remaining == {current}\nassert charge == {charge}\nassert large == {large}")])
+
+def advanced_list_item(rng,mode):
+    values=[rng.randint(-6,10) for _ in range(rng.randint(6,9))]
+    if mode==0:
+        previous=values[0]; score=0; high=0; threshold=rng.randint(2,5)
+        for value in values[1:]:
+            difference=value-previous
+            if difference>0:
+                score+=difference
+                if difference>=threshold:
+                    high+=1
+            if previous<0<=value:
+                score+=2
+            previous=value
+        code=f"""values = {values!r}
+previous = values[0]
+score = 0
+high = 0
+for i in range(1, len(values)):
+    value = values[i]
+    if value > previous:
+        score += value - previous
+        if value - previous >= {threshold}:
+            high += 1
+    if previous < 0 and value >= 0:
+        score += 2
+    previous = value
+print(score, high)"""
+        return dict(title="מעקב אחר שינוי בין מדידות",
+            context=f"נתונה רשימה לא ריקה values={values!r} כדוגמה. אין להניח אורך קבוע. עבור כל זוג מדידות סמוכות בסדר הרשימה, הוסיפו ל־score את גודל העלייה אם קיימת עלייה; אם העלייה לפחות {threshold} הגדילו high. בנפרד, מעבר מערך שלילי לערך שאינו שלילי מוסיף 2 ל־score. אתחלו את שני המונים באפס והדפיסו score ו־high. אין לשנות את הרשימה ואין להשתמש ב־break או continue.",
+            code=code,answer=f"{score} {high}\n",explanation="previous נשמר עד סיום שתי הבדיקות. הוא מתעדכן רק אחרי טיפול בזוג.",
+            hints=["התחילו מהאיבר השני כדי שיהיה שכן קודם.", "שתי הבדיקות יכולות להתקיים באותו זוג.", "עדכנו previous רק אחרי השימוש בו."],
+            mistakes=["השוואה תמיד לאיבר הראשון.", "עדכון previous לפני בדיקת מעבר סימן."],
+            alternatives=["אפשר לגשת בכל איטרציה ישירות ל־values[i-1] במקום לשמור previous, ועדיין לבצע את שתי הבדיקות לפי הסדר."],
+            tests=[("final state",f"assert score == {score}\nassert high == {high}\nassert values == {values!r}")])
+    threshold=rng.randint(1,5)
+    run=0; pairs=0; score=0
+    for value in values:
+        if value%2==0:
+            run+=1
+            pairs+=int(run==2)
+        else:
+            run=0
+        if value>threshold:
+            score+=run
+    code=f"""values = {values!r}
+run = 0
+pairs = 0
+score = 0
+for value in values:
+    if value % 2 == 0:
+        run += 1
+        if run == 2:
+            pairs += 1
+    else:
+        run = 0
+    if value > {threshold}:
+        score += run
+print(run, pairs, score)"""
+    return dict(title="רצפים זוגיים וניקוד תלוי רצף",
+        context=f"נתונה רשימה values={values!r} כדוגמה, באורך כלשהו. שמרו run כאורך הרצף הזוגי הנוכחי ו־pairs כמספר הרצפים הזוגיים שהגיעו לאורך 2 לפחות. הגדילו pairs בדיוק ברגע שהרצף מגיע לאורך 2. באיבר אי זוגי אפסו run. בנפרד, בכל ערך גדול ממש מ־{threshold}, הוסיפו ל־score את run העדכני. כל המונים מתחילים באפס. הדפיסו run, pairs ו־score. אין לשנות את הרשימה, להשתמש במבנה אחר, ב־break או ב־continue.",
+        code=code,answer=f"{run} {pairs} {score}\n",explanation="pairs נספר פעם אחת לכל רצף, כאשר run שווה 2. score משתמש באורך הרצף אחרי עיבוד הערך.",
+        hints=["run מתאר רצף שמסתיים באיבר הנוכחי.", "כאשר run מגיע ל־2 סופרים רצף אחד בלבד.", "הניקוד תלוי במצב לאחר הבדיקה הראשונה."],
+        mistakes=["שימוש ב־run >= 2 סופר רצף ארוך כמה פעמים.", "אי איפוס run באיבר אי זוגי."],
+        alternatives=["אפשר לשמור דגל המציין אם הרצף הנוכחי כבר נספר, ולעדכן pairs רק בפעם הראשונה שהוא מגיע לאורך מתאים."],
+        tests=[("final state",f"assert run == {run}\nassert pairs == {pairs}\nassert score == {score}\nassert values == {values!r}")])
+
 def school_item(rng, mode, design):
+    if design == "while":
+        return advanced_while_item(rng, mode)
+    if design == "list":
+        return advanced_list_item(rng, mode)
     n = rng.randint(5, 9)
     start = rng.randint(2, 6)
     cut = rng.randint(2, 5)
@@ -186,7 +328,7 @@ def signed_runs(rng):
         "אפשר להחזיר מכל קריאה זוג של אורך הרצף בתחילת הסיומת והאורך המרבי בסיומת, תוך עיבוד הרשימה מהסוף.",
         [("בסיס רקורסיה",20),("טיפול באפס ובסימן",40),("שיא",25),("יעילות",15)])
 
-@family("academic_word_checksum", "strings", ["functions","for","conditions","arithmetic","variables"], 3, 17, ("write",))
+@family("academic_word_checksum", "strings", ["functions","for","conditions","arithmetic","variables","lists"], 3, 17, ("write",))
 def word_checksum(rng):
     divisor=rng.randint(2,5)
     text="cat AB de! long 123 Z"
@@ -217,7 +359,7 @@ def word_checksum(rng):
         "אפשר לבנות תחילה רשימת מילים באמצעות סריקה והפרדת אותיות, ואז לחשב את סכום המיקומים עבור כל מילה בנפרד.",
         [("זיהוי מילים",30),("סכום אותיות",35),("סינון וסדר",25),("מקרי קצה",10)])
 
-@family("academic_mask_alternating_words", "strings", ["functions","for","conditions","arithmetic","variables"], 3, 17, ("write",))
+@family("academic_mask_alternating_words", "strings", ["functions","for","conditions","arithmetic","variables","lists"], 3, 17, ("write",))
 def mask_alternating(rng):
     step=rng.randint(2,4)
     text="Abc, seven! XY"
