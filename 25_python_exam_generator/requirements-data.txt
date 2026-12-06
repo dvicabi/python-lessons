@@ -1,0 +1,6 @@
+# Core generator/web server uses only the Python standard library.
+# Install these to RUN reference solutions for optional data-science topics.
+numpy>=1.26,<3
+pandas>=2.2,<4
+matplotlib>=3.8,<4
+seaborn>=0.13,<1

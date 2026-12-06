@@ -1,0 +1,15 @@
+{
+  "title": "מבחן יסודות: קלט, משתנים וחשיבה חשבונית",
+  "profile": "school_start",
+  "topics": ["output", "variables", "arithmetic", "input"],
+  "kinds": ["write", "trace", "debug", "complete"],
+  "difficulty_min": 1,
+  "difficulty_max": 3,
+  "question_count": 4,
+  "duration_minutes": 60,
+  "total_points": 100,
+  "seed": "dvir-school-basics-v1",
+  "provider": "local",
+  "variants": 2,
+  "avoid_history": false
+}

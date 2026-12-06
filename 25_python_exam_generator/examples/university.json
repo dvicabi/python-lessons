@@ -1,0 +1,15 @@
+{
+  "title": "מבחן Python: תכנון, רקורסיה וניהול נתונים",
+  "profile": "university_core",
+  "topics": ["functions", "dicts", "recursion", "oop", "files", "exceptions"],
+  "kinds": ["write", "trace", "debug", "complete", "explain", "improve"],
+  "difficulty_min": 2,
+  "difficulty_max": 5,
+  "question_count": 6,
+  "duration_minutes": 150,
+  "total_points": 100,
+  "seed": "dvir-university-v1",
+  "provider": "local",
+  "variants": 2,
+  "avoid_history": false
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "example": "school",
+    "questions_per_variant": 4,
+    "variants": 2,
+    "topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input"
+    ],
+    "validation_statuses": [
+      "passed"
+    ],
+    "total_points": 100
+  },
+  {
+    "example": "university",
+    "questions_per_variant": 6,
+    "variants": 2,
+    "topics": [
+      "functions",
+      "dicts",
+      "recursion",
+      "oop",
+      "files",
+      "exceptions"
+    ],
+    "validation_statuses": [
+      "passed"
+    ],
+    "total_points": 100
+  },
+  {
+    "example": "data",
+    "questions_per_variant": 4,
+    "variants": 1,
+    "topics": [
+      "numpy",
+      "numpy_random",
+      "numpy_ufunc",
+      "pandas"
+    ],
+    "validation_statuses": [
+      "passed"
+    ],
+    "total_points": 100
+  }
+]

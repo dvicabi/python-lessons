@@ -1,0 +1,47 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>מבחן Python: תכנון, רקורסיה וניהול נתונים</title><style>*{box-sizing:border-box}body{margin:0;background:#edf1f4;color:#152638;font:17px/1.75 Arial,sans-serif}main{max-width:900px;background:white;margin:28px auto;padding:48px}h1{line-height:1.3;font-size:32px}h2{font-size:22px;margin-top:2em;border-bottom:1px solid #dce5e8;padding-bottom:.5em}h3{font-size:17px;color:#235f64}pre{direction:ltr;text-align:left;unicode-bidi:embed;white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f8;padding:16px;border:1px solid #dce5e8;border-radius:8px;font:14px/1.55 monospace;break-inside:avoid}p{white-space:pre-wrap}table{width:100%;border-collapse:collapse}td,th{border:1px solid #dce5e8;padding:8px;text-align:right}.meta{color:#526c7e}.notice{padding:12px;border:1px solid #d4aa50;background:#fff9e8}.space{height:110px;border-bottom:1px dotted #ced7df}li{margin:.4em 0}@media print{body{background:white;font-size:12pt}main{margin:0;padding:0;max-width:none}.notice{background:white}pre{font-size:10pt}h2,h3{break-after:avoid}.space{height:100px}@page{size:A4;margin:17mm}}</style></head><body><main><h1>מבחן Python: תכנון, רקורסיה וניהול נתונים</h1><p class="meta">גרסה A · 150 דקות · 100 נקודות</p><p>שם: ____________________ &nbsp; כיתה: __________ &nbsp; תאריך: __________</p><p>קראו את כל ההוראות. יש להסביר בחירות ולבדוק מקרי קצה כאשר השאלה דורשת זאת.</p><p>עומק קינון לולאות מרבי: 3.</p><p>בשאלות מעקב בנו טבלת מעקב בעצמכם וכתבו פלט מדויק.</p><h2>שאלה 1: בדיקת סימטריה באמצעות גבולות <small>(19 נקודות)</small></h2><p>קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.
+
+כל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.</p><pre><code>def is_mirror(text, left, right):
+    if left &gt;= right:
+        return True
+    if text[left] != text[right]:
+        return False
+    return is_mirror(text, left + 1, right - 1)
+
+text = &#x27;abcda&#x27;
+result = is_mirror(text, 0, len(text) - 1)
+print(result)
+</code></pre><div class="space" aria-label="מקום לפתרון"></div><h2>שאלה 2: רצף התראות ממושך <small>(19 נקודות)</small></h2><p>כתבו תוכנית המקיימת את הדרישות הבאות.
+
+כתבו longest_alert(readings, threshold) המחזירה את אורך הרצף הרציף הארוך ביותר של ערכים שלפחות threshold. רשימה ריקה מחזירה 0. אין לשנות את הרשימה או להשתמש ב־max. חשבו result עבור readings=[8, 7, 12, 8, 7, 11, 7, 7], threshold=9, והדפיסו אותו.</p><div class="space" aria-label="מקום לפתרון"></div><h2>שאלה 3: תחום מותר כעצם <small>(16 נקודות)</small></h2><p>כתבו תוכנית המקיימת את הדרישות הבאות.
+
+ממשו AllowedRange(low, high), כאשר low&lt;=high. המתודה clamp(value) מחזירה low אם הערך קטן מהתחום, high אם הוא גדול ממנו, ואת הערך עצמו אחרת. המתודה אינה משנה את הגבולות. צרו תחום [18,26], חשבו result עבור 16 והדפיסו אותו.</p><div class="space" aria-label="מקום לפתרון"></div><h2>שאלה 4: המרה עם ברירת מחדל <small>(16 נקודות)</small></h2><p>בתוכנית שלפניכם יש תקלה. מצאו אותה, הסבירו כיצד היא משפיעה ותקנו את הקוד כך שיקיים את הדרישות.
+
+כתבו read_nonnegative(text, fallback). text היא מחרוזת. אם int(text) מצליחה והתוצאה אינה שלילית, החזירו אותה; אחרת החזירו fallback, מספר שלם לא שלילי. טפלו ב־ValueError במפורש. הדפיסו result עבור text=&#x27;3.5&#x27;, fallback=36.</p><pre><code>def read_nonnegative(text, fallback):
+    try:
+        value = int(text)
+    except ValueError:
+        return fallback
+    if value &lt;= 0:
+        return fallback
+    return value
+
+result = read_nonnegative(&#x27;3.5&#x27;, 36)
+print(result)
+</code></pre><div class="space" aria-label="מקום לפתרון"></div><h2>שאלה 5: סכימת קובץ טקסט בזיכרון <small>(15 נקודות)</small></h2><p>קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.
+
+כל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.</p><pre><code>import io
+
+def sum_stream(stream):
+    total = 0
+    for line in stream:
+        cleaned = line.strip()
+        if cleaned != &quot;&quot;:
+            total = total + int(cleaned)
+    return total
+
+stream = io.StringIO(&#x27;4\n\n 11 \n14\n&#x27;)
+result = sum_stream(stream)
+print(result)
+</code></pre><div class="space" aria-label="מקום לפתרון"></div><h2>שאלה 6: איחוד כמויות בלי שינוי המקור <small>(15 נקודות)</small></h2><p>כתבו תוכנית המקיימת את הדרישות הבאות.
+
+כתבו combine_stock(current, incoming) שמחזירה מילון חדש המכיל את כל המוצרים וסכום הכמויות עבור מוצר המופיע בשני המילונים. אין לשנות אף קלט. כל הכמויות שלמות ולא שליליות. current={&#x27;pens&#x27;: 5, &#x27;pads&#x27;: 2}, incoming={&#x27;pens&#x27;: 4, &#x27;clips&#x27;: 8}. שמרו result והדפיסו אותו.</p><div class="space" aria-label="מקום לפתרון"></div></main></body></html>

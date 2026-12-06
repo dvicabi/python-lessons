@@ -1,0 +1,75 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>מבחן ניתוח נתונים בפייתון</title><style>*{box-sizing:border-box}body{margin:0;background:#edf1f4;color:#152638;font:17px/1.75 Arial,sans-serif}main{max-width:900px;background:white;margin:28px auto;padding:48px}h1{line-height:1.3;font-size:32px}h2{font-size:22px;margin-top:2em;border-bottom:1px solid #dce5e8;padding-bottom:.5em}h3{font-size:17px;color:#235f64}pre{direction:ltr;text-align:left;unicode-bidi:embed;white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f8;padding:16px;border:1px solid #dce5e8;border-radius:8px;font:14px/1.55 monospace;break-inside:avoid}p{white-space:pre-wrap}table{width:100%;border-collapse:collapse}td,th{border:1px solid #dce5e8;padding:8px;text-align:right}.meta{color:#526c7e}.notice{padding:12px;border:1px solid #d4aa50;background:#fff9e8}.space{height:110px;border-bottom:1px dotted #ced7df}li{margin:.4em 0}@media print{body{background:white;font-size:12pt}main{margin:0;padding:0;max-width:none}.notice{background:white}pre{font-size:10pt}h2,h3{break-after:avoid}.space{height:100px}@page{size:A4;margin:17mm}}</style></head><body><main><h1>מבחן ניתוח נתונים בפייתון</h1><p class="meta">גרסה A · 120 דקות · 100 נקודות</p><p class="notice">עותק מורה: כולל פתרונות. יש לבדוק התאמה לכיתה לפני חלוקה.</p><p>קראו את כל ההוראות. יש להסביר בחירות ולבדוק מקרי קצה כאשר השאלה דורשת זאת.</p><p>עומק קינון לולאות מרבי: 3.</p><p>בשאלות מעקב בנו טבלת מעקב בעצמכם וכתבו פלט מדויק.</p><h2>שאלה 1: חלוקה עם מסכה וללא ערכים לא מוגדרים <small>(25 נקודות)</small></h2><p>קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.
+
+כל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.</p><pre><code>import numpy as np
+
+counts = np.array([6, 9, 12, 0], dtype=float)
+seconds = np.array([2, 0, 4, 0], dtype=float)
+rates = np.zeros_like(counts)
+np.divide(counts, seconds, out=rates, where=seconds != 0)
+print(rates.tolist())
+</code></pre><h3>פתרון והסבר</h3><p>[3.0, 0.0, 3.0, 0.0]
+</p><pre><code>import numpy as np
+
+counts = np.array([6, 9, 12, 0], dtype=float)
+seconds = np.array([2, 0, 4, 0], dtype=float)
+rates = np.zeros_like(counts)
+np.divide(counts, seconds, out=rates, where=seconds != 0)
+print(rates.tolist())
+</code></pre><p>where מונעת ביצוע חלוקה במיקומים המסומנים False. out מאותחל לאפס מבטיח שערכים שנדילגו יהיו מוגדרים.</p><h3>רמזים מדורגים</h3><ol><li>מסכת ההיתר תלויה במכנה.</li><li>where אינה קובעת לבדה את ערכי המיקומים שנדילגו.</li><li>הכינו מראש מערך out מלא באפסים.</li></ol><h3>טעויות נפוצות</h3><ol><li>out לא מאותחל עלול להשאיר זיכרון לא מוגדר במיקומים שנדילגו.</li><li>חלוקה לפני המסכה עדיין מחלקת באפס.</li></ol><h3>דרך חלופית</h3><ol><li>להשוואה בלבד, אפשר לאתחל rates לאפס ואז להציב רק באינדקסי המסכה: rates[mask]=counts[mask]/seconds[mask]. החלוקה מתבצעת רק על מכנים תקינים, אך דרך זו אינה ממלאת את הדרישה לתרגל np.divide עם out ו־where.</li></ol><h3>מחוון</h3><table><thead><tr><th>קריטריון</th><th>נקודות</th></tr></thead><tbody><tr><td>הפלט המדויק וסדר השורות</td><td>10</td></tr><tr><td>מעקב נכון אחר מצב המשתנים</td><td>8</td></tr><tr><td>הסבר זרימת הבקרה</td><td>5</td></tr><tr><td>דיוק ברווחים ובסוגי הערכים</td><td>2</td></tr></tbody></table><h3>בדיקות פתרון</h3><p>passed</p><p>safe_rates</p><pre><code>assert rates.tolist() == [3.0, 0.0, 3.0, 0.0]
+assert bool(np.all(np.isfinite(rates)))
+assert rates[1] == 0
+assert rates[3] == 0
+</code></pre><h2>שאלה 2: צירוף עם מוצר ללא קטגוריה <small>(28 נקודות)</small></h2><p>כתבו תוכנית המקיימת את הדרישות הבאות.
+
+orders נבנה מהנתונים {&#x27;product&#x27;: [&#x27;p1&#x27;, &#x27;p3&#x27;, &#x27;p2&#x27;], &#x27;units&#x27;: [8, 5, 7]}; catalog נבנה מ־{&#x27;product&#x27;: [&#x27;p1&#x27;, &#x27;p2&#x27;], &#x27;category&#x27;: [&#x27;office&#x27;, &#x27;lab&#x27;]}. צרפו קטגוריה לכל הזמנה ב־left merge על product, עם validate=&#x27;many_to_one&#x27; ו־sort=False. החליפו קטגוריה חסרה ב־unknown, שמרו joined, והדפיסו את רשימת category. כל הזמנה חייבת להישמר ובסדר המקורי.</p><h3>פתרון והסבר</h3><p>[&#x27;office&#x27;, &#x27;unknown&#x27;, &#x27;lab&#x27;]
+</p><pre><code>import pandas as pd
+
+orders = pd.DataFrame({&#x27;product&#x27;: [&#x27;p1&#x27;, &#x27;p3&#x27;, &#x27;p2&#x27;], &#x27;units&#x27;: [8, 5, 7]})
+catalog = pd.DataFrame({&#x27;product&#x27;: [&#x27;p1&#x27;, &#x27;p2&#x27;], &#x27;category&#x27;: [&#x27;office&#x27;, &#x27;lab&#x27;]})
+joined = orders.merge(catalog, on=&quot;product&quot;, how=&quot;left&quot;, sort=False, validate=&quot;many_to_one&quot;)
+joined[&quot;category&quot;] = joined[&quot;category&quot;].fillna(&quot;unknown&quot;)
+print(joined[&quot;category&quot;].tolist())
+</code></pre><p>left join שומר את רשומות ההזמנות, גם בלי התאמה בקטלוג. validate בודקת שלכל מוצר יש לכל היותר שורת קטלוג אחת, כדי למנוע הכפלת הזמנות.</p><h3>רמזים מדורגים</h3><ol><li>איזו טבלה מגדירה את הרשומות שאסור לאבד?</li><li>החלפת החסר נעשית אחרי הצירוף.</li><li>יחס many_to_one הוא חלק מחוזה הנתונים.</li></ol><h3>טעויות נפוצות</h3><ol><li>inner join משמיט את p3.</li><li>קטלוג עם כפילות מפתח יכול להכפיל שורות ללא validate.</li></ol><h3>דרך חלופית</h3><ol><li>להשוואה בלבד, כאשר מפתח הקטלוג ייחודי, אפשר לבנות Series ממופתח לפי product ולהשתמש ב־orders[&#x27;product&#x27;].map. יש לאמת ייחודיות ולטפל בחסרים; זו חלופה רעיונית שאינה ממלאת את דרישת השאלה להשתמש ב־merge עם validate.</li></ol><h3>מחוון</h3><table><thead><tr><th>קריטריון</th><th>נקודות</th></tr></thead><tbody><tr><td>הבנת הדרישות והקלט</td><td>6</td></tr><tr><td>פתרון נכון ונימוק השיטה</td><td>14</td></tr><tr><td>טיפול במקרי קצה ובדיקות</td><td>5</td></tr><tr><td>בהירות ושמות משתנים</td><td>3</td></tr></tbody></table><h3>בדיקות פתרון</h3><p>passed</p><p>left_join</p><pre><code>assert joined[&#x27;category&#x27;].tolist() == [&#x27;office&#x27;, &#x27;unknown&#x27;, &#x27;lab&#x27;]
+assert joined[&#x27;product&#x27;].tolist() == [&#x27;p1&#x27;, &#x27;p3&#x27;, &#x27;p2&#x27;]
+assert joined[&#x27;units&#x27;].tolist() == [8, 5, 7]
+assert len(joined) == len(orders)
+</code></pre><h2>שאלה 3: ניסוי בינומי שניתן לשחזר <small>(24 נקודות)</small></h2><p>קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.
+
+כל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.</p><pre><code>import numpy as np
+
+generator = np.random.default_rng(292)
+samples = generator.binomial(1, 0.8, size=240)
+repeated = np.random.default_rng(292).binomial(1, 0.8, size=240)
+print(samples.size)
+print(bool(np.array_equal(samples, repeated)))
+</code></pre><h3>פתרון והסבר</h3><p>240
+True
+</p><pre><code>import numpy as np
+
+generator = np.random.default_rng(292)
+samples = generator.binomial(1, 0.8, size=240)
+repeated = np.random.default_rng(292).binomial(1, 0.8, size=240)
+print(samples.size)
+print(bool(np.array_equal(samples, repeated)))
+</code></pre><p>שני מחוללים נפרדים עם אותו seed ואותה סדרת קריאות מאפשרים שחזור בסביבה ובגרסת ספרייה קבועות. זה אינו מבטיח התפלגות מדגמית מדויקת או זהות בין כל גרסאות הספרייה.</p><h3>רמזים מדורגים</h3><ol><li>השתמשו במופע Generator ולא בפונקציות גלובליות.</li><li>המחולל השני צריך להתחיל מחדש מאותו seed.</li><li>בדקו תכונות דטרמיניסטיות בלי לדרוש תוצאה סטטיסטית מדויקת.</li></ol><h3>טעויות נפוצות</h3><ol><li>שתי קריאות עוקבות לאותו מחולל אינן מתחילות מאותו מצב.</li><li>מבחן שדורש mean()==p עלול להיכשל באופן טבעי.</li></ol><h3>דרך חלופית</h3><ol><li>להשוואה בלבד, אפשר לשחזר באמצעות שמירת מצב ה־bit_generator והחזרתו לפני הקריאה החוזרת. זה שימושי לשחזור קטע בניסוי ארוך, אך אינו ממלא את הדרישה ליצור Generator חדש עם אותו seed, ומחייב ניהול מדויק של המצב וגרסת הסביבה.</li></ol><h3>מחוון</h3><table><thead><tr><th>קריטריון</th><th>נקודות</th></tr></thead><tbody><tr><td>הפלט המדויק וסדר השורות</td><td>10</td></tr><tr><td>מעקב נכון אחר מצב המשתנים</td><td>7</td></tr><tr><td>הסבר זרימת הבקרה</td><td>5</td></tr><tr><td>דיוק ברווחים ובסוגי הערכים</td><td>2</td></tr></tbody></table><h3>בדיקות פתרון</h3><p>passed</p><p>reproducibility</p><pre><code>assert samples.shape == (240,)
+assert bool(np.array_equal(samples, repeated))
+assert bool(np.all((samples == 0) | (samples == 1)))
+</code></pre><h2>שאלה 4: מרכוז לפי עמודה עם שידור <small>(23 נקודות)</small></h2><p>קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.
+
+כל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.</p><pre><code>import numpy as np
+
+data = np.array([[5, 7], [9, 11], [13, 15]], dtype=float)
+means = data.mean(axis=0)
+centered = data - means
+print(centered.tolist())
+</code></pre><h3>פתרון והסבר</h3><p>[[-4.0, -4.0], [0.0, 0.0], [4.0, 4.0]]
+</p><pre><code>import numpy as np
+
+data = np.array([[5, 7], [9, 11], [13, 15]], dtype=float)
+means = data.mean(axis=0)
+centered = data - means
+print(centered.tolist())
+</code></pre><p>data בצורה (3,2), ו־means בצורה (2,). NumPy מתאים את הממד האחרון ומשדר את שני הממוצעים לכל שורה.</p><h3>רמזים מדורגים</h3><ol><li>ממוצע נדרש לכל עמודה ולא לכל המערך.</li><li>רשמו את shape של כל צד.</li><li>חיסור רגיל יוצר תוצאה חדשה; -= היה משנה את המקור.</li></ol><h3>טעויות נפוצות</h3><ol><li>mean ללא axis יוצר ממוצע כולל.</li><li>הנחה ש־broadcasting מחייב להעתיק ידנית את שורת הממוצעים.</li></ol><h3>דרך חלופית</h3><ol><li>אפשר להשתמש ב־mean(axis=0, keepdims=True), כך שהממוצעים יהיו בצורה (1,columns). השידור לאותן שורות נשאר תקין, והצורה המפורשת מקלה להסביר את התאמת הממדים.</li></ol><h3>מחוון</h3><table><thead><tr><th>קריטריון</th><th>נקודות</th></tr></thead><tbody><tr><td>הפלט המדויק וסדר השורות</td><td>9</td></tr><tr><td>מעקב נכון אחר מצב המשתנים</td><td>7</td></tr><tr><td>הסבר זרימת הבקרה</td><td>5</td></tr><tr><td>דיוק ברווחים ובסוגי הערכים</td><td>2</td></tr></tbody></table><h3>בדיקות פתרון</h3><p>passed</p><p>centered</p><pre><code>assert centered.tolist() == [[-4.0, -4.0], [0.0, 0.0], [4.0, 4.0]]
+assert data.tolist() == [[5.0, 7.0], [9.0, 11.0], [13.0, 15.0]]
+assert np.allclose(centered.mean(axis=0), [0, 0])
+</code></pre><h2>הערות בקרת איכות</h2><ul><li>דירוגי קושי וזמני פתרון הם הערכות הוראה; יש להתאים לכיתה לפני חלוקה</li></ul></main></body></html>

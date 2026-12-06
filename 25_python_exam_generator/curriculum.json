@@ -1,0 +1,1118 @@
+{
+  "version": 1,
+  "source_repository": "https://github.com/dvicabi/python-lessons",
+  "source_commit": "9a196e77b7ec8d7c5c7e27365f67c209e222df22",
+  "topics": [
+    {
+      "id": "output",
+      "label": "הדפסה ופלט",
+      "description": "print, סדר פקודות, פלט מדויק, sep ו-end. אין הנחה שנלמדו משתנים או לולאות.",
+      "prerequisites": [],
+      "sources": [
+        "01_basics/02.0_output.md",
+        "20_python_output_practice_240/README.md"
+      ],
+      "constructs": [
+        "output"
+      ]
+    },
+    {
+      "id": "variables",
+      "label": "משתנים וטיפוסים",
+      "description": "השמה, שינוי ערכים, טיפוסים בסיסיים והמרות מפורשות.",
+      "prerequisites": [
+        "output"
+      ],
+      "sources": [
+        "01_basics/3.0_variables.md",
+        "01_basics/4.0_type_casting.md"
+      ],
+      "constructs": [
+        "variables"
+      ]
+    },
+    {
+      "id": "arithmetic",
+      "label": "חשבון ואופרטורים",
+      "description": "קדימות, חילוק, חילוק שלם, שארית וחזקה; פירוש התוצאה בהקשר הבעיה.",
+      "prerequisites": [
+        "variables"
+      ],
+      "sources": [
+        "01_basics/5.0_numbers.md",
+        "02_operators/8.0_operators.md"
+      ],
+      "constructs": [
+        "arithmetic"
+      ]
+    },
+    {
+      "id": "input",
+      "label": "קלט והמרת קלט",
+      "description": "input, המרות טיפוס והבחנה בין נתוני קלט לפלט המבוקש.",
+      "prerequisites": [
+        "variables"
+      ],
+      "sources": [
+        "01_basics/8.0_Input_Function.md"
+      ],
+      "constructs": [
+        "input"
+      ]
+    },
+    {
+      "id": "strings",
+      "label": "מחרוזות",
+      "description": "אינדוקס, חיתוך, חיבור, בדיקות ותכונות ושיטות מחרוזת.",
+      "prerequisites": [
+        "variables"
+      ],
+      "sources": [
+        "01_basics/6.00_strings.md",
+        "01_basics/6.0_Str_Slicing.md",
+        "01_basics/6.0_strings_methods.md"
+      ],
+      "constructs": [
+        "strings"
+      ]
+    },
+    {
+      "id": "conditions",
+      "label": "תנאים ולוגיקה",
+      "description": "if/elif/else, השוואות, and/or/not ותנאים מקוננים.",
+      "prerequisites": [
+        "variables",
+        "arithmetic"
+      ],
+      "sources": [
+        "03_control_flow/01.0_if_else.md",
+        "01_basics/7.0_booleans.md",
+        "02_operators/9.0_Logic_Gates_Explained.md"
+      ],
+      "constructs": [
+        "conditions"
+      ]
+    },
+    {
+      "id": "while",
+      "label": "לולאות while",
+      "description": "מונה, צובר, משתנה מצב, תנאי עצירה ומעקב אחר מספר לא ידוע של צעדים.",
+      "prerequisites": [
+        "conditions"
+      ],
+      "sources": [
+        "03_control_flow/02.0_while_loops.md",
+        "20_python_output_practice_240/README.md"
+      ],
+      "constructs": [
+        "while"
+      ]
+    },
+    {
+      "id": "for",
+      "label": "לולאות for",
+      "description": "range ומעבר על סדרות שכבר נלמדו; גבולות טווח ומעקב ערכים.",
+      "prerequisites": [
+        "variables",
+        "arithmetic"
+      ],
+      "sources": [
+        "03_control_flow/03.0_for_loops.md",
+        "20_python_output_practice_240/README.md"
+      ],
+      "constructs": [
+        "for"
+      ]
+    },
+    {
+      "id": "lists",
+      "label": "רשימות",
+      "description": "אינדוקס, הוספה, מחיקה, שינוי איברים ובניית רשימה. רשימות אינן אישור לשימוש במילונים, סטים או טאפלים.",
+      "prerequisites": [
+        "variables"
+      ],
+      "sources": [
+        "04_collections/01.0_lists.md",
+        "04_collections/00.0_list_methods.md",
+        "23_python_code_writing_482/README.md"
+      ],
+      "constructs": [
+        "lists"
+      ]
+    },
+    {
+      "id": "nested_loops",
+      "label": "לולאות מקוננות",
+      "description": "תלות בין לולאה חיצונית לפנימית, מונים וצוברים. עומק הקינון נקבע בנפרד.",
+      "prerequisites": [
+        "for",
+        "conditions"
+      ],
+      "sources": [
+        "20_python_output_practice_240/README.md",
+        "23_python_code_writing_482/README.md"
+      ],
+      "constructs": [
+        "nested_loops"
+      ]
+    },
+    {
+      "id": "matrices",
+      "label": "רשימות דו-ממדיות",
+      "description": "מעבר על שורות ועמודות, אינדקסים, גבולות ויצירת רשימות עצמאיות.",
+      "prerequisites": [
+        "lists",
+        "nested_loops"
+      ],
+      "sources": [
+        "20_python_output_practice_240/README.md",
+        "23_python_code_writing_482/README.md"
+      ],
+      "constructs": [
+        "matrices"
+      ]
+    },
+    {
+      "id": "functions",
+      "label": "פעולות ופונקציות",
+      "description": "def, פרמטרים רגילים, החזרה, print לעומת return ופירוק בעיה. *args ו-**kwargs הם נושא נפרד.",
+      "prerequisites": [
+        "variables"
+      ],
+      "sources": [
+        "06_functions/01.0_functions.md",
+        "23_python_code_writing_482/README.md"
+      ],
+      "constructs": [
+        "functions"
+      ]
+    },
+    {
+      "id": "recursion",
+      "label": "רקורסיה",
+      "description": "מקרה בסיס, התקדמות, ערכי החזרה, עצי קריאות והשוואה לפתרון איטרטיבי.",
+      "prerequisites": [
+        "functions",
+        "conditions"
+      ],
+      "sources": [
+        "06_functions/05.0_recursion.md",
+        "06_functions/06.0_recursion_deep_dive.md",
+        "06_functions/07.0_recursion_call_tree.md"
+      ],
+      "constructs": [
+        "recursion"
+      ]
+    },
+    {
+      "id": "tuples",
+      "label": "טאפלים ופירוק ערכים",
+      "description": "tuple, חוסר שינוי של המבנה ו-unpacking.",
+      "prerequisites": [
+        "variables"
+      ],
+      "sources": [
+        "04_collections/02.0_tuples.md",
+        "05_advanced_collections/04.0_tuple_unpacking.md"
+      ],
+      "constructs": [
+        "tuples"
+      ]
+    },
+    {
+      "id": "dicts",
+      "label": "מילונים",
+      "description": "מפתחות וערכים, חיפוש, עדכון, items/get ותכנון מיפוי.",
+      "prerequisites": [
+        "variables"
+      ],
+      "sources": [
+        "04_collections/04.1_dictionaries.md",
+        "04_collections/00.2_dict_methods.md",
+        "05_advanced_collections/02.0_dict_methods_usage.md"
+      ],
+      "constructs": [
+        "dicts"
+      ]
+    },
+    {
+      "id": "sets",
+      "label": "קבוצות",
+      "description": "ייחודיות, שייכות, איחוד, חיתוך והפרש; אין להסתמך על סדר הפלט של set.",
+      "prerequisites": [
+        "variables"
+      ],
+      "sources": [
+        "04_collections/03.0_sets.md",
+        "04_collections/00.1_set_methods.md",
+        "05_advanced_collections/03.0_set_methods_usage.md"
+      ],
+      "constructs": [
+        "sets"
+      ]
+    },
+    {
+      "id": "comprehensions",
+      "label": "בניית אוספים מקוצרת",
+      "description": "List comprehension וסינון; שימוש בסוגי אוסף נוספים רק אם נבחרו בנפרד.",
+      "prerequisites": [
+        "for",
+        "lists",
+        "conditions"
+      ],
+      "sources": [
+        "05_advanced_collections/01.0_list_comprehension.md"
+      ],
+      "constructs": [
+        "comprehensions"
+      ]
+    },
+    {
+      "id": "lambda",
+      "label": "פונקציות lambda",
+      "description": "פונקציות קצרות, key, map/filter; אין להסתיר בעזרתן אלגוריתם שלא נלמד.",
+      "prerequisites": [
+        "functions"
+      ],
+      "sources": [
+        "06_functions/03.0_lambda.md"
+      ],
+      "constructs": [
+        "lambda"
+      ]
+    },
+    {
+      "id": "scope",
+      "label": "תחומי הכרה",
+      "description": "משתנים מקומיים, סגירות, global ו-nonlocal; ההרשאה להן כפופה להגבלות הנבחרות.",
+      "prerequisites": [
+        "functions"
+      ],
+      "sources": [
+        "06_functions/04.0_scope.md",
+        "10_built_in_functions/03.0_scope_local_global_main.md",
+        "20_python_output_practice_240/README.md"
+      ],
+      "constructs": [
+        "scope",
+        "global",
+        "nonlocal"
+      ]
+    },
+    {
+      "id": "advanced_arguments",
+      "label": "פרמטרים מתקדמים",
+      "description": "ברירות מחדל, keyword arguments, *args ו-**kwargs; נדרשת היכרות עם טאפלים ומילונים.",
+      "prerequisites": [
+        "functions",
+        "tuples",
+        "dicts"
+      ],
+      "sources": [
+        "06_functions/02.0_arguments.md"
+      ],
+      "constructs": [
+        "advanced_arguments"
+      ]
+    },
+    {
+      "id": "mutability",
+      "label": "הפניות, שינוי והעתקה",
+      "description": "הבדל בין שינוי אובייקט להשמה מחדש, aliasing והעתקה; אין להניח שהעתקה שטחית מעתיקה אובייקטים פנימיים.",
+      "prerequisites": [
+        "lists",
+        "functions"
+      ],
+      "sources": [
+        "10_built_in_functions/02.0_mutable_vs_immutable.md",
+        "20_python_output_practice_240/README.md"
+      ],
+      "constructs": [
+        "mutability"
+      ]
+    },
+    {
+      "id": "modules",
+      "label": "מודולים וחבילות",
+      "description": "import/from/as, מודולים מובנים, קבצים מקומיים, מבנה חבילה והפרדת אחריות.",
+      "prerequisites": [
+        "variables"
+      ],
+      "sources": [
+        "07_modules/01.0_import.md",
+        "07_modules/03.0_custom_modules.md",
+        "07_modules/04.0_package_structure.md",
+        "13.0_modules_packages/01.0_modules_packages.md"
+      ],
+      "constructs": [
+        "modules",
+        "imports"
+      ]
+    },
+    {
+      "id": "files",
+      "label": "קבצים",
+      "description": "קריאה וכתיבה בטקסט, מצבי פתיחה, with ופורמט נתונים; השאלות מגדירות תוכן קובץ במפורש.",
+      "prerequisites": [
+        "strings",
+        "modules"
+      ],
+      "sources": [
+        "08_file_handling/01.0_file_open.md",
+        "08_file_handling/02.0_read_files.md",
+        "08_file_handling/03.0_write_files.md"
+      ],
+      "constructs": [
+        "files",
+        "with"
+      ]
+    },
+    {
+      "id": "exceptions",
+      "label": "חריגות וטיפול בשגיאות",
+      "description": "try/except/finally, raise, בחירת חריגה וגבולות האחריות של הטיפול.",
+      "prerequisites": [
+        "conditions"
+      ],
+      "sources": [
+        "09_error_handling/01.0_try_except.md",
+        "09_error_handling/02.0_finally.md",
+        "09_error_handling/03.0_raise.md"
+      ],
+      "constructs": [
+        "exceptions"
+      ]
+    },
+    {
+      "id": "builtins",
+      "label": "פונקציות עזר מובנות",
+      "description": "sum/min/max/sorted/any/all/enumerate/zip/reversed ופעולות עזר דומות. בחירה נפרדת מאפשרת לדרוש סריקה ידנית. len/range/int/str/float נחשבות כלים בסיסיים לפי הנושא שנלמד.",
+      "prerequisites": [
+        "lists",
+        "for",
+        "tuples"
+      ],
+      "sources": [
+        "10_built_in_functions/01.0_useful_builtins.md",
+        "10_built_in_functions/01.1_useful_builtins_exercises.md"
+      ],
+      "constructs": [
+        "builtins",
+        "sort"
+      ]
+    },
+    {
+      "id": "oop",
+      "label": "מחלקות ואובייקטים",
+      "description": "class, __init__, self, מאפיינים, מתודות ושינוי מצב של מופעים.",
+      "prerequisites": [
+        "functions"
+      ],
+      "sources": [
+        "11_oop_intro/01.0_classes_and_objects.md",
+        "11_oop_intro/02.0_init_function.md",
+        "11_oop_intro/03.0_object_methods.md",
+        "21_engineering_thinking/README.md"
+      ],
+      "constructs": [
+        "oop"
+      ]
+    },
+    {
+      "id": "inheritance",
+      "label": "ירושה ופולימורפיזם",
+      "description": "מחלקת בסיס, מחלקות יורשות, super ודריסת מתודות.",
+      "prerequisites": [
+        "oop"
+      ],
+      "sources": [
+        "11_oop_intro/05.0_inheritance.md",
+        "20_python_output_practice_240/README.md"
+      ],
+      "constructs": [
+        "inheritance"
+      ]
+    },
+    {
+      "id": "advanced_oop",
+      "label": "תכנון מחלקות מתקדם",
+      "description": "MRO, ירושה מרובה, ABC, property, descriptors ודפוסי תכנון. הנושא רחב ואינו מעיד על שליטה בכל תת-נושא.",
+      "prerequisites": [
+        "inheritance",
+        "modules",
+        "exceptions",
+        "dicts"
+      ],
+      "sources": [
+        "11_oop_intro/06.0_multiple_inheritance_abstract.md",
+        "11_oop_intro/07.0_DesignPatterns_Identification_Table_Expanded.md",
+        "11_oop_intro/08.0_Getter_Setter_Descriptors.md"
+      ],
+      "constructs": [
+        "advanced_oop",
+        "decorators",
+        "magic_methods"
+      ]
+    },
+    {
+      "id": "iterators",
+      "label": "איטרטורים ופרוטוקולים",
+      "description": "iter/next, StopIteration, __iter__/__next__ ומתודות מיוחדות של אובייקטים.",
+      "prerequisites": [
+        "oop",
+        "for",
+        "exceptions"
+      ],
+      "sources": [
+        "12.0_iterators_magic_methods/00.00_iterators_magic_methods.md",
+        "12.0_iterators_magic_methods/00.01_iterables_overview.md",
+        "12.0_iterators_magic_methods/00.15_dunder_context.md"
+      ],
+      "constructs": [
+        "iterators",
+        "magic_methods"
+      ]
+    },
+    {
+      "id": "numpy",
+      "label": "NumPy ומערכים",
+      "description": "צורות מערכים, אינדוקס, חיתוך, סינון, פעולות וקטוריות, צירים וסטטיסטיקה בסיסית.",
+      "prerequisites": [
+        "lists",
+        "modules",
+        "arithmetic",
+        "conditions"
+      ],
+      "sources": [
+        "13_numpy/01.0_numpy_intro.md",
+        "13_numpy/05.0_indexing_and_slicing.md",
+        "13_numpy/06.0_logical_filtering.md",
+        "13_numpy/09.0_numpy_statistics.md",
+        "16_numpy_functions/01.0_numpy_cheat_sheet.md"
+      ],
+      "constructs": [
+        "numpy"
+      ]
+    },
+    {
+      "id": "numpy_random",
+      "label": "אקראיות והתפלגויות",
+      "description": "יצירת דגימות, ערבוב והתפלגויות; יש להבחין בין תוצאה אקראית לטענה סטטיסטית ולהגדיר seed כשנדרש שחזור.",
+      "prerequisites": [
+        "numpy"
+      ],
+      "sources": [
+        "14_numpy_random/01.0_random_intro.md",
+        "14_numpy_random/02.0_data_distribution.md",
+        "14_numpy_random/05.0_normal_distribution.md",
+        "14_numpy_random/06.0_binomial_distribution.md",
+        "14_numpy_random/07.0_poisson_distribution.md"
+      ],
+      "constructs": [
+        "numpy_random"
+      ]
+    },
+    {
+      "id": "numpy_ufunc",
+      "label": "NumPy ufunc",
+      "description": "פעולות איבריות, צבירות, הפרשים ופונקציות מתמטיות, כולל יצירת פונקציה מותאמת.",
+      "prerequisites": [
+        "numpy",
+        "functions"
+      ],
+      "sources": [
+        "15_numpy_ufunc/01.0_ufunc_intro.md",
+        "15_numpy_ufunc/02.0_math_operations.md",
+        "15_numpy_ufunc/05.0_sum_prod_diff.md",
+        "15_numpy_ufunc/08.0_set_operations.md"
+      ],
+      "constructs": [
+        "numpy_ufunc"
+      ]
+    },
+    {
+      "id": "pandas",
+      "label": "ניתוח נתונים עם pandas",
+      "description": "Series/DataFrame, ניקוי, סינון, קיבוץ, מיון, מיזוגים וסדרות זמן; השאלה חייבת לפרט את הטבלה ומדיניות החוסרים.",
+      "prerequisites": [
+        "numpy",
+        "dicts",
+        "strings"
+      ],
+      "sources": [
+        "17_pandas/01.0_pandas_intro.md",
+        "17_pandas/07.0_data_cleaning.md",
+        "17_pandas/09.0_grouping_aggregation.md",
+        "17_pandas/11.0_merging_joining.md",
+        "17_pandas/13.0_time_series.md"
+      ],
+      "constructs": [
+        "pandas"
+      ]
+    },
+    {
+      "id": "matplotlib",
+      "label": "המחשת נתונים עם Matplotlib",
+      "description": "סוגי גרפים, צירים, תוויות, מקרא, subplots ושמירת תרשים.",
+      "prerequisites": [
+        "modules",
+        "lists",
+        "arithmetic"
+      ],
+      "sources": [
+        "18_matplotlib/01.0_matplotlib_intro.md",
+        "18_matplotlib/03.0_bar_pie_scatter.md",
+        "18_matplotlib/04.0_subplots_multiple.md",
+        "18_matplotlib/07.0_save_export.md"
+      ],
+      "constructs": [
+        "matplotlib"
+      ]
+    },
+    {
+      "id": "seaborn",
+      "label": "המחשה סטטיסטית עם Seaborn",
+      "description": "התפלגויות, השוואת קבוצות, קשרים ו-heatmap; בחירת גרף והסקה זהירה מהנתונים.",
+      "prerequisites": [
+        "pandas",
+        "matplotlib"
+      ],
+      "sources": [
+        "19_seaborn/01.0_seaborn_intro.md",
+        "19_seaborn/04.0_boxplot_violin.md",
+        "19_seaborn/06.0_heatmap_corr.md",
+        "19_seaborn/09.0_graph_types_comparison.md"
+      ],
+      "constructs": [
+        "seaborn"
+      ]
+    },
+    {
+      "id": "algorithms",
+      "label": "חשיבה אלגוריתמית וסיבוכיות",
+      "description": "חיפוש, מיון, חיפוש מלא, BFS והשוואת זמן/זיכרון בהיקף המופיע בשיעורי הרקורסיה ובפרויקטים. אין זו תוכנית מלאה בקורס מבני נתונים.",
+      "prerequisites": [
+        "functions",
+        "lists",
+        "for",
+        "conditions"
+      ],
+      "sources": [
+        "06_functions/08.0_recursion_vs_iteration.md",
+        "06_functions/08.0_recursion_to_iteration.md",
+        "22_team_engineering_projects/24_project_portfolio/README.md",
+        "22_team_engineering_projects/36_maze_navigation/README.md"
+      ],
+      "constructs": [
+        "algorithms"
+      ]
+    },
+    {
+      "id": "projects",
+      "label": "חשיבה הנדסית ופרויקטים",
+      "description": "דרישות, קלט/פלט, תרחישי קבלה, גבולות, חוזי ממשקים ושינוי דרישות; המימוש מותאם רק לכלים שסומנו כנלמדים.",
+      "prerequisites": [
+        "output"
+      ],
+      "sources": [
+        "21_engineering_thinking/README.md",
+        "22_team_engineering_projects/README.md",
+        "22_team_engineering_projects/team_review.md"
+      ],
+      "constructs": [
+        "projects"
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "id": "school_start",
+      "label": "תיכון · צעדים ראשונים",
+      "audience": "תיכון או מתחילים בכל גיל",
+      "description": "הדפסה, משתנים, קלט וחישובים; נקודת התחלה ללא תנאים, לולאות או פונקציות.",
+      "default_topics": [
+        "output",
+        "variables",
+        "arithmetic",
+        "input",
+        "strings"
+      ],
+      "default_targets": [
+        "output",
+        "variables",
+        "arithmetic",
+        "input"
+      ],
+      "blocked_constructs": [
+        "break",
+        "continue",
+        "tuples",
+        "dicts",
+        "sets",
+        "comprehensions",
+        "lambda",
+        "global",
+        "nonlocal",
+        "imports",
+        "with",
+        "decorators",
+        "advanced_arguments"
+      ],
+      "max_loop_depth": 0,
+      "default_question_count": 4,
+      "default_duration_minutes": 60
+    },
+    {
+      "id": "school_conditions",
+      "label": "תיכון · תנאים וקבלת החלטות",
+      "audience": "תיכון או מבוא לתכנות",
+      "description": "תנאים וענפים מקוננים על נתונים בודדים, לפני לימוד לולאות.",
+      "default_topics": [
+        "output",
+        "variables",
+        "arithmetic",
+        "input",
+        "strings",
+        "conditions"
+      ],
+      "default_targets": [
+        "conditions",
+        "input",
+        "arithmetic"
+      ],
+      "blocked_constructs": [
+        "break",
+        "continue",
+        "tuples",
+        "dicts",
+        "sets",
+        "comprehensions",
+        "lambda",
+        "global",
+        "nonlocal",
+        "imports",
+        "with",
+        "decorators",
+        "advanced_arguments"
+      ],
+      "max_loop_depth": 0,
+      "default_question_count": 4,
+      "default_duration_minutes": 60
+    },
+    {
+      "id": "school_loops",
+      "label": "תיכון · לולאות ומעקב",
+      "audience": "תיכון או מבוא לתכנות",
+      "description": "while ו-for ברמת קינון אחת; אפשר לשלב כמה תנאים ותנאי מקונן בתוך אותה לולאה.",
+      "default_topics": [
+        "output",
+        "variables",
+        "arithmetic",
+        "input",
+        "strings",
+        "conditions",
+        "while",
+        "for"
+      ],
+      "default_targets": [
+        "while",
+        "for",
+        "conditions"
+      ],
+      "blocked_constructs": [
+        "break",
+        "continue",
+        "tuples",
+        "dicts",
+        "sets",
+        "comprehensions",
+        "lambda",
+        "global",
+        "nonlocal",
+        "imports",
+        "with",
+        "decorators",
+        "advanced_arguments"
+      ],
+      "max_loop_depth": 1,
+      "default_question_count": 4,
+      "default_duration_minutes": 60
+    },
+    {
+      "id": "school_lists",
+      "label": "תיכון · רשימות ומטריצות",
+      "audience": "תיכון מתקדם או קורס יסודות",
+      "description": "רשימות בלבד כמבנה נתונים; עד שלוש לולאות מקוננות, ללא פונקציות חדשות.",
+      "default_topics": [
+        "output",
+        "variables",
+        "arithmetic",
+        "input",
+        "strings",
+        "conditions",
+        "while",
+        "for",
+        "lists",
+        "nested_loops",
+        "matrices"
+      ],
+      "default_targets": [
+        "lists",
+        "matrices",
+        "nested_loops"
+      ],
+      "blocked_constructs": [
+        "break",
+        "continue",
+        "tuples",
+        "dicts",
+        "sets",
+        "comprehensions",
+        "lambda",
+        "global",
+        "nonlocal",
+        "imports",
+        "with",
+        "decorators",
+        "advanced_arguments"
+      ],
+      "max_loop_depth": 3,
+      "default_question_count": 4,
+      "default_duration_minutes": 75
+    },
+    {
+      "id": "school_functions",
+      "label": "תיכון · פעולות ורקורסיה",
+      "audience": "תיכון מתקדם או קורס מבוא אקדמי",
+      "description": "פעולות, רקורסיה והפניות לרשימות; פרמטרים רגילים בלבד. אפשר להסיר רקורסיה אם עדיין לא נלמדה.",
+      "default_topics": [
+        "output",
+        "variables",
+        "arithmetic",
+        "input",
+        "strings",
+        "conditions",
+        "while",
+        "for",
+        "lists",
+        "nested_loops",
+        "matrices",
+        "functions",
+        "recursion",
+        "mutability"
+      ],
+      "default_targets": [
+        "functions",
+        "recursion",
+        "mutability"
+      ],
+      "blocked_constructs": [
+        "break",
+        "continue",
+        "tuples",
+        "dicts",
+        "sets",
+        "comprehensions",
+        "lambda",
+        "global",
+        "nonlocal",
+        "imports",
+        "with",
+        "decorators",
+        "advanced_arguments"
+      ],
+      "max_loop_depth": 3,
+      "default_question_count": 4,
+      "default_duration_minutes": 90
+    },
+    {
+      "id": "school_oop",
+      "label": "תיכון · מחלקות וירושה",
+      "audience": "תיכון מתקדם או קורס מבוא אקדמי",
+      "description": "מחלקות, מצב אובייקט, מתודות וירושה במסגרת רשימות בלבד; ללא decorators או ירושה מופשטת.",
+      "default_topics": [
+        "output",
+        "variables",
+        "arithmetic",
+        "input",
+        "strings",
+        "conditions",
+        "while",
+        "for",
+        "lists",
+        "nested_loops",
+        "matrices",
+        "functions",
+        "recursion",
+        "mutability",
+        "oop",
+        "inheritance"
+      ],
+      "default_targets": [
+        "oop",
+        "inheritance",
+        "functions"
+      ],
+      "blocked_constructs": [
+        "break",
+        "continue",
+        "tuples",
+        "dicts",
+        "sets",
+        "comprehensions",
+        "lambda",
+        "global",
+        "nonlocal",
+        "imports",
+        "with",
+        "decorators",
+        "advanced_arguments"
+      ],
+      "max_loop_depth": 3,
+      "default_question_count": 4,
+      "default_duration_minutes": 90
+    },
+    {
+      "id": "university_core",
+      "label": "אקדמיה · Python ליבה",
+      "audience": "קורס מבוא אקדמי או מסלול העמקה",
+      "description": "אוספים מגוונים, פרמטרים, scope, קבצים, חריגות ותכנות מונחה עצמים; יש להתאים לסילבוס שנלמד בפועל.",
+      "default_topics": [
+        "output",
+        "variables",
+        "arithmetic",
+        "input",
+        "strings",
+        "conditions",
+        "while",
+        "for",
+        "lists",
+        "nested_loops",
+        "matrices",
+        "functions",
+        "recursion",
+        "tuples",
+        "dicts",
+        "sets",
+        "comprehensions",
+        "lambda",
+        "scope",
+        "advanced_arguments",
+        "mutability",
+        "modules",
+        "files",
+        "exceptions",
+        "builtins",
+        "oop",
+        "inheritance"
+      ],
+      "default_targets": [
+        "functions",
+        "dicts",
+        "recursion",
+        "oop",
+        "files",
+        "exceptions"
+      ],
+      "blocked_constructs": [],
+      "max_loop_depth": 3,
+      "default_question_count": 6,
+      "default_duration_minutes": 120
+    },
+    {
+      "id": "university_advanced",
+      "label": "אקדמיה · Python מתקדם",
+      "audience": "קורס מתקדם או לומדים מנוסים",
+      "description": "פרוטוקולים, MRO, הפשטה וניתוח אלגוריתמים. ההיקף מבוסס על החומר הקיים ואינו תחליף לסילבוס קורס מלא.",
+      "default_topics": [
+        "output",
+        "variables",
+        "arithmetic",
+        "input",
+        "strings",
+        "conditions",
+        "while",
+        "for",
+        "lists",
+        "nested_loops",
+        "matrices",
+        "functions",
+        "recursion",
+        "tuples",
+        "dicts",
+        "sets",
+        "comprehensions",
+        "lambda",
+        "scope",
+        "advanced_arguments",
+        "mutability",
+        "modules",
+        "files",
+        "exceptions",
+        "builtins",
+        "oop",
+        "inheritance",
+        "advanced_oop",
+        "iterators",
+        "algorithms"
+      ],
+      "default_targets": [
+        "advanced_oop",
+        "iterators",
+        "algorithms",
+        "recursion"
+      ],
+      "blocked_constructs": [],
+      "max_loop_depth": 3,
+      "default_question_count": 4,
+      "default_duration_minutes": 120
+    },
+    {
+      "id": "data_analysis",
+      "label": "נתונים · NumPy ו-pandas",
+      "audience": "תיכון מתקדם, אקדמיה או מסלול יישומי",
+      "description": "מערכים וטבלאות, ניקוי, צבירה, מיזוגים והתפלגויות. מסלול עצמאי שאינו מניח ירושה או רקורסיה.",
+      "default_topics": [
+        "output",
+        "variables",
+        "arithmetic",
+        "input",
+        "strings",
+        "conditions",
+        "while",
+        "for",
+        "lists",
+        "nested_loops",
+        "matrices",
+        "functions",
+        "tuples",
+        "dicts",
+        "modules",
+        "builtins",
+        "numpy",
+        "numpy_random",
+        "numpy_ufunc",
+        "pandas"
+      ],
+      "default_targets": [
+        "numpy",
+        "numpy_random",
+        "numpy_ufunc",
+        "pandas"
+      ],
+      "blocked_constructs": [],
+      "max_loop_depth": 3,
+      "default_question_count": 4,
+      "default_duration_minutes": 120
+    },
+    {
+      "id": "data_visualization",
+      "label": "נתונים · המחשה ופרשנות",
+      "audience": "מסלול ניתוח נתונים או אקדמיה",
+      "description": "Matplotlib ו-Seaborn, בחירת תרשים, תוויות ופרשנות; יש להבחין בין תקינות קוד לאיכות הסבר.",
+      "default_topics": [
+        "output",
+        "variables",
+        "arithmetic",
+        "input",
+        "strings",
+        "conditions",
+        "while",
+        "for",
+        "lists",
+        "nested_loops",
+        "matrices",
+        "functions",
+        "tuples",
+        "dicts",
+        "modules",
+        "builtins",
+        "numpy",
+        "numpy_random",
+        "numpy_ufunc",
+        "pandas",
+        "matplotlib",
+        "seaborn"
+      ],
+      "default_targets": [
+        "matplotlib",
+        "seaborn",
+        "pandas"
+      ],
+      "blocked_constructs": [],
+      "max_loop_depth": 3,
+      "default_question_count": 4,
+      "default_duration_minutes": 120
+    },
+    {
+      "id": "engineering_projects",
+      "label": "יישום · חשיבה הנדסית",
+      "audience": "תיכון או סדנת פרויקטים",
+      "description": "דרישות, תכנון, בדיקות ושינויי דרישות באמצעות לולאות ורשימות בלבד. פונקציות, מחלקות ו-Git אינם נדרשים מראש.",
+      "default_topics": [
+        "output",
+        "variables",
+        "arithmetic",
+        "input",
+        "strings",
+        "conditions",
+        "while",
+        "for",
+        "lists",
+        "nested_loops",
+        "matrices",
+        "projects"
+      ],
+      "default_targets": [
+        "projects",
+        "lists",
+        "conditions"
+      ],
+      "blocked_constructs": [
+        "break",
+        "continue",
+        "tuples",
+        "dicts",
+        "sets",
+        "comprehensions",
+        "lambda",
+        "global",
+        "nonlocal",
+        "imports",
+        "with",
+        "decorators",
+        "advanced_arguments"
+      ],
+      "max_loop_depth": 3,
+      "default_question_count": 4,
+      "default_duration_minutes": 120
+    }
+  ],
+  "difficulties": [
+    {
+      "id": 1,
+      "label": "בסיס",
+      "description": "מטרה יחידה ויישום ישיר של רעיון שנלמד; ניסוח קצר וקלטים פשוטים."
+    },
+    {
+      "id": 2,
+      "label": "תרגול",
+      "description": "כמה צעדים תלויים או שני רעיונות מוכרים; בדיקת גבול מפורשת."
+    },
+    {
+      "id": 3,
+      "label": "שילוב",
+      "description": "שילוב רעיונות, בחירת ייצוג או כמה ענפים; נדרש לנמק ולבדוק מקרי קצה."
+    },
+    {
+      "id": 4,
+      "label": "העמקה",
+      "description": "תכנון עצמאי, מעקב מצב מורכב, איתור כשל או השוואת חלופות בתוך החומר המותר."
+    },
+    {
+      "id": 5,
+      "label": "אתגר",
+      "description": "סינתזה, הכללה, נימוק נכונות או פשרה בין אילוצים; אין להוסיף תחביר שלא נלמד כדי להקשות."
+    }
+  ]
+}
