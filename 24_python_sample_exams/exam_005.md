@@ -10,7 +10,7 @@
 
 **ניקוד:** 100 נקודות
 
-[המבחן הקודם](exam_004.md) | [כל מבחני הדוגמה](README.md) | [המבחן הבא](exam_006.md)
+[המבחן הקודם](exam_004.md) | [כל מבחני הדוגמה](README.md) | [המבחן הבא](exam_006.md) | [לפתרון המלא](solution_005.md)
 
 ---
 
@@ -299,6 +299,6 @@ most_popular_treatment(customers, treatments)  # ["Haircut"]
 
 ---
 
-[המבחן הקודם](exam_004.md) | [כל מבחני הדוגמה](README.md) | [המבחן הבא](exam_006.md)
+[המבחן הקודם](exam_004.md) | [כל מבחני הדוגמה](README.md) | [המבחן הבא](exam_006.md) | [לפתרון המלא](solution_005.md)
 
 </div>
