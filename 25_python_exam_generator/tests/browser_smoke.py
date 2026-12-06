@@ -125,7 +125,7 @@ def main():
                 page.route(f"**/api/exams/{exam['id']}", lambda route: route.fulfill(status=200, content_type="application/json", body=json.dumps(malicious)))
                 page.locator("#history-toggle").click()
                 page.locator(".history-card").first.click()
-                page.wait_for_function("document.querySelector('.question-prompt')?.textContent.includes('<script>')")
+                expect(page.locator(".question-prompt").first).to_contain_text("<script>")
                 assert not page.evaluate("Boolean(window.unwantedExecution)")
                 expect(page.locator(".question-prompt script")).to_have_count(0)
 
@@ -168,7 +168,7 @@ def main():
                 imported_exam = imported.value.json()["exam"]
                 assert imported_exam["config"]["provider"] == "import"
                 assert imported_exam["variants"][0]["questions"][0]["validation"]["status"] == "static_only"
-                page.wait_for_function("document.querySelectorAll('.question-card').length === 1")
+                expect(page.locator(".question-card")).to_have_count(1)
                 expect(page.locator("#config-fields")).to_be_enabled()
                 expect(page.locator("#history-count")).to_have_text("2")
                 assert page.locator("#exam-warnings").inner_text()
