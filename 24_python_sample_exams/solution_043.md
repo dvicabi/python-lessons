@@ -195,8 +195,10 @@ def main():
     assert (values) == ([1, 7, 2, 9, 4]), "reverse_list_section state example 18"
     numbers = [3, 5, 1, 0, 8, 2, 0, 0, 7, 9]
     assert (reverse_nonzero_segments(numbers)) == (3), "reverse_nonzero_segments example 19"
+    assert (numbers) == ([1, 5, 3, 0, 2, 8, 0, 0, 9, 7]), "reverse_nonzero_segments state extra example 1"
     numbers = [0, -1, 0, 4, 4, 0, 3]
     assert (reverse_nonzero_segments(numbers)) == (1), "reverse_nonzero_segments example 20"
+    assert (numbers) == ([0, -1, 0, 4, 4, 0, 3]), "reverse_nonzero_segments state extra example 2"
     assert (reverse_nonzero_segments([])) == (0), "reverse_nonzero_segments example 21"
     assert (reverse_nonzero_segments([0, 0])) == (0), "reverse_nonzero_segments example 22"
     assert (reverse_nonzero_segments([7])) == (0), "reverse_nonzero_segments example 23"
