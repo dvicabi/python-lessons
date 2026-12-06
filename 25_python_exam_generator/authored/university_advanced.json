@@ -1,0 +1,483 @@
+{
+  "config": {
+    "title": "אקדמיה · Python מתקדם · מבחן עומק",
+    "profile": "university_advanced",
+    "topics": [
+      "advanced_oop",
+      "iterators",
+      "algorithms",
+      "recursion"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for",
+      "lists",
+      "nested_loops",
+      "matrices",
+      "functions",
+      "recursion",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "scope",
+      "advanced_arguments",
+      "mutability",
+      "modules",
+      "files",
+      "exceptions",
+      "builtins",
+      "oop",
+      "inheritance",
+      "advanced_oop",
+      "iterators",
+      "algorithms"
+    ],
+    "kinds": [
+      "trace",
+      "debug",
+      "write"
+    ],
+    "difficulty_min": 1,
+    "difficulty_max": 5,
+    "question_count": 6,
+    "duration_minutes": 175,
+    "total_points": 100,
+    "seed": "authored-v1-university_advanced",
+    "provider": "import",
+    "variants": 1,
+    "blocked_constructs": [],
+    "max_loop_depth": 3,
+    "avoid_history": false,
+    "context": ""
+  },
+  "variants": [
+    {
+      "label": "A",
+      "questions": [
+        {
+          "family_id": "authored_university_advanced_cooperative_pipeline",
+          "topic": "advanced_oop",
+          "concepts": [
+            "advanced_oop",
+            "inheritance",
+            "lists",
+            "oop",
+            "strings",
+            "variables"
+          ],
+          "kind": "trace",
+          "difficulty": 4,
+          "title": "סדר ירושה הוא חלק מחוזה העיבוד",
+          "prompt": "פתרו על הנייר, ללא הרצת הקוד.\n\nא. בנו בעצמכם טבלת מעקב של value ושל trail לכל כניסה וחזרה ממתודה, וכתבו את ארבע שורות הפלט המדויקות.\n\nב. כתבו את סדר חיפוש המתודות עבור כל אחת משתי מחלקות הצינור. הסבירו מדוע super בתוך Add אינו תמיד מפנה ל־Base.\n\nג. אם מחליפים רק את הקריאה super().transform בתוך Add בקריאה Base.transform(self, value + 3, trail), איזו שכבה תידלג ב־AddThenDouble? הסבירו את הפגיעה בהרכבה שיתופית.\n\nד. הציעו בדיקה שאינה מסתפקת בתוצאה המספרית, אלא גם מגלה דילוג על שכבה.",
+          "starter_code": "class Base:\n    def transform(self, value, trail):\n        trail.append(\"base:\" + str(value))\n        return value\n\nclass Add(Base):\n    def transform(self, value, trail):\n        trail.append(\"add:\" + str(value))\n        result = super().transform(value + 3, trail)\n        trail.append(\"add-done\")\n        return result\n\nclass Double(Base):\n    def transform(self, value, trail):\n        trail.append(\"double:\" + str(value))\n        result = super().transform(value * 2, trail)\n        trail.append(\"double-done\")\n        return result\n\nclass AddThenDouble(Add, Double):\n    pass\n\nclass DoubleThenAdd(Double, Add):\n    pass\n\nfirst = []\nsecond = []\nprint(AddThenDouble().transform(5, first))\nprint(first)\nprint(DoubleThenAdd().transform(5, second))\nprint(second)\n",
+          "sample_input": "",
+          "solution_code": "class Base:\n    def transform(self, value, trail):\n        trail.append(\"base:\" + str(value))\n        return value\n\nclass Add(Base):\n    def transform(self, value, trail):\n        trail.append(\"add:\" + str(value))\n        result = super().transform(value + 3, trail)\n        trail.append(\"add-done\")\n        return result\n\nclass Double(Base):\n    def transform(self, value, trail):\n        trail.append(\"double:\" + str(value))\n        result = super().transform(value * 2, trail)\n        trail.append(\"double-done\")\n        return result\n\nclass AddThenDouble(Add, Double):\n    pass\n\nclass DoubleThenAdd(Double, Add):\n    pass\n\nfirst = []\nsecond = []\nprint(AddThenDouble().transform(5, first))\nprint(first)\nprint(DoubleThenAdd().transform(5, second))\nprint(second)\n",
+          "expected_stdout": "16\n['add:5', 'double:8', 'base:16', 'double-done', 'add-done']\n13\n['double:5', 'add:10', 'base:13', 'add-done', 'double-done']\n",
+          "check_stdout": true,
+          "answer": "16\n['add:5', 'double:8', 'base:16', 'double-done', 'add-done']\n13\n['double:5', 'add:10', 'base:13', 'add-done', 'double-done']",
+          "explanation": "סדר המחלקות הראשון הוא AddThenDouble, Add, Double, Base, object. Add מעבירה 8 ל־Double, Double מעבירה 16 ל־Base, והחזרות נרשמות בסדר הפוך. סדר המחלקות השני הוא DoubleThenAdd, Double, Add, Base, object. כאן Double מעבירה 10 ל־Add שמוסיפה 3, ולכן מתקבל 13. super ממשיך אחרי המחלקה שבה נכתבה המתודה בתוך סדר חיפוש המתודות של האובייקט בפועל. קריאה מפורשת ל־Base מתוך Add מדלגת על Double בצינור הראשון; בדיקת trail מגלה זאת גם בקלט שבו שתי דרכי חישוב עשויות להתלכד.",
+          "hints": [
+            "כתבו קודם את סדר המחלקות, ואז עברו על הקריאות.",
+            "יש להבחין בין פעולות לפני super לבין פעולות שמתרחשות בזמן החזרה.",
+            "בצינור הראשון התוספת קודמת להכפלה; בצינור השני הסדר מתהפך."
+          ],
+          "mistakes": [
+            "פירוש super כ״האב שמופיע בכותרת המחלקה״ אינו מספיק בירושה מרובה.",
+            "רישום add-done לפני החזרה מהמתודה הבאה משנה את סדר הפלט.",
+            "תוצאה מספרית נכונה לבדה אינה מוכיחה שכל השכבות הופעלו."
+          ],
+          "alternatives": [
+            "אפשר להרכיב פונקציות במפורש במקום ירושה מרובה. סדר ההרכבה עדיין חלק מהחוזה ויש לבדוק אותו."
+          ],
+          "rubric": [
+            {
+              "criterion": "מעקב ופלט מדויק",
+              "weight": 40
+            },
+            {
+              "criterion": "הסבר MRO ו־super",
+              "weight": 30
+            },
+            {
+              "criterion": "ניתוח הדילוג",
+              "weight": 20
+            },
+            {
+              "criterion": "בדיקת מסלול עצמאית",
+              "weight": 10
+            }
+          ],
+          "tests": [
+            {
+              "name": "קלט נוסף ובדיקת מסלול",
+              "code": "trace = []\nassert AddThenDouble().transform(-3, trace) == 0\nassert trace == [\"add:-3\", \"double:0\", \"base:0\", \"double-done\", \"add-done\"]\ntrace2 = []\nassert DoubleThenAdd().transform(0, trace2) == 3\nassert trace2 == [\"double:0\", \"add:0\", \"base:3\", \"add-done\", \"double-done\"]\n"
+            }
+          ],
+          "estimated_minutes": 20,
+          "choices": [],
+          "correct_choice": -1
+        },
+        {
+          "family_id": "authored_university_advanced_independent_windows",
+          "topic": "iterators",
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "exceptions",
+            "for",
+            "iterators",
+            "lists",
+            "oop",
+            "tuples",
+            "variables"
+          ],
+          "kind": "debug",
+          "difficulty": 4,
+          "title": "שני קוראים לאותו אוסף חלונות",
+          "prompt": "WindowSeries(values, width) הוא אוסף חלונות רציפים באורך width. כל חלון מוחזר כ־tuple. width הוא מספר שלם. ברוחב שאינו חיובי יש להעלות ValueError; ברוחב חיובי גדול מאורך הנתונים אין חלונות.\n\nא. הקוד הנתון מחזיר את עצמו כאיטרטור. הדגימו כשל בשתי סריקות עוקבות ובשני איטרטורים שנצרכים לסירוגין.\n\nב. תקנו כך שכל iter(series) יחזיר סריקה עצמאית. האוסף ישמור צילום רדוד של values בזמן הבנייה, כך ששינוי רשימת המקור לא יוסיף איברים לסריקות.\n\nג. הסבירו את ההבדל בין אוסף שניתן לסריקה חוזרת לבין איטרטור חד־פעמי.\n\nד. נתחו זיכרון נוסף בזמן סריקה בלי להמיר מראש את כל החלונות לרשימה. התייחסו לעלות העתקת חלון בגודל width.",
+          "starter_code": "class WindowSeries:\n    def __init__(self, values, width):\n        self._values = values\n        self._width = width\n        self._position = 0\n\n    def __iter__(self):\n        return self\n\n    def __next__(self):\n        if self._position + self._width > len(self._values):\n            raise StopIteration\n        start = self._position\n        self._position += 1\n        return tuple(self._values[start:start + self._width])\n",
+          "sample_input": "",
+          "solution_code": "class WindowSeries:\n    def __init__(self, values, width):\n        if width < 1:\n            raise ValueError(\"width must be positive\")\n        self._values = list(values)\n        self._width = width\n\n    def __iter__(self):\n        for index in range(len(self._values) - self._width + 1):\n            yield tuple(self._values[index:index + self._width])\n",
+          "expected_stdout": "",
+          "check_stdout": false,
+          "answer": "האוסף שומר רק את הנתונים והרוחב. כל קריאה ל־__iter__ יוצרת generator עם אינדקס סריקה משלו.",
+          "explanation": "בקוד השגוי _position שייך לאוסף, ולכן שני צרכנים מתחרים על אותו מצב. גם סריקה שנייה מתחילה אחרי הסוף. הפתרון מעביר את מצב הסריקה למסגרת של generator חדש. רשימת המקור מועתקת בבנאי ולכן שינוי אורכה לא משנה את האוסף; זו העתקה רדודה, ואיברים משתנים עצמם עדיין עשויים להיות משותפים. האוסף עולה O(n) זיכרון, ולכל סריקה מצב קבוע וחלון מוחזר באורך w. כאשר w<=n, יצירת n-w+1 חלונות עולה O((n-w+1)w); אין לטעון ל־O(n) אם w אינו קבוע.",
+          "hints": [
+            "מי מחזיק כרגע במיקום הסריקה?",
+            "יצירת generator בתוך __iter__ נותנת לכל קריאה מסגרת נפרדת.",
+            "מספר התחלות החלון האפשריות הוא max(0, n-width+1)."
+          ],
+          "mistakes": [
+            "איפוס _position בתוך __iter__ פותר סריקה שנייה אך עדיין שובר שתי סריקות מקבילות.",
+            "החזרת חתיכת list אינה מקיימת את סוג הפלט tuple.",
+            "העתקת רשימת המקור אינה העתקה עמוקה של איבריה."
+          ],
+          "alternatives": [
+            "אפשר לכתוב מחלקת WindowIterator נפרדת עם __next__; כל __iter__ תיצור מופע חדש שמצביע לצילום הנתונים."
+          ],
+          "rubric": [
+            {
+              "criterion": "אבחון מצב משותף",
+              "weight": 25
+            },
+            {
+              "criterion": "איטרטורים עצמאיים וחלונות נכונים",
+              "weight": 35
+            },
+            {
+              "criterion": "צילום קלט ומקרי קצה",
+              "weight": 20
+            },
+            {
+              "criterion": "הסבר פרוטוקול ועלות",
+              "weight": 20
+            }
+          ],
+          "tests": [
+            {
+              "name": "סריקות עצמאיות",
+              "code": "source = [1, 2, 3, 4]\nseries = WindowSeries(source, 2)\nsource.append(5)\nleft, right = iter(series), iter(series)\nassert next(left) == (1, 2)\nassert next(left) == (2, 3)\nassert next(right) == (1, 2)\nassert list(series) == [(1, 2), (2, 3), (3, 4)]\nassert list(series) == [(1, 2), (2, 3), (3, 4)]\n"
+            },
+            {
+              "name": "רוחב וקלט ריק",
+              "code": "assert list(WindowSeries([], 1)) == []\nassert list(WindowSeries([7], 2)) == []\nassert list(WindowSeries([7], 1)) == [(7,)]\ntry:\n    WindowSeries([1], 0)\nexcept ValueError:\n    pass\nelse:\n    raise AssertionError(\"nonpositive width accepted\")\n"
+            }
+          ],
+          "estimated_minutes": 25,
+          "choices": [],
+          "correct_choice": -1
+        },
+        {
+          "family_id": "authored_university_advanced_weighted_interval_sweep",
+          "topic": "algorithms",
+          "concepts": [
+            "algorithms",
+            "arithmetic",
+            "builtins",
+            "conditions",
+            "dicts",
+            "for",
+            "functions",
+            "lists",
+            "tuples",
+            "variables"
+          ],
+          "kind": "write",
+          "difficulty": 5,
+          "title": "עומס שיא על קטעים חצי פתוחים",
+          "prompt": "כל פעילות מיוצגת בשלשה (start, stop, weight), כאשר start < stop ו־weight חיובי. הפעילות חלה בקטע [start, stop): ברגע stop היא כבר אינה פעילה. כל הנתונים שלמים.\n\nא. כתבו peak_load(intervals) המחזירה (peak, spans), כאשר peak הוא סכום המשקלים המרבי ו־spans היא רשימת כל קטעי הזמן המרביים שבהם עומס זה מתקיים. יש לאחד קטעים צמודים בעלי אותו עומס שיא. בקלט ריק החזירו (0, []).\n\nב. אין לסרוק כל דקה; הפרשי זמנים עשויים להיות גדולים מאוד. מותר למיין את נקודות השינוי.\n\nג. הראו מדוע טיפול בתחילת פעילות לפני סיום פעילות באותו זמן עלול ליצור שיא מדומה.\n\nד. נתחו זמן וזיכרון והציגו בדיקות לשני שיאים נפרדים, החלפה באותו רגע ופעילויות חופפות זהות.",
+          "starter_code": "",
+          "sample_input": "",
+          "solution_code": "def peak_load(intervals):\n    changes = {}\n    for start, stop, weight in intervals:\n        changes[start] = changes.get(start, 0) + weight\n        changes[stop] = changes.get(stop, 0) - weight\n    times = sorted(changes)\n    load = 0\n    peak = 0\n    spans = []\n    for index in range(len(times) - 1):\n        start = times[index]\n        stop = times[index + 1]\n        load += changes[start]\n        if load > peak:\n            peak = load\n            spans = [(start, stop)]\n        elif load == peak and peak > 0:\n            if spans and spans[-1][1] == start:\n                spans[-1] = (spans[-1][0], stop)\n            else:\n                spans.append((start, stop))\n    return peak, spans\n",
+          "expected_stdout": "",
+          "check_stdout": false,
+          "answer": "מרכזים שינוי נטו לכל זמן, סורקים זמנים ממוינים, ומשייכים את העומס לאחר השינוי לקטע עד נקודת השינוי הבאה.",
+          "explanation": "העומס קבוע בין כל שתי נקודות שינוי עוקבות. איחוד כל האירועים באותו זמן מיישם את החוזה החצי פתוח בלי לבחון מצב ביניים שאינו נמשך זמן. כשמתגלה שיא גבוה יותר מוחקים את קטעי השיא הקודם. בשוויון מוסיפים קטע, או מאריכים את הקודם אם הוא צמוד. עבור n פעילויות יש לכל היותר 2n נקודות שינוי: בניית השינויים O(n) בממוצע, המיון O(n log n) והסריקה O(n). הזיכרון O(n). למשל שתי פעילויות משקל 3 ב־[0,2) וב־[2,4) נותנות עומס 3 רציף, ולא 6 ברגע 2.",
+          "hints": [
+            "באילו זמנים בכלל יכול העומס להשתנות?",
+            "מילון של תוספות והפחתות באותו זמן מבטל את הצורך לקבוע סדר בתוך רגע.",
+            "שמרו רשימת קטעים של השיא הנוכחי; שיא חדש מחליף אותה."
+          ],
+          "mistakes": [
+            "סכימת התחלות לפני סיומים יוצרת שיא שאינו קיים בקטע זמן כלשהו.",
+            "שמירת כל שיא ביניים מחזירה קטעים שאינם שיא סופי.",
+            "סריקת כל דקה תלויה בטווח הזמנים ולא במספר הפעילויות."
+          ],
+          "alternatives": [
+            "אפשר לשמור רשימת אירועים ממוינת ולרכז רצפים של זמן זהה. גם שם יש לעדכן את העומס רק לאחר איחוד כל האירועים באותו זמן."
+          ],
+          "rubric": [
+            {
+              "criterion": "אלגוריתם אירועים וחוזה חצי פתוח",
+              "weight": 35
+            },
+            {
+              "criterion": "כל קטעי השיא ואיחוד צמידות",
+              "weight": 25
+            },
+            {
+              "criterion": "סיבוכיות ללא סריקת הטווח",
+              "weight": 20
+            },
+            {
+              "criterion": "בדיקות וטיעון נכונות",
+              "weight": 20
+            }
+          ],
+          "tests": [
+            {
+              "name": "קטעי שיא ואיחוד צמידות",
+              "code": "assert peak_load([(0, 4, 2), (2, 6, 1), (6, 8, 3)]) == (3, [(2, 4), (6, 8)])\nassert peak_load([(0, 2, 3), (2, 4, 3)]) == (3, [(0, 4)])\nassert peak_load([(1, 5, 2), (1, 5, 2)]) == (4, [(1, 5)])\nassert peak_load([]) == (0, [])\n"
+            },
+            {
+              "name": "אורקל עצמאי בטווח קטן",
+              "code": "import random\nrng = random.Random(91)\nfor trial in range(35):\n    intervals = []\n    for item in range(rng.randrange(1, 8)):\n        start = rng.randrange(-3, 5)\n        intervals.append((start, rng.randrange(start + 1, 8), rng.randrange(1, 5)))\n    loads = [(t, sum(w for a, b, w in intervals if a <= t < b)) for t in range(-3, 8)]\n    expected_peak = max(value for _, value in loads)\n    expected_cells = [t for t, value in loads if value == expected_peak]\n    peak, spans = peak_load(intervals)\n    actual_cells = [t for a, b in spans for t in range(a, b)]\n    assert peak == expected_peak and actual_cells == expected_cells\n"
+            }
+          ],
+          "estimated_minutes": 35,
+          "choices": [],
+          "correct_choice": -1
+        },
+        {
+          "family_id": "authored_university_advanced_multiset_schedules",
+          "topic": "recursion",
+          "concepts": [
+            "arithmetic",
+            "builtins",
+            "conditions",
+            "dicts",
+            "for",
+            "functions",
+            "recursion",
+            "tuples",
+            "variables"
+          ],
+          "kind": "write",
+          "difficulty": 5,
+          "title": "ספירת סדרים בלי שכנים מאותו סוג",
+          "prompt": "counts הוא tuple של מספרים שלמים אי־שליליים. counts[i] מציין כמה פעולות זהות מסוג i חייבות להופיע בלוח עבודה. שתי פעולות מאותו סוג אינן יכולות להיות צמודות. פעולות מאותו סוג אינן נבדלות זו מזו.\n\nא. כתבו count_schedules(counts) הסופרת לוחות חוקיים בלי לבנות את הלוחות עצמם. עבור counts=(2,1) יש לוח חוקי יחיד; עבור כל הספירות אפס יש לוח ריק יחיד.\n\nב. השתמשו ברקורסיה עם זיכרון תוצאות. הגדירו מהו מצב, מדוע צריך לזכור גם את הסוג האחרון, ומדוע ספירת כל מופע כזהות נפרדת גורמת לספירת יתר.\n\nג. הציגו דוגמה לתת־בעיה שניתנת לשימוש חוזר.\n\nד. תנו חסם למספר המצבים כפונקציה של הספירות ומספר הסוגים. התייחסו גם לעלות בניית tuple חדש.",
+          "starter_code": "",
+          "sample_input": "",
+          "solution_code": "def count_schedules(counts):\n    memo = {}\n\n    def solve(remaining, last):\n        key = (remaining, last)\n        if key in memo:\n            return memo[key]\n        if sum(remaining) == 0:\n            return 1\n        total = 0\n        for kind in range(len(remaining)):\n            if kind != last and remaining[kind] > 0:\n                next_counts = remaining[:kind] + (remaining[kind] - 1,) + remaining[kind + 1:]\n                total += solve(next_counts, kind)\n        memo[key] = total\n        return total\n\n    return solve(counts, -1)\n",
+          "expected_stdout": "",
+          "check_stdout": false,
+          "answer": "המצב הוא (ספירות שנותרו, סוג אחרון). מכל מצב בוחרים סוג מותר פעם אחת, ולא מזהה של מופע.",
+          "explanation": "בסיס הרקורסיה מחזיר 1 מפני שהמשך ריק הוא השלמה חוקית אחת. מצב עם ספירה חיובית אך ללא סוג מותר מחזיר 0. שני קידומות שונות שמותירות אותן ספירות ואותו סוג אחרון חולקות את מספר ההמשכים; לכן מפתח הזיכרון מספיק. לדוגמה, מתוך counts=(2,1,1), הקידומות (0,1,2) ו־(1,0,2) משאירות remaining=(1,0,0) ו־last=2, ולכן חולקות אותה תת־בעיה. אם יש k סוגים ו־P הוא מכפלת (counts[i]+1), קיימים לכל היותר (k+1)P מצבים. בכל מצב נבחנות עד k בחירות, ובניית tuple עולה O(k); חסם גס הוא O(k²(k+1)P) זמן ו־O(k(k+1)P) אחסון מפתחות. עומק הקריאות אינו עולה על סכום הספירות. אלו חסמים, לא טענה שכל המצבים נגישים.",
+          "hints": [
+            "מה צריך לדעת על הקידומת כדי להחליט איזה סוג מותר לבחור עכשיו?",
+            "מופעים זהים מאותו סוג מובילים לאותו מצב הבא, ולכן אין לבחור ביניהם בנפרד.",
+            "השתמשו ב־tuple ספירות ובסוג האחרון כמפתח מילון."
+          ],
+          "mistakes": [
+            "זיכרון לפי הספירות בלבד מערבב מצבים עם איסורים שונים.",
+            "החזרת 0 עבור ההמשך הריק מבטלת כל לוח שהושלם.",
+            "מכפלה במספר המופעים שנותרו סופרת מופעים זהים כמובחנים."
+          ],
+          "alternatives": [
+            "אפשר לבנות טבלת תכנות דינמי לפי מספר הפעולות שנותרו. גרסת הרקורסיה מגיעה רק למצבים שנדרשים בפועל."
+          ],
+          "rubric": [
+            {
+              "criterion": "מצב ובסיס הרקורסיה",
+              "weight": 30
+            },
+            {
+              "criterion": "מניעת ספירת יתר וזיכרון תוצאות",
+              "weight": 30
+            },
+            {
+              "criterion": "מקרי קצה ואורקל קטן",
+              "weight": 20
+            },
+            {
+              "criterion": "חסמי מצבים ועלות",
+              "weight": 20
+            }
+          ],
+          "tests": [
+            {
+              "name": "ספירות קטנות ופינות",
+              "code": "assert count_schedules((2, 1)) == 1\nassert count_schedules((1, 1, 1)) == 6\nassert count_schedules((3, 1)) == 0\nassert count_schedules((0, 0)) == 1\nassert count_schedules(()) == 1\nassert count_schedules((2, 2)) == 2\n"
+            },
+            {
+              "name": "השוואה למנייה עצמאית",
+              "code": "from itertools import permutations\nfor counts in [(2, 1, 1), (2, 2, 1), (0, 2, 1)]:\n    symbols = []\n    for kind, count in enumerate(counts):\n        symbols.extend([kind] * count)\n    unique = set(permutations(symbols))\n    expected = sum(all(order[i] != order[i - 1] for i in range(1, len(order))) for order in unique)\n    assert count_schedules(counts) == expected\n"
+            }
+          ],
+          "estimated_minutes": 30,
+          "choices": [],
+          "correct_choice": -1
+        },
+        {
+          "family_id": "authored_university_advanced_temporary_override",
+          "topic": "advanced_oop",
+          "concepts": [
+            "advanced_oop",
+            "conditions",
+            "dicts",
+            "exceptions",
+            "for",
+            "iterators",
+            "oop",
+            "tuples",
+            "variables"
+          ],
+          "kind": "write",
+          "difficulty": 4,
+          "title": "הגדרות זמניות שמסתיימות גם בזמן חריגה",
+          "prompt": "ממשו מנהל הקשר TemporaryOverride(mapping, updates). עם הכניסה ל־with הוא מחיל את updates על המילון ומחזיר את mapping. ביציאה הוא משחזר את הערכים הקודמים של המפתחות שב־updates, ומוחק מפתחות מתוכם שלא היו קיימים לפני הכניסה. שינויים במפתחות אחרים שבוצעו בגוף with נשמרים.\n\nא. השחזור חייב לפעול גם אם הגוף מעלה חריגה, והחריגה חייבת להמשיך החוצה.\n\nב. תמכו במנהלי הקשר שונים המקוננים זה בזה על אותו מילון. אין חובה לתמוך בכניסה חוזרת לאותו מופע בעודו פעיל; יש לדחות אותה ב־RuntimeError.\n\nג. אחרי יציאה מותר להשתמש שוב במופע. updates תועתק בזמן הבנייה.\n\nד. הסבירו מדוע None אינו סמן מספיק למפתח שלא היה קיים. החוזה משחזר הפניות לערכים קודמים, ואינו מבצע העתקה עמוקה של תוכנם.",
+          "starter_code": "",
+          "sample_input": "",
+          "solution_code": "class TemporaryOverride:\n    def __init__(self, mapping, updates):\n        self.mapping = mapping\n        self.updates = dict(updates)\n        self.active = False\n        self.missing = object()\n\n    def __enter__(self):\n        if self.active:\n            raise RuntimeError(\"already active\")\n        self.before = {}\n        for key in self.updates:\n            self.before[key] = self.mapping.get(key, self.missing)\n        self.mapping.update(self.updates)\n        self.active = True\n        return self.mapping\n\n    def __exit__(self, error_type, error, traceback):\n        for key, previous in self.before.items():\n            if previous is self.missing:\n                self.mapping.pop(key, None)\n            else:\n                self.mapping[key] = previous\n        self.active = False\n        return False\n",
+          "expected_stdout": "",
+          "check_stdout": false,
+          "answer": "יש לשמור מצב עבור מפתחות updates בלבד, להשתמש בסמן ייחודי לחוסר, ולהחזיר False מ־__exit__.",
+          "explanation": "__enter__ מצלם את המצב הסמוך לכניסה, ולכן מנהל פנימי מצלם את הערכים הזמניים של החיצוני ומחזיר אותם ביציאתו. הסמן object מובחן מכל ערך חוקי, כולל None. __exit__ משחזר גם מפתח שהגוף מחק ומסיר מפתח חדש גם אם הגוף החליף את ערכו. החזרת False מאפשרת לחריגה המקורית להמשיך. מפתח שאינו ב־updates אינו מצולם ולכן שינוייו נשמרים. זוהי עסקת שינוי מצומצמת למפתחות שנבחרו, ולא גלגול לאחור של כל שינוי בכל אובייקט נגיש.",
+          "hints": [
+            "יש הבדל בין ערך None לבין מפתח שאינו קיים.",
+            "שמרו צילום בזמן הכניסה, לא רק בזמן בניית האובייקט.",
+            "בדקו מה אומר הערך המוחזר מ־__exit__ על חריגה בגוף."
+          ],
+          "mistakes": [
+            "החזרת True בולעת חריגה שהקורא צריך לדעת עליה.",
+            "שחזור כל המילון מוחק שינויים במפתחות שלא נבחרו.",
+            "צילום עמוק אינו נדרש ואינו שקול לשחזור הפניות לערכים."
+          ],
+          "alternatives": [
+            "אפשר לממש מנהל הקשר באמצעות contextmanager, אך המימוש כאן דורש במפורש להבין את __enter__ ואת __exit__."
+          ],
+          "rubric": [
+            {
+              "criterion": "חוזה מנהל הקשר ושחזור",
+              "weight": 35
+            },
+            {
+              "criterion": "חריגות וקינון",
+              "weight": 30
+            },
+            {
+              "criterion": "סמן חוסר והעתקה",
+              "weight": 20
+            },
+            {
+              "criterion": "בדיקות מצב",
+              "weight": 15
+            }
+          ],
+          "tests": [
+            {
+              "name": "קינון וחריגה",
+              "code": "settings = {\"mode\": \"normal\", \"empty\": None}\nouter = TemporaryOverride(settings, {\"mode\": \"test\", \"new\": 1})\ntry:\n    with outer as current:\n        assert current is settings\n        with TemporaryOverride(settings, {\"mode\": \"inner\", \"empty\": 2}):\n            assert settings[\"mode\"] == \"inner\"\n        assert settings[\"mode\"] == \"test\" and settings[\"empty\"] is None\n        settings[\"other\"] = 7\n        del settings[\"mode\"]\n        raise ValueError(\"visible\")\nexcept ValueError as error:\n    assert str(error) == \"visible\"\nelse:\n    raise AssertionError(\"exception swallowed\")\nassert settings == {\"mode\": \"normal\", \"empty\": None, \"other\": 7}\nwith outer:\n    assert settings[\"mode\"] == \"test\"\nassert settings[\"mode\"] == \"normal\"\n"
+            },
+            {
+              "name": "עדכונים עצמאיים וכניסה חוזרת",
+              "code": "updates = {\"x\": 2}\nmapping = {\"x\": 1}\nmanager = TemporaryOverride(mapping, updates)\nupdates[\"x\"] = 9\nwith manager:\n    assert mapping[\"x\"] == 2\n    try:\n        manager.__enter__()\n    except RuntimeError:\n        pass\n    else:\n        raise AssertionError(\"active manager reentered\")\nassert mapping == {\"x\": 1}\n"
+            }
+          ],
+          "estimated_minutes": 25,
+          "choices": [],
+          "correct_choice": -1
+        },
+        {
+          "family_id": "authored_university_advanced_dependency_order",
+          "topic": "algorithms",
+          "concepts": [
+            "algorithms",
+            "conditions",
+            "dicts",
+            "exceptions",
+            "for",
+            "functions",
+            "lists",
+            "recursion",
+            "strings",
+            "variables"
+          ],
+          "kind": "write",
+          "difficulty": 5,
+          "title": "תכנון בנייה לפי תלויות וזיהוי מעגל",
+          "prompt": "deps הוא מילון: כל מפתח הוא שם רכיב וכל ערך הוא רשימת רכיבים שחייבים להיבנות לפניו. targets היא רשימת הרכיבים המבוקשים. סדר התלויות ברשימות הוא סדר הביקור הנדרש.\n\nא. כתבו build_order(deps, targets) המחזירה סדר בנייה של הרכיבים הנחוצים בלבד. כל רכיב יופיע פעם אחת וכל תלות תופיע לפני התלוי בה.\n\nב. אם רכיב נגיש אינו קיים כמפתח, העלו ValueError עם ההודעה unknown: NAME. אם קיים מעגל נגיש, העלו ValueError עם מסלול המעגל, למשל cycle: A -> B -> A.\n\nג. רכיב פגום שאינו נגיש מהיעדים אינו רלוונטי לבקשה ואינו אמור להכשיל אותה.\n\nד. הסבירו מדוע visited בוליאני אינו מספיק להבחין בין שיתוף תלות חוקי לבין מעגל. נתחו זמן וזיכרון ביחס לתת־הגרף הנגיש.",
+          "starter_code": "",
+          "sample_input": "",
+          "solution_code": "def build_order(deps, targets):\n    state = {}\n    path = []\n    order = []\n\n    def visit(name):\n        if name not in deps:\n            raise ValueError(\"unknown: \" + name)\n        if state.get(name, 0) == 1:\n            start = path.index(name)\n            raise ValueError(\"cycle: \" + \" -> \".join(path[start:] + [name]))\n        if state.get(name, 0) == 0:\n            state[name] = 1\n            path.append(name)\n            for requirement in deps[name]:\n                visit(requirement)\n            path.pop()\n            state[name] = 2\n            order.append(name)\n\n    for target in targets:\n        visit(target)\n    return order\n",
+          "expected_stdout": "",
+          "check_stdout": false,
+          "answer": "משתמשים בשלושה מצבים: טרם בוקר, נמצא במסלול הפעיל, והושלם. רכיב נוסף לפלט רק אחרי השלמת תלויותיו.",
+          "explanation": "פגישה חוזרת ברכיב שהושלם היא שיתוף חוקי ואינה מחייבת בנייה נוספת. פגישה ברכיב שעדיין במסלול הפעיל יוצרת מעגל, שאפשר להציג מחיתוך path. החיפוש מתחיל ביעדים בלבד ולכן מתעלם מחלקים לא נגישים. בסיום ביקור תקין כל תלות כבר הוכנסה לפלט, ולכן הוספת הרכיב משמרת את תנאי הסדר. בהנחת מילון בזמן ממוצע קבוע, חיפוש תקין עולה O(V+E), עם O(V) מצב, פלט ומחסנית. יצירת הודעת מעגל מוסיפה עבודה באורך המסלול שבו התגלה הכשל.",
+          "hints": [
+            "מה ההבדל בין רכיב שכבר הסתיים לבין רכיב שעדיין מחכה לתלות שלו?",
+            "הכניסו רכיב לפלט בעת חזרה מהביקור, לא בתחילת הכניסה.",
+            "מחסנית המסלול הפעיל מאפשרת להציג את המעגל ולא רק לדווח שקיים אחד."
+          ],
+          "mistakes": [
+            "קבוצה יחידה של visited עלולה להסתיר מעגל או לדווח מעגל בשיתוף תלות חוקי.",
+            "סריקת כל המילון מכשילה בקשה בגלל רכיב לא נחוץ.",
+            "הוספה לפני התלויות מחזירה סדר הפוך לחוזה."
+          ],
+          "alternatives": [
+            "אפשר להשתמש באלגוריתם המבוסס על דרגות כניסה לאחר איסוף תת־הגרף הנגיש; הצגת מסלול מעגל ספציפי תדרוש ניתוח נוסף."
+          ],
+          "rubric": [
+            {
+              "criterion": "שלושה מצבים וסדר תקין",
+              "weight": 35
+            },
+            {
+              "criterion": "שגיאות ומסלול מעגל",
+              "weight": 25
+            },
+            {
+              "criterion": "תחום נגישות ושיתוף תלויות",
+              "weight": 20
+            },
+            {
+              "criterion": "סיבוכיות ובדיקות",
+              "weight": 20
+            }
+          ],
+          "tests": [
+            {
+              "name": "תלות משותפת ורכיב לא נגיש",
+              "code": "deps = {\"app\": [\"ui\", \"engine\"], \"ui\": [\"base\"], \"engine\": [\"base\"], \"base\": [], \"unused\": [\"missing\"]}\nassert build_order(deps, [\"app\", \"ui\"]) == [\"base\", \"ui\", \"engine\", \"app\"]\nassert build_order(deps, []) == []\n"
+            },
+            {
+              "name": "מעגל ורכיב חסר",
+              "code": "for graph, targets, expected in [({\"A\": [\"B\"], \"B\": [\"A\"]}, [\"A\"], \"cycle: A -> B -> A\"), ({\"A\": [\"X\"]}, [\"A\"], \"unknown: X\"), ({\"A\": [\"A\"]}, [\"A\"], \"cycle: A -> A\")]:\n    try:\n        build_order(graph, targets)\n    except ValueError as error:\n        assert str(error) == expected\n    else:\n        raise AssertionError(\"invalid dependency accepted\")\n"
+            }
+          ],
+          "estimated_minutes": 30,
+          "choices": [],
+          "correct_choice": -1
+        }
+      ]
+    }
+  ]
+}

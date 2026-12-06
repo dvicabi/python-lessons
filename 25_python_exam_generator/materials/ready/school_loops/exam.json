@@ -1,0 +1,495 @@
+{
+  "config": {
+    "avoid_history": false,
+    "blocked_constructs": [
+      "break",
+      "continue",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "global",
+      "nonlocal",
+      "imports",
+      "with",
+      "decorators",
+      "advanced_arguments"
+    ],
+    "context": "מבחן חדש שנכתב כמכלול מדורג; פתרונות, רמזים ומחוון מופיעים בעותק המורה בלבד.",
+    "difficulty_max": 4,
+    "difficulty_min": 1,
+    "duration_minutes": 90,
+    "kinds": [
+      "trace",
+      "write",
+      "debug",
+      "complete",
+      "project"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for"
+    ],
+    "max_loop_depth": 1,
+    "profile": "school_loops",
+    "provider": "import",
+    "question_count": 6,
+    "seed": "authored-v1-school_loops",
+    "title": "תיכון · לולאות ומעקב · מבחן חשיבה ויישום",
+    "topics": [
+      "while",
+      "for",
+      "conditions"
+    ],
+    "total_points": 100,
+    "variants": 1
+  },
+  "id": "authored-school_loops-28e16ae22ebe",
+  "provenance": {
+    "kind": "repository_authored",
+    "source": "authored/school_loops.json",
+    "source_sha256": "28e16ae22ebe8cb4d13a594dea9ef014e3e22d3edcd68a326374022f1ae2371e"
+  },
+  "quality": {
+    "coverage": [
+      "while",
+      "for",
+      "conditions"
+    ],
+    "curriculum_version": 1,
+    "originality": "repository_authored",
+    "review_status": "authored",
+    "source_hash": "28e16ae22ebe8cb4d13a594dea9ef014e3e22d3edcd68a326374022f1ae2371e"
+  },
+  "schema_version": 1,
+  "title": "תיכון · לולאות ומעקב · מבחן חשיבה ויישום",
+  "variants": [
+    {
+      "estimated_minutes": 90,
+      "label": "A",
+      "questions": [
+        {
+          "alternatives": [
+            "אפשר לרשום בנפרד רצף אנרגיה אחרי הפחתה ואחרי מילוי; כך ברור מדוע הלולאה מסתיימת ב־2."
+          ],
+          "answer": "1 7\n2 6\n3 2\nSTOP 3 2\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "variables",
+            "while"
+          ],
+          "correct_choice": -1,
+          "difficulty": 2,
+          "estimated_minutes": 10,
+          "expected_stdout": "1 7\n2 6\n3 2\nSTOP 3 2\n",
+          "explanation": "במחזור הראשון נשארות 7 יחידות. בשני יורדים ל־3 ואז ממלאים ל־6. בשלישי נשארות 2, ולכן אין מחזור רביעי. סעיף ב מכיל טענה שגויה: יש לדחות אותה ולהצביע על תנאי energy>=4 שנבדק לפני הכניסה הבאה. שינוי התנאי ל־energy>4 אינו משנה את התוצאה בקלט הזה, משום שהערכים לפני כניסה הם 11, 7, 6 ולבסוף 2; אף אחד מהם אינו 4.",
+          "family_id": "authored_school_loops_cyclic_recharge",
+          "fingerprint": "6bd3316f953b3e3d8fb6214acef37fb19973a81d48c9036525318d491a404836",
+          "hints": [
+            "בדקו את תנאי הלולאה לפני כל מחזור, לא אחרי שהוחלט להיכנס.",
+            "מילוי מתרחש רק במחזור זוגי.",
+            "אל תקבלו את הטענה בסעיף ב בלי לבדוק אותה מול המעקב."
+          ],
+          "id": "A01",
+          "kind": "trace",
+          "mistakes": [
+            "מילוי אנרגיה לפני ההפחתה או בכל מחזור.",
+            "כתיבת מחזור רביעי בגלל הנחת השאלה במקום לפי תנאי הלולאה."
+          ],
+          "points": 11,
+          "prompt": "א. בנו טבלת מעקב לפי מחזורים, כולל הערכים לפני ואחרי כל תנאי, וכתבו את הפלט.\n\nב. בדקו את הטענה: ״המחזור הרביעי מתבצע אף שאחרי המחזור השלישי נותרה אנרגיה מעטה״. אשרו או הפריכו באמצעות התנאי והמעקב.\n\nג. מה משתנה במספר המחזורים אם מחליפים את תנאי הלולאה ב־energy > 4?",
+          "rubric": [
+            {
+              "criterion": "מעקב ופלט",
+              "points": 5,
+              "weight": 45
+            },
+            {
+              "criterion": "הפרכת הטענה על מחזור רביעי",
+              "points": 3,
+              "weight": 30
+            },
+            {
+              "criterion": "ניתוח שינוי תנאי הגבול",
+              "points": 3,
+              "weight": 25
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "energy = 11\ncycle = 0\nwhile energy >= 4 and cycle < 5:\n    cycle = cycle + 1\n    energy = energy - 4\n    if cycle % 2 == 0:\n        energy = energy + 3\n    print(cycle, energy)\nprint(\"STOP\", cycle, energy)\n",
+          "starter_code": "energy = 11\ncycle = 0\nwhile energy >= 4 and cycle < 5:\n    cycle = cycle + 1\n    energy = energy - 4\n    if cycle % 2 == 0:\n        energy = energy + 3\n    print(cycle, energy)\nprint(\"STOP\", cycle, energy)\n",
+          "tests": [],
+          "title": "צריכה ומילוי שאינם באותו סדר",
+          "topic": "while",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לקלוט בנפרד את המדידה הראשונה בתוך if n>0 ואז לקרוא את יתר המדידות בלולאה; נדרש עדיין טיפול מפורש ב־n=0."
+          ],
+          "answer": "בקלט הנתון הרצף 1, 2, 6, 9 הוא הארוך ביותר, ולכן הפלט 4.",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "conditions",
+            "for",
+            "input",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 18,
+          "expected_stdout": "4\n",
+          "explanation": "current מתאר רק את הרצף המסתיים במדידה הנוכחית, ו־best שומר את השיא מכל המדידות שכבר נקראו. המדידה הראשונה מתחילה רצף באורך 1. מדידה שאינה גדולה מקודמתה מתחילה רצף חדש; אחרת מאריכים את הקיים. מעדכנים את השיא ורק אז שומרים את הערך להשוואה הבאה. אין צורך לשמור את ההיסטוריה כולה, ו־n=0 משאיר את best באפס.",
+          "family_id": "authored_school_loops_rising_run",
+          "fingerprint": "45f861e02a821494371a4400aba5d6fc20920ed38a39f55a6381141e12ae987d",
+          "hints": [
+            "מספיקה המדידה הקודמת כדי להחליט אם הרצף נמשך.",
+            "רצף חדש מתחיל באורך 1, לא באורך 0.",
+            "אורך הרצף הנוכחי עשוי לרדת, אבל השיא אינו יורד."
+          ],
+          "id": "A02",
+          "kind": "write",
+          "mistakes": [
+            "ספירת כל העליות בקלט בלי לדרוש רציפות.",
+            "טיפול בשוויון כעלייה או איפוס השיא כשנקטע רצף."
+          ],
+          "points": 20,
+          "prompt": "הקלט מתחיל ב־n≥0 ואחריו n מדידות שלמות, כל אחת בשורה. יש להדפיס את אורך הרצף הרציף הארוך ביותר שבו כל מדידה גדולה ממש מקודמתה. שוויון מפסיק רצף. כאשר n=0 הדפיסו 0.\n\nא. כתבו תוכנית הקוראת את המדידות פעם אחת, בלי רשימה.\n\nב. הסבירו את ההבדל בין current לבין best.\n\nג. בדקו רצף יורד, שתי מדידות שוות ומדידה יחידה.",
+          "rubric": [
+            {
+              "criterion": "עדכון רצף נוכחי וקודם",
+              "points": 8,
+              "weight": 40
+            },
+            {
+              "criterion": "שמירת שיא וטיפול בקלט ריק",
+              "points": 7,
+              "weight": 35
+            },
+            {
+              "criterion": "נימוק ובדיקות קצה",
+              "points": 5,
+              "weight": 25
+            }
+          ],
+          "sample_input": "8\n3\n5\n5\n1\n2\n6\n9\n0\n",
+          "solution_code": "n = int(input())\ncurrent = 0\nbest = 0\nprevious = 0\nfor index in range(n):\n    value = int(input())\n    if index == 0 or value <= previous:\n        current = 1\n    else:\n        current = current + 1\n    if current > best:\n        best = current\n    previous = value\nprint(best)\n",
+          "starter_code": "",
+          "tests": [],
+          "title": "רצף מדידות שעולה בלי הפסקה",
+          "topic": "for",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר להתחיל ב־amount=0 ולקלוט בתחילת כל מחזור, ואז לעבד רק בתוך if amount!=-1; מתקבל פתרון עם תנאי נוסף."
+          ],
+          "answer": "הפתרון קולט ערך ראשון לפני הלולאה, מעבד רק ערכים שאינם סימון הסיום, וקולט את הבא בסוף המחזור. עבור 5, 7, ‎-1 הפלט 2 12.",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "conditions",
+            "input",
+            "variables",
+            "while"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 14,
+          "expected_stdout": "2 12\n",
+          "explanation": "בקוד השגוי total מקבל את 5 לפני הלולאה ואז value הראשון בתוך הלולאה הוא 7. הספירה מתחילה באפס ולכן התרומה הראשונה אינה נספרת, ולעומת זאת הסימון ‎-1 נספר ומתווסף. תוצאת הקוד השגוי היא 2 11: הספירה המספרית נשארת נכונה כי השמטת התרומה הראשונה מתקזזת עם ספירת הסימון, אך הסכום שגוי. העברת כל עיבוד התרומה אל גוף הלולאה לפני הקריאה הבאה מבטיחה שעיבוד ותקינות הסימון נבדקים על אותו ערך. אם הסימון הוא הקלט הראשון, הגוף לא פועל והפלט 0 0.",
+          "family_id": "authored_school_loops_sentinel_accounting",
+          "fingerprint": "cd60c66209236e7c75a2f84b70a28f2c25044f081ac908c789a6e1ed9c4c3c6a",
+          "hints": [
+            "סמנו איזה ערך נבדק בתנאי ואיזה ערך מצורף לסכום.",
+            "האם ‎-1 כבר נקרא לפני שמצרפים אותו לסכום?",
+            "קלט ראשון, בדיקה, עיבוד, קלט הבא הוא סדר תקין."
+          ],
+          "id": "A03",
+          "kind": "debug",
+          "mistakes": [
+            "החסרת 1 מהסכום בסוף במקום לתקן את סדר הקריאות.",
+            "שכחת קריאת הקלט הבאה ויצירת לולאה אינסופית."
+          ],
+          "points": 16,
+          "prompt": "קולטים תרומות חיוביות שלמות עד שמתקבל ‎-1. הסימון ‎-1 אינו תרומה. יש להדפיס את מספר התרומות ואת סכומן, גם אם הקלט הראשון הוא ‎-1.\n\nא. עקבו אחר הקוד השגוי עבור 5, 7, ‎-1 וזהו מדוע הסכום שגוי אף שמספר התרומות המודפס נכון. הסבירו אילו ערכים נכנסים בפועל לספירה ולסכום.\n\nב. תקנו בלי break, continue, רשימות או פונקציות.\n\nג. הסבירו היכן צריכה להימצא הקריאה שמקדמת את הלולאה.",
+          "rubric": [
+            {
+              "criterion": "מעקב ואבחון סדר הקריאות",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "תיקון מלא",
+              "points": 7,
+              "weight": 45
+            },
+            {
+              "criterion": "קלט ראשון כסימון והסבר סיום",
+              "points": 4,
+              "weight": 25
+            }
+          ],
+          "sample_input": "5\n7\n-1\n",
+          "solution_code": "amount = int(input())\ncount = 0\ntotal = 0\nwhile amount != -1:\n    count = count + 1\n    total = total + amount\n    amount = int(input())\nprint(count, total)\n",
+          "starter_code": "amount = int(input())\ncount = 0\ntotal = amount\nwhile amount != -1:\n    amount = int(input())\n    count = count + 1\n    total = total + amount\nprint(count, total)\n",
+          "tests": [],
+          "title": "סימון סיום שאינו חלק מהנתונים",
+          "topic": "while",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לעבור עם range(len(identifier)) ולקבל את הספרה לפי אינדקס; אז האינדקס עצמו מחליף את position."
+          ],
+          "answer": "עבור 0472 הסכום הוא 0+12+7+6=25 ולכן ספרת הביקורת היא 5. עבור 0, 12, 012 מתקבל בהתאמה 0, 7, 5.",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "for",
+            "input",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 13,
+          "expected_stdout": "5\n",
+          "explanation": "מיקום 0 הוא הספרה הראשונה ולכן מקבל משקל 1. כל תו מומר בנפרד למספר, מוכפל במשקל שלו ונוסף לצובר. האפס בתחילת המחרוזת אינו מוסיף לסכום, אך מזיז את משקלי כל הספרות הבאות. לכן אי אפשר להסיר אותו באמצעות המרת המזהה כולו ל־int. אפשר לחשב את השארית בסוף, לאחר הסכימה. אפשר גם לשמור שארית אחרי כל תוספת; מתקבלת אותה ספרת ביקורת.",
+          "family_id": "authored_school_loops_weighted_identifier",
+          "fingerprint": "16ca99cdba0215e228984af663bd0d69e02a55ae5933bb200514492ffc1878cd",
+          "hints": [
+            "הפרידו בין הערך המספרי של הספרה למיקום שלה.",
+            "מיקומים זוגיים בספירה שמתחילה באפס מקבלים משקל 1.",
+            "הגדילו את position אחרי עיבוד כל תו."
+          ],
+          "id": "A04",
+          "kind": "complete",
+          "mistakes": [
+            "קביעת המשקל לפי זוגיות הספרה עצמה.",
+            "המרת כל המזהה למספר ואיבוד אפסים מובילים."
+          ],
+          "points": 14,
+          "prompt": "קולטים מחרוזת לא ריקה של ספרות. המיקום הראשון מקבל משקל 1, השני 3, השלישי 1, וכן הלאה. ספרת הביקורת היא השארית של הסכום המשוקלל בחלוקה ל־10.\n\nא. השלימו את התוכנית בלי להמיר את המחרוזת כולה למספר ובלי רשימה.\n\nב. בנו מעקב לקלט הנתון והסבירו מדוע אפסים מובילים עדיין משפיעים על המיקומים.\n\nג. בדקו את המחרוזות 0, 12 ו־012.",
+          "rubric": [
+            {
+              "criterion": "בחירת משקל לפי מיקום",
+              "points": 5,
+              "weight": 35
+            },
+            {
+              "criterion": "צבירה והמרה נכונות",
+              "points": 5,
+              "weight": 35
+            },
+            {
+              "criterion": "מעקב ובדיקות אפסים מובילים",
+              "points": 4,
+              "weight": 30
+            }
+          ],
+          "sample_input": "0472\n",
+          "solution_code": "identifier = input()\ntotal = 0\nposition = 0\nfor character in identifier:\n    if position % 2 == 0:\n        weight = 1\n    else:\n        weight = 3\n    total = total + int(character) * weight\n    position = position + 1\nprint(total % 10)\n",
+          "starter_code": "identifier = input()\ntotal = 0\nposition = 0\nfor character in identifier:\n    if ...:\n        weight = 1\n    else:\n        weight = 3\n    total = ...\n    position = ...\nprint(total % 10)\n",
+          "tests": [],
+          "title": "ספרת ביקורת לפי מיקום",
+          "topic": "for",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לצבור משקל כולל שהתקבל ולבדוק total_weight+weight<=capacity; המקום הפנוי יחושב בסוף כהפרש."
+          ],
+          "answer": "עבור קיבולת 10 והמשקלים 7, 5, 3, 1: מתקבלות שתי חבילות, שתיים נדחות והמקום שנותר הוא 0.",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "for",
+            "input",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 16,
+          "expected_stdout": "2 2 0\n",
+          "explanation": "remaining מתאר את הקיבולת הפנויה לפני כל החלטה. אם המשקל קטן ממנה או שווה לה, מפחיתים את המשקל ומגדילים accepted. אחרת רק rejected גדל. לא מפחיתים דבר לפני ההחלטה כדי שלא תיווצר קיבולת שלילית. חבילה גדולה עשויה להידחות בעוד חבילה קטנה בהמשך עדיין תתאים. בכל סוף מחזור סכום המונים שווה למספר החבילות שכבר נקראו.",
+          "family_id": "authored_school_loops_atomic_load",
+          "fingerprint": "1f4365accf87e427e362dc6ed290fb5cfab3f84f3eeb348b1e3a867377a3c64a",
+          "hints": [
+            "שמרו בנפרד מצב משאבים ומוני תוצאות.",
+            "בדקו התאמה לפני עדכון המקום שנותר.",
+            "אחרי דחייה עדיין צריך לקרוא את החבילה הבאה."
+          ],
+          "id": "A05",
+          "kind": "write",
+          "mistakes": [
+            "הפחתת המשקל לפני בדיקת הקיבולת.",
+            "דחיית כל החבילות שאחרי הדחייה הראשונה."
+          ],
+          "points": 18,
+          "prompt": "קולטים קיבולת חיובית capacity, אחריה מספר חבילות n≥0 ואחריו n משקלים חיוביים. מטפלים בחבילות לפי הסדר. חבילה מתקבלת רק אם כולה נכנסת במקום שנותר; חבילה שנדחתה אינה משנה את המקום שנותר.\n\nא. הדפיסו בסוף את מספר החבילות שהתקבלו, מספר הנדחות והמקום הפנוי.\n\nב. הסבירו מדוע דחיית חבילה אינה סיבה לסיים את הלולאה.\n\nג. בדקו חבילה שמתאימה בדיוק וחבילה גדולה מדי שאחריה חבילה קטנה.",
+          "rubric": [
+            {
+              "criterion": "החלטה וקיבולת ללא שינוי בדחייה",
+              "points": 8,
+              "weight": 45
+            },
+            {
+              "criterion": "מונים וטיפול בכל הקלט",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "בדיקות קצה והסבר",
+              "points": 5,
+              "weight": 25
+            }
+          ],
+          "sample_input": "10\n4\n7\n5\n3\n1\n",
+          "solution_code": "capacity = int(input())\nn = int(input())\nremaining = capacity\naccepted = 0\nrejected = 0\nfor index in range(n):\n    weight = int(input())\n    if weight <= remaining:\n        remaining = remaining - weight\n        accepted = accepted + 1\n    else:\n        rejected = rejected + 1\nprint(accepted, rejected, remaining)\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "assert accepted + rejected == n\nassert 0 <= remaining <= capacity\n",
+              "name": "בדיקת התוצאה ומקרי קצה"
+            }
+          ],
+          "title": "קבלה או דחייה של מטען שלם",
+          "topic": "conditions",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר להשתמש ב־for על תווי המחרוזת במקום באינדקס while, אך כאן נדרש while לצורך תרגול תנאי התקדמות וסיום."
+          ],
+          "answer": "עבור (()())() מתקבלת תקינות ועומק מרבי 2. )( אינו תקין אף שמספר הפתיחות והסגירות זהה.",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "input",
+            "variables",
+            "while"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 19,
+          "expected_stdout": "VALID\n2\n",
+          "explanation": "כל פתיחה מגדילה depth וכל סגירה מקטינה אותו. עומק שלילי מצביע על סגירה ללא פתיחה קודמת, ולכן valid נשאר False גם אם העומק יחזור בהמשך לאפס. peak שומר את העומק הגדול ביותר שנצפה. בסוף דרושים גם היעדר ירידה לעומק שלילי וגם depth=0. בשורה ריקה הלולאה אינה פועלת, וזו תוצאה תקינה בעומק 0.",
+          "family_id": "authored_school_loops_parenthesis_monitor",
+          "fingerprint": "2a816f99c80ef5a3954cf825718aece035d4b3212f9d7745a8a14a7a8b428e12",
+          "hints": [
+            "חשבו כמה פתיחות עדיין לא נסגרו אחרי כל תו.",
+            "בדיקת סוף בלבד אינה חושפת סגירה מוקדמת.",
+            "ברגע שהתגלה סדר לא תקין, אין לאפס את דגל הכשל בהמשך."
+          ],
+          "id": "A06",
+          "kind": "project",
+          "mistakes": [
+            "בדיקה רק שמספר הפתיחות שווה למספר הסגירות.",
+            "החזרת valid ל־True בכל פעם ש־depth חוזר לאפס."
+          ],
+          "points": 21,
+          "prompt": "קולטים שורה המורכבת רק מהתווים ( ו־), וייתכן שהיא ריקה. רצף תקין מחייב שאף סגירה לא תקדים פתיחה ושבסוף כל הפתיחות ייסגרו.\n\nא. כתבו תוכנית עם while, ללא רשימות, שמדפיסה VALID או INVALID.\n\nב. אם הרצף תקין, הדפיסו בשורה שנייה את עומק הקינון המרבי. אם אינו תקין, אל תדפיסו עומק.\n\nג. הסבירו מדוע ספירה כוללת של פתיחות וסגירות אינה מספיקה. דרישות הבדיקה: שורה ריקה, ) (, וסוגריים מקוננים. אין רווחים בקלט; ) ( מתאר את המחרוזת )(.",
+          "rubric": [
+            {
+              "criterion": "מעקב עומק וסגירה מוקדמת",
+              "points": 9,
+              "weight": 40
+            },
+            {
+              "criterion": "עומק מרבי ופלט מותנה",
+              "points": 6,
+              "weight": 30
+            },
+            {
+              "criterion": "נימוק ובדיקות ריק וסדר הפוך",
+              "points": 6,
+              "weight": 30
+            }
+          ],
+          "sample_input": "(()())()\n",
+          "solution_code": "text = input()\nindex = 0\ndepth = 0\npeak = 0\nvalid = True\nwhile index < len(text):\n    if text[index] == \"(\":\n        depth = depth + 1\n        if depth > peak:\n            peak = depth\n    else:\n        depth = depth - 1\n        if depth < 0:\n            valid = False\n    index = index + 1\nif valid and depth == 0:\n    print(\"VALID\")\n    print(peak)\nelse:\n    print(\"INVALID\")\n",
+          "starter_code": "",
+          "tests": [],
+          "title": "בדיקת סוגריים בלי לשמור את כל ההיסטוריה",
+          "topic": "while",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "דרגות הקושי וזמני הפתרון הם הערכות הוראה ויש להתאים אותם לכיתה"
+  ]
+}

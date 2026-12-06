@@ -1,0 +1,586 @@
+{
+  "config": {
+    "avoid_history": false,
+    "blocked_constructs": [],
+    "context": "",
+    "difficulty_max": 5,
+    "difficulty_min": 1,
+    "duration_minutes": 158,
+    "kinds": [
+      "write"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for",
+      "lists",
+      "nested_loops",
+      "matrices",
+      "functions",
+      "tuples",
+      "dicts",
+      "modules",
+      "builtins",
+      "numpy",
+      "numpy_random",
+      "numpy_ufunc",
+      "pandas"
+    ],
+    "max_loop_depth": 3,
+    "profile": "data_analysis",
+    "provider": "import",
+    "question_count": 6,
+    "seed": "authored-v1-data_analysis",
+    "title": "נתונים · NumPy ו-pandas · מבחן עומק",
+    "topics": [
+      "numpy",
+      "numpy_random",
+      "numpy_ufunc",
+      "pandas"
+    ],
+    "total_points": 100,
+    "variants": 1
+  },
+  "id": "authored-data_analysis-c5f06c7e205b",
+  "provenance": {
+    "kind": "repository_authored",
+    "source": "authored/data_analysis.json",
+    "source_sha256": "c5f06c7e205bb624b81f12de41dfb08785cec6733f12187a409988fe12e5511b"
+  },
+  "quality": {
+    "coverage": [
+      "numpy",
+      "numpy_random",
+      "numpy_ufunc",
+      "pandas"
+    ],
+    "curriculum_version": 1,
+    "originality": "repository_authored",
+    "review_status": "authored",
+    "source_hash": "c5f06c7e205bb624b81f12de41dfb08785cec6733f12187a409988fe12e5511b"
+  },
+  "schema_version": 1,
+  "title": "נתונים · NumPy ו-pandas · מבחן עומק",
+  "variants": [
+    {
+      "estimated_minutes": 148,
+      "label": "A",
+      "questions": [
+        {
+          "alternatives": [
+            "אפשר לחשב מרחקים באמצעות זהות אלגברית ומכפלת מטריצות. יש להביא בחשבון שגיאות עיגול וערכים שליליים זעירים; נוסחת ההפרשים ישירה יותר בתרגיל זה."
+          ],
+          "answer": "ההפרשים הם בגודל (n,m,2). סכימה על ציר הקואורדינטות נותנת (n,m); argmin על ציר המרכזים מחזיר שיוך לכל נקודה.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "functions",
+            "modules",
+            "numpy",
+            "tuples",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 25,
+          "expected_stdout": "",
+          "explanation": "הוספת ציר יחיד מאפשרת לכל נקודה להתחסר מכל מרכז בלי שכפול ידני. axis=2 הוא ציר שתי הקואורדינטות, ואילו axis=1 במטריצת המרחקים הוא ציר המרכזים. argmin מחזיר את ההופעה הראשונה בשוויון, בהתאם לחוזה. minlength שומר אפסים גם עבור מרכזים שלא נבחרו. שורש הוא פונקציה עולה על ערכים אי־שליליים ולכן אינו משנה את המינימום. זמן וזיכרון הדומיננטיים הם O(nm); עבור נתונים גדולים אפשר לחשב במנות כדי להקטין זיכרון זמני, אך כאן החוזה עצמו דורש להחזיר את כל המטריצה.",
+          "family_id": "authored_data_analysis_nearest_centers",
+          "fingerprint": "48c1edf8bd7108ec518f03dc8608dfe372dcd0f1006574287478017007eb1544",
+          "hints": [
+            "איזה ציר צריך להיות יחיד כדי לשלב n נקודות עם m מרכזים?",
+            "הפרש הקואורדינטות אינו המרחק הסופי; יש לסכום את ריבועיו.",
+            "בדקו מה קורה לאורך counts כאשר המרכז האחרון לא נבחר."
+          ],
+          "id": "A01",
+          "kind": "write",
+          "mistakes": [
+            "סכימה על axis=1 במערך ההפרשים מערבבת מרכזים במקום קואורדינטות.",
+            "argmin ללא axis מחזיר מינימום יחיד לכל המטריצה.",
+            "ספירת שיוכים בלי minlength מאבדת מרכזים שלא נבחרו."
+          ],
+          "points": 17,
+          "prompt": "points הוא מערך מספרי בגודל (n, 2), ו־centers הוא מערך בגודל (m, 2), כאשר m >= 1. כל הערכים סופיים. כל נקודה תשויך למרכז הקרוב ביותר לפי ריבוע המרחק האוקלידי; בשוויון בוחרים את אינדקס המרכז הקטן ביותר.\n\nא. כתבו assign_centers(points, centers) המחזירה (squared_distances, assignment, counts). מטריצת המרחקים בגודל (n,m), assignment בגודל (n,), ו־counts בגודל (m,) גם כשחלק מהמרכזים לא קיבלו נקודות.\n\nב. השתמשו ב־broadcasting ללא לולאת Python על נקודות או מרכזים. ציינו את צורת כל מערך ביניים ואת הציר שיש לסכום.\n\nג. תמכו ב־n=0 בלי לשנות את מערכי הקלט.\n\nד. הסבירו מדוע אין צורך בשורש לשם בחירת המרכז. נתחו את הזיכרון של מטריצת המרחקים עבור קלט גדול.",
+          "rubric": [
+            {
+              "criterion": "צורות ו־broadcasting",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "מרחקים ושיוך בשוויון",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "ספירה וקלט ריק",
+              "points": 4,
+              "weight": 20
+            },
+            {
+              "criterion": "נימוק ועלות זיכרון",
+              "points": 3,
+              "weight": 20
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "import numpy as np\n\ndef assign_centers(points, centers):\n    points = np.asarray(points, dtype=float)\n    centers = np.asarray(centers, dtype=float)\n    differences = points[:, None, :] - centers[None, :, :]\n    squared_distances = np.sum(differences * differences, axis=2)\n    assignment = np.argmin(squared_distances, axis=1)\n    counts = np.bincount(assignment, minlength=centers.shape[0])\n    return squared_distances, assignment, counts\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "points = np.array([[0., 0.], [1., 0.], [4., 0.]])\ncenters = np.array([[0., 0.], [2., 0.], [10., 0.]])\nbefore = points.copy()\ndistances, assignment, counts = assign_centers(points, centers)\nnp.testing.assert_allclose(distances, [[0, 4, 100], [1, 1, 81], [16, 4, 36]])\nnp.testing.assert_array_equal(assignment, [0, 0, 1])\nnp.testing.assert_array_equal(counts, [2, 1, 0])\nnp.testing.assert_array_equal(points, before)\n",
+              "name": "מרחקים, שוויון ומרכז ללא שיוך"
+            },
+            {
+              "code": "distances, assignment, counts = assign_centers(np.empty((0, 2)), np.array([[1., 2.], [3., 4.]]))\nassert distances.shape == (0, 2) and assignment.shape == (0,)\nnp.testing.assert_array_equal(counts, [0, 0])\n",
+              "name": "אין נקודות"
+            }
+          ],
+          "title": "שיוך נקודות למרכזים באמצעות broadcasting",
+          "topic": "numpy",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לבצע לולאה על ימים ולחשב את אותה מדיניות; הגרסה הווקטורית מבליטה את ההזזה בזמן ומונעת ערבוב בין תרחישים."
+          ],
+          "answer": "מייצרים מטריצת ביקוש אחת, ומזיזים את המידע יום קדימה בעת יצירת capacity_b. כל שורת מטריצה היא תרחיש מלא.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "functions",
+            "modules",
+            "numpy",
+            "numpy_random",
+            "tuples",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 25,
+          "expected_stdout": "",
+          "explanation": "שתי המדיניות נבחנות על אותם תנאים, ולכן הפרש בכל שורה הוא השוואה מזווגת. היום הראשון נשאר בקיבולת 5. פרוסת demand[:, :-1] קובעת רק את capacity_b[:, 1:], ולכן לא משתמשים במידע עתידי. maximum מאפס יתרה שלילית ומונע ״פניות שלא טופלו״ שליליות. סכימה על axis=1 נותנת תוצאה לכל תרחיש. seed קבוע מאפשר לחזור על הדגימה באותה סביבת תוכנה; הוא אינו מבטל שונות מדגמית ואינו הופך את הנחות הפואסון למודל מאומת של מציאות כלשהי.",
+          "family_id": "authored_data_analysis_paired_capacity_trials",
+          "fingerprint": "d9111f62fcd9f812ddd15bbb251f396a4f230cb65c5b5fdf1e8985df379a67e0",
+          "hints": [
+            "ציירו טבלה קטנה: שורות הן תרחישים ועמודות הן ימים.",
+            "העמודה שקובעת קיבולת למחר נמצאת משמאל לעמודת הביקוש של מחר.",
+            "מחשבים חוסר לכל יום, ואז מסכמים ימים בנפרד לכל תרחיש."
+          ],
+          "id": "A02",
+          "kind": "write",
+          "mistakes": [
+            "שתי דגימות נפרדות מוסיפות שינוי בתרחישים להשוואת המדיניות.",
+            "קיבולת שמבוססת על ביקוש היום משתמשת במידע שהחוזה אינו נותן.",
+            "סכימה על axis=0 מחזירה תוצאות לפי יום ולא לפי תרחיש."
+          ],
+          "points": 17,
+          "prompt": "בסימולציה הוראתית הביקוש היומי מתפלג פואסון עם פרמטר rate. יוצרים trials תרחישים בלתי תלויים, בכל אחד days ימים. מדיניות A משרתת עד 5 פניות ביום. מדיניות B משרתת עד 5 ביום הראשון, ובהמשך עד 7 אם הביקוש ביום הקודם היה לפחות 6, אחרת עד 5. פניות שלא טופלו אינן עוברות ליום הבא.\n\nא. כתבו compare_capacity(seed, trials, days, rate), המחזירה (demand, unmet_a, unmet_b, mean_gain). שתי המדיניות חייבות לקבל בדיוק את אותה מטריצת ביקוש. unmet_a ו־unmet_b הם סך הפניות שלא טופלו בכל תרחיש; mean_gain הוא ממוצע unmet_a - unmet_b.\n\nב. השתמשו ב־np.random.default_rng ובדגימה אחת של כל המטריצה. trials ו־days חיוביים, rate אי־שלילי.\n\nג. הסבירו מדוע שימוש בביקוש של היום הנוכחי לבחירת קיבולת B משנה את הבעיה.\n\nד. הסבירו מה שחזור באמצעות seed כן מבטיח במסגרת אותה סביבת ספריות, ומה אינו אומר על דיוק האומדן.",
+          "rubric": [
+            {
+              "criterion": "דגימה משותפת ו־Generator",
+              "points": 4,
+              "weight": 25
+            },
+            {
+              "criterion": "הזזה בזמן וחישוב קיבולת",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "צירים ותוצאות תרחיש",
+              "points": 4,
+              "weight": 25
+            },
+            {
+              "criterion": "פרשנות השחזור ובדיקות",
+              "points": 4,
+              "weight": 20
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "import numpy as np\n\ndef compare_capacity(seed, trials, days, rate):\n    rng = np.random.default_rng(seed)\n    demand = rng.poisson(rate, size=(trials, days))\n    capacity_b = np.full(demand.shape, 5)\n    capacity_b[:, 1:] = np.where(demand[:, :-1] >= 6, 7, 5)\n    unmet_a = np.maximum(demand - 5, 0).sum(axis=1)\n    unmet_b = np.maximum(demand - capacity_b, 0).sum(axis=1)\n    mean_gain = float((unmet_a - unmet_b).mean())\n    return demand, unmet_a, unmet_b, mean_gain\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "first = compare_capacity(47, 50, 9, 6.0)\nsecond = compare_capacity(47, 50, 9, 6.0)\nfor index in range(3):\n    np.testing.assert_array_equal(first[index], second[index])\ndemand, unmet_a, unmet_b, gain = first\nexpected_a, expected_b = [], []\nfor row in demand:\n    a = 0\n    b = 0\n    for day in range(len(row)):\n        capacity = 7 if day > 0 and row[day - 1] >= 6 else 5\n        a += max(int(row[day]) - 5, 0)\n        b += max(int(row[day]) - capacity, 0)\n    expected_a.append(a)\n    expected_b.append(b)\nnp.testing.assert_array_equal(unmet_a, expected_a)\nnp.testing.assert_array_equal(unmet_b, expected_b)\nassert gain == float(np.mean(np.array(expected_a) - expected_b))\n",
+              "name": "שחזור והגדרה עצמאית של המדיניות"
+            },
+            {
+              "code": "_, a, b, gain = compare_capacity(3, 12, 1, 9)\nnp.testing.assert_array_equal(a, b)\nassert gain == 0.0\ndemand, a, b, gain = compare_capacity(8, 4, 3, 0)\nassert np.all(demand == 0) and np.all(a == 0) and np.all(b == 0) and gain == 0.0\n",
+              "name": "יום יחיד וביקוש אפס"
+            }
+          ],
+          "title": "השוואת מדיניות באותם תרחישי ביקוש",
+          "topic": "numpy_random",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לנסח שלושה ענפים באמצעות np.where: מעל הסף, מתחת לסף השלילי ובאמצע. נוסחת sign ו־maximum מבטאת את הסימטריה ישירות."
+          ],
+          "answer": "הטרנספורמציה היא sign(x) כפול maximum(abs(x)-tau, 0), ולאחריה מסכת ערכים סופיים.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "functions",
+            "modules",
+            "numpy",
+            "numpy_ufunc",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 18,
+          "expected_stdout": "",
+          "explanation": "abs מסיר את הסימן לצורך הפחתת הסף; maximum מונע גודל שלילי, ו־sign מחזיר את כיוון הערך. כאשר |a| <= tau התוצאה אפס ולכן השינוי הוא |a|, שאינו גדול מהסף. אחרת השינוי בדיוק tau והתוצאה שומרת סימן. המסכה האחרונה מגדירה במפורש טיפול בערכים לא סופיים; אין לפרש אינסוף כמדידה גדולה אך תקינה. כל הפעולות יוצרות תוצאה חדשה, ולכן מערך הקלט אינו משתנה. בסף 0 כל הערכים הסופיים נשארים ללא שינוי.",
+          "family_id": "authored_data_analysis_soft_threshold",
+          "fingerprint": "81fd5e11e10985e53df02d91a576b224d6535b7ba72d4d94931402560b6da8eb",
+          "hints": [
+            "הפרידו בין גודל הערך לבין הסימן שלו.",
+            "כיצד מונעים הפיכת גודל קטן מהסף למספר שלילי?",
+            "יש להגדיר בנפרד מדיניות ל־NaN ולאינסוף."
+          ],
+          "id": "A03",
+          "kind": "write",
+          "mistakes": [
+            "חיסור tau ישירות מערך שלילי מגדיל את גודלו.",
+            "clip סימטרי מגביל ערכים גדולים; הוא אינו סף רך.",
+            "החלפת מדידה לא סופית באפס יוצרת נתון תקין לכאורה."
+          ],
+          "points": 12,
+          "prompt": "נתון מערך x בכל צורה וסף מספרי סופי tau >= 0. מפעילים סף רך: ערך שגודלו אינו עולה על tau הופך ל־0; מכל ערך אחר מפחיתים tau מהערך המוחלט ושומרים את סימנו. ערך שאינו סופי, כולל NaN או אינסוף, יוחזר כ־NaN.\n\nא. כתבו soft_threshold(x, tau) באמצעות פעולות וקטוריות ו־ufunc, ללא לולאה על האיברים. התוצאה מסוג נקודה צפה ובאותה צורה; אין לשנות את x.\n\nב. הסבירו מה קורה בדיוק ב־tau וב־‎-tau, ובסף 0.\n\nג. עבור ערך קלט סופי a, הראו שהשינוי המוחלט אינו גדול מ־tau ושלא מתהפך הסימן של ערך שאינו מתאפס.\n\nד. כתבו בדיקות לשני סימנים, לסף, לערכים לא סופיים ולמערך ריק.",
+          "rubric": [
+            {
+              "criterion": "נוסחה וקטורית נכונה",
+              "points": 4,
+              "weight": 35
+            },
+            {
+              "criterion": "תחום הגדרה וצורה",
+              "points": 3,
+              "weight": 25
+            },
+            {
+              "criterion": "הוכחת תכונות",
+              "points": 3,
+              "weight": 20
+            },
+            {
+              "criterion": "בדיקות ואי־שינוי",
+              "points": 2,
+              "weight": 20
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "import numpy as np\n\ndef soft_threshold(x, tau):\n    values = np.asarray(x, dtype=float)\n    transformed = np.sign(values) * np.maximum(np.abs(values) - tau, 0)\n    return np.where(np.isfinite(values), transformed, np.nan)\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "x = np.array([[-5., -2., -1., 0.], [1., 2., 5., np.inf]])\nbefore = x.copy()\nresult = soft_threshold(x, 2)\nnp.testing.assert_allclose(result, [[-3, 0, 0, 0], [0, 0, 3, np.nan]], equal_nan=True)\nnp.testing.assert_array_equal(x, before)\nassert result.shape == x.shape\n",
+              "name": "גבולות, סימן וחוסר"
+            },
+            {
+              "code": "values = np.linspace(-12, 12, 81)\nresult = soft_threshold(values, 2.5)\nassert np.all(np.abs(values - result) <= 2.5 + 1e-12)\nassert np.all(result * values >= 0)\nnp.testing.assert_allclose(soft_threshold(values, 0), values)\nassert soft_threshold(np.empty((0, 3)), 1).shape == (0, 3)\nassert np.isnan(soft_threshold([np.nan, -np.inf], 1)).all()\n",
+              "name": "תכונות וקלט ריק"
+            }
+          ],
+          "title": "סף רך ששומר סימן ותחום הגדרה",
+          "topic": "numpy_ufunc",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לבצע resample לאחר הגדרת אינדקס זמן, תוך שימוש ב־min_count=1 והגדרת טווח מלא. חשוב לבדוק את אותה מדיניות חוסר במפורש."
+          ],
+          "answer": "מנקים שורות לפני הצבירה, מאחדים שעות לתאריך באמצעות normalize, ואז מיישרים ללוח יומי מלא בלי למלא את החורים.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "functions",
+            "modules",
+            "numpy",
+            "pandas",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 30,
+          "expected_stdout": "",
+          "explanation": "errors=\"coerce\" מאפשרת לזהות קלט פגום במקום לעצור את כל הדוח. np.isfinite מסננת גם אינסוף, שאינו נחשב חסר על ידי notna בלבד. normalize משייך שעות שונות לאותו יום. groupby מסכמת רק מדידות חוקיות; לאחר reindex, תאריך שלא הופיע בקבוצה מקבל NaN. לעומת זאת קבוצה שיש בה אפס חוקי מפיקה 0. היישור ללוח גם מסיר קבוצות מחוץ לטווח המבוקש. ״לא התקבלה מדידה״ ו״התקבלה מדידה אפס״ הן שתי עובדות שונות, ולכן יש לשמור את ההבחנה בדוח.",
+          "family_id": "authored_data_analysis_calendar_usage",
+          "fingerprint": "c7303b65419fe7690d79e4c1877ba05ec024d2e7efb1b879daa9701c42f845ec",
+          "hints": [
+            "סינון שורות פגומות חייב להתרחש לפני הסכימה.",
+            "איך הופכים תאריך ושעה ליום אחד בלי למחוק את המידע החסר?",
+            "צרו לוח תאריכים מלא והשתמשו ב־reindex, בלי fillna."
+          ],
+          "id": "A04",
+          "kind": "write",
+          "mistakes": [
+            "sum על קבוצה ללא מדידות חוקיות עלול ליצור אפס אם השורות לא סוננו מראש.",
+            "notna אינה מסננת אינסוף.",
+            "מיון המקור לבדו אינו מוסיף ימים חסרים."
+          ],
+          "points": 20,
+          "prompt": "df כוללת recorded_at ו־units. עמודת הזמן מכילה מחרוזות זמן ללא אזור זמן; units עשויה להכיל טקסט, מספר חסר או מספר שלילי. start ו־end הם תאריכים חוקיים עם start <= end.\n\nא. כתבו daily_usage(df, start, end) המחזירה Series יומית מסוג float, עם אינדקס תאריכים מלא מ־start עד end כולל. יש להמיר זמן ומספר עם errors=\"coerce\", ולהשאיר רק שורות שבהן הזמן חוקי ו־units סופי ואי־שלילי.\n\nב. סכמו כמה מדידות חוקיות באותו יום, גם אם המקור אינו ממוין. יום שאין בו אף מדידה חוקית נשאר NaN; יום עם מדידה חוקית שערכה 0 חייב להישאר 0.\n\nג. שורות מחוץ לטווח אינן מופיעות בדוח. אין לשנות את df.\n\nד. הסבירו מדוע fillna(0) על הדוח עלול לשנות את המסקנה על פעילות המערכת. בדקו גם טווח שאין בו אף שורה חוקית.",
+          "rubric": [
+            {
+              "criterion": "ניקוי זמן ומספר",
+              "points": 5,
+              "weight": 25
+            },
+            {
+              "criterion": "צבירה והבחנה בין אפס לחוסר",
+              "points": 7,
+              "weight": 35
+            },
+            {
+              "criterion": "לוח מלא ואי־שינוי",
+              "points": 4,
+              "weight": 20
+            },
+            {
+              "criterion": "הסבר ובדיקות קצה",
+              "points": 4,
+              "weight": 20
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "import numpy as np\nimport pandas as pd\n\ndef daily_usage(df, start, end):\n    work = df.copy()\n    work[\"recorded_at\"] = pd.to_datetime(work[\"recorded_at\"], errors=\"coerce\", format=\"mixed\")\n    work[\"units\"] = pd.to_numeric(work[\"units\"], errors=\"coerce\")\n    valid = work[\"recorded_at\"].notna() & np.isfinite(work[\"units\"]) & work[\"units\"].ge(0)\n    work = work.loc[valid].copy()\n    work[\"day\"] = work[\"recorded_at\"].dt.normalize()\n    daily = work.groupby(\"day\")[\"units\"].sum()\n    calendar = pd.date_range(start=start, end=end, freq=\"D\", name=\"day\")\n    return daily.reindex(calendar).astype(float)\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "df = pd.DataFrame({\"recorded_at\": [\"2026-01-03 12:00\", \"bad\", \"2026-01-01\", \"2026-01-03 15:00\", \"2026-01-02\", \"2025-12-31\", \"2026-01-02\"], \"units\": [2, 99, 0, \"4\", -3, 8, np.inf]})\nbefore = df.copy(deep=True)\nresult = daily_usage(df, \"2026-01-01\", \"2026-01-04\")\nnp.testing.assert_allclose(result.to_numpy(), [0, np.nan, 6, np.nan], equal_nan=True)\nassert list(result.index) == list(pd.date_range(\"2026-01-01\", periods=4))\npd.testing.assert_frame_equal(df, before)\n",
+              "name": "ימים חסרים, אפס וריבוי מדידות"
+            },
+            {
+              "code": "empty = pd.DataFrame({\"recorded_at\": [], \"units\": []})\nresult = daily_usage(empty, \"2026-02-01\", \"2026-02-02\")\nassert len(result) == 2 and result.isna().all()\nbad = pd.DataFrame({\"recorded_at\": [\"2026-02-01\"], \"units\": [\"missing\"]})\nassert daily_usage(bad, \"2026-02-01\", \"2026-02-01\").isna().all()\n",
+              "name": "אין מדידות חוקיות"
+            }
+          ],
+          "title": "דוח יומי שמבחין בין אפס לבין מידע חסר",
+          "topic": "pandas",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אם נתונים מראש רק שיעורים ומספר נבחנים, אפשר לחשב ממוצע משוקלל לפי מספר הנבחנים, בתנאי שהמונה המקורי לא אבד בעיגול."
+          ],
+          "answer": "מיזוג מאומת מונע שכפול שורות, והמדד הקבוצתי הוא סכום עברו חלקי סכום נבחנו, עם NaN במכנה אפס.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "functions",
+            "lists",
+            "modules",
+            "pandas",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 25,
+          "expected_stdout": "",
+          "explanation": "טבלת מיפוי בעלת שני מופעים לאותו מפתח עלולה להכפיל תוצאות בלי להתריע; validate בודקת את החוזה של המיזוג. left שומרת גם בית ספר ללא מיפוי. לאחר הצבירה, כל נבחן מקבל משקל שווה ביחס הסכומים; ממוצע אחוזי בתי ספר נותן לכל בית ספר אותו משקל בלי קשר לגודלו. למשל 9 מתוך 10 ו־10 מתוך 100 נותנים ממוצע אחוזים 0.5, אך יחד 19 מתוך 110, בערך 0.173. מכנה אפס אינו אחוז הצלחה אפס אלא מדד שאינו מוגדר.",
+          "family_id": "authored_data_analysis_weighted_district_report",
+          "fingerprint": "7f5d4e2cdf61ee1d3ca73df6af36f355700bfafea61700579bd0f2b711847ee4",
+          "hints": [
+            "מה קורה למספר השורות במיזוג עם מפתח כפול בטבלת המיפוי?",
+            "חברו מונים ומכנים לפני החילוק.",
+            "הגדירו במפורש גם בית ספר ללא מיפוי וגם מחוז בלי נבחנים."
+          ],
+          "id": "A05",
+          "kind": "write",
+          "mistakes": [
+            "ממוצע rates בלתי משוקלל עונה על שאלה אחרת.",
+            "inner join מוחק בתי ספר חסרים במקום לדווח עליהם.",
+            "החלפת מכנה אפס ב־1 יוצרת שיעור מדומה."
+          ],
+          "points": 17,
+          "prompt": "results כוללת school_id, passed, tested; כל המונים שלמים ומקיימים 0 <= passed <= tested. ייתכנו כמה שורות לאותו בית ספר. schools כוללת school_id ו־district; כל district הוא מחרוזת שאינה חסרה; השם unmapped שמור למיפוי חסר. מזהה בית ספר צריך להופיע בה לכל היותר פעם אחת.\n\nא. כתבו district_report(results, schools) שממזגת משמאל עם validate=\"many_to_one\". בית ספר שלא נמצא בטבלת המיפוי יקבל district בשם unmapped. מיפוי כפול חייב להיכשל, גם אם שני הערכים זהים.\n\nב. החזירו טבלה לפי district עם סכומי passed ו־tested ועמודת rate שהיא יחס הסכומים. כאשר tested הקבוצתי אפס, rate יהיה NaN. סדר האינדקס לקסיקוגרפי.\n\nג. הביאו דוגמה שבה ממוצע האחוזים של בתי הספר שונה מיחס המונים הקבוצתי, והסבירו מי המכנה הנכון.\n\nד. בדקו מפתח חסר, מיפוי כפול, כמה שורות לאותו בית ספר ומחוז ללא נבחנים.",
+          "rubric": [
+            {
+              "criterion": "קרדינליות המיזוג ומפתחות חסרים",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "יחס סכומים ומכנה אפס",
+              "points": 6,
+              "weight": 35
+            },
+            {
+              "criterion": "פרשנות מדד",
+              "points": 3,
+              "weight": 20
+            },
+            {
+              "criterion": "בדיקות",
+              "points": 3,
+              "weight": 15
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "import pandas as pd\n\ndef district_report(results, schools):\n    joined = results.merge(schools, on=\"school_id\", how=\"left\", validate=\"many_to_one\")\n    joined[\"district\"] = joined[\"district\"].fillna(\"unmapped\")\n    report = joined.groupby(\"district\", sort=True)[[\"passed\", \"tested\"]].sum()\n    denominator = report[\"tested\"].where(report[\"tested\"].ne(0))\n    report[\"rate\"] = report[\"passed\"] / denominator\n    return report\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "results = pd.DataFrame({\"school_id\": [1, 1, 2, 3, 4], \"passed\": [4, 5, 10, 0, 2], \"tested\": [5, 5, 100, 0, 4]})\nschools = pd.DataFrame({\"school_id\": [1, 2, 3], \"district\": [\"north\", \"north\", \"zero\"]})\nreport = district_report(results, schools)\nassert list(report.index) == [\"north\", \"unmapped\", \"zero\"]\nassert report.loc[\"north\", \"passed\"] == 19 and report.loc[\"north\", \"tested\"] == 110\nassert abs(report.loc[\"north\", \"rate\"] - 19 / 110) < 1e-12\nassert report.loc[\"unmapped\", \"rate\"] == .5\nassert pd.isna(report.loc[\"zero\", \"rate\"])\n",
+              "name": "מכנה נכון ושמירת קבוצה לא ממופה"
+            },
+            {
+              "code": "duplicate = pd.DataFrame({\"school_id\": [1, 1], \"district\": [\"north\", \"north\"]})\ntry:\n    district_report(results, duplicate)\nexcept pd.errors.MergeError:\n    pass\nelse:\n    raise AssertionError(\"duplicate mapping accepted\")\n",
+              "name": "מיפוי כפול נדחה"
+            }
+          ],
+          "title": "אחוז קבוצתי אחרי מיזוג בעל משמעות",
+          "topic": "pandas",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר למיין בכל אזור ולמצוא את ציון הסף במקום k, ואז לבחור את כל מי שציונו לפחות הסף. יש לטפל בנפרד באזור עם פחות מ־k מועמדים."
+          ],
+          "answer": "משתמשים ב־count של ערכים לא חסרים וב־rank(method=\"min\"). דירוג dense היה פותר בעיה אחרת.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "functions",
+            "lists",
+            "modules",
+            "pandas",
+            "tuples",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 25,
+          "expected_stdout": "",
+          "explanation": "הצבירה נעשית לפי שני מפתחות כדי לא לערבב מועמדויות באזורים שונים. count סופרת ציונים ממשיים, ואילו size הייתה כוללת גם שורה חסרה. אחרי סינון הכשירות מחשבים דירוג בתוך כל אזור. rank מסוג min נותנת לכל קבוצת שוויון את המיקום הראשון שהיא תופסת. לכן 10,10,9 מקבלים 1,1,3 ובחירת שני מקומות מחזירה את שני ציוני 10 בלבד. שוויון שמתחיל במקום k נכלל כולו, אף שמספר המועמדים עלול לעלות על k. מיון סופי קובע תוצאה צפויה גם בשוויון.",
+          "family_id": "authored_data_analysis_rank_with_cutoff_ties",
+          "fingerprint": "40426bd4137cba1a020bd2211c1850831cfa5d8656c1d2d53660afba726b3629",
+          "hints": [
+            "האם שורה עם ציון חסר צריכה להיחשב כתצפית כשירות?",
+            "חשבונות הדירוג חייבים להתבצע בתוך כל אזור ולא על כל הטבלה.",
+            "בדקו איזו שיטת rank נותנת 1,1,3."
+          ],
+          "id": "A06",
+          "kind": "write",
+          "mistakes": [
+            "head(k) חותכת שוויון בגבול.",
+            "dense rank בוחרת k ציונים שונים במקום k מקומות.",
+            "שימוש ב־size מכשיר מועמד עם ציון ממשי יחיד ושורה חסרה."
+          ],
+          "points": 17,
+          "prompt": "df כוללת region, candidate ו־score. שמות האזור והמועמד הם מחרוזות ואינם חסרים; score מכיל מספרים סופיים או ערכים חסרים. ציון מועמד באזור הוא ממוצע ציוניו הלא חסרים, ורק מועמד עם לפחות שתי תצפיות לא חסרות כשיר. אותו שם מועמד באזורים שונים מייצג שתי מועמדויות נפרדות.\n\nא. כתבו top_candidates(df, k), כאשר k חיובי. בכל אזור ייבחרו המועמדים שנמצאים ב־k המקומות הראשונים לפי ציון, כולל כל מי ששווה לציון שבמקום k. אם יש פחות מ־k כשירים, כולם נבחרים.\n\nב. החזירו עמודות region, candidate, score, observations, position. position היא דרגת תחרות: 1,1,3 ולא 1,1,2. סדר הפלט: אזור עולה, ציון יורד, שם מועמד עולה.\n\nג. הסבירו את ההבדל בין k מקומות לבין k ציונים שונים באמצעות ציונים 10,10,9 ו־k=2.\n\nד. בדקו תצפית חסרה, מועמד לא כשיר, שוויון בגבול ואזור שנותר ריק. אין לשנות את df.",
+          "rubric": [
+            {
+              "criterion": "צבירה וכשירות",
+              "points": 4,
+              "weight": 25
+            },
+            {
+              "criterion": "משמעות הדירוג ושוויון בגבול",
+              "points": 6,
+              "weight": 35
+            },
+            {
+              "criterion": "מיון ואי־שינוי",
+              "points": 4,
+              "weight": 20
+            },
+            {
+              "criterion": "בדיקות והסבר חלופות",
+              "points": 3,
+              "weight": 20
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "import pandas as pd\n\ndef top_candidates(df, k):\n    grouped = df.groupby([\"region\", \"candidate\"], as_index=False).agg(\n        score=(\"score\", \"mean\"), observations=(\"score\", \"count\"))\n    eligible = grouped.loc[grouped[\"observations\"].ge(2)].copy()\n    eligible[\"position\"] = eligible.groupby(\"region\")[\"score\"].rank(method=\"min\", ascending=False)\n    selected = eligible.loc[eligible[\"position\"].le(k)]\n    return selected.sort_values([\"region\", \"score\", \"candidate\"], ascending=[True, False, True]).reset_index(drop=True)\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "df = pd.DataFrame({\"region\": [\"N\"] * 8 + [\"S\"] * 6, \"candidate\": [\"A\", \"A\", \"B\", \"B\", \"C\", \"C\", \"D\", \"D\", \"X\", \"X\", \"Y\", \"Y\", \"Z\", \"Z\"], \"score\": [10, 10, 10, 10, 9, 9, 20, None, 8, 8, 7, 7, 7, 7]})\nbefore = df.copy(deep=True)\nresult = top_candidates(df, 2)\nassert result[\"candidate\"].tolist() == [\"A\", \"B\", \"X\", \"Y\", \"Z\"]\nassert result[\"position\"].tolist() == [1, 1, 1, 2, 2]\nassert result[\"observations\"].tolist() == [2, 2, 2, 2, 2]\npd.testing.assert_frame_equal(df, before)\n",
+              "name": "שוויון, כשירות וסדר"
+            },
+            {
+              "code": "small = pd.DataFrame({\"region\": [\"A\", \"B\", \"B\"], \"candidate\": [\"same\", \"same\", \"same\"], \"score\": [5., 3., 5.]})\nresult = top_candidates(small, 9)\nassert result[\"region\"].tolist() == [\"B\"] and result[\"score\"].tolist() == [4.]\nassert top_candidates(small.iloc[:1], 1).empty\n",
+              "name": "אזור בלי כשירים ושם שחוזר באזור אחר"
+            }
+          ],
+          "title": "בחירה לקבוצה מובילה עם שוויון בגבול",
+          "topic": "pandas",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "דרגות הקושי וזמני הפתרון הם הערכות הוראה ויש להתאים אותם לכיתה"
+  ]
+}

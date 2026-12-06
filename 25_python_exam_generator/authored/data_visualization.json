@@ -1,0 +1,469 @@
+{
+  "config": {
+    "title": "נתונים · המחשה ופרשנות · מבחן עומק",
+    "profile": "data_visualization",
+    "topics": [
+      "matplotlib",
+      "seaborn",
+      "pandas"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for",
+      "lists",
+      "nested_loops",
+      "matrices",
+      "functions",
+      "tuples",
+      "dicts",
+      "modules",
+      "builtins",
+      "numpy",
+      "numpy_random",
+      "numpy_ufunc",
+      "pandas",
+      "matplotlib",
+      "seaborn"
+    ],
+    "kinds": [
+      "debug",
+      "write",
+      "complete",
+      "improve",
+      "explain",
+      "project"
+    ],
+    "difficulty_min": 1,
+    "difficulty_max": 5,
+    "question_count": 6,
+    "duration_minutes": 150,
+    "total_points": 100,
+    "seed": "authored-v1-data_visualization",
+    "provider": "import",
+    "variants": 1,
+    "blocked_constructs": [],
+    "max_loop_depth": 3,
+    "avoid_history": false,
+    "context": ""
+  },
+  "variants": [
+    {
+      "label": "A",
+      "questions": [
+        {
+          "family_id": "authored_data_visualization_honest_rate_axis",
+          "topic": "matplotlib",
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "for",
+            "functions",
+            "matplotlib",
+            "modules",
+            "numpy",
+            "strings",
+            "tuples",
+            "variables"
+          ],
+          "kind": "debug",
+          "difficulty": 3,
+          "title": "תרשים אחוזים שמציג גם את המכנה",
+          "prompt": "הפונקציה הנתונה מציגה שיעור השלמה לפי קבוצה. passed ו־tested הן רשימות מספרים שלמים באותו אורך כמו labels, ומתקיים 0 <= passed[i] <= tested[i]. כותרות הקבוצות ייחודיות. ייתכן tested[i]=0.\n\nא. הסבירו שתי בעיות בקוד: בסיס הציר והטיפול בקבוצה ללא תצפיות.\n\nב. כתבו plot_completion(labels, passed, tested) שמחזירה (fig, ax, rates). צרו עמודה לכל קבוצה, ציר y מ־0 עד 1, תוויות צירים וכותרת. rates תכיל NaN כאשר אין תצפיות; אין להציג זאת כשיעור 0.\n\nג. הוסיפו טקסט לכל קבוצה: passed/tested, או N/A במקרה של מכנה אפס. אין צורך לשמור קובץ או לפתוח חלון.\n\nד. הסבירו מדוע שני שיעורים דומים עם מכנים שונים אינם בהכרח ראיה לאותה רמת ודאות.",
+          "starter_code": "import numpy as np\nimport matplotlib.pyplot as plt\n\ndef plot_completion(labels, passed, tested):\n    rates = np.asarray(passed, dtype=float) / np.asarray(tested, dtype=float)\n    rates = np.nan_to_num(rates, nan=0)\n    fig, ax = plt.subplots()\n    ax.bar(labels, rates)\n    ax.set_ylim(0.85, 1)\n    return fig, ax, rates\n",
+          "sample_input": "",
+          "solution_code": "import numpy as np\nimport matplotlib.pyplot as plt\n\ndef plot_completion(labels, passed, tested):\n    numerators = np.asarray(passed, dtype=float)\n    denominators = np.asarray(tested, dtype=float)\n    rates = np.full(denominators.shape, np.nan)\n    np.divide(numerators, denominators, out=rates, where=denominators > 0)\n    fig, ax = plt.subplots()\n    ax.bar(labels, rates, color=\"#287d8e\")\n    ax.set_ylim(0, 1)\n    ax.set_xlabel(\"Group\")\n    ax.set_ylabel(\"Completion rate\")\n    ax.set_title(\"Completion with sample size\")\n    for index in range(len(labels)):\n        if denominators[index] > 0:\n            text = str(int(numerators[index])) + \"/\" + str(int(denominators[index]))\n            height = float(rates[index])\n        else:\n            text = \"N/A\"\n            height = 0.03\n        ax.text(index, height, text, ha=\"center\", va=\"bottom\")\n    fig.tight_layout()\n    return fig, ax, rates\n",
+          "expected_stdout": "",
+          "check_stdout": false,
+          "answer": "ציר העמודות מתחיל באפס. חוסר תצפיות נשאר NaN ומסומן N/A, והמונה והמכנה מוצגים ליד כל שיעור מוגדר.",
+          "explanation": "גובה עמודה נקרא ביחס לבסיסה; חיתוך הציר ל־0.85 עד 1 עלול לנפח הבדל חזותי קטן. כשאין נבחנים או פריטים אין שיעור השלמה מוגדר, ולכן מילוי באפס מציג עובדה אחרת. np.divide עם out ו־where מונעת חילוק במכנה אפס ומשאירה את הסמן החסר. תווית המכנה מאפשרת לראות ש־9/10 ו־90/100 אינם אותו היקף מידע. הדגמת ההבדל אינה מחליפה ניתוח אי־ודאות, ולא ניתן להסיק מובהקות או סיבתיות מגובה העמודות בלבד.",
+          "hints": [
+            "מה מסמלת עמודה בגובה 0 לעומת קבוצה שלא נמדדה?",
+            "אתחלו rates כ־NaN וחלקו רק במקום שבו המכנה חיובי.",
+            "הציגו את גודל המדגם על התרשים, לא רק במסמך נלווה."
+          ],
+          "mistakes": [
+            "מילוי NaN באפס ממציא תוצאת השלמה.",
+            "ציר חתוך בעמודות משנה את היחס החזותי בין הגבהים.",
+            "שיעור יחיד אינו מתאר את כמות המידע שמאחוריו."
+          ],
+          "alternatives": [
+            "אפשר לבחור תרשים נקודות עם טווחי אי־ודאות אם מחשבים אותם לפי מודל מוגדר. ללא חישוב כזה אין להמציא פסי שגיאה."
+          ],
+          "rubric": [
+            {
+              "criterion": "אבחון ההטעיה והחוסר",
+              "weight": 25
+            },
+            {
+              "criterion": "חישוב שיעורים ומדיניות אפס",
+              "weight": 25
+            },
+            {
+              "criterion": "תרשים ותוויות מאומתים",
+              "weight": 30
+            },
+            {
+              "criterion": "פרשנות המכנה",
+              "weight": 20
+            }
+          ],
+          "tests": [
+            {
+              "name": "נתונים וגבולות ציר",
+              "code": "fig, ax, rates = plot_completion([\"A\", \"B\", \"C\"], [9, 0, 90], [10, 0, 100])\nnp.testing.assert_allclose(rates, [.9, np.nan, .9], equal_nan=True)\nassert ax.get_ylim() == (0.0, 1.0)\nassert ax.get_xlabel() == \"Group\" and ax.get_ylabel() == \"Completion rate\"\nassert [text.get_text() for text in ax.texts] == [\"9/10\", \"N/A\", \"90/100\"]\nassert len(ax.patches) == 3 and np.isnan(ax.patches[1].get_height())\nplt.close(fig)\n"
+            },
+            {
+              "name": "כל הקבוצות ללא מדידות",
+              "code": "fig, ax, rates = plot_completion([\"X\", \"Y\"], [0, 0], [0, 0])\nassert np.isnan(rates).all()\nassert [text.get_text() for text in ax.texts] == [\"N/A\", \"N/A\"]\nplt.close(fig)\n"
+            }
+          ],
+          "estimated_minutes": 22,
+          "choices": [],
+          "correct_choice": -1
+        },
+        {
+          "family_id": "authored_data_visualization_same_mean_distributions",
+          "topic": "seaborn",
+          "concepts": [
+            "functions",
+            "lists",
+            "matplotlib",
+            "modules",
+            "seaborn",
+            "tuples",
+            "variables"
+          ],
+          "kind": "write",
+          "difficulty": 3,
+          "title": "אותו ממוצע ושתי התפלגויות שונות",
+          "prompt": "בטבלת מדידות יש group ו־value, ושתי קבוצות A ו־B. ערכי A הם 4,5,5,5,6 וערכי B הם 1,1,5,9,9. כל שורה היא תצפית נפרדת, גם כשערכים חוזרים.\n\nא. חשבו את ממוצע כל קבוצה והסבירו מדוע תרשים של ממוצעים בלבד אינו עונה על שאלת הפיזור.\n\nב. כתבו plot_distributions(df) המחזירה (fig, ax). הציגו boxplot ולצדו, על אותו ציר, את כל התצפיות ב־stripplot עם jitter=False, בסדר A ואז B. הוסיפו כותרת ותוויות. אין להסיר כפילויות מדידה.\n\nג. ציינו שתי תכונות שהתרשים מאפשר להשוות ותכונה שאי אפשר לקבוע בוודאות על האוכלוסייה מתוך חמש תצפיות בלבד.\n\nד. הסבירו את החיסרון בהצגת נקודות חופפות ואת היתרון שבשמירת התצפיות עצמן לצד תקציר הרבעונים.",
+          "starter_code": "",
+          "sample_input": "",
+          "solution_code": "import matplotlib.pyplot as plt\nimport seaborn as sns\n\ndef plot_distributions(df):\n    fig, ax = plt.subplots()\n    order = [\"A\", \"B\"]\n    sns.boxplot(data=df, x=\"group\", y=\"value\", order=order, color=\"#b9dfe4\", ax=ax)\n    sns.stripplot(data=df, x=\"group\", y=\"value\", order=order, jitter=False, color=\"#18374a\", size=6, ax=ax)\n    ax.set_xlabel(\"Group\")\n    ax.set_ylabel(\"Measured value\")\n    ax.set_title(\"Distribution and individual observations\")\n    fig.tight_layout()\n    return fig, ax\n",
+          "expected_stdout": "",
+          "check_stdout": false,
+          "answer": "שני הממוצעים הם 5. קבוצה A מרוכזת סביב 5, ואילו B מפוזרת יותר במדגם. תרשים משולב משמר גם את תקציר ההתפלגות וגם את התצפיות.",
+          "explanation": "ממוצע אינו מזהה פיזור: שתי הרשימות מסתכמות ל־25 אך טווחי הערכים והפיזור שונים. boxplot מציג חציון ורבעונים; stripplot מציג תצפיות יחידות. jitter=False מבטיח שהתצוגה לא תוסיף הסטה אקראית, אך נקודות זהות חופפות ולכן מספרן אינו תמיד קריא מהתמונה לבדה. אין למחוק אותן מפני שהן מדידות נפרדות. אפשר לתאר את המדגם, אך אין להסיק ממנו לבדו הבדל מובהק באוכלוסייה או צורה מדויקת של צפיפות ההתפלגות.",
+          "hints": [
+            "שוו בין טווח הערכים לבין הממוצע בכל קבוצה.",
+            "שני התרשימים צריכים לקבל אותו ax ואותו סדר קבוצות.",
+            "חזרה על ערך אינה בהכרח כפילות שיש לנקות."
+          ],
+          "mistakes": [
+            "drop_duplicates מוחקת תצפיות חוקיות ומשנה את התפלגות המדגם.",
+            "גרף עמודות של ממוצע מסתיר את ההבדל שהשאלה מבקשת לחקור.",
+            "תיאור חמש המדידות אינו הוכחה לתכונת האוכלוסייה."
+          ],
+          "alternatives": [
+            "אפשר להשתמש ב־swarmplot כדי לצמצם חפיפה, תוך שמירה על ערכי y; במדגם קטן הוא יכול להציג את מספר התצפיות בצורה ברורה יותר."
+          ],
+          "rubric": [
+            {
+              "criterion": "ניתוח פיזור וממוצע",
+              "weight": 25
+            },
+            {
+              "criterion": "תרשים משולב ושמירת תצפיות",
+              "weight": 35
+            },
+            {
+              "criterion": "סדר ותוויות",
+              "weight": 15
+            },
+            {
+              "criterion": "גבולות פרשנות",
+              "weight": 25
+            }
+          ],
+          "tests": [
+            {
+              "name": "שמירת כל התצפיות ותוויות",
+              "code": "import pandas as pd\ndf = pd.DataFrame({\"group\": [\"A\"] * 5 + [\"B\"] * 5, \"value\": [4, 5, 5, 5, 6, 1, 1, 5, 9, 9]})\nfig, ax = plot_distributions(df)\nassert len(df) == 10\nassert [tick.get_text() for tick in ax.get_xticklabels()] == [\"A\", \"B\"]\nassert sum(len(collection.get_offsets()) for collection in ax.collections) == 10\nassert ax.get_xlabel() == \"Group\" and ax.get_ylabel() == \"Measured value\"\nassert df.groupby(\"group\")[\"value\"].mean().tolist() == [5., 5.]\nplt.close(fig)\n"
+            },
+            {
+              "name": "סדר מקור לא משנה סדר צירים",
+              "code": "fig, ax = plot_distributions(df.iloc[::-1])\nassert [tick.get_text() for tick in ax.get_xticklabels()] == [\"A\", \"B\"]\nassert sum(len(collection.get_offsets()) for collection in ax.collections) == 10\nplt.close(fig)\n"
+            }
+          ],
+          "estimated_minutes": 23,
+          "choices": [],
+          "correct_choice": -1
+        },
+        {
+          "family_id": "authored_data_visualization_missing_dates_line",
+          "topic": "pandas",
+          "concepts": [
+            "functions",
+            "matplotlib",
+            "modules",
+            "pandas",
+            "tuples",
+            "variables"
+          ],
+          "kind": "complete",
+          "difficulty": 4,
+          "title": "פער מדידה אינו קו רציף",
+          "prompt": "df כוללת day ו־value. התאריכים חוקיים וללא אזור זמן; value מספרי ויכול להיות חסר. ייתכנו כמה מדידות לאותו יום. start ו־end תאריכים חוקיים עם start <= end.\n\nא. השלימו plot_daily_signal(df, start, end). יש לחשב ממוצע של המדידות הלא חסרות בכל יום וליישר ללוח יומי מלא. יום ללא מדידה נשאר NaN. החזירו (daily, fig, ax).\n\nב. הציגו קו עם סימני נקודות. אין לבצע מילוי קדימה, אינטרפולציה או fillna(0), כדי שהקו ייקטע ביום חסר.\n\nג. עבור מדידות 10 ביום הראשון ו־18 ביום השלישי, כתבו מה ידוע ומה אינו ידוע על היום השני. הסבירו מדוע חיבור נקודות המקור בלבד עלול לרמוז על רציפות שלא נמדדה.\n\nד. הוסיפו כותרת ותוויות ובדקו שהמערך שנמסר לקו כולל גם את היום החסר.",
+          "starter_code": "import pandas as pd\nimport matplotlib.pyplot as plt\n\ndef plot_daily_signal(df, start, end):\n    work = df.copy()\n    work[\"day\"] = pd.to_datetime(work[\"day\"]).dt.normalize()\n    means = ...\n    calendar = ...\n    daily = ...\n    fig, ax = plt.subplots()\n    ...\n    return daily, fig, ax\n",
+          "sample_input": "",
+          "solution_code": "import pandas as pd\nimport matplotlib.pyplot as plt\n\ndef plot_daily_signal(df, start, end):\n    work = df.copy()\n    work[\"day\"] = pd.to_datetime(work[\"day\"]).dt.normalize()\n    means = work.groupby(\"day\")[\"value\"].mean()\n    calendar = pd.date_range(start, end, freq=\"D\", name=\"day\")\n    daily = means.reindex(calendar)\n    fig, ax = plt.subplots()\n    ax.plot(daily.index, daily.to_numpy(), marker=\"o\", color=\"#287d8e\")\n    ax.set_xlabel(\"Day\")\n    ax.set_ylabel(\"Daily mean signal\")\n    ax.set_title(\"Daily measurements; gaps remain missing\")\n    fig.autofmt_xdate()\n    fig.tight_layout()\n    return daily, fig, ax\n",
+          "expected_stdout": "",
+          "check_stdout": false,
+          "answer": "ביום השני נשמר NaN והקו נקטע. אין בסיס לקבוע שערכו 0, 10, 14 או 18 ללא הנחת השלמה נוספת.",
+          "explanation": "groupby יוצרת ממוצעים רק עבור ימים שמופיעים בנתונים. reindex מוסיפה גם ימים שאינם קיימים במקור, וזו הפעולה שמאפשרת לקו לדעת שיש פער. Matplotlib אינה מחברת מקטע דרך NaN. אילו היינו מציירים רק את שתי נקודות המקור, היה מתקבל מקטע ישר הנראה כמו מגמה רציפה. ניתן להציע אינטרפולציה במסגרת ניתוח אחר, אך אז צריך לציין את ההנחה ולהבחין בין מדידה לבין אומדן. כאן מטרת התרשים היא לשמור את אי־הידיעה.",
+          "hints": [
+            "הממוצע היומי והלוח היומי המלא הם שני שלבים שונים.",
+            "רק הוספת יום עם NaN תאפשר לקו להציג פער מפורש.",
+            "בדקו את ydata של הקו ולא רק את מספר שורות טבלת המקור."
+          ],
+          "mistakes": [
+            "מיון לפי תאריך אינו מוסיף יום חסר.",
+            "אינטרפולציה אוטומטית משנה את משמעות התצוגה.",
+            "ציור טבלת המקור במקום daily עוקף את שלב השלמת לוח התאריכים."
+          ],
+          "alternatives": [
+            "אפשר להציג רק נקודות ללא קו; כך מצמצמים רמז לרציפות. עדיין מועיל להציג את כל טווח הזמן ואת מדיניות החוסר."
+          ],
+          "rubric": [
+            {
+              "criterion": "צבירה ולוח תאריכים",
+              "weight": 30
+            },
+            {
+              "criterion": "שמירת הפער בפועל בקו",
+              "weight": 30
+            },
+            {
+              "criterion": "פרשנות מדידה מול אומדן",
+              "weight": 25
+            },
+            {
+              "criterion": "בדיקות ותוויות",
+              "weight": 15
+            }
+          ],
+          "tests": [
+            {
+              "name": "פער בקו וצבירה יומית",
+              "code": "import numpy as np\ndf = pd.DataFrame({\"day\": [\"2026-03-03\", \"2026-03-01\", \"2026-03-03\"], \"value\": [16., 10., 20.]})\ndaily, fig, ax = plot_daily_signal(df, \"2026-03-01\", \"2026-03-03\")\nnp.testing.assert_allclose(daily.to_numpy(), [10, np.nan, 18], equal_nan=True)\nnp.testing.assert_allclose(ax.lines[0].get_ydata(), [10, np.nan, 18], equal_nan=True)\nassert len(ax.lines[0].get_xdata()) == 3\nassert ax.lines[0].get_marker() == \"o\"\nplt.close(fig)\n"
+            },
+            {
+              "name": "טווח ריק ממדידות",
+              "code": "daily, fig, ax = plot_daily_signal(df, \"2026-04-01\", \"2026-04-02\")\nassert daily.isna().all() and len(ax.lines[0].get_ydata()) == 2\nplt.close(fig)\n"
+            }
+          ],
+          "estimated_minutes": 22,
+          "choices": [],
+          "correct_choice": -1
+        },
+        {
+          "family_id": "authored_data_visualization_correlation_domain",
+          "topic": "seaborn",
+          "concepts": [
+            "functions",
+            "matplotlib",
+            "modules",
+            "seaborn",
+            "tuples",
+            "variables"
+          ],
+          "kind": "improve",
+          "difficulty": 4,
+          "title": "מפת מתאם שאינה מעלימה סימן או חוסר",
+          "prompt": "df מכילה עמודות מספריות בלבד, ויכולה לכלול עמודה קבועה. שורות הן תצפיות מאותו מחקר תיאורי. הקוד הנתון יוצר מפת מתאם.\n\nא. זהו שלוש בעיות: תחום הצבע, הטיפול במתאם שאינו מוגדר, והיעדר הסבר למשמעות המדד.\n\nב. כתבו plot_correlations(df) המחזירה (correlation, fig, ax). השתמשו במתאם Pearson, במפת צבעים מתבדרת סביב 0, בתחום קבוע ‎-1 עד 1, בתאים מרובעים ובהצגת מספרים בשתי ספרות אחרי הנקודה. תאים שאינם מוגדרים יישארו ממוסכים.\n\nג. הסבירו מדוע מתאם של עמודה קבועה אינו 0.\n\nד. תארו גורם משותף אפשרי שיכול להסביר מתאם בין visitors לבין cups, בלי להסיק שהאחד גורם לשני. אין לטעון שמפת חום מוכיחה סיבתיות.",
+          "starter_code": "import matplotlib.pyplot as plt\nimport seaborn as sns\n\ndef plot_correlations(df):\n    correlation = df.corr(numeric_only=True).fillna(0)\n    fig, ax = plt.subplots()\n    sns.heatmap(correlation, vmin=0, vmax=1, annot=True, ax=ax)\n    return correlation, fig, ax\n",
+          "sample_input": "",
+          "solution_code": "import matplotlib.pyplot as plt\nimport seaborn as sns\n\ndef plot_correlations(df):\n    correlation = df.corr(method=\"pearson\", numeric_only=True)\n    fig, ax = plt.subplots()\n    sns.heatmap(correlation, mask=correlation.isna(), vmin=-1, vmax=1,\n                center=0, cmap=\"vlag\", square=True, annot=True, fmt=\".2f\", ax=ax)\n    ax.set_title(\"Pearson correlation; undefined cells are blank\")\n    fig.tight_layout()\n    return correlation, fig, ax\n",
+          "expected_stdout": "",
+          "check_stdout": false,
+          "answer": "שומרים מתאמים שליליים בטווח הצבע, ולא מחליפים מתאם בלתי מוגדר במתאם אפס.",
+          "explanation": "Pearson מחלק בקנה מידה שתלוי בסטיית התקן של כל משתנה. לעמודה קבועה סטיית תקן אפס ולכן המתאם אינו מוגדר; אפס היה אומר קשר ליניארי אפסי שניתן היה לחשב. תחום 0 עד 1 אינו מתאים למדד שיכול להיות שלילי, ומרכז 0 עם צבעים מתבדרים מאפשר להבחין בכיוון. למשל יום אירוע יכול להגדיל הן את מספר המבקרים והן את מספר כוסות השתייה. טבלת המתאמים מתארת קשר במדגם ולא בודקת את ההסבר הזה או מוכיחה השפעה סיבתית.",
+          "hints": [
+            "מהם הערך הקטן והגדול שמתאם Pearson יכול לקבל?",
+            "בדקו מה נמצא במכנה של נוסחת המתאם עבור עמודה קבועה.",
+            "מסכה משמרת חוסר, בעוד fillna משנה אותו למספר."
+          ],
+          "mistakes": [
+            "צבע יחיד לערכים שליליים ואפס מסתיר כיוון קשר.",
+            "fillna(0) הופכת חוסר במידע לטענה כמותית.",
+            "מיון זוגות לפי מתאם אינו ניסוי לבדיקת סיבתיות."
+          ],
+          "alternatives": [
+            "אפשר לצרף scatterplot לכל זוג מרכזי כדי לזהות חריגים או קשר לא ליניארי שמתאם יחיד מסתיר."
+          ],
+          "rubric": [
+            {
+              "criterion": "אבחון שלוש הבעיות",
+              "weight": 25
+            },
+            {
+              "criterion": "צבעים, מסכה ואנוטציות",
+              "weight": 35
+            },
+            {
+              "criterion": "הסבר עמודה קבועה",
+              "weight": 20
+            },
+            {
+              "criterion": "פרשנות לא סיבתית",
+              "weight": 20
+            }
+          ],
+          "tests": [
+            {
+              "name": "תחום, סימן ומסכה",
+              "code": "import numpy as np\nimport pandas as pd\ndf = pd.DataFrame({\"visitors\": [1., 2., 3., 4.], \"cups\": [2., 4., 6., 8.], \"free_seats\": [9., 8., 7., 6.], \"constant\": [5., 5., 5., 5.]})\ncorrelation, fig, ax = plot_correlations(df)\nassert correlation.loc[\"visitors\", \"free_seats\"] == -1\nassert correlation[\"constant\"].isna().all()\nassert ax.collections[0].get_clim() == (-1.0, 1.0)\nassert np.ma.getmaskarray(ax.collections[0].get_array()).sum() == 7\nassert \"-1.00\" in [text.get_text() for text in ax.texts]\nplt.close(fig)\n"
+            }
+          ],
+          "estimated_minutes": 23,
+          "choices": [],
+          "correct_choice": -1
+        },
+        {
+          "family_id": "authored_data_visualization_group_mix_reversal",
+          "topic": "matplotlib",
+          "concepts": [
+            "arithmetic",
+            "functions",
+            "lists",
+            "matplotlib",
+            "modules",
+            "numpy",
+            "pandas",
+            "tuples",
+            "variables"
+          ],
+          "kind": "explain",
+          "difficulty": 4,
+          "title": "מסקנה שמתהפכת כאשר מפרידים רמות קושי",
+          "prompt": "נמדדו שתי שיטות עבודה A ו־B בשתי רמות משימה easy ו־hard. הנתונים הם: A/easy: 9 הצלחות מתוך 10; A/hard: 30 מתוך 100; B/easy: 80 מתוך 100; B/hard: 2 מתוך 10.\n\nא. חשבו שיעור הצלחה כולל לכל שיטה ושיעור בכל רמת קושי. הסבירו כיצד הדירוג הכולל יכול להתהפך ביחס לדירוג בתוך כל רמה.\n\nב. כתבו compare_mixes(df), כאשר df מכילה method, level, passed, tested בדיוק בארבע השורות הללו. החזירו (summary, fig, ax): summary תכיל observed שהוא יחס המונים הכולל, ו־equal_mix שהוא ממוצע שני שיעורי הרמות עם משקל שווה. האינדקס A ואז B.\n\nג. ציירו לכל שיטה שתי עמודות, עם מקרא וציר שיעורים 0 עד 1. זהו השוואת תערובות, ולא אומדן סיבתי.\n\nד. ציינו את ההנחה שבבחירת משקלים שווים ואת המידע הנוסף שהיה דרוש לטענה על השפעת השיטה.",
+          "starter_code": "",
+          "sample_input": "",
+          "solution_code": "import numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\n\ndef compare_mixes(df):\n    work = df.copy()\n    work[\"rate\"] = work[\"passed\"] / work[\"tested\"]\n    totals = work.groupby(\"method\")[[\"passed\", \"tested\"]].sum()\n    summary = pd.DataFrame(index=[\"A\", \"B\"])\n    summary[\"observed\"] = totals[\"passed\"] / totals[\"tested\"]\n    summary[\"equal_mix\"] = work.groupby(\"method\")[\"rate\"].mean()\n    positions = np.arange(2)\n    fig, ax = plt.subplots()\n    ax.bar(positions - .18, summary[\"observed\"], width=.36, label=\"Observed mix\")\n    ax.bar(positions + .18, summary[\"equal_mix\"], width=.36, label=\"Equal level weights\")\n    ax.set_xticks(positions, [\"A\", \"B\"])\n    ax.set_ylim(0, 1)\n    ax.set_xlabel(\"Method\")\n    ax.set_ylabel(\"Success rate\")\n    ax.set_title(\"Reported rate depends on task mix\")\n    ax.legend()\n    fig.tight_layout()\n    return summary, fig, ax\n",
+          "expected_stdout": "",
+          "check_stdout": false,
+          "answer": "כולל: A=39/110≈0.355, B=82/110≈0.745. בתוך easy: ‏A=0.9 ו־B=0.8; בתוך hard: ‏A=0.3 ו־B=0.2. במשקלי רמות שווים: A=0.6 ו־B=0.5.",
+          "explanation": "A קיבלה בעיקר משימות קשות ו־B בעיקר קלות. יחס המונים הכולל משקלל לפי התערובת שנצפתה בכל שיטה, ולכן אינו משווה אותה תערובת. equal_mix עונה על שאלה מוגדרת אחרת: מה ממוצע שני השיעורים אם לכל רמה ניתן חצי מהמשקל. גם לאחר תקנון כזה ייתכנו הבדלים אחרים בין המשתמשים או המשימות, ולכן אין זו הוכחת השפעה סיבתית. כדי לטעון להשפעה צריך תכנון השוואה מתאים, מידע על הקצאה ומשתנים רלוונטיים, וניתוח אי־ודאות. המקרא חיוני מפני ששתי סדרות העמודות מייצגות חישובים שונים.",
+          "hints": [
+            "חברו את המונים והמכנים בכל שיטה לפני חישוב השיעור הכולל.",
+            "השוו כמה משימות קשות קיבלה כל שיטה.",
+            "ממוצע שתי הרמות נותן תערובת משותפת, אך הוא מבוסס על בחירת משקלים."
+          ],
+          "mistakes": [
+            "מסקנה על עדיפות מתוך היחס הכולל מתעלמת מתערובת המשימות.",
+            "הצגת equal_mix בלי לציין את המשקלים מסתירה הנחת ניתוח.",
+            "תקנון לשתי רמות בלבד אינו מבטיח השוואה סיבתית."
+          ],
+          "alternatives": [
+            "אפשר להציג תרשים נפרד לכל רמת קושי ולהימנע בכלל משיעור מאוחד, או להשתמש במשקלי אוכלוסיית יעד שהוגדרו מראש."
+          ],
+          "rubric": [
+            {
+              "criterion": "חישוב כל השיעורים",
+              "weight": 25
+            },
+            {
+              "criterion": "הסבר ההיפוך והתערובת",
+              "weight": 25
+            },
+            {
+              "criterion": "מימוש ותרשים תואם",
+              "weight": 25
+            },
+            {
+              "criterion": "הנחות וגבולות ההסקה",
+              "weight": 25
+            }
+          ],
+          "tests": [
+            {
+              "name": "שני סוגי המשקל והתרשים",
+              "code": "df = pd.DataFrame({\"method\": [\"A\", \"A\", \"B\", \"B\"], \"level\": [\"easy\", \"hard\", \"easy\", \"hard\"], \"passed\": [9, 30, 80, 2], \"tested\": [10, 100, 100, 10]})\nsummary, fig, ax = compare_mixes(df)\nnp.testing.assert_allclose(summary[\"observed\"], [39 / 110, 82 / 110])\nnp.testing.assert_allclose(summary[\"equal_mix\"], [.6, .5])\nassert ax.get_ylim() == (0.0, 1.0) and len(ax.patches) == 4\nassert [text.get_text() for text in ax.get_legend().get_texts()] == [\"Observed mix\", \"Equal level weights\"]\nplt.close(fig)\n"
+            }
+          ],
+          "estimated_minutes": 25,
+          "choices": [],
+          "correct_choice": -1
+        },
+        {
+          "family_id": "authored_data_visualization_auditable_wait_dashboard",
+          "topic": "seaborn",
+          "concepts": [
+            "arithmetic",
+            "dicts",
+            "functions",
+            "lists",
+            "matplotlib",
+            "modules",
+            "numpy",
+            "pandas",
+            "seaborn",
+            "tuples",
+            "variables"
+          ],
+          "kind": "project",
+          "difficulty": 4,
+          "title": "לוח השוואת המתנה עם עקבות ניקוי",
+          "prompt": "טבלת ביקורים כוללת visit_id, branch, wait, service. הסניפים הם A ו־B; wait ו־service עשויים להגיע כטקסט. מדידה חוקית היא בסניף מוכר, עם wait בין 0 ל־30 כולל ו־service חיובי; שני המספרים סופיים. אם visit_id חוזר, שומרים את ההופעה החוקית הראשונה בלבד. מזהי ביקור אינם חסרים.\n\nא. כתבו waiting_dashboard(df) המחזירה (clean, removed, fig, axes). נקו מספרים עם errors=\"coerce\", סננו רשומות לא חוקיות ורק אחר כך הסירו מזהים חוזרים. removed הוא מספר שורות המקור שלא הופיעו ב־clean. אם לא נותרו מדידות חוקיות, החזירו טבלה ריקה ושתי חלוניות עם הודעת No valid visits במקום גרפים.\n\nב. בחלונית הראשונה הציגו התפלגות wait לכל סניף באותם גבולות תאים: 0,5,10,15,20,25,30. השתמשו ב־histplot עם stat=\"probability\" ו־common_norm=False כדי להשוות סניפים בגדלים שונים.\n\nג. בחלונית השנייה הציגו scatterplot של wait מול service, עם אותם צבעי סניפים. הוסיפו מקרא, כותרות ותוויות.\n\nד. הסבירו איזה מידע אובד בנרמול לכל סניף ומדוע דיווח removed צריך להופיע לצד מסקנות מהתרשים. אין להסיק שזמן שירות ארוך גורם להמתנה ארוכה.",
+          "starter_code": "",
+          "sample_input": "",
+          "solution_code": "import numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nimport seaborn as sns\n\ndef waiting_dashboard(df):\n    work = df.copy()\n    work[\"wait\"] = pd.to_numeric(work[\"wait\"], errors=\"coerce\")\n    work[\"service\"] = pd.to_numeric(work[\"service\"], errors=\"coerce\")\n    valid = (work[\"branch\"].isin([\"A\", \"B\"]) & np.isfinite(work[\"wait\"])\n             & np.isfinite(work[\"service\"]) & work[\"wait\"].between(0, 30)\n             & work[\"service\"].gt(0))\n    clean = work.loc[valid].drop_duplicates(\"visit_id\", keep=\"first\").copy()\n    removed = len(df) - len(clean)\n    fig, axes = plt.subplots(1, 2, figsize=(11, 4))\n    palette = {\"A\": \"#287d8e\", \"B\": \"#bc6b37\"}\n    if not clean.empty:\n        sns.histplot(data=clean, x=\"wait\", hue=\"branch\", hue_order=[\"A\", \"B\"],\n                     bins=[0, 5, 10, 15, 20, 25, 30], stat=\"probability\", common_norm=False,\n                     element=\"step\", fill=False, palette=palette, ax=axes[0])\n        sns.scatterplot(data=clean, x=\"wait\", y=\"service\", hue=\"branch\", hue_order=[\"A\", \"B\"],\n                        palette=palette, ax=axes[1])\n    else:\n        axes[0].text(.5, .5, \"No valid visits\", ha=\"center\", transform=axes[0].transAxes)\n        axes[1].text(.5, .5, \"No valid visits\", ha=\"center\", transform=axes[1].transAxes)\n    axes[0].set_xlabel(\"Wait (minutes)\")\n    axes[0].set_ylabel(\"Within-branch proportion\")\n    axes[0].set_title(\"Same bins, separate normalization\")\n    axes[1].set_xlabel(\"Wait (minutes)\")\n    axes[1].set_ylabel(\"Service (minutes)\")\n    axes[1].set_title(\"Association in recorded visits\")\n    fig.tight_layout()\n    return clean, removed, fig, axes\n",
+          "expected_stdout": "",
+          "check_stdout": false,
+          "answer": "מנקים לפני בחירת ההופעה הראשונה, משווים התפלגויות באותם תאים, ומדווחים כמה שורות הוסרו.",
+          "explanation": "סינון לפני drop_duplicates חשוב: הופעה פגומה של ביקור אינה אמורה לחסום הופעה חוקית מאוחרת שלו. common_norm=False נותן לכל סניף התפלגות שסכומה 1, ולכן סניף גדול אינו משתלט על הציר רק בגלל גודל המדגם. מצד שני, הנרמול מסתיר את מספר הביקורים המוחלט, ולכן יש להציג אותו בדוח נלווה. גבולות משותפים מונעים השוואת תאים שונים. removed מתעד את השפעת הניקוי, אך אינו מוכיח שהניקוי נטול הטיה; אם שורות חסרות מרוכזות בסניף מסוים, התמונה עשויה להשתנות. תרשים הפיזור מתאר קשר ואינו קובע את כיוונו או סיבתו. במקרה שאין שורות חוקיות, הודעת חוסר מפורשת עדיפה על תרשים ריק שנראה כמו אפס ביקורים; אין לנסות לחשב התפלגות מנורמלת של אוסף ריק.",
+          "hints": [
+            "מה קורה אם ההופעה הראשונה של ביקור פגומה והשנייה חוקית?",
+            "אותם bins ונרמול נפרד הם שתי החלטות שונות.",
+            "שמרו את טבלת clean והספירה כדי שאפשר יהיה לבקר את התמונה."
+          ],
+          "mistakes": [
+            "הסרת כפילויות לפני הסינון עלולה לאבד ביקור שיש לו הופעה חוקית.",
+            "בחירת bins נפרדת לכל סניף מקשה על השוואה.",
+            "נרמול משותף משלב את גודל הסניף ואת צורת ההתפלגות."
+          ],
+          "alternatives": [
+            "אפשר להוסיף טבלת מספר ביקורים לכל סניף או להציג גם תרשים ספירות. כך מבחינים בין נפח הפעילות לבין צורת ההתפלגות."
+          ],
+          "rubric": [
+            {
+              "criterion": "ניקוי, סדר פעולות ועקבות",
+              "weight": 30
+            },
+            {
+              "criterion": "השוואת התפלגויות תקפה",
+              "weight": 25
+            },
+            {
+              "criterion": "שתי חלוניות עקביות",
+              "weight": 20
+            },
+            {
+              "criterion": "פרשנות ומידע חסר",
+              "weight": 25
+            }
+          ],
+          "tests": [
+            {
+              "name": "ניקוי קודם לכפילויות ומבנה התרשים",
+              "code": "df = pd.DataFrame({\"visit_id\": [1, 1, 2, 3, 4, 5, 6], \"branch\": [\"A\", \"A\", \"A\", \"B\", \"B\", \"X\", \"B\"], \"wait\": [\"bad\", \"5\", 10, 15, 30, 3, -1], \"service\": [2, 3, 4, 6, 8, 2, 1]})\nbefore = df.copy(deep=True)\nclean, removed, fig, axes = waiting_dashboard(df)\nassert clean[\"visit_id\"].tolist() == [1, 2, 3, 4] and removed == 3\nassert clean[\"wait\"].tolist() == [5, 10, 15, 30]\nassert len(fig.axes) == 2 and len(axes[0].lines) == 2\nassert len(axes[1].collections[0].get_offsets()) == 4\nnp.testing.assert_array_equal(axes[0].lines[0].get_xdata(), axes[0].lines[1].get_xdata())\nassert axes[0].get_ylabel() == \"Within-branch proportion\"\npd.testing.assert_frame_equal(df, before)\nplt.close(fig)\n"
+            },
+            {
+              "name": "כל הנתונים נפסלים וסניף יחיד",
+              "code": "bad = pd.DataFrame({\"visit_id\": [1, 2], \"branch\": [\"A\", \"X\"], \"wait\": [\"bad\", 4], \"service\": [2, 3]})\nclean, removed, fig, axes = waiting_dashboard(bad)\nassert clean.empty and removed == 2 and len(fig.axes) == 2\nplt.close(fig)\none = pd.DataFrame({\"visit_id\": [1, 2], \"branch\": [\"A\", \"A\"], \"wait\": [0, 30], \"service\": [1, 2]})\nclean, removed, fig, axes = waiting_dashboard(one)\nassert len(clean) == 2 and removed == 0\nassert len(axes[1].collections[0].get_offsets()) == 2\nplt.close(fig)\n"
+            }
+          ],
+          "estimated_minutes": 25,
+          "choices": [],
+          "correct_choice": -1
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,7 @@ import re
 import zipfile
 
 from .config import GenerationError
+from .curriculum import load_curriculum
 
 STUDENT_FIELDS = {"id", "topic", "kind", "difficulty", "title", "prompt", "starter_code",
                   "sample_input", "estimated_minutes", "choices", "points"}
@@ -32,8 +33,13 @@ def student_instructions(exam):
     lines = ["קראו את כל ההוראות. יש להסביר בחירות ולבדוק מקרי קצה כאשר השאלה דורשת זאת."]
     blocked = config["blocked_constructs"]
     if blocked:
-        lines.append("אין להשתמש בכלים הבאים: " + ", ".join(blocked) + ".")
-    lines.append(f"עומק קינון לולאות מרבי: {config['max_loop_depth']}.")
+        names = {topic["id"]: topic["label"] for topic in load_curriculum()["topics"]}
+        names.update({"global": "global", "nonlocal": "nonlocal", "decorators": "דקורטורים",
+                      "imports": "ייבוא ספריות", "with": "with", "sort": "מיון מובנה",
+                      "file_write": "כתיבה לקבצים", "advanced_arguments": "פרמטרים מתקדמים (*args, **kwargs)"})
+        lines.append("אין להשתמש בכלים הבאים: " + ", ".join(names.get(item, item) for item in blocked) + ".")
+    lines.append(f"עומק קינון לולאות מרבי: {config['max_loop_depth']}." if config["max_loop_depth"]
+                 else "במבחן זה אין להשתמש בלולאות.")
     if any(q["kind"] == "trace" for v in exam["variants"] for q in v["questions"]):
         lines.append("בשאלות מעקב בנו טבלת מעקב בעצמכם וכתבו פלט מדויק.")
     return lines
@@ -41,7 +47,8 @@ def student_instructions(exam):
 
 def code_fence(code, language="python"):
     fence = "`" * max(3, max((len(s) for s in re.findall(r"`+", code)), default=0) + 1)
-    return f"{fence}{language}\n{code.rstrip()}\n{fence}"
+    body = code if code.endswith("\n") else code + "\n"
+    return f"{fence}{language}\n{body}{fence}"
 
 
 def export_markdown(exam, audience="student", variant="A"):
@@ -62,7 +69,8 @@ def export_markdown(exam, audience="student", variant="A"):
             lines.extend(f"{j}. {choice}" for j, choice in enumerate(q["choices"], 1))
             lines.append("")
         if audience == "teacher":
-            lines.extend(["### פתרון והסבר", "", q["answer"], ""])
+            answer = code_fence(q["answer"], "text") if q["kind"] == "trace" else q["answer"]
+            lines.extend(["### פתרון והסבר", "", answer, ""])
             if q["kind"] == "mcq":
                 lines.extend([f"תשובה נכונה: {q['correct_choice'] + 1}", ""])
             if q["solution_code"]:

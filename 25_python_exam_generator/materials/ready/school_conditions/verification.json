@@ -1,0 +1,65 @@
+{
+  "questions": {
+    "A01": {
+      "checks": [
+        "schema",
+        "curriculum",
+        "syntax",
+        "stdout"
+      ],
+      "status": "passed",
+      "warnings": []
+    },
+    "A02": {
+      "checks": [
+        "schema",
+        "curriculum",
+        "syntax",
+        "stdout"
+      ],
+      "status": "passed",
+      "warnings": []
+    },
+    "A03": {
+      "checks": [
+        "schema",
+        "curriculum",
+        "syntax",
+        "stdout"
+      ],
+      "status": "passed",
+      "warnings": []
+    },
+    "A04": {
+      "checks": [
+        "schema",
+        "curriculum",
+        "syntax",
+        "stdout"
+      ],
+      "status": "passed",
+      "warnings": []
+    },
+    "A05": {
+      "checks": [
+        "schema",
+        "curriculum",
+        "syntax",
+        "stdout"
+      ],
+      "status": "passed",
+      "warnings": []
+    },
+    "A06": {
+      "checks": [
+        "schema",
+        "curriculum",
+        "syntax",
+        "stdout"
+      ],
+      "status": "passed",
+      "warnings": []
+    }
+  },
+  "source_hash": "547a48aadba7b2a256aa691b49962ab29dce27740f5b59e5118c660932c28b33"
+}

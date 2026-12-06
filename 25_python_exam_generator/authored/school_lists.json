@@ -1,0 +1,406 @@
+{
+  "config": {
+    "title": "תיכון · רשימות ומטריצות · מבחן חשיבה ויישום",
+    "profile": "school_lists",
+    "topics": [
+      "lists",
+      "matrices",
+      "nested_loops"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for",
+      "lists",
+      "nested_loops",
+      "matrices"
+    ],
+    "kinds": [
+      "trace",
+      "debug",
+      "complete",
+      "write",
+      "project"
+    ],
+    "difficulty_min": 1,
+    "difficulty_max": 4,
+    "question_count": 6,
+    "duration_minutes": 105,
+    "total_points": 100,
+    "seed": "authored-v1-school_lists",
+    "provider": "import",
+    "variants": 1,
+    "blocked_constructs": [
+      "break",
+      "continue",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "global",
+      "nonlocal",
+      "imports",
+      "with",
+      "decorators",
+      "advanced_arguments"
+    ],
+    "max_loop_depth": 3,
+    "avoid_history": false,
+    "context": "מבחן חדש שנכתב כמכלול מדורג; פתרונות, רמזים ומחוון מופיעים בעותק המורה בלבד."
+  },
+  "variants": [
+    {
+      "label": "A",
+      "questions": [
+        {
+          "family_id": "authored_school_lists_queue_edits",
+          "topic": "lists",
+          "concepts": [
+            "conditions",
+            "lists",
+            "variables",
+            "while"
+          ],
+          "kind": "trace",
+          "difficulty": 2,
+          "title": "מחיקה שמזיזה את האיבר הבא",
+          "prompt": "א. בנו טבלת מעקב של index ושל כל תוכן הרשימה אחרי כל מחזור וכתבו את הפלט.\n\nב. הסבירו מדוע index אינו גדל כאשר מבצעים pop.\n\nג. מה תהיה הרשימה אם מעבירים את index = index + 1 אל סוף גוף הלולאה, כך שיתבצע תמיד?",
+          "starter_code": "queue = [4, 0, 0, 7, 0, 2]\nindex = 0\nwhile index < len(queue):\n    if queue[index] == 0:\n        queue.pop(index)\n    else:\n        index = index + 1\nqueue.insert(1, 9)\nprint(queue)\nprint(index)\n",
+          "sample_input": "",
+          "solution_code": "queue = [4, 0, 0, 7, 0, 2]\nindex = 0\nwhile index < len(queue):\n    if queue[index] == 0:\n        queue.pop(index)\n    else:\n        index = index + 1\nqueue.insert(1, 9)\nprint(queue)\nprint(index)\n",
+          "expected_stdout": "[4, 9, 7, 2]\n3\n",
+          "check_stdout": true,
+          "answer": "[4, 9, 7, 2]\n3\n",
+          "explanation": "אחרי דילוג על 4, המחיקה הראשונה באינדקס 1 מזיזה לשם אפס נוסף. משום שהאינדקס נשאר 1, גם האפס השני נמחק. בהמשך נמחק האפס שאחרי 7. לפני insert הרשימה היא [4,7,2] ו־index הוא 3. לאחר הוספת 9 מתקבלת [4,9,7,2]. אם האינדקס יגדל בכל מחזור, האפס השני ברצף ידולג; לפני insert תישאר [4,0,7,2], ואחריו [4,9,0,7,2].",
+          "hints": [
+            "pop מקטין את הרשימה ומזיז איברים שמאלה.",
+            "בדקו שוב את אותו אינדקס אחרי מחיקה.",
+            "insert מתבצע רק אחרי סיום הלולאה ואינו משנה את index."
+          ],
+          "mistakes": [
+            "קידום אוטומטי של האינדקס אחרי pop.",
+            "הנחה שגבול הלולאה נקבע פעם אחת לפי האורך המקורי."
+          ],
+          "alternatives": [
+            "אפשר לפתור סינון על ידי יצירת רשימה חדשה של האיברים שאינם אפס; במעקב הנתון חשוב להסביר דווקא את השינוי במקום."
+          ],
+          "rubric": [
+            {
+              "criterion": "טבלת הרשימה והפלט",
+              "weight": 45
+            },
+            {
+              "criterion": "הסבר אי־קידום לאחר מחיקה",
+              "weight": 25
+            },
+            {
+              "criterion": "ניתוח השינוי השגוי",
+              "weight": 30
+            }
+          ],
+          "tests": [],
+          "estimated_minutes": 12,
+          "choices": [],
+          "correct_choice": -1
+        },
+        {
+          "family_id": "authored_school_lists_latest_record",
+          "topic": "nested_loops",
+          "concepts": [
+            "conditions",
+            "for",
+            "lists",
+            "nested_loops",
+            "variables"
+          ],
+          "kind": "debug",
+          "difficulty": 3,
+          "title": "שמירת הדיווח האחרון מכל מזהה",
+          "prompt": "נתונות שתי רשימות מקבילות ids ו־values באותו אורך. צריך לשמור רק את הדיווח האחרון של כל מזהה, לפי סדר הופעת הדיווחים הנשמרים במקור.\n\nא. מצאו מדוע הקוד השגוי מחמיץ את הדרישה, גם כאשר הוא אינו קורס.\n\nב. כתבו קוד שמפיק result_ids ו־result_values בלי לשנות את רשימות המקור. השתמשו ברשימות ובלולאות בלבד, ללא מילון או קבוצה.\n\nג. בדקו מזהה שחוזר שלוש פעמים ואת המקרה של רשימות ריקות.",
+          "starter_code": "ids = [4, 2, 4, 4, 3, 2]\nvalues = [10, 20, 30, 40, 50, 60]\nresult_ids = []\nresult_values = []\nfor index in range(len(ids)):\n    if ids[index] not in result_ids:\n        result_ids.append(ids[index])\n        result_values.append(values[index])\nprint(result_ids)\nprint(result_values)\n",
+          "sample_input": "",
+          "solution_code": "ids = [4, 2, 4, 4, 3, 2]\nvalues = [10, 20, 30, 40, 50, 60]\nresult_ids = []\nresult_values = []\nfor index in range(len(ids)):\n    later = False\n    for other in range(index + 1, len(ids)):\n        if ids[other] == ids[index]:\n            later = True\n    if not later:\n        result_ids.append(ids[index])\n        result_values.append(values[index])\nprint(result_ids)\nprint(result_values)\n",
+          "expected_stdout": "[4, 3, 2]\n[40, 50, 60]\n",
+          "check_stdout": true,
+          "answer": "התוצאה היא מזהים [4, 3, 2] וערכים [40, 50, 60]. כל דיווח נשמר רק אם אין הופעה מאוחרת יותר של המזהה.",
+          "explanation": "הקוד השגוי שומר את ההופעה הראשונה של כל מזהה באמצעות בדיקה מול מה שכבר נשמר. הדרישה הפוכה: צריך לדחות דיווח אם בהמשך מופיע עדכון שלו. הלולאה הפנימית בוחנת רק אינדקסים מאוחרים. הדגל later מתאפס לכל מועמד. כך נשמרים האינדקסים 3,4,5, לפי סדרם המקורי. ברשימות ריקות אין מועמדים ושתי רשימות התוצאה נשארות ריקות.",
+          "hints": [
+            "האם דיווח מוקדם יכול לדעת שהוא האחרון בלי לבדוק את המשך הרשימה?",
+            "לכל אינדקס חפשו את אותו מזהה רק אחריו.",
+            "הוסיפו את המזהה ואת הערך יחד כדי לשמור על התאמה."
+          ],
+          "mistakes": [
+            "שמירת המופע הראשון במקום האחרון.",
+            "מיון המזהים או שינוי סדר הדיווחים הנשמרים."
+          ],
+          "alternatives": [
+            "אפשר לעבור מהסוף להתחלה ולשמור כל מזהה שעוד לא נשמר, ואז להפוך את סדר שתי רשימות התוצאה באמצעות לולאה; זה פתרון אחר באותם כלים."
+          ],
+          "rubric": [
+            {
+              "criterion": "אבחון ראשון לעומת אחרון",
+              "weight": 25
+            },
+            {
+              "criterion": "בחירת דיווחים ושמירת סדר",
+              "weight": 45
+            },
+            {
+              "criterion": "רשימות מקבילות ובדיקות קצה",
+              "weight": 30
+            }
+          ],
+          "tests": [
+            {
+              "name": "בדיקת התוצאה ומקרי קצה",
+              "code": "assert result_ids == [4, 3, 2]\nassert result_values == [40, 50, 60]\nassert ids == [4, 2, 4, 4, 3, 2]\nassert len(result_ids) == len(result_values)\n"
+            }
+          ],
+          "estimated_minutes": 18,
+          "choices": [],
+          "correct_choice": -1
+        },
+        {
+          "family_id": "authored_school_lists_column_gravity",
+          "topic": "matrices",
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "for",
+            "lists",
+            "matrices",
+            "nested_loops",
+            "variables"
+          ],
+          "kind": "complete",
+          "difficulty": 4,
+          "title": "הורדת ארגזים בכל עמודה",
+          "prompt": "מטריצה מלבנית board, ובה לפחות שורה אחת ועמודה אחת, מכילה 0 עבור מקום ריק ומספר חיובי המזהה ארגז. בכל עמודה צריך להוריד את הארגזים לתחתית בלי לשנות את סדרם היחסי מלמעלה למטה.\n\nא. השלימו את הקוד כך שישנה את המטריצה במקום.\n\nב. הסבירו מדוע סורקים מלמטה למעלה ומה מייצג write_row.\n\nג. בדקו עמודה ריקה ועמודה מלאה; אין ליצור מטריצה נוספת או רשימת עזר.",
+          "starter_code": "board = [[0, 5, 0], [2, 0, 7], [0, 3, 8], [4, 0, 0]]\nrows = len(board)\ncolumns = len(board[0])\nfor column in range(columns):\n    write_row = ...\n    for row in range(rows - 1, -1, -1):\n        if board[row][column] != 0:\n            value = ...\n            board[row][column] = ...\n            board[write_row][column] = ...\n            write_row = ...\nprint(board)\n",
+          "sample_input": "",
+          "solution_code": "board = [[0, 5, 0], [2, 0, 7], [0, 3, 8], [4, 0, 0]]\nrows = len(board)\ncolumns = len(board[0])\nfor column in range(columns):\n    write_row = rows - 1\n    for row in range(rows - 1, -1, -1):\n        if board[row][column] != 0:\n            value = board[row][column]\n            board[row][column] = 0\n            board[write_row][column] = value\n            write_row = write_row - 1\nprint(board)\n",
+          "expected_stdout": "[[0, 0, 0], [0, 0, 0], [2, 5, 7], [4, 3, 8]]\n",
+          "check_stdout": true,
+          "answer": "התוצאה היא [[0,0,0],[0,0,0],[2,5,7],[4,3,8]]. בכל עמודה נשמר סדר הארגזים.",
+          "explanation": "write_row מצביע על המקום הבא הפנוי מלמטה. סריקה מלמטה מבטיחה שהארגז התחתון יועתק ראשון לתחתית והבא מעליו יונח מעליו. שומרים את הערך לפני איפוס המקור, ולכן גם כאשר המקור והיעד הם אותו תא אין אובדן. היעד תמיד נמצא בשורה שכבר נסרקה או בשורה הנוכחית, ולכן לא דורסים ארגז שטרם נקרא. עמודה ריקה אינה משתנה, ובמלאה כל ארגז נשאר במקומו.",
+          "hints": [
+            "התחילו במיקום הפנוי האחרון בכל עמודה.",
+            "שמרו את הערך לפני שתא המקור מתאפס.",
+            "לאחר ארגז שהועבר, המקום הבא מעליו הוא היעד הבא."
+          ],
+          "mistakes": [
+            "סריקה מלמעלה שדוחפת ארגז על ארגז שטרם טופל.",
+            "איפוס תא המקור אחרי ההעתקה כאשר המקור והיעד זהים."
+          ],
+          "alternatives": [
+            "אפשר לאסוף את ערכי העמודה לרשימה ואז לכתוב אותם מחדש בתחתית, אך פתרון זה משתמש בזיכרון נוסף ואינו עומד בדרישת המטריצה בלבד."
+          ],
+          "rubric": [
+            {
+              "criterion": "תנועה נכונה ושמירת סדר",
+              "weight": 45
+            },
+            {
+              "criterion": "טיפול במקור השווה ליעד",
+              "weight": 25
+            },
+            {
+              "criterion": "נימוק ובדיקות עמודות קצה",
+              "weight": 30
+            }
+          ],
+          "tests": [
+            {
+              "name": "בדיקת התוצאה ומקרי קצה",
+              "code": "assert board == [[0, 0, 0], [0, 0, 0], [2, 5, 7], [4, 3, 8]]\nassert board[2][1] == 5 and board[3][1] == 3\n"
+            }
+          ],
+          "estimated_minutes": 20,
+          "choices": [],
+          "correct_choice": -1
+        },
+        {
+          "family_id": "authored_school_lists_perimeter_once",
+          "topic": "matrices",
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "for",
+            "lists",
+            "matrices",
+            "nested_loops",
+            "variables"
+          ],
+          "kind": "write",
+          "difficulty": 3,
+          "title": "סכום המסגרת בלי לספור פינה פעמיים",
+          "prompt": "נתונה מטריצה מלבנית לא ריקה numbers, ובה לפחות עמודה אחת. כתבו קוד שמחשב ומדפיס את סכום האיברים שעל המסגרת. כל תא נספר פעם אחת, כולל במטריצה עם שורה יחידה, עמודה יחידה או תא יחיד.\n\nא. השתמשו בשתי לולאות מקוננות ובתנאי אחד לבחירת תאי מסגרת.\n\nב. הסבירו למה סכימת ארבע צלעות נפרדות עלולה להיות שגויה.\n\nג. חשבו את התוצאה עבור [[5]] ועבור [[1,2,3]].",
+          "starter_code": "",
+          "sample_input": "",
+          "solution_code": "numbers = [[2, 4, 6, 8], [1, 100, 200, 3], [5, 7, 9, 11]]\nrows = len(numbers)\ncolumns = len(numbers[0])\ntotal = 0\nfor row in range(rows):\n    for column in range(columns):\n        if row == 0 or row == rows - 1 or column == 0 or column == columns - 1:\n            total = total + numbers[row][column]\nprint(total)\n",
+          "expected_stdout": "56\n",
+          "check_stdout": true,
+          "answer": "במטריצה הנתונה סכום המסגרת הוא 56. עבור [[5]] התוצאה 5, ועבור [[1,2,3]] התוצאה 6.",
+          "explanation": "תא נמצא במסגרת אם הוא בשורה הראשונה או האחרונה או בעמודה הראשונה או האחרונה. כל זוג אינדקסים נבדק פעם אחת, ולכן גם אם כמה תנאים מתקיימים, התא מצורף פעם אחת בלבד. סכימה נפרדת של צלעות סופרת פינות פעמיים ובמטריצה צרה אף יותר. כאן הערכים 100 ו־200 הם פנימיים ואינם נכללים.",
+          "hints": [
+            "כתבו את תנאי המסגרת באמצעות אינדקסים.",
+            "פינה מקיימת שני תנאים אך עדיין צריכה תוספת אחת לסכום.",
+            "תנאי עם or מאפשר לקבל החלטה אחת לכל תא."
+          ],
+          "mistakes": [
+            "ארבע פקודות if עצמאיות שמוסיפות כל אחת לסכום.",
+            "הנחה שתמיד קיימים תאים פנימיים."
+          ],
+          "alternatives": [
+            "אפשר לסכום שורה עליונה ותחתונה ואז רק קצוות של שורות אמצע, עם טיפול מיוחד בשורה או בעמודה יחידה; הסריקה האחידה פשוטה יותר לבדיקה."
+          ],
+          "rubric": [
+            {
+              "criterion": "תנאי מסגרת נכון",
+              "weight": 35
+            },
+            {
+              "criterion": "ספירה חד־פעמית וסכימה",
+              "weight": 35
+            },
+            {
+              "criterion": "נימוק ובדיקות מטריצה צרה",
+              "weight": 30
+            }
+          ],
+          "tests": [
+            {
+              "name": "בדיקת התוצאה ומקרי קצה",
+              "code": "assert total == 56\nassert total != 356\n"
+            }
+          ],
+          "estimated_minutes": 15,
+          "choices": [],
+          "correct_choice": -1
+        },
+        {
+          "family_id": "authored_school_lists_adjacent_runs",
+          "topic": "lists",
+          "concepts": [
+            "conditions",
+            "for",
+            "lists",
+            "variables"
+          ],
+          "kind": "write",
+          "difficulty": 3,
+          "title": "כיווץ רצפים בלי להסיר חזרות רחוקות",
+          "prompt": "נתונה רשימת שלמים values. צריך ליצור compressed שבה מופיע נציג אחד מכל רצף סמוך של ערכים שווים, וליצור lengths ובה אורך כל רצף. חזרות שאינן צמודות נשמרות כרצפים נפרדים.\n\nא. כתבו קוד שאינו משנה את values.\n\nב. עבור [3,3,1,3,3,3] הסבירו למה התוצאה אינה רשימת ערכים ייחודיים.\n\nג. בדקו רשימה ריקה ורשימה שכל ערכיה שווים.",
+          "starter_code": "",
+          "sample_input": "",
+          "solution_code": "values = [3, 3, 1, 3, 3, 3, 2]\ncompressed = []\nlengths = []\nfor value in values:\n    if len(compressed) == 0 or value != compressed[-1]:\n        compressed.append(value)\n        lengths.append(1)\n    else:\n        lengths[-1] = lengths[-1] + 1\nprint(compressed)\nprint(lengths)\n",
+          "expected_stdout": "[3, 1, 3, 2]\n[2, 1, 3, 1]\n",
+          "check_stdout": true,
+          "answer": "מתקבל compressed=[3,1,3,2] ו־lengths=[2,1,3,1]. שני רצפים שונים של 3 נשמרים בנפרד.",
+          "explanation": "משווים כל ערך רק לנציג הרצף האחרון. ערך שונה פותח רצף ומוסיף נציג ואורך 1. ערך זהה מאריך את הרצף האחרון. אין לבדוק membership בכל compressed, כי זה ימחק גם חזרה רחוקה שיש לשמור. התנאי len(compressed)==0 נבדק ראשון, ולכן אין גישה לאינדקס ‎-1 ברשימה ריקה. ברשימת מקור ריקה שתי התוצאות ריקות.",
+          "hints": [
+            "ההחלטה תלויה בערך האחרון שעובד, לא בכל הערכים שנראו.",
+            "כל פתיחת רצף יוצרת איבר בשתי רשימות התוצאה.",
+            "בהמשך רצף מעדכנים רק את המונה האחרון."
+          ],
+          "mistakes": [
+            "שימוש ב־value not in compressed והסרת רצפים לא סמוכים.",
+            "ניסיון לגשת ל־compressed[-1] לפני שנוסף נציג ראשון."
+          ],
+          "alternatives": [
+            "אפשר לשמור previous ו־count ולעבד את הרצף בכל שינוי, אך צריך לזכור לשמור גם את הרצף האחרון אחרי הלולאה."
+          ],
+          "rubric": [
+            {
+              "criterion": "זיהוי התחלה והמשך של רצף",
+              "weight": 40
+            },
+            {
+              "criterion": "רשימות תואמות ושמירת מקור",
+              "weight": 30
+            },
+            {
+              "criterion": "ריק, חזרות רחוקות והסבר",
+              "weight": 30
+            }
+          ],
+          "tests": [
+            {
+              "name": "בדיקת התוצאה ומקרי קצה",
+              "code": "assert compressed == [3, 1, 3, 2]\nassert lengths == [2, 1, 3, 1]\nassert values == [3, 3, 1, 3, 3, 3, 2]\n"
+            }
+          ],
+          "estimated_minutes": 17,
+          "choices": [],
+          "correct_choice": -1
+        },
+        {
+          "family_id": "authored_school_lists_contiguous_seats",
+          "topic": "nested_loops",
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "for",
+            "lists",
+            "matrices",
+            "nested_loops",
+            "variables",
+            "while"
+          ],
+          "kind": "project",
+          "difficulty": 4,
+          "title": "הקצאת מקום לקבוצה בלי פיצול",
+          "prompt": "המטריצה seats מסמנת 0 למושב פנוי ו־1 לתפוס. כל השורות באותו אורך. נתון group_size חיובי. יש למצוא את הרצף הפנוי הראשון באורך group_size לפי סדר שורות, ובתוך שורה משמאל לימין.\n\nא. אם נמצא רצף, סמנו את כולו ב־1 והדפיסו את אינדקס השורה והעמודה הראשונה. אם לא נמצא, הדפיסו ‎-1 ‎-1 והשאירו את המטריצה ללא שינוי. בשורה נוספת הדפיסו את המטריצה לאחר הטיפול בבקשה.\n\nב. אסור לפצל קבוצה בין שורות או לסמן חלק מהרצף לפני שהתברר שהוא מספיק ארוך.\n\nג. כתבו בדיקות למצב שאין מקום ולמקרה של שני רצפים מתאימים.",
+          "starter_code": "",
+          "sample_input": "",
+          "solution_code": "seats = [[0, 1, 0, 0, 1], [1, 0, 0, 0, 0], [0, 0, 0, 1, 0]]\ngroup_size = 3\nselected_row = -1\nselected_column = -1\nrow = 0\nwhile row < len(seats) and selected_row == -1:\n    run = 0\n    column = 0\n    while column < len(seats[row]) and selected_row == -1:\n        if seats[row][column] == 0:\n            run = run + 1\n        else:\n            run = 0\n        if run == group_size:\n            selected_row = row\n            selected_column = column - group_size + 1\n        column = column + 1\n    row = row + 1\nif selected_row != -1:\n    for column in range(selected_column, selected_column + group_size):\n        seats[selected_row][column] = 1\nprint(selected_row, selected_column)\nprint(seats)\n",
+          "expected_stdout": "1 1\n[[0, 1, 0, 0, 1], [1, 1, 1, 1, 0], [0, 0, 0, 1, 0]]\n",
+          "check_stdout": true,
+          "answer": "הקבוצה תישב בשורה 1, החל מעמודה 1. השורה השלישית אינה נבחרת אף שגם בה יש רצף מתאים, כי שורה 1 קודמת לה.",
+          "explanation": "run סופר מושבים פנויים רצופים בשורה הנוכחית ומתאפס במושב תפוס ובתחילת כל שורה. כשהוא מגיע לגודל הקבוצה, האינדקס הנוכחי הוא המושב האחרון ברצף ולכן ההתחלה היא column-group_size+1. מציאה משנה רק את אינדקסי הבחירה; סימון המושבים מתבצע אחר כך. אם אין פתרון, האינדקסים נשארים ‎-1 והענף שמשנה את המטריצה אינו פועל. תנאי הלולאות עוצר את החיפוש ללא break.",
+          "hints": [
+            "הפרידו בין חיפוש לבין שינוי המושבים.",
+            "ספירת רצף מתאפסת בכל מושב תפוס ובמעבר לשורה חדשה.",
+            "כשתגיעו לאורך הדרוש, חשבו לאחור את תחילת הרצף."
+          ],
+          "mistakes": [
+            "השארת מונה הרצף במעבר לשורה אחרת.",
+            "סימון מושבים במהלך החיפוש גם אם לבסוף אין מספיק מקום."
+          ],
+          "alternatives": [
+            "אפשר לבדוק כל עמדת התחלה באמצעות לולאה פנימית נוספת ולבחור את הראשונה שמתאימה; הגישה עם מונה רצף חוסכת בדיקות חוזרות."
+          ],
+          "rubric": [
+            {
+              "criterion": "בחירת הרצף הראשון בלי פיצול",
+              "weight": 40
+            },
+            {
+              "criterion": "שינוי אטומי אחרי מציאה",
+              "weight": 35
+            },
+            {
+              "criterion": "כשל ללא שינוי ובדיקות סדר",
+              "weight": 25
+            }
+          ],
+          "tests": [
+            {
+              "name": "בדיקת התוצאה ומקרי קצה",
+              "code": "assert selected_row == 1 and selected_column == 1\nassert seats[0] == [0, 1, 0, 0, 1]\nassert seats[1] == [1, 1, 1, 1, 0]\nassert seats[2] == [0, 0, 0, 1, 0]\n"
+            }
+          ],
+          "estimated_minutes": 23,
+          "choices": [],
+          "correct_choice": -1
+        }
+      ]
+    }
+  ]
+}

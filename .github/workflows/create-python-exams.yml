@@ -1,0 +1,104 @@
+name: יצירת מבחנים בתוך GitHub
+run-name: "יצירת מבחנים · ${{ github.event_name == 'workflow_dispatch' && inputs.profile || 'בקשות מהמאגר' }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      profile:
+        description: 'מסלול לימוד; all יוצר חבילה לכל 11 המסלולים'
+        type: choice
+        default: all
+        options:
+          - all
+          - school_start
+          - school_conditions
+          - school_loops
+          - school_lists
+          - school_functions
+          - school_oop
+          - university_core
+          - university_advanced
+          - data_analysis
+          - data_visualization
+          - engineering_projects
+      provider:
+        description: 'דרך יצירת השאלות; שתי האפשרויות רצות ושומרות בתוך GitHub'
+        type: choice
+        default: 'וריאציות ממשפחות כתובות'
+        options:
+          - 'וריאציות ממשפחות כתובות'
+          - 'כתיבת שאלות חדשות באמצעות מודל'
+      count:
+        description: 'מספר שאלות בכל מבחן; 0 = ברירת המחדל של המסלול'
+        type: number
+        default: 0
+      minutes:
+        description: 'משך בדקות; 0 = ברירת המחדל של המסלול'
+        type: number
+        default: 0
+      variants:
+        description: 'מספר נוסחים: A בלבד או A ו־B'
+        type: choice
+        default: '1'
+        options:
+          - '1'
+          - '2'
+      difficulty:
+        description: 'טווח קושי 1–5, לדוגמה 2-4; אין העלאה מלאכותית של רמת שאלה'
+        type: string
+        default: '1-5'
+      topics:
+        description: 'רשות: מזהי נושאים מופרדים בפסיקים, למסלול יחיד בלבד'
+        type: string
+        default: ''
+      seed:
+        description: 'רשות: זרע לשחזור וריאציות; ריק = מזהה ההרצה'
+        type: string
+        default: ''
+  push:
+    branches: [main]
+    paths:
+      - '25_python_exam_generator/requests/*.json'
+
+permissions:
+  contents: read
+
+# Keep every request queued; an ordinary concurrency group replaces pending runs.
+concurrency:
+  group: python-exams-repository-writer
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  create:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    defaults:
+      run:
+        working-directory: 25_python_exam_generator
+    steps:
+      - name: קריאת הגרסה העדכנית של המאגר
+        uses: actions/checkout@v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.12'
+      - name: התקנת ספריות לבדיקת פתרונות מקומיים
+        run: python -m pip install -r requirements-data.txt
+      - name: בדיקת החבילות הכתובות
+        run: python -m examgen.repository render-authored --check
+      - name: יצירת שאלות וקובצי תלמיד ומורה
+        run: python scripts/github_workflow.py generate
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-6.2-astra' }}
+      - name: שמירת התוצרים בקבצי המאגר
+        run: python scripts/github_workflow.py publish
+        env:
+          GH_TOKEN: ${{ github.token }}

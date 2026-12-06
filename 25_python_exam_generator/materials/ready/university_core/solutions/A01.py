@@ -1,0 +1,19 @@
+def split_fields(text):
+    fields = []
+    current = []
+    escaped = False
+    for char in text:
+        if escaped:
+            current.append(char)
+            escaped = False
+        elif char == "\\":
+            escaped = True
+        elif char == "|":
+            fields.append("".join(current))
+            current = []
+        else:
+            current.append(char)
+    if escaped:
+        raise ValueError("unfinished escape")
+    fields.append("".join(current))
+    return fields

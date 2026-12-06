@@ -1,0 +1,56 @@
+{
+  "avoid_history": false,
+  "blocked_constructs": [
+    "break",
+    "continue",
+    "tuples",
+    "dicts",
+    "sets",
+    "comprehensions",
+    "lambda",
+    "global",
+    "nonlocal",
+    "imports",
+    "with",
+    "decorators",
+    "advanced_arguments"
+  ],
+  "context": "משימות עצמאיות של חשיבה הנדסית באמצעות רשימות, תנאים ולולאות בלבד. לכל משימה חוזה מפורש, בדיקות ומצב ביניים שניתן להסביר.",
+  "difficulty_max": 4,
+  "difficulty_min": 1,
+  "duration_minutes": 150,
+  "kinds": [
+    "trace",
+    "debug",
+    "write",
+    "complete",
+    "project"
+  ],
+  "learned_topics": [
+    "output",
+    "variables",
+    "arithmetic",
+    "input",
+    "strings",
+    "conditions",
+    "while",
+    "for",
+    "lists",
+    "nested_loops",
+    "matrices",
+    "projects"
+  ],
+  "max_loop_depth": 3,
+  "profile": "engineering_projects",
+  "provider": "import",
+  "question_count": 6,
+  "seed": "authored-v1-engineering-projects",
+  "title": "חשיבה הנדסית · חוזים, מצב ובדיקות במערכות קטנות",
+  "topics": [
+    "projects",
+    "lists",
+    "conditions"
+  ],
+  "total_points": 100,
+  "variants": 1
+}

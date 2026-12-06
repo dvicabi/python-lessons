@@ -1,0 +1,53 @@
+{
+  "avoid_history": false,
+  "blocked_constructs": [],
+  "context": "",
+  "difficulty_max": 5,
+  "difficulty_min": 1,
+  "duration_minutes": 150,
+  "kinds": [
+    "debug",
+    "write",
+    "complete",
+    "improve",
+    "explain",
+    "project"
+  ],
+  "learned_topics": [
+    "output",
+    "variables",
+    "arithmetic",
+    "input",
+    "strings",
+    "conditions",
+    "while",
+    "for",
+    "lists",
+    "nested_loops",
+    "matrices",
+    "functions",
+    "tuples",
+    "dicts",
+    "modules",
+    "builtins",
+    "numpy",
+    "numpy_random",
+    "numpy_ufunc",
+    "pandas",
+    "matplotlib",
+    "seaborn"
+  ],
+  "max_loop_depth": 3,
+  "profile": "data_visualization",
+  "provider": "import",
+  "question_count": 6,
+  "seed": "authored-v1-data_visualization",
+  "title": "נתונים · המחשה ופרשנות · מבחן עומק",
+  "topics": [
+    "matplotlib",
+    "seaborn",
+    "pandas"
+  ],
+  "total_points": 100,
+  "variants": 1
+}

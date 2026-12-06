@@ -1,0 +1,604 @@
+{
+  "config": {
+    "avoid_history": false,
+    "blocked_constructs": [],
+    "context": "",
+    "difficulty_max": 5,
+    "difficulty_min": 1,
+    "duration_minutes": 160,
+    "kinds": [
+      "write",
+      "debug"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for",
+      "lists",
+      "nested_loops",
+      "matrices",
+      "functions",
+      "recursion",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "scope",
+      "advanced_arguments",
+      "mutability",
+      "modules",
+      "files",
+      "exceptions",
+      "builtins",
+      "oop",
+      "inheritance"
+    ],
+    "max_loop_depth": 3,
+    "profile": "university_core",
+    "provider": "import",
+    "question_count": 6,
+    "seed": "authored-v1-university_core",
+    "title": "אקדמיה · Python ליבה · מבחן עומק",
+    "topics": [
+      "functions",
+      "dicts",
+      "recursion",
+      "oop",
+      "files",
+      "exceptions"
+    ],
+    "total_points": 100,
+    "variants": 1
+  },
+  "id": "authored-university_core-b4ab98964b65",
+  "provenance": {
+    "kind": "repository_authored",
+    "source": "authored/university_core.json",
+    "source_sha256": "b4ab98964b656ac0082ed88650c6b89c0cdfbe400b1112e12cf13ece585924d6"
+  },
+  "quality": {
+    "coverage": [
+      "functions",
+      "dicts",
+      "recursion",
+      "oop",
+      "files",
+      "exceptions"
+    ],
+    "curriculum_version": 1,
+    "originality": "repository_authored",
+    "review_status": "authored",
+    "source_hash": "b4ab98964b656ac0082ed88650c6b89c0cdfbe400b1112e12cf13ece585924d6"
+  },
+  "schema_version": 1,
+  "title": "אקדמיה · Python ליבה · מבחן עומק",
+  "variants": [
+    {
+      "estimated_minutes": 150,
+      "label": "A",
+      "questions": [
+        {
+          "alternatives": [
+            "אפשר לממש אותה מכונת מצבים באמצעות אינדקס while. יש להיזהר מדילוג של שני תווים ומגישה מעבר לסוף."
+          ],
+          "answer": "יש לסרוק פעם אחת, לשמור מצב מילוט ולהוסיף גם את השדה האחרון, לרבות שדה ריק.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "conditions",
+            "exceptions",
+            "for",
+            "functions",
+            "lists",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 25,
+          "expected_stdout": "",
+          "explanation": "בתחילת הסריקה השדה הנוכחי ריק ואין מילוט פעיל. במצב מילוט התו הבא מצורף כנתון, ולכן גם | אינו מפריד. במצב רגיל, | סוגר שדה ו־\\ פותח מילוט. בסוף חייבים להבחין בין שדה ריק תקין לבין מילוט תלוי. רשימת תווים מונעת בנייה חוזרת של מחרוזות ארוכות; כל תו נסרק פעם אחת וסכום עבודת join ליניארי באורך הקלט. הפונקציה אינה תלויה במשתנים גלובליים ואינה משנה את הקלט.",
+          "family_id": "authored_university_core_escaped_fields",
+          "fingerprint": "e38926fa3fecfdb80d44ae9256f883b71ec21bfce8806dbc8c2cf8ccc20d06cd",
+          "hints": [
+            "האם משמעות התו הנוכחי תלויה בתו שקדם לו?",
+            "שמרו דגל המציין שהתו הבא הוא נתון גם אם הוא מפריד.",
+            "בסיום הלולאה בדקו את הדגל, ואז צרפו את השדה האחרון גם כשהוא ריק."
+          ],
+          "id": "A01",
+          "kind": "write",
+          "mistakes": [
+            "מחיקת שדות ריקים משנה את מספר העמודות ברשומה.",
+            "בדיקת | לפני בדיקת מצב המילוט מפצלת נתון חוקי.",
+            "התעלמות ממילוט אחרון מקבלת רשומה פגומה."
+          ],
+          "points": 17,
+          "prompt": "מערכת מחליפה רשומות בפורמט שבו | מפריד בין שדות, ותו הלוכסן ההפוך (backslash) מבטל את המשמעות המיוחדת של התו הבא, יהיה אשר יהיה. שדות ריקים נשמרים. תו מילוט אחרון שאין אחריו תו הוא קלט שגוי.\n\nא. כתבו split_fields(text) המחזירה רשימת שדות, ללא שימוש ב־split, בספריית CSV או בביטויים רגולריים. עבור מחרוזת ריקה יש להחזיר שדה ריק יחיד.\n\nב. הסבירו אילו שני מצבים דרושים במהלך הסריקה ומדוע מפצל פשוט לפי | נכשל.\n\nג. כתבו בדיקות לשני מפרידים רצופים, למפריד שמופיע כחלק מהנתון, לתו מילוט רגיל ולתו מילוט לא סגור. במקרה האחרון יש להעלות ValueError.\n\nד. נתחו את מספר התווים הנסרקים. מותר לאסוף את תווי השדה ברשימה ולחבר אותם בסיום.",
+          "rubric": [
+            {
+              "criterion": "מכונת מצבים ופענוח נכון",
+              "points": 8,
+              "weight": 45
+            },
+            {
+              "criterion": "שדות ריקים ושגיאת סוף",
+              "points": 4,
+              "weight": 25
+            },
+            {
+              "criterion": "בדיקות בעלות הבחנה",
+              "points": 3,
+              "weight": 15
+            },
+            {
+              "criterion": "הסבר וסיבוכיות",
+              "points": 2,
+              "weight": 15
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def split_fields(text):\n    fields = []\n    current = []\n    escaped = False\n    for char in text:\n        if escaped:\n            current.append(char)\n            escaped = False\n        elif char == \"\\\\\":\n            escaped = True\n        elif char == \"|\":\n            fields.append(\"\".join(current))\n            current = []\n        else:\n            current.append(char)\n    if escaped:\n        raise ValueError(\"unfinished escape\")\n    fields.append(\"\".join(current))\n    return fields\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "assert split_fields(\"\") == [\"\"]\nassert split_fields(\"|A||\") == [\"\", \"A\", \"\", \"\"]\nassert split_fields(\"A\\\\|B|C\\\\\\\\D||\") == [\"A|B\", \"C\\\\D\", \"\", \"\"]\n",
+              "name": "מפרידים ושדות ריקים"
+            },
+            {
+              "code": "assert split_fields(\"a\\\\xb\") == [\"axb\"]\ntry:\n    split_fields(\"tail\\\\\")\nexcept ValueError as error:\n    assert str(error) == \"unfinished escape\"\nelse:\n    raise AssertionError(\"unfinished escape was accepted\")\n",
+              "name": "מילוט של תו רגיל וקלט פגום"
+            }
+          ],
+          "title": "פענוח שדות עם תו מילוט",
+          "topic": "functions",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לשמור במילון נוסף את מזהי ההתנגשויות במקום set; סדר הדיווח עדיין חייב להיות מוגדר במפורש."
+          ],
+          "answer": "נדרשים מילון אירועים שכבר התקבלו, מילון יתרות ורשימת התנגשויות עם קבוצת עזר למניעת רישום חוזר.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "conditions",
+            "dicts",
+            "for",
+            "functions",
+            "lists",
+            "sets",
+            "tuples",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 25,
+          "expected_stdout": "",
+          "explanation": "מזהה אירוע מייצג פעולה, ואילו חשבון עשוי להשתתף בפעולות רבות. לכן seen שומר את התוכן הראשון של כל מזהה. רק ההופעה הראשונה משנה יתרה. הופעה חוזרת זהה אינה משנה דבר; הופעה שונה מוסיפה דיווח ואינה מבטלת בדיעבד פעולה שכבר התקבלה. הקבוצה מונעת דיווח כפול בלי לפגוע בסדר הרשימה. עבור n אירועים ו־u מזהים שונים, זמן הריצה הממוצע O(n), והזיכרון O(u+a+c), כאשר a מספר החשבונות ו־c מספר ההתנגשויות.",
+          "family_id": "authored_university_core_idempotent_ledger",
+          "fingerprint": "c0dd54d7831f6142a52fc5c7b7c6ca4fbb7b6b2c4b9fde3c50ac82e3d8e9abdb",
+          "hints": [
+            "איזה מזהה מייצג פעולה חד־פעמית ואיזה מזהה מייצג ישות מצטברת?",
+            "שמרו עבור כל event_id את הזוג הראשון (account, delta).",
+            "עדכנו יתרה רק בענף של מזהה חדש, ושמרו סדר גילוי ברשימה נפרדת."
+          ],
+          "id": "A02",
+          "kind": "write",
+          "mistakes": [
+            "מחיקת חשבונות ביתרת אפס מפרה את החוזה.",
+            "שימוש בסכום כמפתח מוחק אירועים שונים.",
+            "החלפת התוכן הישן של seen בזמן התנגשות משנה את מדיניות האירוע הראשון."
+          ],
+          "points": 17,
+          "prompt": "כל אירוע הוא שלשה (event_id, account, delta). event_id ו־account הם מחרוזות. delta הוא מספר שלם, חיובי או שלילי. אירוע שמגיע שוב עם אותו מזהה ואותם נתונים הוא שידור חוזר ויש להתעלם ממנו. אם אותו מזהה מופיע עם חשבון או סכום אחרים, יש לרשום את המזהה ברשימת conflicts, פעם אחת בלבד, ולשמור את האירוע הראשון.\n\nא. כתבו apply_events(events) המחזירה (balances, conflicts). balances כולל גם חשבון שהיתרה הסופית שלו אפס; סדר conflicts הוא סדר הגילוי הראשון.\n\nב. הסבירו מדוע אי אפשר למנוע כפילויות באמצעות יתרות החשבונות בלבד.\n\nג. בדקו שידור חוזר, התנגשות מזהים, אירוע שמאפס חשבון ושני אירועים שונים עם אותו סכום. אין לשנות את רשימת הקלט.\n\nד. נתחו זמן וזיכרון בהנחת זמן ממוצע קבוע לפעולות מילון.",
+          "rubric": [
+            {
+              "criterion": "הפרדת זהות האירוע ממצב החשבון",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "מדיניות כפילויות והתנגשויות",
+              "points": 6,
+              "weight": 35
+            },
+            {
+              "criterion": "סדר ונתוני קצה",
+              "points": 3,
+              "weight": 20
+            },
+            {
+              "criterion": "ניתוח סיבוכיות",
+              "points": 3,
+              "weight": 15
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def apply_events(events):\n    seen = {}\n    balances = {}\n    conflicts = []\n    conflict_ids = set()\n    for event_id, account, delta in events:\n        payload = (account, delta)\n        if event_id not in seen:\n            seen[event_id] = payload\n            balances[account] = balances.get(account, 0) + delta\n        elif seen[event_id] != payload and event_id not in conflict_ids:\n            conflicts.append(event_id)\n            conflict_ids.add(event_id)\n    return balances, conflicts\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "events = [(\"e1\", \"A\", 8), (\"e1\", \"A\", 8), (\"e2\", \"A\", -8), (\"e1\", \"B\", 8), (\"e1\", \"A\", 9), (\"e3\", \"B\", 8), (\"e4\", \"B\", 8)]\nbefore = events[:]\nassert apply_events(events) == ({\"A\": 0, \"B\": 16}, [\"e1\"])\nassert events == before\n",
+              "name": "חזרות והתנגשויות"
+            },
+            {
+              "code": "assert apply_events([]) == ({}, [])\nassert apply_events([(\"x\", \"A\", 1), (\"y\", \"A\", 1), (\"y\", \"B\", 1), (\"x\", \"B\", 1)]) == ({\"A\": 2}, [\"y\", \"x\"])\n",
+              "name": "סדר דיווח ומקרה ריק"
+            }
+          ],
+          "title": "קליטת אירועים בלי חיוב כפול",
+          "topic": "dicts",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לשמור רשימת כתובת אחת עם append ו־pop ולהעתיק אותה רק כשמגיעים לעלה; הדבר מצריך הקפדה על ביטול כל שינוי לאחר החזרה."
+          ],
+          "answer": "בדוגמה מתקבלים [((0,), 4), ((1, 1), -2), ((2, 0), 7)]. רשימה ריקה מפיקה [].",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "builtins",
+            "conditions",
+            "for",
+            "functions",
+            "lists",
+            "recursion",
+            "tuples",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 25,
+          "expected_stdout": "",
+          "explanation": "המקרה הבסיסי הוא מספר שלם: כתובתו כבר ידועה ולכן מחזירים זוג יחיד. במקרה של רשימה, כל ילד מקבל כתובת חדשה המתקבלת מהוספת האינדקס המקומי. tuple אינו משתנה ולכן אחים אינם חולקים נתיב שמתעדכן מאוחר יותר. בדוגמה, קריאת השורש מתפצלת ל־4 בכתובת (0,), לרשימה [[], -2] בכתובת (1,) ולרשימה [7] בכתובת (2,). הקריאה ב־(1,0) מחזירה רשימה ריקה, הקריאה ב־(1,1) מחזירה את ‎-2, והקריאה ב־(2,0) מחזירה את 7. extend שומר את סדר העלים ומונע שכבת רשימה מיותרת. עומק המחסנית O(h), כאשר h עומק המבנה. יצירת tuple מעתיקה את הכתובת הנוכחית, וחיבור תוצאות מעביר הפניות לרשומות; אין לטעון אוטומטית ל־O(n) בלי להביא בחשבון את העומק ואת גודל הכתובות המוחזרות.",
+          "family_id": "authored_university_core_nested_leaf_paths",
+          "fingerprint": "084e459aadf354794fd5e9ddbb4eacd961249970eaf712bd23624ec74e1ae7ee",
+          "hints": [
+            "מה צריך להיות הפלט כשאין עוד רשימה לפרק?",
+            "כתובת הילד מורכבת מכתובת ההורה ואינדקס הילד.",
+            "החזירו רשימה מכל קריאה, וחברו תוצאות באמצעות extend."
+          ],
+          "id": "A03",
+          "kind": "write",
+          "mistakes": [
+            "התייחסות ל־[] כאל עלה יוצרת רשומת נתון שלא קיימת.",
+            "append של רשימת התוצאה יוצר פלט מקונן במקום רשימה שטוחה.",
+            "שיתוף רשימת כתובת בלי העתקה גורם לזוגות קודמים להשתנות."
+          ],
+          "points": 16,
+          "prompt": "node הוא מספר שלם או רשימה שאיבריה שוב מספרים שלמים או רשימות. אין מעגלי הפניות. כתובת של עלה היא tuple של האינדקסים בדרך אליו; כתובתו של מספר שהוא השורש היא ().\n\nא. כתבו leaf_paths(node, path=()) המחזירה רשימת זוגות (path, value) בסריקה משמאל לימין. רשימה ריקה אינה עלה ואינה מפיקה זוג.\n\nב. הציגו עץ קריאות עבור [4, [[], -2], [7]]. אל תשנו אף רשימת קלט.\n\nג. הסבירו מדוע שימוש ברשימת path משותפת ו־append ללא ביטול עלול ליצור כתובות שגויות.\n\nד. נתחו את עומק המחסנית. הסבירו מדוע העתקת כתובות מוסיפה עלות מעבר לביקור יחיד בכל צומת.",
+          "rubric": [
+            {
+              "criterion": "מקרה בסיס וצעד רקורסיבי",
+              "points": 6,
+              "weight": 35
+            },
+            {
+              "criterion": "כתובות וסדר עלים",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "בעלות על נתונים ומקרי קצה",
+              "points": 3,
+              "weight": 20
+            },
+            {
+              "criterion": "עץ קריאות וניתוח עלות",
+              "points": 2,
+              "weight": 15
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def leaf_paths(node, path=()):\n    if isinstance(node, int):\n        return [(path, node)]\n    result = []\n    for index, child in enumerate(node):\n        result.extend(leaf_paths(child, path + (index,)))\n    return result\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "tree = [4, [[], -2], [7]]\nassert leaf_paths(tree) == [((0,), 4), ((1, 1), -2), ((2, 0), 7)]\nassert tree == [4, [[], -2], [7]]\n",
+              "name": "מבנה מקונן ואי־שינוי"
+            },
+            {
+              "code": "assert leaf_paths(-3) == [((), -3)]\nassert leaf_paths([[], [[]]]) == []\nassert leaf_paths([1, 1]) == [((0,), 1), ((1,), 1)]\n",
+              "name": "שורש בודד ועלים חסרים"
+            }
+          ],
+          "title": "איתור עלים עם כתובת במבנה מקונן",
+          "topic": "recursion",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לשמור פקודות ביטול קטנות במקום תמונות מלאות, למשל אינדקס והטקסט הקודם; כך חוסכים זיכרון אך כל סוג פעולה זקוק לביטול מתאים."
+          ],
+          "answer": "כל שינוי חוקי ומשמעותי שומר קודם עותק של רשימת הדפים. שאילתות, החלפה זהה ושגיאות אינן מוסיפות היסטוריה.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "conditions",
+            "exceptions",
+            "lists",
+            "oop",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 30,
+          "expected_stdout": "",
+          "explanation": "יש שלוש נקודות שבהן צריך להפריד בעלות: הקלט לבנאי, התוצאה של pages ותמונת המצב בהיסטוריה. מאחר שהדפים מחרוזות בלתי משתנות, העתקה רדודה של הרשימה מספיקה לחוזה הזה. replace בודקת את האינדקס לפני שמירת ההיסטוריה. undo מחליפה את הרשימה הנוכחית בתמונה שהוסרה מהמחסנית. אין צורך להעתיק פעם נוספת בעת השחזור, משום שהרשימה הוסרה מההיסטוריה ואינה חשופה לקורא. המחיר הוא אחסון תמונות מלאות; אם יש m שינויים ועד n דפים, הגבול הוא O(mn) זיכרון.",
+          "family_id": "authored_university_core_notebook_undo",
+          "fingerprint": "24455d2a21e0de0891af45095cfe6cfdac4bd786bc859e1cd02dc8b460bca15d",
+          "hints": [
+            "מי עוד מחזיק ברשימה שהועברה לבנאי?",
+            "שמרו את המצב לפני שינוי, ולא אחריו.",
+            "היסטוריה מתאימה למחסנית: השינוי האחרון מבוטל ראשון."
+          ],
+          "id": "A04",
+          "kind": "write",
+          "mistakes": [
+            "שמירת self._pages עצמה בהיסטוריה משאירה תמונות שמצביעות לאותו אובייקט.",
+            "אינדקס שלילי מתקבל בפייתון, אך אינו מותר בחוזה השאלה.",
+            "פעולה כושלת או ללא שינוי אינה צריכה לצרוך undo."
+          ],
+          "points": 20,
+          "prompt": "ממשו Notebook(pages), כאשר pages היא רשימת מחרוזות וכל text המועבר למתודות הוא מחרוזת; אין צורך לבדוק טיפוסים. המחברת חייבת לשמור עותק של הרשימה.\n\nא. pages() תחזיר עותק של מצב הדפים. append(text) תוסיף דף. replace(index, text) תחליף דף רק אם 0 <= index < מספר הדפים; אחרת תעלה IndexError. החלפה בטקסט זהה אינה נחשבת שינוי.\n\nב. undo() תבטל את השינוי האחרון שהתרחש בפועל ותחזיר True; בלי היסטוריה תחזיר False. אין redo.\n\nג. הגדירו אילו פעולות יוצרות תמונת מצב ומתי. הציגו תרחיש שממחיש מדוע שמירת הפניה לרשימה אינה מספיקה.\n\nד. בדקו שינוי ברשימת הקלט אחרי הבנייה, שינוי ברשימה שהוחזרה מ־pages, החלפה כושלת ושתי פעולות undo ברצף.",
+          "rubric": [
+            {
+              "criterion": "ממשק ומימוש פעולות",
+              "points": 5,
+              "weight": 25
+            },
+            {
+              "criterion": "העתקה ובעלות על מצב",
+              "points": 6,
+              "weight": 30
+            },
+            {
+              "criterion": "משמעות undo ושגיאות",
+              "points": 6,
+              "weight": 30
+            },
+            {
+              "criterion": "בדיקות ופשרת זיכרון",
+              "points": 3,
+              "weight": 15
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "class Notebook:\n    def __init__(self, pages):\n        self._pages = pages[:]\n        self._history = []\n\n    def pages(self):\n        return self._pages[:]\n\n    def append(self, text):\n        self._history.append(self._pages[:])\n        self._pages.append(text)\n\n    def replace(self, index, text):\n        if index < 0 or index >= len(self._pages):\n            raise IndexError(\"page index\")\n        if self._pages[index] != text:\n            self._history.append(self._pages[:])\n            self._pages[index] = text\n\n    def undo(self):\n        if not self._history:\n            return False\n        self._pages = self._history.pop()\n        return True\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "original = [\"A\", \"B\"]\nbook = Notebook(original)\noriginal[0] = \"outside\"\nsnapshot = book.pages()\nsnapshot.append(\"outside\")\nassert book.pages() == [\"A\", \"B\"]\nbook.append(\"C\")\nbook.replace(1, \"B2\")\nbook.replace(1, \"B2\")\nassert book.undo() is True and book.pages() == [\"A\", \"B\", \"C\"]\nassert book.undo() is True and book.pages() == [\"A\", \"B\"]\nassert book.undo() is False\n",
+              "name": "היסטוריה ובעלות"
+            },
+            {
+              "code": "empty = Notebook([])\ntry:\n    empty.replace(-1, \"X\")\nexcept IndexError:\n    pass\nelse:\n    raise AssertionError(\"negative index accepted\")\nassert empty.undo() is False\nempty.append(\"\")\nassert empty.undo() is True and empty.pages() == []\n",
+              "name": "שגיאה אינה שינוי"
+            }
+          ],
+          "title": "מחברת עם היסטוריית שינויים אמינה",
+          "topic": "oop",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר להחזיר זרם אירועים במקום לשמור את כל המקטעים, אך זו תהיה חתימת פלט אחרת; כאן החוזה דורש אוסף מלא."
+          ],
+          "answer": "המונה מתקדם על כל שורה פיזית. הכותרת משנה את המקטע הפעיל, ושורות נתונים נצברות לפי שמו.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "builtins",
+            "conditions",
+            "dicts",
+            "files",
+            "for",
+            "functions",
+            "lists",
+            "tuples",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 22,
+          "expected_stdout": "",
+          "explanation": "הזרם נקרא לפי הסדר ולכן current מתאר בדיוק את הכותרת התקפה עבור השורה הבאה. יצירת רשימה בעת הכותרת שומרת גם מקטע ריק. במקרה של כותרת חוזרת אין להחליף את הרשימה, אחרת נתונים קודמים יימחקו. enumerate פועל לפני סינון הערות ושורות ריקות, וכך הדיווח מפנה למיקום האמיתי בקובץ. הפונקציה אינה פותחת את הזרם ולכן אינה בעלת האחריות לסגירתו. הזיכרון נשאר יחסי לתוכן המוחזר; קריאה באיטרציה אינה הופכת את אחסון כל התוצאות לחינמי.",
+          "family_id": "authored_university_core_section_stream",
+          "fingerprint": "35fa56d747439e9b6a9a4f6092f2c2da98c3af2d75612ff481942dd84dcfd3dc",
+          "hints": [
+            "שמרו משתנה שמייצג את הכותרת האחרונה, או None לפני הראשונה.",
+            "האם יצירת מקטע שכבר קיים צריכה למחוק את הרשימה הקודמת?",
+            "מספרו את השורות לפני הסינון, ואל תשתמשו ב־with על זרם שקיבלתם."
+          ],
+          "id": "A05",
+          "kind": "write",
+          "mistakes": [
+            "קריאת strip רק על newline משאירה רווחים בניגוד לחוזה.",
+            "מחיקת מקטע בכותרת חוזרת מאבדת נתונים.",
+            "סגירת stream מפתיעה קוד שקורא ממנו או בודק אותו לאחר החזרה."
+          ],
+          "points": 15,
+          "prompt": "קובץ טקסט בנוי מכותרות כגון [north] ושורות נתונים. מסירים רווחים מתחילת השורה ומסופה; שורה ריקה ושורה שמתחילה ב־# נזנחות. כותרת היא שורה שמתחילה ב־[ ומסתיימת ב־], ובה שם לא ריק לאחר strip. כותרת חוזרת ממשיכה מקטע קודם. שורה שאינה כותרת לפני המקטע הראשון נחשבת orphan ומדווחת עם מספר השורה המקורי. [] או [   ] הם נתונים רגילים, ולא כותרת.\n\nא. כתבו read_sections(stream) המחזירה (sections, orphans). sections ממפה שם לרשימת שורות; orphans היא רשימת זוגות (line_number, text).\n\nב. יש לקרוא את הזרם באיטרציה, בלי read שמעמיסה הכול בבת אחת. אין לסגור זרם שהתקבל מהקורא.\n\nג. הציגו מה יקרה לכותרת ללא נתונים, לכותרת חוזרת ולקובץ שאין בו כותרות.\n\nד. הסבירו מדוע מספרי שורות צריכים לכלול גם שורות שהתעלמתם מהן.",
+          "rubric": [
+            {
+              "criterion": "זיהוי כותרות ושמירת נתונים",
+              "points": 5,
+              "weight": 35
+            },
+            {
+              "criterion": "מקטעים חוזרים ומקרי קצה",
+              "points": 4,
+              "weight": 25
+            },
+            {
+              "criterion": "מספרי שורות ובעלות על הזרם",
+              "points": 4,
+              "weight": 25
+            },
+            {
+              "criterion": "בדיקות והסבר זיכרון",
+              "points": 2,
+              "weight": 15
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def read_sections(stream):\n    sections = {}\n    orphans = []\n    current = None\n    for number, line in enumerate(stream, 1):\n        text = line.strip()\n        if text and not text.startswith(\"#\"):\n            name = text[1:-1].strip()\n            is_header = text.startswith(\"[\") and text.endswith(\"]\") and name != \"\"\n            if is_header:\n                current = name\n                if current not in sections:\n                    sections[current] = []\n            elif current is None:\n                orphans.append((number, text))\n            else:\n                sections[current].append(text)\n    return sections, orphans\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "import io\nstream = io.StringIO(\"before\\n# note\\n\\n[north]\\n A \\n[south]\\n[north]\\nB\\n[]\\n\")\nassert read_sections(stream) == ({\"north\": [\"A\", \"B\", \"[]\"], \"south\": []}, [(1, \"before\")])\nassert stream.closed is False\n",
+              "name": "שורות, כותרות חוזרות ובעלות"
+            },
+            {
+              "code": "assert read_sections(io.StringIO(\"#x\\n \\n[ ]\\nvalue\\n\")) == ({}, [(3, \"[ ]\"), (4, \"value\")])\nassert read_sections(io.StringIO(\"\")) == ({}, [])\n",
+              "name": "קלט ללא כותרת וכותרת ריקה"
+            }
+          ],
+          "title": "קריאת מסמך מקטעים בלי לאבד מידע",
+          "topic": "files",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר להוציא את ניתוח השורה לפונקציה שמעלה ValueError עם קוד סיבה, וללכוד אותה בלולאת האצווה; עדיין צריך להפריד שגיאות קלט משגיאות תכנות."
+          ],
+          "answer": "הוספת הרשומה נעשית רק בענף שבו גם ההמרה וגם בדיקת הגבולות הצליחו; variables משורה קודמת אינם משמשים פלט של שגיאה.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "builtins",
+            "conditions",
+            "exceptions",
+            "for",
+            "functions",
+            "lists",
+            "tuples",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 23,
+          "expected_stdout": "",
+          "explanation": "בקוד המקורי ההוספה ל־valid נמצאת אחרי try/except, ולכן היא מתבצעת תמיד. אם ההמרה הראשונה נכשלת, start או stop טרם הוגדרו. אם שורה קודמת הצליחה, ההוספה עלולה להשתמש בערכים ישנים או בתערובת של ערך חדש וישן. התיקון מפריד מבנה, המרה ותחום. except ValueError מצמצם את הטיפול לבעיה צפויה בהמרת מספרים; כשל תכנות אחר צריך להיחשף. else של try רץ רק כשההמרה הצליחה, ולכן הוא מקום ברור לבדיקת הגבולות.",
+          "family_id": "authored_university_core_batch_window_errors",
+          "fingerprint": "ceac1250a55eed0628c6d20ca6384e6461dab6edc386640bb055294dbb21af71",
+          "hints": [
+            "באיזה מיקום נמצאת הוספת valid ביחס ל־except?",
+            "ייתכן שמשתנה הוגדר בסיבוב קודם ולכן שגיאה לא תגרום מיד לקריסה.",
+            "הפרידו בדיקת מספר השדות, try מצומצם להמרה וענף else לבדיקת הגבולות."
+          ],
+          "id": "A06",
+          "kind": "debug",
+          "mistakes": [
+            "except רחב מסתיר שגיאות תכנות שאינן קלט פגום.",
+            "איפוס start ו־stop לא פותר את עצם ההוספה של רשומה שגויה.",
+            "בדיקת תחום לפני ההמרה משווה מחרוזות או מעלה חריגה לא מתוכננת."
+          ],
+          "points": 15,
+          "prompt": "כל שורה ברשימת rows אמורה לתאר חלון בדקות בפורמט start:stop. גבולות חוקיים מקיימים 0 <= start < stop <= 1440. מזהה השורה הוא מיקומה החל מ־1.\n\nא. בקוד הנתון יש כשל גם כאשר השורה הפגומה היא הראשונה וגם כאשר כבר נקראה שורה תקינה. הסבירו את שני המקרים.\n\nב. תקנו ל־parse_windows(rows) המחזירה (valid, errors). valid מכילה שלשות (line_number, start, stop). errors מכילה זוגות (line_number, reason), כאשר reason הוא format אם אין בדיוק שני שדות, integer אם ההמרה נכשלה, או bounds אם המספרים מחוץ לחוזה. יש לדווח סיבה יחידה לפי סדר בדיקות זה.\n\nג. אסור להשתמש ב־except Exception. אין להוסיף רשומה ל־valid לאחר שגיאה.\n\nד. בדקו רשומה ראשונה פגומה, שגיאה בין שתי רשומות תקינות, חלון באורך אפס וגבולות 0 ו־1440.",
+          "rubric": [
+            {
+              "criterion": "אבחון שני סוגי הכשל",
+              "points": 4,
+              "weight": 25
+            },
+            {
+              "criterion": "סדר בדיקות וסיבות מדויקות",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "חריגות מצומצמות והוספה מותנית",
+              "points": 4,
+              "weight": 30
+            },
+            {
+              "criterion": "בדיקות גבול",
+              "points": 2,
+              "weight": 15
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def parse_windows(rows):\n    valid = []\n    errors = []\n    for number, row in enumerate(rows, 1):\n        parts = row.split(\":\")\n        if len(parts) != 2:\n            errors.append((number, \"format\"))\n        else:\n            try:\n                start = int(parts[0])\n                stop = int(parts[1])\n            except ValueError:\n                errors.append((number, \"integer\"))\n            else:\n                if 0 <= start < stop <= 1440:\n                    valid.append((number, start, stop))\n                else:\n                    errors.append((number, \"bounds\"))\n    return valid, errors\n",
+          "starter_code": "def parse_windows(rows):\n    valid = []\n    errors = []\n    for number, row in enumerate(rows, 1):\n        try:\n            start_text, stop_text = row.split(\":\")\n            start = int(start_text)\n            stop = int(stop_text)\n            if not 0 <= start < stop <= 1440:\n                raise ValueError(\"bounds\")\n        except Exception:\n            errors.append(number)\n        valid.append((number, start, stop))\n    return valid, errors\n",
+          "tests": [
+            {
+              "code": "rows = [\"bad\", \"0:60\", \"x:7\", \"60:60\", \"1439:1440\", \"1:2:3\", \"-1:5\", \"3:1441\"]\nassert parse_windows(rows) == ([(2, 0, 60), (5, 1439, 1440)], [(1, \"format\"), (3, \"integer\"), (4, \"bounds\"), (6, \"format\"), (7, \"bounds\"), (8, \"bounds\")])\n",
+              "name": "כמה סוגי שגיאות ברצף"
+            },
+            {
+              "code": "assert parse_windows([\"0:1440\", \"4:oops\", \"10:11\"]) == ([(1, 0, 1440), (3, 10, 11)], [(2, \"integer\")])\nassert parse_windows([]) == ([], [])\n",
+              "name": "קצה תקין ומקרה ריק"
+            }
+          ],
+          "title": "שגיאה ברשומה אחת אינה אישור לרשומה קודמת",
+          "topic": "exceptions",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "דרגות הקושי וזמני הפתרון הם הערכות הוראה ויש להתאים אותם לכיתה"
+  ]
+}
