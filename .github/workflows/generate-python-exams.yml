@@ -1,0 +1,119 @@
+name: Generate Python exams
+run-name: Python exam · #${{ github.event.issue.number || github.run_id }}
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      track:
+        description: "מסלול / סוג מבחן"
+        type: choice
+        options: [school_read, school_write, university_read, university_write]
+        default: school_read
+      profile:
+        description: "רמת לימוד (sample_exam = מבנה אקדמי קבוע)"
+        type: choice
+        options: [auto, school_start, school_conditions, school_loops, school_lists, school_functions, school_oop, engineering_projects, sample_exam, university_core, university_advanced, data_analysis, data_visualization]
+        default: auto
+      topics:
+        description: "מזהי נושאים מופרדים בפסיקים; ריק = ברירות המחדל של המסלול"
+        type: string
+        default: ""
+      title:
+        description: "כותרת מבחן (ללא פרטים אישיים)"
+        type: string
+        default: ""
+      count:
+        description: "מספר שאלות (במבנה אקדמי תמיד 4)"
+        type: number
+        default: 4
+      minutes:
+        description: "דקות (למבנה אקדמי בחרו לפחות 113)"
+        type: number
+        default: 120
+      difficulty_min:
+        description: "קושי מזערי (1–5)"
+        type: choice
+        options: ['1','2','3','4','5']
+        default: '1'
+      variants:
+        description: "גרסאות"
+        type: choice
+        options: ['1','2']
+        default: '1'
+      provider:
+        description: "local = משפחות חדשות עם בדיקות; openai = דורש Secret"
+        type: choice
+        options: [local, openai]
+        default: local
+      publication:
+        description: "practice = כולל פתרונות ציבוריים; student_only = בלי פתרונות"
+        type: choice
+        options: [practice, student_only]
+        default: practice
+permissions:
+  contents: read
+jobs:
+  generate:
+    if: >-
+      github.repository == 'dvicabi/python-lessons' &&
+      github.ref == 'refs/heads/main' &&
+      ((github.event_name == 'issues' &&
+        github.event.issue.user.login == 'dvicabi' &&
+        github.event.issue.author_association == 'OWNER' &&
+        startsWith(github.event.issue.title, '[EXAMGEN] ')) ||
+       (github.event_name == 'workflow_dispatch' && github.actor == 'dvicabi'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Install supported data libraries
+        run: python -m pip install -r 25_python_exam_generator/requirements-data.txt
+      - name: Generate and validate
+        id: generate
+        continue-on-error: true
+        working-directory: 25_python_exam_generator
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+        run: |
+          if [ -z "$OPENAI_MODEL" ]; then unset OPENAI_MODEL; fi
+          python -m examgen.github_exams --event "$GITHUB_EVENT_PATH" --result "$RUNNER_TEMP/exam-result.json"
+      - name: Commit generated exam
+        id: publish
+        if: steps.generate.outcome == 'success'
+        continue-on-error: true
+        run: |
+          set -e
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- 25_python_exam_generator/generated/
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate Python assessment in GitHub"
+          fi
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          exit 1
+      - name: Publish request result
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESULT_FILE: ${{ runner.temp }}/exam-result.json
+          PUBLISHED: ${{ steps.publish.outcome }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: python 25_python_exam_generator/github_result.py
+      - name: Fail if not saved
+        if: always() && (steps.generate.outcome != 'success' || steps.publish.outcome != 'success')
+        run: exit 1

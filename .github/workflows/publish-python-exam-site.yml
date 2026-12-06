@@ -1,0 +1,49 @@
+name: Publish Python exam site
+on:
+  push:
+    branches: [main]
+    paths:
+      - '25_python_exam_generator/pages/**'
+      - '25_python_exam_generator/build_pages.py'
+      - '25_python_exam_generator/examgen/**'
+      - '25_python_exam_generator/curriculum.json'
+      - '25_python_exam_generator/generated/**'
+      - '.github/workflows/publish-python-exam-site.yml'
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Generate Python exams"]
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: exam-pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: >-
+      github.repository == 'dvicabi/python-lessons' &&
+      (github.event_name != 'workflow_run' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_repository.full_name == github.repository))
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Build static site
+        run: python 25_python_exam_generator/build_pages.py --output "$RUNNER_TEMP/site"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/site
+      - uses: actions/deploy-pages@v4
+        id: deployment
