@@ -57,6 +57,17 @@ def count_prefix_excess(values, limit):
 
 </div>
 
+### דוגמאות הרצה
+
+<div dir="ltr">
+
+```python
+count_prefix_excess([6, -2, 3, -9, 10], 5)
+# 3
+```
+
+</div>
+
 ---
 
 ## שאלה 2: מחרוזות: הסתרת אות בכל מילה (15 נקודות)
@@ -75,11 +86,7 @@ step חיובי.
 
 אין לשנות אותיות אחרות או להשתמש בביטויים רגולריים.
 
-דוגמה: mask_every_letter('Abc, seven!
-
-XY', 4) מחזירה 'Abc, sev*n!
-
-XY'.
+דוגמה: mask_every_letter(<span dir="ltr"><code>'Abc, seven! XY'</code></span>, 4) מחזירה <span dir="ltr"><code>'Abc, sev*n! XY'</code></span>.
 
 נדרש זמן ליניארי באורך הטקסט.
 
@@ -88,6 +95,17 @@ XY'.
 ```python
 def mask_every_letter(text, step):
     pass
+```
+
+</div>
+
+### דוגמאות הרצה
+
+<div dir="ltr">
+
+```python
+mask_every_letter('Abc, seven! XY', 4)
+# 'Abc, sev*n! XY'
 ```
 
 </div>
@@ -139,6 +157,17 @@ def activity_perimeter(matrix):
 
 </div>
 
+### דוגמאות הרצה
+
+<div dir="ltr">
+
+```python
+activity_perimeter([[1, 1, 1], [1, 0, 0]])
+# (10, [(0, 0), (0, 1), (0, 2), (1, 0)])
+```
+
+</div>
+
 ---
 
 ## שאלה 4: מילונים: ביקורת עומס יומי (30 נקודות)
@@ -171,11 +200,11 @@ def activity_perimeter(matrix):
 
 אין לשנות קלט.
 
-דוגמה: rooms=[{'id': 10, 'name': 'R', 'capacity': 6}, {'id': 20, 'name': 'S', 'capacity': 2}]
+דוגמה: rooms=[{<span dir="ltr"><code>'id'</code></span>: 10, <span dir="ltr"><code>'name'</code></span>: <span dir="ltr"><code>'R'</code></span>, <span dir="ltr"><code>'capacity'</code></span>: 6}, {<span dir="ltr"><code>'id'</code></span>: 20, <span dir="ltr"><code>'name'</code></span>: <span dir="ltr"><code>'S'</code></span>, <span dir="ltr"><code>'capacity'</code></span>: 2}]
 
-sessions=[{'room_id': 10, 'day': 1, 'seats': 5}, {'room_id': 10, 'day': 1, 'seats': 3}, {'room_id': 10, 'day': 2, 'seats': 1}, {'room_id': 20, 'day': 1, 'seats': 2}]
+sessions=[{<span dir="ltr"><code>'room_id'</code></span>: 10, <span dir="ltr"><code>'day'</code></span>: 1, <span dir="ltr"><code>'seats'</code></span>: 5}, {<span dir="ltr"><code>'room_id'</code></span>: 10, <span dir="ltr"><code>'day'</code></span>: 1, <span dir="ltr"><code>'seats'</code></span>: 3}, {<span dir="ltr"><code>'room_id'</code></span>: 10, <span dir="ltr"><code>'day'</code></span>: 2, <span dir="ltr"><code>'seats'</code></span>: 1}, {<span dir="ltr"><code>'room_id'</code></span>: 20, <span dir="ltr"><code>'day'</code></span>: 1, <span dir="ltr"><code>'seats'</code></span>: 2}]
 
-התוצאה היא {'R': [(1, 2)], 'S': []}.
+התוצאה היא {<span dir="ltr"><code>'R'</code></span>: [(1, 2)], <span dir="ltr"><code>'S'</code></span>: []}.
 
 <div dir="ltr">
 
@@ -186,6 +215,20 @@ def room_daily_totals(rooms, sessions, room_id):
 
 def overloaded_room_days(rooms, sessions):
     pass
+```
+
+</div>
+
+### דוגמאות הרצה
+
+<div dir="ltr">
+
+```python
+room_daily_totals([{'id': 10, 'name': 'R', 'capacity': 6}, {'id': 20, 'name': 'S', 'capacity': 2}],[{'room_id': 10, 'day': 1, 'seats': 5}, {'room_id': 10, 'day': 1, 'seats': 3}, {'room_id': 10, 'day': 2, 'seats': 1}, {'room_id': 20, 'day': 1, 'seats': 2}],10)
+# {1:8,2:1}
+
+overloaded_room_days([{'id': 10, 'name': 'R', 'capacity': 6}, {'id': 20, 'name': 'S', 'capacity': 2}],[{'room_id': 10, 'day': 1, 'seats': 5}, {'room_id': 10, 'day': 1, 'seats': 3}, {'room_id': 10, 'day': 2, 'seats': 1}, {'room_id': 20, 'day': 1, 'seats': 2}])
+# {'R':[(1,2)],'S':[]}
 ```
 
 </div>
