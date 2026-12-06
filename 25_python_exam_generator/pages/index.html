@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="מחולל מבחני Python לתיכון ולאקדמיה, עם שמירה ב-GitHub">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'self'; object-src 'none'">
+<title>מחולל מבחני Python | דביר קבסה</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap top-inner"><div class="brand"><span class="logo" aria-hidden="true">&gt;_</span><div><strong>Python Exams</strong><small>מרחב המורה · דביר קבסה</small></div></div><nav><a href="#builder">יצירה</a><a href="#library">המבחנים שלי</a><a href="https://github.com/dvicabi/python-lessons">GitHub ↗</a></nav></div></header>
+<main class="wrap">
+<section class="hero">
+  <div class="eyebrow">מערכת מבחנים בתוך GitHub</div>
+  <h1>בוחרים מסלול.<br>יוצרים מבחן חדש.</h1>
+  <p>קריאת קוד וכתיבת קוד בנפרד, מהשיעור הראשון בתיכון ועד למבחנים באקדמיה. כל מבחן נשמר במאגר, עם גרסה לתלמיד ופתרונות לפי בחירתך.</p>
+  <div class="hero-meta"><span>ללא שרת מקומי</span><span>שמירה ב-GitHub</span><span>עברית · RTL</span></div>
+</section>
+<div id="load-error" class="notice error" role="alert" hidden></div>
+<section id="builder" aria-labelledby="builder-title">
+  <div class="section-head"><div><span class="eyebrow">01 / מסלול</span><h2 id="builder-title">איזה מבחן ליצור?</h2></div><span id="catalog-status" class="small muted">טוען את מפת הלימוד…</span></div>
+  <div class="tracks" role="group" aria-label="מסלולי מבחנים">
+    <button type="button" class="track selected" data-track="school_read" aria-pressed="true"><span class="track-tag">תיכון</span><span class="track-icon" aria-hidden="true">&gt;_</span><strong>קריאת קוד</strong><small>פלט מדויק, תנאים ולולאות, מעקב משתנים</small><span class="track-source">סגנון תיקייה 20</span></button>
+    <button type="button" class="track" data-track="school_write" aria-pressed="false"><span class="track-tag">תיכון</span><span class="track-icon" aria-hidden="true">{ }</span><strong>כתיבת קוד</strong><small>משימות עצמאיות, קלט, דרישות ומקרי קצה</small><span class="track-source">סגנון תיקייה 23</span></button>
+    <button type="button" class="track" data-track="university_read" aria-pressed="false"><span class="track-tag">אקדמיה</span><span class="track-icon" aria-hidden="true">ƒ(x)</span><strong>קריאת קוד</strong><small>רקורסיה, הפניות, אוספים, מחלקות</small><span class="track-source">חומרי האקדמיה במאגר</span></button>
+    <button type="button" class="track" data-track="university_write" aria-pressed="false"><span class="track-tag">אקדמיה</span><span class="track-icon" aria-hidden="true">[ ]</span><strong>כתיבת קוד</strong><small>מבחן ארבע שאלות או בחירת נושאים</small><span class="track-source">סגנון תיקייה 24</span></button>
+  </div>
+  <form id="exam-form">
+    <div class="work-grid">
+    <section class="panel">
+      <div class="eyebrow">02 / מפרט</div><h2>הגדרות המבחן</h2>
+      <label for="profile">רמת לימוד</label><select id="profile" required></select>
+      <p id="profile-description" class="small muted"></p>
+      <label for="title">כותרת</label><input id="title" maxlength="120" placeholder="למשל: בוחן לולאות דצמבר" autocomplete="off">
+      <div id="academic-box" class="notice" hidden>
+        <strong>מבנה אקדמי קבוע · 100 נקודות</strong>
+        <div class="blueprint"><span>רקורסיה <b>20</b></span><span>מחרוזות <b>15</b></span><span>רשימות / מטריצות <b>35</b></span><span>מילונים ומערכי נתונים <b>30</b></span></div>
+        <p>ארבע שאלות, שני סעיפים תלויים בשאלות 3–4, שש חתימות פונקציות. משך מומלץ 120 דקות ומעלה.</p>
+      </div>
+      <div id="topics-panel">
+        <div class="label-row"><label>נושאי יעד</label><button type="button" id="reset-topics" class="text-button">ברירת מחדל</button></div>
+        <div id="topics" class="topics" role="group" aria-label="נושאי יעד"></div>
+        <p class="small muted" id="coverage"></p>
+      </div>
+      <div class="fields">
+        <div><label for="count">מספר שאלות</label><input type="number" id="count" value="4" min="1" max="20" required></div>
+        <div><label for="minutes">משך בדקות</label><input type="number" id="minutes" value="60" min="5" max="360" required></div>
+        <div><label for="difficulty-min">קושי מזערי</label><select id="difficulty-min"><option value="1">1 · בסיסי</option><option value="2">2 · קל</option><option value="3">3 · בינוני</option><option value="4">4 · מאתגר</option><option value="5">5 · מתקדם</option></select></div>
+        <div><label for="difficulty-max">קושי מרבי</label><select id="difficulty-max"><option value="1">1 · בסיסי</option><option value="2">2 · קל</option><option value="3">3 · בינוני</option><option value="4">4 · מאתגר</option><option value="5" selected>5 · מתקדם</option></select></div>
+      </div>
+      <details class="advanced">
+        <summary>כלים שנלמדו ומגבלות נוספות</summary>
+        <p class="small muted">הוספת נושא דורשת את דרישות הקדם שלו. ניתן לצמצם את הכלים המותרים מעבר למסלול.</p>
+        <div id="learned" class="topics" role="group" aria-label="כלים שנלמדו"></div>
+        <div class="fields"><div><label for="depth">עומק לולאות מרבי</label><select id="depth"><option>0</option><option>1</option><option>2</option><option>3</option></select></div><div><label for="points">ניקוד כולל</label><input id="points" type="number" min="1" max="1000" value="100"></div></div>
+        <div class="checkline"><input type="checkbox" id="no-break" checked><label for="no-break">בלי break ו-continue</label></div>
+        <div class="checkline"><input type="checkbox" id="only-new"><label for="only-new">לא להשתמש שוב במשפחות שכבר שימשו במסלול</label></div>
+        <div><label for="seed">זרע שחזור (אופציונלי)</label><input id="seed" dir="ltr" maxlength="80" autocomplete="off"></div>
+      </details>
+    </section>
+    <aside class="panel side">
+      <div class="eyebrow">03 / תוצרים</div><h2>מה יישמר?</h2>
+      <label for="variants">גרסאות</label><select id="variants"><option value="1">גרסה אחת</option><option value="2">גרסאות א׳ ו-ב׳</option></select>
+      <label for="publication">סוג פרסום</label><select id="publication"><option value="practice">תרגול · כולל פתרונות ורמזים</option><option value="student_only">שאלון בלבד · ללא קובצי פתרון</option></select>
+      <ul class="deliverables"><li>שאלון Markdown מסודר</li><li>תצוגה להדפסה ב-HTML</li><li>קובצי פתרון ומדריך תרגול לפי סוג הפרסום</li><li>מחוון וניקוד מלא בתיקיית המבחן</li><li>קישורים ישירים ב-GitHub</li></ul>
+      <label for="provider">מנוע יצירה</label><select id="provider"><option value="local">GitHub Actions · משפחות חדשות ווריאציות</option><option value="openai">יצירה חדשה באמצעות מודל · דורש Secret</option></select>
+      <p id="provider-note" class="small muted"></p>
+      <div class="notice warning"><strong>מאגר ציבורי</strong><p>גם בקשת היצירה ציבורית. אין לכלול שמות תלמידים או מידע חסוי. במצב תרגול גם הפתרונות ציבוריים.</p></div>
+      <p id="form-error" class="notice error" role="alert" hidden></p>
+      <div class="summary-line"><span>מסלול נבחר</span><strong id="chosen-track">תיכון · קריאת קוד</strong></div>
+      <button id="create" type="submit" class="primary" disabled>יצירת מבחן ושמירה ב-GitHub ↗</button>
+      <p class="small muted">הכפתור פותח בקשה מוכנה ב-GitHub. יש להתחבר כבעל המאגר וללחוץ Submit new issue. לאחר ההרצה, התגובה בבקשה תכלול את הקישורים לתוצרים.</p>
+      <a class="secondary" href="https://github.com/dvicabi/python-lessons/actions/workflows/generate-python-exams.yml">חלופה: Run workflow ישירות ב-GitHub</a>
+    </aside>
+    </div>
+  </form>
+</section>
+<section id="library" class="library">
+  <div class="section-head"><div><div class="eyebrow">04 / מאגר</div><h2>המבחנים שנוצרו</h2></div><a href="https://github.com/dvicabi/python-lessons/tree/main/25_python_exam_generator/generated">כל הקבצים ב-GitHub ↗</a></div>
+  <div class="library-tools"><label for="filter">סינון מסלול</label><select id="filter"><option value="all">כל המסלולים</option><option value="school_read">תיכון · קריאה</option><option value="school_write">תיכון · כתיבה</option><option value="university_read">אקדמיה · קריאה</option><option value="university_write">אקדמיה · כתיבה</option></select><label for="search" class="sr-only">חיפוש מבחן</label><input id="search" placeholder="חיפוש לפי כותרת"></div>
+  <p class="small muted">הרשימה מתעדכנת לאחר פרסום האתר. הקישור לתיקיית GitHub מציג את הקבצים גם לפני העדכון.</p>
+  <div id="exam-list" aria-live="polite"></div>
+  <div class="old-links"><a href="https://github.com/dvicabi/python-lessons/tree/main/20_python_output_practice_240">מאגר קריאת הקוד הקיים ↗</a><a href="https://github.com/dvicabi/python-lessons/tree/main/23_python_code_writing_482">מאגר כתיבת הקוד הקיים ↗</a><a href="https://github.com/dvicabi/python-lessons/tree/main/24_python_sample_exams">61 מבחני הדוגמה האקדמיים ↗</a></div>
+</section>
+</main>
+<footer class="wrap">Python Exams · מחולל וארכיון בתוך GitHub · אין הרצת קוד של תלמידים או קוד מיובא באתר.</footer>
+</body></html>
