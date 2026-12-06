@@ -10,7 +10,7 @@
 
 **ניקוד:** 100 נקודות
 
-[המבחן הקודם](exam_003.md) | [כל מבחני הדוגמה](README.md) | [המבחן הבא](exam_005.md) | [לפתרון המלא](solution_004.md)
+[המבחן הקודם](exam_003.md) | [כל מבחני הדוגמה](README.md) | [המבחן הבא](exam_005.md) | [לפתרון המלא](solution_004.md) | [רמזים ודרכי פתרון](guide_004.md)
 
 ---
 
@@ -351,6 +351,6 @@ def how_many_dishes_from_category(resturants, dishes, category):
 
 ---
 
-[המבחן הקודם](exam_003.md) | [כל מבחני הדוגמה](README.md) | [המבחן הבא](exam_005.md) | [לפתרון המלא](solution_004.md)
+[המבחן הקודם](exam_003.md) | [כל מבחני הדוגמה](README.md) | [המבחן הבא](exam_005.md) | [לפתרון המלא](solution_004.md) | [רמזים ודרכי פתרון](guide_004.md)
 
 </div>
