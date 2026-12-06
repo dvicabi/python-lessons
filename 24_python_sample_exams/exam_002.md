@@ -10,7 +10,7 @@
 
 **ניקוד:** 100 נקודות
 
-[המבחן הקודם](exam_001.md) | [כל מבחני הדוגמה](README.md) | [המבחן הבא](exam_003.md)
+[המבחן הקודם](exam_001.md) | [כל מבחני הדוגמה](README.md) | [המבחן הבא](exam_003.md) | [לפתרון המלא](solution_002.md)
 
 ---
 
@@ -253,6 +253,6 @@ Output: "This 2nd Option With Few Spaces And $#combos"
 
 ---
 
-[המבחן הקודם](exam_001.md) | [כל מבחני הדוגמה](README.md) | [המבחן הבא](exam_003.md)
+[המבחן הקודם](exam_001.md) | [כל מבחני הדוגמה](README.md) | [המבחן הבא](exam_003.md) | [לפתרון המלא](solution_002.md)
 
 </div>
