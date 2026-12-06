@@ -1,0 +1,30 @@
+[
+  {
+    "family_id": "github_for_control_b",
+    "fingerprint": "9276ae0ff1e4444e2b800dd6e0b0371675872b02661f4859c4a922d005232c1e",
+    "title": "ספירה מצטברת ושינוי סימן",
+    "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nנתונים n=7, total=4 ו־count=0. עברו על המספרים 1 עד n כולל.\n\nאם הערך לפחות 3, הגדילו count באחת. אם count החדש אי זוגי הוסיפו את הערך ל־total, אחרת הפחיתו אותו. בנפרד, אם הערך מתחלק ב־3, הוסיפו ל־total את count העדכני.\n\nהדפיסו בסיום total ולאחריו count באותה שורה. אין להשתמש ב־break או continue.",
+    "starter_code": ""
+  },
+  {
+    "family_id": "github_for_control_a",
+    "fingerprint": "c64be1d14d0fd03724aae545900caacbea5b0830e7916221b65a6f7dc04bdc81",
+    "title": "מונה בקרה לאחר עדכון",
+    "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nנתונים n=5, total=6 ו־count=0. עברו על המספרים 1 עד n כולל.\n\nאם הערך זוגי, הוסיפו אותו ל־total, ואם total החדש מתחלק ב־3 הגדילו count באחת. אם הערך אי זוגי הפחיתו 1 מ־total. אחרי הטיפול, בלי קשר לענף, אם total קטן מ־5 הוסיפו לו 5.\n\nהדפיסו בסיום total ולאחריו count באותה שורה. אין להשתמש ב־break או continue.",
+    "starter_code": ""
+  },
+  {
+    "family_id": "github_lists_control_a",
+    "fingerprint": "eef7077ec6d15a32dd3821de4082729556c7780ef5b81f6285c9024a202ec69a",
+    "title": "מונה בקרה לאחר עדכון",
+    "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nנתונה הרשימה values=[-3, 8, 2, 7, 12, -4, 9], total=3 ו־count=0. עברו על כל ערך ברשימה לפי הסדר.\n\nאם הערך זוגי, הוסיפו אותו ל־total, ואם total החדש מתחלק ב־3 הגדילו count באחת. אם הערך אי זוגי הפחיתו 1 מ־total. אחרי הטיפול, בלי קשר לענף, אם total קטן מ־5 הוסיפו לו 5.\n\nהדפיסו בסיום total ולאחריו count באותה שורה. אין להשתמש ב־break או continue.",
+    "starter_code": ""
+  },
+  {
+    "family_id": "github_lists_control_b",
+    "fingerprint": "a720a70a8c7d31c76c2cbabf065534046cfd79e2e8fff02b07ba29487ed6898b",
+    "title": "ספירה מצטברת ושינוי סימן",
+    "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nנתונה הרשימה values=[-5, -4, -1, 5, -5, 0, -1], total=2 ו־count=0. עברו על כל ערך ברשימה לפי הסדר.\n\nאם הערך לפחות 5, הגדילו count באחת. אם count החדש אי זוגי הוסיפו את הערך ל־total, אחרת הפחיתו אותו. בנפרד, אם הערך מתחלק ב־3, הוסיפו ל־total את count העדכני.\n\nהדפיסו בסיום total ולאחריו count באותה שורה. אין להשתמש ב־break או continue.",
+    "starter_code": ""
+  }
+]

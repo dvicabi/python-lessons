@@ -1,0 +1,430 @@
+{
+  "schema_version": 1,
+  "id": "521eb9d9f49f1aa2853786d2",
+  "title": "תיכון · מבחן כתיבת קוד · לולאות ורשימות",
+  "created_at": "2026-12-06T22:34:46.438118+00:00",
+  "config": {
+    "title": "תיכון · מבחן כתיבת קוד · לולאות ורשימות",
+    "profile": "school_lists",
+    "topics": [
+      "for",
+      "lists"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for",
+      "lists",
+      "nested_loops",
+      "matrices"
+    ],
+    "kinds": [
+      "write"
+    ],
+    "difficulty_min": 4,
+    "difficulty_max": 4,
+    "question_count": 4,
+    "duration_minutes": 60,
+    "total_points": 100,
+    "seed": "github-school-write-demo",
+    "provider": "local",
+    "variants": 1,
+    "blocked_constructs": [
+      "break",
+      "continue",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "global",
+      "nonlocal",
+      "imports",
+      "with",
+      "decorators",
+      "advanced_arguments"
+    ],
+    "max_loop_depth": 3,
+    "avoid_history": false,
+    "context": ""
+  },
+  "variants": [
+    {
+      "label": "A",
+      "questions": [
+        {
+          "family_id": "github_for_control_b",
+          "topic": "for",
+          "concepts": [
+            "for",
+            "conditions",
+            "variables",
+            "arithmetic",
+            "output"
+          ],
+          "kind": "write",
+          "difficulty": 4,
+          "title": "ספירה מצטברת ושינוי סימן",
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nנתונים n=7, total=4 ו־count=0. עברו על המספרים 1 עד n כולל.\n\nאם הערך לפחות 3, הגדילו count באחת. אם count החדש אי זוגי הוסיפו את הערך ל־total, אחרת הפחיתו אותו. בנפרד, אם הערך מתחלק ב־3, הוסיפו ל־total את count העדכני.\n\nהדפיסו בסיום total ולאחריו count באותה שורה. אין להשתמש ב־break או continue.",
+          "starter_code": "",
+          "solution_code": "n = 7\ntotal = 4\ncount = 0\nfor i in range(1, n + 1):\n    if i >= 3:\n        count += 1\n        if count % 2 == 1:\n            total += i\n        else:\n            total -= i\n    if i % 3 == 0:\n        total += count\nprint(total, count)\n",
+          "sample_input": "",
+          "expected_stdout": "14 5\n",
+          "check_stdout": true,
+          "answer": "14 5\n",
+          "explanation": "הסימן נקבע לפי מספר הערכים שעברו את הסף, לא לפי מיקומם. התנאי השני נבדק גם כאשר הראשון לא התקיים.",
+          "hints": [
+            "רשמו total ו־count בטורים נפרדים.",
+            "בדקו האם count משתנה לפני בדיקת זוגיותו.",
+            "אם שני התנאים החיצוניים מתקיימים, חשבו את שתי התרומות."
+          ],
+          "mistakes": [
+            "שימוש בזוגיות האינדקס במקום count.",
+            "חיבור count רק בתוך התנאי הראשון."
+          ],
+          "alternatives": [
+            "אפשר לחשב תחילה משתנה contribution שמתחיל באפס ומתעדכן בתוך התנאי הראשון, להוסיף אותו ל־total, ורק אז לבצע את בדיקת ההתחלקות."
+          ],
+          "rubric": [
+            {
+              "criterion": "הבנת הדרישות והקלט",
+              "weight": 20,
+              "points": 5
+            },
+            {
+              "criterion": "פתרון נכון ונימוק השיטה",
+              "weight": 50,
+              "points": 13
+            },
+            {
+              "criterion": "טיפול במקרי קצה ובדיקות",
+              "weight": 20,
+              "points": 5
+            },
+            {
+              "criterion": "בהירות ושמות משתנים",
+              "weight": 10,
+              "points": 2
+            }
+          ],
+          "tests": [
+            {
+              "name": "final state",
+              "code": "assert total == 14\nassert count == 5\n"
+            }
+          ],
+          "estimated_minutes": 14,
+          "choices": [],
+          "correct_choice": -1,
+          "validation": {
+            "status": "passed",
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "warnings": []
+          },
+          "id": "A01",
+          "points": 25,
+          "fingerprint": "9276ae0ff1e4444e2b800dd6e0b0371675872b02661f4859c4a922d005232c1e"
+        },
+        {
+          "family_id": "github_for_control_a",
+          "topic": "for",
+          "concepts": [
+            "for",
+            "conditions",
+            "variables",
+            "arithmetic",
+            "output"
+          ],
+          "kind": "write",
+          "difficulty": 4,
+          "title": "מונה בקרה לאחר עדכון",
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nנתונים n=5, total=6 ו־count=0. עברו על המספרים 1 עד n כולל.\n\nאם הערך זוגי, הוסיפו אותו ל־total, ואם total החדש מתחלק ב־3 הגדילו count באחת. אם הערך אי זוגי הפחיתו 1 מ־total. אחרי הטיפול, בלי קשר לענף, אם total קטן מ־5 הוסיפו לו 5.\n\nהדפיסו בסיום total ולאחריו count באותה שורה. אין להשתמש ב־break או continue.",
+          "starter_code": "",
+          "solution_code": "n = 5\ntotal = 6\ncount = 0\nfor i in range(1, n + 1):\n    if i % 2 == 0:\n        total += i\n        if total % 3 == 0:\n            count += 1\n    else:\n        total -= 1\n    if total < 5:\n        total += 5\nprint(total, count)\n",
+          "sample_input": "",
+          "expected_stdout": "9 0\n",
+          "check_stdout": true,
+          "answer": "9 0\n",
+          "explanation": "הבדיקה הפנימית משתמשת ב־total המעודכן. הבדיקה השנייה עצמאית מהענף הראשון ולכן נבדקת בכל איטרציה.",
+          "hints": [
+            "סמנו את סדר שתי הבדיקות בכל איטרציה.",
+            "הבדיקה הפנימית מופעלת רק בענף הזוגי.",
+            "אחרי הענף הראשון חשבו את total החדש ורק אז בדקו את הסף."
+          ],
+          "mistakes": [
+            "הפיכת ה־if האחרון ל־elif מבטלת את הבדיקה העצמאית.",
+            "בדיקת total לפני העדכון במקום אחריו."
+          ],
+          "alternatives": [
+            "אפשר לשמור משתנה עזר של זוגיות הערך בתחילת כל איטרציה, ולהשתמש בו לבחירת הענף, בלי לשנות את סדר הבדיקות."
+          ],
+          "rubric": [
+            {
+              "criterion": "הבנת הדרישות והקלט",
+              "weight": 20,
+              "points": 5
+            },
+            {
+              "criterion": "פתרון נכון ונימוק השיטה",
+              "weight": 50,
+              "points": 13
+            },
+            {
+              "criterion": "טיפול במקרי קצה ובדיקות",
+              "weight": 20,
+              "points": 5
+            },
+            {
+              "criterion": "בהירות ושמות משתנים",
+              "weight": 10,
+              "points": 2
+            }
+          ],
+          "tests": [
+            {
+              "name": "final state",
+              "code": "assert total == 9\nassert count == 0\n"
+            }
+          ],
+          "estimated_minutes": 14,
+          "choices": [],
+          "correct_choice": -1,
+          "validation": {
+            "status": "passed",
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "warnings": []
+          },
+          "id": "A02",
+          "points": 25,
+          "fingerprint": "c64be1d14d0fd03724aae545900caacbea5b0830e7916221b65a6f7dc04bdc81"
+        },
+        {
+          "family_id": "github_lists_control_a",
+          "topic": "lists",
+          "concepts": [
+            "lists",
+            "for",
+            "conditions",
+            "variables",
+            "arithmetic",
+            "output"
+          ],
+          "kind": "write",
+          "difficulty": 4,
+          "title": "מונה בקרה לאחר עדכון",
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nנתונה הרשימה values=[-3, 8, 2, 7, 12, -4, 9], total=3 ו־count=0. עברו על כל ערך ברשימה לפי הסדר.\n\nאם הערך זוגי, הוסיפו אותו ל־total, ואם total החדש מתחלק ב־3 הגדילו count באחת. אם הערך אי זוגי הפחיתו 1 מ־total. אחרי הטיפול, בלי קשר לענף, אם total קטן מ־5 הוסיפו לו 5.\n\nהדפיסו בסיום total ולאחריו count באותה שורה. אין להשתמש ב־break או continue.",
+          "starter_code": "",
+          "solution_code": "values = [-3, 8, 2, 7, 12, -4, 9]\ntotal = 3\ncount = 0\nfor value in values:\n    if value % 2 == 0:\n        total += value\n        if total % 3 == 0:\n            count += 1\n    else:\n        total -= 1\n    if total < 5:\n        total += 5\nprint(total, count)\n",
+          "sample_input": "",
+          "expected_stdout": "23 2\n",
+          "check_stdout": true,
+          "answer": "23 2\n",
+          "explanation": "הבדיקה הפנימית משתמשת ב־total המעודכן. הבדיקה השנייה עצמאית מהענף הראשון ולכן נבדקת בכל איטרציה.",
+          "hints": [
+            "סמנו את סדר שתי הבדיקות בכל איטרציה.",
+            "הבדיקה הפנימית מופעלת רק בענף הזוגי.",
+            "אחרי הענף הראשון חשבו את total החדש ורק אז בדקו את הסף."
+          ],
+          "mistakes": [
+            "הפיכת ה־if האחרון ל־elif מבטלת את הבדיקה העצמאית.",
+            "בדיקת total לפני העדכון במקום אחריו."
+          ],
+          "alternatives": [
+            "אפשר לשמור משתנה עזר של זוגיות הערך בתחילת כל איטרציה, ולהשתמש בו לבחירת הענף, בלי לשנות את סדר הבדיקות."
+          ],
+          "rubric": [
+            {
+              "criterion": "הבנת הדרישות והקלט",
+              "weight": 20,
+              "points": 5
+            },
+            {
+              "criterion": "פתרון נכון ונימוק השיטה",
+              "weight": 50,
+              "points": 13
+            },
+            {
+              "criterion": "טיפול במקרי קצה ובדיקות",
+              "weight": 20,
+              "points": 5
+            },
+            {
+              "criterion": "בהירות ושמות משתנים",
+              "weight": 10,
+              "points": 2
+            }
+          ],
+          "tests": [
+            {
+              "name": "final state",
+              "code": "assert total == 23\nassert count == 2\n"
+            }
+          ],
+          "estimated_minutes": 14,
+          "choices": [],
+          "correct_choice": -1,
+          "validation": {
+            "status": "passed",
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "warnings": []
+          },
+          "id": "A03",
+          "points": 25,
+          "fingerprint": "eef7077ec6d15a32dd3821de4082729556c7780ef5b81f6285c9024a202ec69a"
+        },
+        {
+          "family_id": "github_lists_control_b",
+          "topic": "lists",
+          "concepts": [
+            "lists",
+            "for",
+            "conditions",
+            "variables",
+            "arithmetic",
+            "output"
+          ],
+          "kind": "write",
+          "difficulty": 4,
+          "title": "ספירה מצטברת ושינוי סימן",
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nנתונה הרשימה values=[-5, -4, -1, 5, -5, 0, -1], total=2 ו־count=0. עברו על כל ערך ברשימה לפי הסדר.\n\nאם הערך לפחות 5, הגדילו count באחת. אם count החדש אי זוגי הוסיפו את הערך ל־total, אחרת הפחיתו אותו. בנפרד, אם הערך מתחלק ב־3, הוסיפו ל־total את count העדכני.\n\nהדפיסו בסיום total ולאחריו count באותה שורה. אין להשתמש ב־break או continue.",
+          "starter_code": "",
+          "solution_code": "values = [-5, -4, -1, 5, -5, 0, -1]\ntotal = 2\ncount = 0\nfor value in values:\n    if value >= 5:\n        count += 1\n        if count % 2 == 1:\n            total += value\n        else:\n            total -= value\n    if value % 3 == 0:\n        total += count\nprint(total, count)\n",
+          "sample_input": "",
+          "expected_stdout": "8 1\n",
+          "check_stdout": true,
+          "answer": "8 1\n",
+          "explanation": "הסימן נקבע לפי מספר הערכים שעברו את הסף, לא לפי מיקומם. התנאי השני נבדק גם כאשר הראשון לא התקיים.",
+          "hints": [
+            "רשמו total ו־count בטורים נפרדים.",
+            "בדקו האם count משתנה לפני בדיקת זוגיותו.",
+            "אם שני התנאים החיצוניים מתקיימים, חשבו את שתי התרומות."
+          ],
+          "mistakes": [
+            "שימוש בזוגיות האינדקס במקום count.",
+            "חיבור count רק בתוך התנאי הראשון."
+          ],
+          "alternatives": [
+            "אפשר לחשב תחילה משתנה contribution שמתחיל באפס ומתעדכן בתוך התנאי הראשון, להוסיף אותו ל־total, ורק אז לבצע את בדיקת ההתחלקות."
+          ],
+          "rubric": [
+            {
+              "criterion": "הבנת הדרישות והקלט",
+              "weight": 20,
+              "points": 5
+            },
+            {
+              "criterion": "פתרון נכון ונימוק השיטה",
+              "weight": 50,
+              "points": 13
+            },
+            {
+              "criterion": "טיפול במקרי קצה ובדיקות",
+              "weight": 20,
+              "points": 5
+            },
+            {
+              "criterion": "בהירות ושמות משתנים",
+              "weight": 10,
+              "points": 2
+            }
+          ],
+          "tests": [
+            {
+              "name": "final state",
+              "code": "assert total == 8\nassert count == 1\n"
+            }
+          ],
+          "estimated_minutes": 14,
+          "choices": [],
+          "correct_choice": -1,
+          "validation": {
+            "status": "passed",
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "warnings": []
+          },
+          "id": "A04",
+          "points": 25,
+          "fingerprint": "a720a70a8c7d31c76c2cbabf065534046cfd79e2e8fff02b07ba29487ed6898b"
+        }
+      ],
+      "estimated_minutes": 56
+    }
+  ],
+  "warnings": [
+    "דירוגי קושי וזמני פתרון הם הערכות הוראה; יש להתאים לכיתה לפני חלוקה"
+  ],
+  "quality": {
+    "review_status": "draft",
+    "curriculum_version": 1,
+    "source_commit": "9a196e77b7ec8d7c5c7e27365f67c209e222df22",
+    "config_hash": "e613175eca79156b41045706dcc83e4c1faea26edf3c6633d9a284a0aaaa42d5",
+    "blueprint": [
+      {
+        "topic": "for",
+        "kind": "write",
+        "difficulty": 4,
+        "family_id": "github_for_control_b"
+      },
+      {
+        "topic": "for",
+        "kind": "write",
+        "difficulty": 4,
+        "family_id": "github_for_control_a"
+      },
+      {
+        "topic": "lists",
+        "kind": "write",
+        "difficulty": 4,
+        "family_id": "github_lists_control_a"
+      },
+      {
+        "topic": "lists",
+        "kind": "write",
+        "difficulty": 4,
+        "family_id": "github_lists_control_b"
+      }
+    ],
+    "coverage": [
+      "for",
+      "lists"
+    ],
+    "difficulty_distribution": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 4,
+      "5": 0
+    },
+    "originality": "new_authored_families",
+    "novelty_scope": "הימנעות מחזרה מקומית לפי משפחה/דמיון; אינה הוכחה למקוריות בעולם"
+  }
+}

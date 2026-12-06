@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "issue-4",
+  "track": "school_write",
+  "title": "תיכון · מבחן כתיבת קוד · לולאות ורשימות",
+  "created_at": "2026-12-06T22:34:46.438118+00:00",
+  "publication": "practice",
+  "provider": "local",
+  "academic_format": false,
+  "profile": "school_lists",
+  "topics": [
+    "for",
+    "lists"
+  ],
+  "difficulty": [
+    4,
+    4
+  ],
+  "question_count": 4,
+  "duration_minutes": 60,
+  "total_points": 100,
+  "validation": "passed",
+  "variants": [
+    {
+      "label": "A",
+      "exam": "exam_A.md",
+      "html": "exam_A.html",
+      "solution": "solution_A.md",
+      "guide": "guide_A.md",
+      "teacher": "teacher_A.html"
+    }
+  ],
+  "path": "school_write/issue-4",
+  "request_hash": "1cc7192d216155c77fe81ebf5cc8ba584e74e087d6acb211a936edfdeb25f0e3"
+}
