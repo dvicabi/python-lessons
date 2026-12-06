@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "id": "763a327cf1f2711c61257d73",
+  "title": "תיכון · מבחן קריאת קוד · לולאות ותנאים",
+  "created_at": "2026-12-06T22:34:46.385618+00:00",
+  "config": {
+    "title": "תיכון · מבחן קריאת קוד · לולאות ותנאים",
+    "profile": "school_loops",
+    "topics": [
+      "for",
+      "while"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for"
+    ],
+    "kinds": [
+      "trace"
+    ],
+    "difficulty_min": 4,
+    "difficulty_max": 4,
+    "question_count": 4,
+    "duration_minutes": 60,
+    "total_points": 100,
+    "seed": "github-school-read-demo",
+    "provider": "local",
+    "variants": 1,
+    "blocked_constructs": [
+      "break",
+      "continue",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "global",
+      "nonlocal",
+      "imports",
+      "with",
+      "decorators",
+      "advanced_arguments"
+    ],
+    "max_loop_depth": 1,
+    "avoid_history": false,
+    "context": ""
+  },
+  "variants": [
+    {
+      "label": "A",
+      "questions": [
+        {
+          "family_id": "github_for_control_a",
+          "topic": "for",
+          "concepts": [
+            "for",
+            "conditions",
+            "variables",
+            "arithmetic",
+            "output"
+          ],
+          "kind": "trace",
+          "difficulty": 4,
+          "title": "מונה בקרה לאחר עדכון",
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "starter_code": "n = 9\ntotal = 6\ncount = 0\nfor i in range(1, n + 1):\n    if i % 2 == 0:\n        total += i\n        if total % 3 == 0:\n            count += 1\n    else:\n        total -= 1\n    if total < 4:\n        total += 4\nprint(total, count)\n",
+          "solution_code": "n = 9\ntotal = 6\ncount = 0\nfor i in range(1, n + 1):\n    if i % 2 == 0:\n        total += i\n        if total % 3 == 0:\n            count += 1\n    else:\n        total -= 1\n    if total < 4:\n        total += 4\nprint(total, count)\n",
+          "sample_input": "",
+          "expected_stdout": "21 1\n",
+          "check_stdout": true,
+          "answer": "21 1\n",
+          "explanation": "הבדיקה הפנימית משתמשת ב־total המעודכן. הבדיקה השנייה עצמאית מהענף הראשון ולכן נבדקת בכל איטרציה.",
+          "hints": [
+            "סמנו את סדר שתי הבדיקות בכל איטרציה.",
+            "הבדיקה הפנימית מופעלת רק בענף הזוגי.",
+            "אחרי הענף הראשון חשבו את total החדש ורק אז בדקו את הסף."
+          ],
+          "mistakes": [
+            "הפיכת ה־if האחרון ל־elif מבטלת את הבדיקה העצמאית.",
+            "בדיקת total לפני העדכון במקום אחריו."
+          ],
+          "alternatives": [
+            "אפשר לשמור משתנה עזר של זוגיות הערך בתחילת כל איטרציה, ולהשתמש בו לבחירת הענף, בלי לשנות את סדר הבדיקות."
+          ],
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "weight": 40,
+              "points": 10
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "weight": 30,
+              "points": 8
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "weight": 20,
+              "points": 5
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "weight": 10,
+              "points": 2
+            }
+          ],
+          "tests": [
+            {
+              "name": "final state",
+              "code": "assert total == 21\nassert count == 1\n"
+            }
+          ],
+          "estimated_minutes": 14,
+          "choices": [],
+          "correct_choice": -1,
+          "validation": {
+            "status": "passed",
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "warnings": []
+          },
+          "id": "A01",
+          "points": 25,
+          "fingerprint": "843083e993f7253199b00e7f9adb7d16e824269f1f5b9cfd118f791465ab93e0"
+        },
+        {
+          "family_id": "github_for_control_b",
+          "topic": "for",
+          "concepts": [
+            "for",
+            "conditions",
+            "variables",
+            "arithmetic",
+            "output"
+          ],
+          "kind": "trace",
+          "difficulty": 4,
+          "title": "ספירה מצטברת ושינוי סימן",
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "starter_code": "n = 6\ntotal = 5\ncount = 0\nfor i in range(1, n + 1):\n    if i >= 5:\n        count += 1\n        if count % 2 == 1:\n            total += i\n        else:\n            total -= i\n    if i % 3 == 0:\n        total += count\nprint(total, count)\n",
+          "solution_code": "n = 6\ntotal = 5\ncount = 0\nfor i in range(1, n + 1):\n    if i >= 5:\n        count += 1\n        if count % 2 == 1:\n            total += i\n        else:\n            total -= i\n    if i % 3 == 0:\n        total += count\nprint(total, count)\n",
+          "sample_input": "",
+          "expected_stdout": "6 2\n",
+          "check_stdout": true,
+          "answer": "6 2\n",
+          "explanation": "הסימן נקבע לפי מספר הערכים שעברו את הסף, לא לפי מיקומם. התנאי השני נבדק גם כאשר הראשון לא התקיים.",
+          "hints": [
+            "רשמו total ו־count בטורים נפרדים.",
+            "בדקו האם count משתנה לפני בדיקת זוגיותו.",
+            "אם שני התנאים החיצוניים מתקיימים, חשבו את שתי התרומות."
+          ],
+          "mistakes": [
+            "שימוש בזוגיות האינדקס במקום count.",
+            "חיבור count רק בתוך התנאי הראשון."
+          ],
+          "alternatives": [
+            "אפשר לחשב תחילה משתנה contribution שמתחיל באפס ומתעדכן בתוך התנאי הראשון, להוסיף אותו ל־total, ורק אז לבצע את בדיקת ההתחלקות."
+          ],
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "weight": 40,
+              "points": 10
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "weight": 30,
+              "points": 8
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "weight": 20,
+              "points": 5
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "weight": 10,
+              "points": 2
+            }
+          ],
+          "tests": [
+            {
+              "name": "final state",
+              "code": "assert total == 6\nassert count == 2\n"
+            }
+          ],
+          "estimated_minutes": 14,
+          "choices": [],
+          "correct_choice": -1,
+          "validation": {
+            "status": "passed",
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "warnings": []
+          },
+          "id": "A02",
+          "points": 25,
+          "fingerprint": "77d4f7ab0a04c2f395b3b75cea40a47f60cf4a24195e1ea67c697ccd4d177937"
+        },
+        {
+          "family_id": "github_while_control_b",
+          "topic": "while",
+          "concepts": [
+            "while",
+            "conditions",
+            "variables",
+            "arithmetic",
+            "output"
+          ],
+          "kind": "trace",
+          "difficulty": 4,
+          "title": "ספירה מצטברת ושינוי סימן",
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "starter_code": "n = 8\ni = 1\ntotal = 3\ncount = 0\nwhile i <= n:\n    if i >= 3:\n        count += 1\n        if count % 2 == 1:\n            total += i\n        else:\n            total -= i\n    if i % 3 == 0:\n        total += count\n    i += 1\nprint(total, count)\n",
+          "solution_code": "n = 8\ni = 1\ntotal = 3\ncount = 0\nwhile i <= n:\n    if i >= 3:\n        count += 1\n        if count % 2 == 1:\n            total += i\n        else:\n            total -= i\n    if i % 3 == 0:\n        total += count\n    i += 1\nprint(total, count)\n",
+          "sample_input": "",
+          "expected_stdout": "5 6\n",
+          "check_stdout": true,
+          "answer": "5 6\n",
+          "explanation": "הסימן נקבע לפי מספר הערכים שעברו את הסף, לא לפי מיקומם. התנאי השני נבדק גם כאשר הראשון לא התקיים.",
+          "hints": [
+            "רשמו total ו־count בטורים נפרדים.",
+            "בדקו האם count משתנה לפני בדיקת זוגיותו.",
+            "אם שני התנאים החיצוניים מתקיימים, חשבו את שתי התרומות."
+          ],
+          "mistakes": [
+            "שימוש בזוגיות האינדקס במקום count.",
+            "חיבור count רק בתוך התנאי הראשון."
+          ],
+          "alternatives": [
+            "אפשר לחשב תחילה משתנה contribution שמתחיל באפס ומתעדכן בתוך התנאי הראשון, להוסיף אותו ל־total, ורק אז לבצע את בדיקת ההתחלקות."
+          ],
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "weight": 40,
+              "points": 10
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "weight": 30,
+              "points": 8
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "weight": 20,
+              "points": 5
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "weight": 10,
+              "points": 2
+            }
+          ],
+          "tests": [
+            {
+              "name": "final state",
+              "code": "assert total == 5\nassert count == 6\n"
+            }
+          ],
+          "estimated_minutes": 14,
+          "choices": [],
+          "correct_choice": -1,
+          "validation": {
+            "status": "passed",
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "warnings": []
+          },
+          "id": "A03",
+          "points": 25,
+          "fingerprint": "71e2931ac14d9b015b059576e8dcc983ea9c17d41c440fd2150edf52c2f88d9e"
+        },
+        {
+          "family_id": "github_while_control_a",
+          "topic": "while",
+          "concepts": [
+            "while",
+            "conditions",
+            "variables",
+            "arithmetic",
+            "output"
+          ],
+          "kind": "trace",
+          "difficulty": 4,
+          "title": "מונה בקרה לאחר עדכון",
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "starter_code": "n = 9\ni = 1\ntotal = 3\ncount = 0\nwhile i <= n:\n    if i % 2 == 0:\n        total += i\n        if total % 3 == 0:\n            count += 1\n    else:\n        total -= 1\n    if total < 5:\n        total += 5\n    i += 1\nprint(total, count)\n",
+          "solution_code": "n = 9\ni = 1\ntotal = 3\ncount = 0\nwhile i <= n:\n    if i % 2 == 0:\n        total += i\n        if total % 3 == 0:\n            count += 1\n    else:\n        total -= 1\n    if total < 5:\n        total += 5\n    i += 1\nprint(total, count)\n",
+          "sample_input": "",
+          "expected_stdout": "23 3\n",
+          "check_stdout": true,
+          "answer": "23 3\n",
+          "explanation": "הבדיקה הפנימית משתמשת ב־total המעודכן. הבדיקה השנייה עצמאית מהענף הראשון ולכן נבדקת בכל איטרציה.",
+          "hints": [
+            "סמנו את סדר שתי הבדיקות בכל איטרציה.",
+            "הבדיקה הפנימית מופעלת רק בענף הזוגי.",
+            "אחרי הענף הראשון חשבו את total החדש ורק אז בדקו את הסף."
+          ],
+          "mistakes": [
+            "הפיכת ה־if האחרון ל־elif מבטלת את הבדיקה העצמאית.",
+            "בדיקת total לפני העדכון במקום אחריו."
+          ],
+          "alternatives": [
+            "אפשר לשמור משתנה עזר של זוגיות הערך בתחילת כל איטרציה, ולהשתמש בו לבחירת הענף, בלי לשנות את סדר הבדיקות."
+          ],
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "weight": 40,
+              "points": 10
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "weight": 30,
+              "points": 8
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "weight": 20,
+              "points": 5
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "weight": 10,
+              "points": 2
+            }
+          ],
+          "tests": [
+            {
+              "name": "final state",
+              "code": "assert total == 23\nassert count == 3\n"
+            }
+          ],
+          "estimated_minutes": 14,
+          "choices": [],
+          "correct_choice": -1,
+          "validation": {
+            "status": "passed",
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "warnings": []
+          },
+          "id": "A04",
+          "points": 25,
+          "fingerprint": "b51580413ee77a72bbdc7186054ebeada280a7bc9a9bc31b40cf6d6d3c4c4d8d"
+        }
+      ],
+      "estimated_minutes": 56
+    }
+  ],
+  "warnings": [
+    "דירוגי קושי וזמני פתרון הם הערכות הוראה; יש להתאים לכיתה לפני חלוקה"
+  ],
+  "quality": {
+    "review_status": "draft",
+    "curriculum_version": 1,
+    "source_commit": "9a196e77b7ec8d7c5c7e27365f67c209e222df22",
+    "config_hash": "a4771ef6dd780263b7cb443904e2c8f6cd5df3931c545c85f67c7853fee810ad",
+    "blueprint": [
+      {
+        "topic": "for",
+        "kind": "trace",
+        "difficulty": 4,
+        "family_id": "github_for_control_a"
+      },
+      {
+        "topic": "for",
+        "kind": "trace",
+        "difficulty": 4,
+        "family_id": "github_for_control_b"
+      },
+      {
+        "topic": "while",
+        "kind": "trace",
+        "difficulty": 4,
+        "family_id": "github_while_control_b"
+      },
+      {
+        "topic": "while",
+        "kind": "trace",
+        "difficulty": 4,
+        "family_id": "github_while_control_a"
+      }
+    ],
+    "coverage": [
+      "for",
+      "while"
+    ],
+    "difficulty_distribution": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 4,
+      "5": 0
+    },
+    "originality": "new_authored_families",
+    "novelty_scope": "הימנעות מחזרה מקומית לפי משפחה/דמיון; אינה הוכחה למקוריות בעולם"
+  }
+}

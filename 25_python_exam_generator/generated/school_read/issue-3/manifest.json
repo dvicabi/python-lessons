@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "issue-3",
+  "track": "school_read",
+  "title": "תיכון · מבחן קריאת קוד · לולאות ותנאים",
+  "created_at": "2026-12-06T22:34:46.385618+00:00",
+  "publication": "practice",
+  "provider": "local",
+  "academic_format": false,
+  "profile": "school_loops",
+  "topics": [
+    "for",
+    "while"
+  ],
+  "difficulty": [
+    4,
+    4
+  ],
+  "question_count": 4,
+  "duration_minutes": 60,
+  "total_points": 100,
+  "validation": "passed",
+  "variants": [
+    {
+      "label": "A",
+      "exam": "exam_A.md",
+      "html": "exam_A.html",
+      "solution": "solution_A.md",
+      "guide": "guide_A.md",
+      "teacher": "teacher_A.html"
+    }
+  ],
+  "path": "school_read/issue-3",
+  "request_hash": "c8bc9cd6e30c01bfa9260a7a66951f256cd084b30624d74293104b48275c6874"
+}

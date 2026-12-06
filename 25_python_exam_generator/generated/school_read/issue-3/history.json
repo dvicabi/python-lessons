@@ -1,0 +1,30 @@
+[
+  {
+    "family_id": "github_for_control_a",
+    "fingerprint": "843083e993f7253199b00e7f9adb7d16e824269f1f5b9cfd118f791465ab93e0",
+    "title": "מונה בקרה לאחר עדכון",
+    "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+    "starter_code": "n = 9\ntotal = 6\ncount = 0\nfor i in range(1, n + 1):\n    if i % 2 == 0:\n        total += i\n        if total % 3 == 0:\n            count += 1\n    else:\n        total -= 1\n    if total < 4:\n        total += 4\nprint(total, count)\n"
+  },
+  {
+    "family_id": "github_for_control_b",
+    "fingerprint": "77d4f7ab0a04c2f395b3b75cea40a47f60cf4a24195e1ea67c697ccd4d177937",
+    "title": "ספירה מצטברת ושינוי סימן",
+    "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+    "starter_code": "n = 6\ntotal = 5\ncount = 0\nfor i in range(1, n + 1):\n    if i >= 5:\n        count += 1\n        if count % 2 == 1:\n            total += i\n        else:\n            total -= i\n    if i % 3 == 0:\n        total += count\nprint(total, count)\n"
+  },
+  {
+    "family_id": "github_while_control_b",
+    "fingerprint": "71e2931ac14d9b015b059576e8dcc983ea9c17d41c440fd2150edf52c2f88d9e",
+    "title": "ספירה מצטברת ושינוי סימן",
+    "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+    "starter_code": "n = 8\ni = 1\ntotal = 3\ncount = 0\nwhile i <= n:\n    if i >= 3:\n        count += 1\n        if count % 2 == 1:\n            total += i\n        else:\n            total -= i\n    if i % 3 == 0:\n        total += count\n    i += 1\nprint(total, count)\n"
+  },
+  {
+    "family_id": "github_while_control_a",
+    "fingerprint": "b51580413ee77a72bbdc7186054ebeada280a7bc9a9bc31b40cf6d6d3c4c4d8d",
+    "title": "מונה בקרה לאחר עדכון",
+    "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+    "starter_code": "n = 9\ni = 1\ntotal = 3\ncount = 0\nwhile i <= n:\n    if i % 2 == 0:\n        total += i\n        if total % 3 == 0:\n            count += 1\n    else:\n        total -= 1\n    if total < 5:\n        total += 5\n    i += 1\nprint(total, count)\n"
+  }
+]
