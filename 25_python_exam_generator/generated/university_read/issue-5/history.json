@@ -1,0 +1,30 @@
+[
+  {
+    "family_id": "recursion_palindrome_interval",
+    "fingerprint": "a4b527d6c3eda81a9ac5df534d1bc1ff2e00008546b59a66ed32273f6393a6e0",
+    "title": "בדיקת סימטריה באמצעות גבולות",
+    "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+    "starter_code": "def is_mirror(text, left, right):\n    if left >= right:\n        return True\n    if text[left] != text[right]:\n        return False\n    return is_mirror(text, left + 1, right - 1)\n\ntext = 'level'\nresult = is_mirror(text, 0, len(text) - 1)\nprint(result)\n"
+  },
+  {
+    "family_id": "functions_alarm_streak",
+    "fingerprint": "f2217f885f115294f9fdea21bbbdacbfc695720dcc1434f2626fdce85f6c6364",
+    "title": "רצף התראות ממושך",
+    "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+    "starter_code": "def longest_alert(readings, threshold):\n    longest = 0\n    current = 0\n    for value in readings:\n        if value >= threshold:\n            current = current + 1\n            if current > longest:\n                longest = current\n        else:\n            current = 0\n    return longest\n\nreadings = [12, 7, 8, 11, 10, 10, 12, 9]\nresult = longest_alert(readings, 9)\nprint(result)\n"
+  },
+  {
+    "family_id": "oop_temperature_range",
+    "fingerprint": "4ccf9374af889f622c87b69988b710eba10fa2ecc48cf99f7a4f861387bdfd87",
+    "title": "תחום מותר כעצם",
+    "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+    "starter_code": "class AllowedRange:\n    def __init__(self, low, high):\n        self.low = low\n        self.high = high\n\n    def clamp(self, value):\n        if value < self.low:\n            return self.low\n        if value > self.high:\n            return self.high\n        return value\n\nallowed = AllowedRange(19, 26)\nresult = allowed.clamp(17)\nprint(result)\n"
+  },
+  {
+    "family_id": "dicts_reconcile",
+    "fingerprint": "e1820bcaead4cd93a98bf60af6f34824400ac4df7243b9baaa84f28f0a76387a",
+    "title": "איחוד כמויות בלי שינוי המקור",
+    "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+    "starter_code": "def combine_stock(current, incoming):\n    result = current.copy()\n    for product in incoming:\n        if product in result:\n            result[product] = result[product] + incoming[product]\n        else:\n            result[product] = incoming[product]\n    return result\n\ncurrent = {'pens': 7, 'pads': 1}\nincoming = {'pens': 4, 'clips': 11}\nresult = combine_stock(current, incoming)\nprint(result)\n"
+  }
+]

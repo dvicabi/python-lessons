@@ -1,0 +1,66 @@
+{
+  "id": "e034adaf6bc9d9dd50a2ac4d",
+  "title": "אקדמיה · מבחן קריאת קוד · פעולות ואובייקטים",
+  "variant": "A",
+  "duration_minutes": 120,
+  "total_points": 100,
+  "instructions": [
+    "קראו את כל ההוראות. יש להסביר בחירות ולבדוק מקרי קצה כאשר השאלה דורשת זאת.",
+    "עומק קינון לולאות מרבי: 3.",
+    "בשאלות מעקב בנו טבלת מעקב בעצמכם וכתבו פלט מדויק."
+  ],
+  "questions": [
+    {
+      "choices": [],
+      "points": 27,
+      "topic": "recursion",
+      "title": "בדיקת סימטריה באמצעות גבולות",
+      "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+      "sample_input": "",
+      "difficulty": 4,
+      "id": "A01",
+      "estimated_minutes": 22,
+      "kind": "trace",
+      "starter_code": "def is_mirror(text, left, right):\n    if left >= right:\n        return True\n    if text[left] != text[right]:\n        return False\n    return is_mirror(text, left + 1, right - 1)\n\ntext = 'level'\nresult = is_mirror(text, 0, len(text) - 1)\nprint(result)\n"
+    },
+    {
+      "choices": [],
+      "points": 27,
+      "topic": "functions",
+      "title": "רצף התראות ממושך",
+      "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+      "sample_input": "",
+      "difficulty": 4,
+      "id": "A02",
+      "estimated_minutes": 22,
+      "kind": "trace",
+      "starter_code": "def longest_alert(readings, threshold):\n    longest = 0\n    current = 0\n    for value in readings:\n        if value >= threshold:\n            current = current + 1\n            if current > longest:\n                longest = current\n        else:\n            current = 0\n    return longest\n\nreadings = [12, 7, 8, 11, 10, 10, 12, 9]\nresult = longest_alert(readings, 9)\nprint(result)\n"
+    },
+    {
+      "choices": [],
+      "points": 23,
+      "topic": "oop",
+      "title": "תחום מותר כעצם",
+      "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+      "sample_input": "",
+      "difficulty": 2,
+      "id": "A03",
+      "estimated_minutes": 18,
+      "kind": "trace",
+      "starter_code": "class AllowedRange:\n    def __init__(self, low, high):\n        self.low = low\n        self.high = high\n\n    def clamp(self, value):\n        if value < self.low:\n            return self.low\n        if value > self.high:\n            return self.high\n        return value\n\nallowed = AllowedRange(19, 26)\nresult = allowed.clamp(17)\nprint(result)\n"
+    },
+    {
+      "choices": [],
+      "points": 23,
+      "topic": "dicts",
+      "title": "איחוד כמויות בלי שינוי המקור",
+      "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+      "sample_input": "",
+      "difficulty": 3,
+      "id": "A04",
+      "estimated_minutes": 18,
+      "kind": "trace",
+      "starter_code": "def combine_stock(current, incoming):\n    result = current.copy()\n    for product in incoming:\n        if product in result:\n            result[product] = result[product] + incoming[product]\n        else:\n            result[product] = incoming[product]\n    return result\n\ncurrent = {'pens': 7, 'pads': 1}\nincoming = {'pens': 4, 'clips': 11}\nresult = combine_stock(current, incoming)\nprint(result)\n"
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+{
+  "schema_version": 1,
+  "id": "e034adaf6bc9d9dd50a2ac4d",
+  "title": "אקדמיה · מבחן קריאת קוד · פעולות ואובייקטים",
+  "created_at": "2026-12-06T22:34:49.363919+00:00",
+  "config": {
+    "title": "אקדמיה · מבחן קריאת קוד · פעולות ואובייקטים",
+    "profile": "university_core",
+    "topics": [
+      "functions",
+      "recursion",
+      "oop",
+      "dicts"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for",
+      "lists",
+      "nested_loops",
+      "matrices",
+      "functions",
+      "recursion",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "scope",
+      "advanced_arguments",
+      "mutability",
+      "modules",
+      "files",
+      "exceptions",
+      "builtins",
+      "oop",
+      "inheritance"
+    ],
+    "kinds": [
+      "trace"
+    ],
+    "difficulty_min": 1,
+    "difficulty_max": 5,
+    "question_count": 4,
+    "duration_minutes": 120,
+    "total_points": 100,
+    "seed": "github-university-read-demo",
+    "provider": "local",
+    "variants": 1,
+    "blocked_constructs": [],
+    "max_loop_depth": 3,
+    "avoid_history": false,
+    "context": ""
+  },
+  "variants": [
+    {
+      "label": "A",
+      "questions": [
+        {
+          "family_id": "recursion_palindrome_interval",
+          "topic": "recursion",
+          "concepts": [
+            "recursion",
+            "functions",
+            "strings",
+            "conditions",
+            "arithmetic",
+            "output"
+          ],
+          "kind": "trace",
+          "difficulty": 4,
+          "title": "בדיקת סימטריה באמצעות גבולות",
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "starter_code": "def is_mirror(text, left, right):\n    if left >= right:\n        return True\n    if text[left] != text[right]:\n        return False\n    return is_mirror(text, left + 1, right - 1)\n\ntext = 'level'\nresult = is_mirror(text, 0, len(text) - 1)\nprint(result)\n",
+          "solution_code": "def is_mirror(text, left, right):\n    if left >= right:\n        return True\n    if text[left] != text[right]:\n        return False\n    return is_mirror(text, left + 1, right - 1)\n\ntext = 'level'\nresult = is_mirror(text, 0, len(text) - 1)\nprint(result)\n",
+          "sample_input": "",
+          "expected_stdout": "True\n",
+          "check_stdout": true,
+          "answer": "True\n",
+          "explanation": "בכל קריאה בודקים את שני הקצוות ומצמצמים את התחום. תנאי הבסיס מופיע לפני הגישה לאינדקסים, ולכן גם טקסט ריק מטופל. הזמן O(n), ומחסנית הקריאות O(n).",
+          "hints": [
+            "טווח ריק או תו יחיד כבר סימטריים.",
+            "אי־התאמה בקצוות מאפשרת תשובה מיידית.",
+            "הזיזו את שני הגבולות פנימה."
+          ],
+          "mistakes": [
+            "בדיקת text[left] לפני תנאי הבסיס נכשלת בריק.",
+            "חיתוכים בכל קריאה מוסיפים הקצאות שאינן נדרשות."
+          ],
+          "alternatives": [
+            "אם נלמדו לולאות, אפשר להחזיק שני אינדקסים ולעדכנם בתוך while עד שהם נפגשים או עד שנמצא הבדל. הזמן נשאר ליניארי והזיכרון הנוסף קבוע, אך זו אינה תשובה לדרישת הרקורסיה המקורית."
+          ],
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "weight": 40,
+              "points": 11
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "weight": 30,
+              "points": 8
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "weight": 20,
+              "points": 5
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "weight": 10,
+              "points": 3
+            }
+          ],
+          "tests": [
+            {
+              "name": "example",
+              "code": "assert result is True\n"
+            },
+            {
+              "name": "boundaries",
+              "code": "assert is_mirror('', 0, -1) is True\nassert is_mirror('x', 0, 0) is True\nassert is_mirror('ab', 0, 1) is False\nassert is_mirror('xabax', 1, 3) is True\n"
+            }
+          ],
+          "estimated_minutes": 22,
+          "choices": [],
+          "correct_choice": -1,
+          "validation": {
+            "status": "passed",
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "warnings": []
+          },
+          "id": "A01",
+          "points": 27,
+          "fingerprint": "a4b527d6c3eda81a9ac5df534d1bc1ff2e00008546b59a66ed32273f6393a6e0"
+        },
+        {
+          "family_id": "functions_alarm_streak",
+          "topic": "functions",
+          "concepts": [
+            "functions",
+            "lists",
+            "for",
+            "conditions",
+            "arithmetic",
+            "variables",
+            "output"
+          ],
+          "kind": "trace",
+          "difficulty": 4,
+          "title": "רצף התראות ממושך",
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "starter_code": "def longest_alert(readings, threshold):\n    longest = 0\n    current = 0\n    for value in readings:\n        if value >= threshold:\n            current = current + 1\n            if current > longest:\n                longest = current\n        else:\n            current = 0\n    return longest\n\nreadings = [12, 7, 8, 11, 10, 10, 12, 9]\nresult = longest_alert(readings, 9)\nprint(result)\n",
+          "solution_code": "def longest_alert(readings, threshold):\n    longest = 0\n    current = 0\n    for value in readings:\n        if value >= threshold:\n            current = current + 1\n            if current > longest:\n                longest = current\n        else:\n            current = 0\n    return longest\n\nreadings = [12, 7, 8, 11, 10, 10, 12, 9]\nresult = longest_alert(readings, 9)\nprint(result)\n",
+          "sample_input": "",
+          "expected_stdout": "5\n",
+          "check_stdout": true,
+          "answer": "5\n",
+          "explanation": "current מתאר רק את הרצף שמסתיים במיקום הנוכחי. longest שומר את השיא בכל הקידומת שכבר נסרקה.",
+          "hints": [
+            "נדרשים שני מונים בעלי תפקידים שונים.",
+            "ערך נמוך מהסף מאפס רק את הרצף הנוכחי.",
+            "עדכנו את השיא בזמן הארכת רצף."
+          ],
+          "mistakes": [
+            "עדכון השיא רק לאחר סיום רצף מפספס רצף שמגיע לסוף.",
+            "ספירת כל הערכים המתאימים בלי דרישת רציפות."
+          ],
+          "alternatives": [
+            "אפשר לשמור את אינדקס הערך האחרון שהיה מתחת לסף. לכל ערך מתאים, ההפרש בין האינדקס הנוכחי לבין אותו אינדקס נותן את אורך הרצף הנוכחי, וממנו מעדכנים שיא."
+          ],
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "weight": 40,
+              "points": 11
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "weight": 30,
+              "points": 8
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "weight": 20,
+              "points": 5
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "weight": 10,
+              "points": 3
+            }
+          ],
+          "tests": [
+            {
+              "name": "example",
+              "code": "assert result == 5\nassert readings == [12, 7, 8, 11, 10, 10, 12, 9]\n"
+            },
+            {
+              "name": "edge_cases",
+              "code": "assert longest_alert([], 4) == 0\nassert longest_alert([4, 4, 4], 4) == 3\nassert longest_alert([2, 3], 4) == 0\nassert longest_alert([4, 1, 4, 4], 4) == 2\n"
+            }
+          ],
+          "estimated_minutes": 22,
+          "choices": [],
+          "correct_choice": -1,
+          "validation": {
+            "status": "passed",
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "warnings": []
+          },
+          "id": "A02",
+          "points": 27,
+          "fingerprint": "f2217f885f115294f9fdea21bbbdacbfc695720dcc1434f2626fdce85f6c6364"
+        },
+        {
+          "family_id": "oop_temperature_range",
+          "topic": "oop",
+          "concepts": [
+            "oop",
+            "functions",
+            "conditions",
+            "arithmetic",
+            "output"
+          ],
+          "kind": "trace",
+          "difficulty": 2,
+          "title": "תחום מותר כעצם",
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "starter_code": "class AllowedRange:\n    def __init__(self, low, high):\n        self.low = low\n        self.high = high\n\n    def clamp(self, value):\n        if value < self.low:\n            return self.low\n        if value > self.high:\n            return self.high\n        return value\n\nallowed = AllowedRange(19, 26)\nresult = allowed.clamp(17)\nprint(result)\n",
+          "solution_code": "class AllowedRange:\n    def __init__(self, low, high):\n        self.low = low\n        self.high = high\n\n    def clamp(self, value):\n        if value < self.low:\n            return self.low\n        if value > self.high:\n            return self.high\n        return value\n\nallowed = AllowedRange(19, 26)\nresult = allowed.clamp(17)\nprint(result)\n",
+          "sample_input": "",
+          "expected_stdout": "19\n",
+          "check_stdout": true,
+          "answer": "19\n",
+          "explanation": "העצם מחזיק את הגבולות, והמתודה מחשבת תוצאה בהתאם להם. אין צורך לעדכן שום תכונה בעת הבדיקה.",
+          "hints": [
+            "שמרו את הגבולות בבנאי.",
+            "טפלו בשני צדי התחום בנפרד.",
+            "שוויון לגבול הוא ערך תקף בתוך התחום."
+          ],
+          "mistakes": [
+            "שינוי low או high כדי להתאים לערך.",
+            "שימוש בשם low בלי self בתוך מתודה."
+          ],
+          "alternatives": [
+            "אפשר לאתחל result=value, לעדכן אותו ל־low או ל־high לפי הצורך, ולהחזיר פעם אחת בסוף. אין צורך לשנות שום תכונה של העצם."
+          ],
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "weight": 40,
+              "points": 9
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "weight": 30,
+              "points": 7
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "weight": 20,
+              "points": 5
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "weight": 10,
+              "points": 2
+            }
+          ],
+          "tests": [
+            {
+              "name": "example",
+              "code": "assert result == 19\nassert allowed.low == 19\nassert allowed.high == 26\n"
+            },
+            {
+              "name": "boundaries",
+              "code": "r = AllowedRange(2, 5)\nassert r.clamp(2) == 2\nassert r.clamp(5) == 5\nassert r.clamp(3) == 3\nassert r.clamp(9) == 5\nassert AllowedRange(4, 4).clamp(0) == 4\n"
+            }
+          ],
+          "estimated_minutes": 18,
+          "choices": [],
+          "correct_choice": -1,
+          "validation": {
+            "status": "passed",
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "warnings": []
+          },
+          "id": "A03",
+          "points": 23,
+          "fingerprint": "4ccf9374af889f622c87b69988b710eba10fa2ecc48cf99f7a4f861387bdfd87"
+        },
+        {
+          "family_id": "dicts_reconcile",
+          "topic": "dicts",
+          "concepts": [
+            "dicts",
+            "functions",
+            "for",
+            "conditions",
+            "arithmetic",
+            "output"
+          ],
+          "kind": "trace",
+          "difficulty": 3,
+          "title": "איחוד כמויות בלי שינוי המקור",
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "starter_code": "def combine_stock(current, incoming):\n    result = current.copy()\n    for product in incoming:\n        if product in result:\n            result[product] = result[product] + incoming[product]\n        else:\n            result[product] = incoming[product]\n    return result\n\ncurrent = {'pens': 7, 'pads': 1}\nincoming = {'pens': 4, 'clips': 11}\nresult = combine_stock(current, incoming)\nprint(result)\n",
+          "solution_code": "def combine_stock(current, incoming):\n    result = current.copy()\n    for product in incoming:\n        if product in result:\n            result[product] = result[product] + incoming[product]\n        else:\n            result[product] = incoming[product]\n    return result\n\ncurrent = {'pens': 7, 'pads': 1}\nincoming = {'pens': 4, 'clips': 11}\nresult = combine_stock(current, incoming)\nprint(result)\n",
+          "sample_input": "",
+          "expected_stdout": "{'pens': 11, 'pads': 1, 'clips': 11}\n",
+          "check_stdout": true,
+          "answer": "{'pens': 11, 'pads': 1, 'clips': 11}\n",
+          "explanation": "העתקה מפרידה את מילון התוצאה מהמקור. מוצר קיים מצריך חיבור, ומוצר חדש מצריך הכנסה. הערכים מספריים, ולכן העתקה רדודה מספיקה כאן.",
+          "hints": [
+            "אל תתחילו ב־result = current.",
+            "בדקו אם המפתח כבר קיים.",
+            "בדקו גם שני מילונים ריקים."
+          ],
+          "mistakes": [
+            "update דורסת כמויות במקום לחבר.",
+            "שינוי מילון המקור כאשר החוזה מבטיח תוצאה חדשה."
+          ],
+          "alternatives": [
+            "אפשר לבנות מילון ריק, להעתיק אליו את current בסריקה ראשונה, ואז לצבור incoming בסריקה שנייה. כך התהליך מפורש גם ללא copy."
+          ],
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "weight": 40,
+              "points": 9
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "weight": 30,
+              "points": 7
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "weight": 20,
+              "points": 5
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "weight": 10,
+              "points": 2
+            }
+          ],
+          "tests": [
+            {
+              "name": "example",
+              "code": "assert result == {'pens': 11, 'pads': 1, 'clips': 11}\nassert current == {'pens': 7, 'pads': 1}\nassert incoming == {'pens': 4, 'clips': 11}\nassert result is not current\n"
+            },
+            {
+              "name": "empty_and_overlap",
+              "code": "assert combine_stock({}, {}) == {}\nassert combine_stock({'x': 0}, {'x': 2}) == {'x': 2}\nassert combine_stock({}, {'a': 3}) == {'a': 3}\n"
+            }
+          ],
+          "estimated_minutes": 18,
+          "choices": [],
+          "correct_choice": -1,
+          "validation": {
+            "status": "passed",
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "warnings": []
+          },
+          "id": "A04",
+          "points": 23,
+          "fingerprint": "e1820bcaead4cd93a98bf60af6f34824400ac4df7243b9baaa84f28f0a76387a"
+        }
+      ],
+      "estimated_minutes": 80
+    }
+  ],
+  "warnings": [
+    "דירוגי קושי וזמני פתרון הם הערכות הוראה; יש להתאים לכיתה לפני חלוקה"
+  ],
+  "quality": {
+    "review_status": "draft",
+    "curriculum_version": 1,
+    "source_commit": "9a196e77b7ec8d7c5c7e27365f67c209e222df22",
+    "config_hash": "cd96393b49a20e9f858e78b96936637b878912249b3f55054bf702f24f2c1204",
+    "blueprint": [
+      {
+        "topic": "recursion",
+        "kind": "trace",
+        "difficulty": 4,
+        "family_id": "recursion_palindrome_interval"
+      },
+      {
+        "topic": "functions",
+        "kind": "trace",
+        "difficulty": 4,
+        "family_id": "functions_alarm_streak"
+      },
+      {
+        "topic": "oop",
+        "kind": "trace",
+        "difficulty": 2,
+        "family_id": "oop_temperature_range"
+      },
+      {
+        "topic": "dicts",
+        "kind": "trace",
+        "difficulty": 3,
+        "family_id": "dicts_reconcile"
+      }
+    ],
+    "coverage": [
+      "functions",
+      "recursion",
+      "oop",
+      "dicts"
+    ],
+    "difficulty_distribution": {
+      "1": 0,
+      "2": 1,
+      "3": 1,
+      "4": 2,
+      "5": 0
+    },
+    "originality": "new_authored_families",
+    "novelty_scope": "הימנעות מחזרה מקומית לפי משפחה/דמיון; אינה הוכחה למקוריות בעולם"
+  }
+}

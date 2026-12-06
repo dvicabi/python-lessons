@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "issue-5",
+  "track": "university_read",
+  "title": "אקדמיה · מבחן קריאת קוד · פעולות ואובייקטים",
+  "created_at": "2026-12-06T22:34:49.363919+00:00",
+  "publication": "practice",
+  "provider": "local",
+  "academic_format": false,
+  "profile": "university_core",
+  "topics": [
+    "functions",
+    "recursion",
+    "oop",
+    "dicts"
+  ],
+  "difficulty": [
+    1,
+    5
+  ],
+  "question_count": 4,
+  "duration_minutes": 120,
+  "total_points": 100,
+  "validation": "passed",
+  "variants": [
+    {
+      "label": "A",
+      "exam": "exam_A.md",
+      "html": "exam_A.html",
+      "solution": "solution_A.md",
+      "guide": "guide_A.md",
+      "teacher": "teacher_A.html"
+    }
+  ],
+  "path": "university_read/issue-5",
+  "request_hash": "8c3218ebfb72b83311d0621437843359dbe3b52d42eefb4ed2e3a549b7021e02"
+}
