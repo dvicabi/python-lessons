@@ -418,10 +418,11 @@ def validate_question(q, config, curriculum):
 
 
 def verify_trusted_question(q, timeout=18):
-    """Execute ONLY code freshly built by our on-disk factories, never imports/model/user JSON.
+    """Execute ONLY reviewed repository source: factories or authored/*.json.
 
     Timeout and temporary directory are reliability limits, not a security sandbox.
-    The model provider deliberately never calls this function.
+    Imported uploads and model output never call this function. Authored source
+    is executed only through the explicit repository verification command.
     """
     if not q["solution_code"]:
         return {"status": "manual_review", "checks": ["schema", "curriculum"],

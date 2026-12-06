@@ -91,7 +91,7 @@ def extract_output(response):
 def generate_model_questions(config, curriculum, blueprint, prior_summaries, variant="A"):
     key = os.environ.get("OPENAI_API_KEY")
     if not key:
-        raise GenerationError("יצירה באמצעות מודל דורשת OPENAI_API_KEY במחשב שמריץ את השרת. אפשר להשתמש בינתיים בתרגול המקומי")
+        raise GenerationError("יצירה באמצעות מודל דורשת OPENAI_API_KEY בסביבת ההרצה. ב־GitHub מגדירים אותו כ־Actions Secret")
     topics = [t for t in curriculum["topics"] if t["id"] in config["learned_topics"]]
     payload = {
         "model": os.environ.get("OPENAI_MODEL", DEFAULT_MODEL), "store": False,

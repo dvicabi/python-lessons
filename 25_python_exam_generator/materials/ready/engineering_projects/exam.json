@@ -1,0 +1,570 @@
+{
+  "config": {
+    "avoid_history": false,
+    "blocked_constructs": [
+      "break",
+      "continue",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "global",
+      "nonlocal",
+      "imports",
+      "with",
+      "decorators",
+      "advanced_arguments"
+    ],
+    "context": "משימות עצמאיות של חשיבה הנדסית באמצעות רשימות, תנאים ולולאות בלבד. לכל משימה חוזה מפורש, בדיקות ומצב ביניים שניתן להסביר.",
+    "difficulty_max": 4,
+    "difficulty_min": 1,
+    "duration_minutes": 150,
+    "kinds": [
+      "trace",
+      "debug",
+      "write",
+      "complete",
+      "project"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for",
+      "lists",
+      "nested_loops",
+      "matrices",
+      "projects"
+    ],
+    "max_loop_depth": 3,
+    "profile": "engineering_projects",
+    "provider": "import",
+    "question_count": 6,
+    "seed": "authored-v1-engineering-projects",
+    "title": "חשיבה הנדסית · חוזים, מצב ובדיקות במערכות קטנות",
+    "topics": [
+      "projects",
+      "lists",
+      "conditions"
+    ],
+    "total_points": 100,
+    "variants": 1
+  },
+  "id": "authored-engineering_projects-6c6d591add57",
+  "provenance": {
+    "kind": "repository_authored",
+    "source": "authored/engineering_projects.json",
+    "source_sha256": "6c6d591add579860b6808fcf9763234a0c2461c915ee67ff8ee037fa2d5ded46"
+  },
+  "quality": {
+    "coverage": [
+      "projects",
+      "lists",
+      "conditions"
+    ],
+    "curriculum_version": 1,
+    "originality": "repository_authored",
+    "review_status": "authored",
+    "source_hash": "6c6d591add579860b6808fcf9763234a0c2461c915ee67ff8ee037fa2d5ded46"
+  },
+  "schema_version": 1,
+  "title": "חשיבה הנדסית · חוזים, מצב ובדיקות במערכות קטנות",
+  "variants": [
+    {
+      "estimated_minutes": 147,
+      "label": "A",
+      "questions": [
+        {
+          "alternatives": [
+            "אפשר לייצג מצב באמצעות המחרוזות OFF ו־ON ולשמור מונה אישורים יחיד. לאחר מעבר או מדידה שאינה מאשרת את המעבר יש לאפס אותו; חוזה ההתנהגות נשאר זהה."
+          ],
+          "answer": "0 False 1 0\n1 True 0 0\n2 True 0 1\n3 True 0 0\n4 True 0 1\n5 False 0 0\n6 False 1 0\n7 True 0 0\n[[1, 'ON'], [5, 'OFF'], [7, 'ON']]\n1\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "conditions",
+            "for",
+            "lists",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 18,
+          "expected_stdout": "0 False 1 0\n1 True 0 0\n2 True 0 1\n3 True 0 0\n4 True 0 1\n5 False 0 0\n6 False 1 0\n7 True 0 0\n[[1, 'ON'], [5, 'OFF'], [7, 'ON']]\n1\n",
+          "explanation": "המדידות 82 ו־85 מדליקות באינדקס 1. המדידה 69 יוצרת אישור כיבוי אחד, אך ‎-1 מבטלת אותו בלי לשנות את alarm. לכן רק 68 ו־67 יוצרים רצף חדש שמכבה באינדקס 5. שתי המדידות האחרונות מדליקות שוב באינדקס 7. בלי איפוס במצב פגום, האישור של 69 נשאר והכבייה מתרחשת כבר באינדקס 4. קלט [80,80] מדליק אחרי המדידה השנייה; קלט [80,80,70,70] מכבה אחרי הרביעית. שני ספים ומצב נשמר מונעים שינוי מצב בכל תנודה קטנה.",
+          "family_id": "authored_engineering_confirmed_alarm",
+          "fingerprint": "9a7b600c480027c532e16956ccb57455ec9cff76a1ae136e7862de6fa366bba8",
+          "hints": [
+            "כתבו בנפרד האם האזעקה פעילה וכמה אישורים נאספו למעבר הבא.",
+            "בדקו מה נשמר ומה מתאפס כאשר מגיע ‎-1.",
+            "ה־if הפנימי בוחר את כללי המצב שבו המערכת נמצאת לפני עיבוד המדידה."
+          ],
+          "id": "A01",
+          "kind": "trace",
+          "mistakes": [
+            "כיבוי האזעקה מיד כאשר מגיע קלט פגום.",
+            "חיבור מדידות שמשני צדי קלט פגום לרצף אישורים אחד.",
+            "פירוש 70 או 80 כערכים מחוץ לתנאי בגלל בלבול בין < לבין <=."
+          ],
+          "points": 13,
+          "prompt": "מערכת מתחילה במצב כבוי. היא נדלקת אחרי שתי מדידות רצופות של לפחות 80, ונכבית אחרי שתי מדידות רצופות של לכל היותר 70. מדידה בתחום הביניים מבטלת רצף אישורים, אך אינה משנה את מצב האזעקה. מדידה מחוץ ל־0..100 פגומה: היא מבטלת את רצף האישורים, נספרת בנפרד ואינה משנה את מצב האזעקה. אינדקס המדידה הראשונה הוא 0.\n\nא. בנו טבלת מעקב משלכם וכתבו את כל שורות הפלט. הבדילו בין מצב האזעקה לבין מוני האישורים.\n\nב. הסבירו למה המדידה הפגומה אינה מכבה מיד אזעקה פועלת, אך גם אינה יכולה לחבר שתי מדידות נמוכות לרצף אחד.\n\nג. אם מוחקים את שני איפוסי המונים בענף הקלט הפגום, באיזה אינדקס תתרחש הכבייה הראשונה בקלט הנתון? נמקו.\n\nד. תנו בדיקת קבלה לגבול 80 ובדיקה לגבול 70, בכל אחת עם שני ערכים רצופים בדיוק על הגבול.",
+          "rubric": [
+            {
+              "criterion": "מעקב מדויק של מצב ומונים",
+              "points": 5,
+              "weight": 40
+            },
+            {
+              "criterion": "ניתוח קלט פגום והשינוי בקוד",
+              "points": 4,
+              "weight": 30
+            },
+            {
+              "criterion": "גבולות ותנאי קבלה",
+              "points": 4,
+              "weight": 30
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "measurements = [82, 85, 69, -1, 68, 67, 83, 84]\nalarm = False\nhigh_count = 0\nlow_count = 0\ninvalid_count = 0\nchanges = []\nfor index in range(len(measurements)):\n    value = measurements[index]\n    if value < 0 or value > 100:\n        high_count = 0\n        low_count = 0\n        invalid_count = invalid_count + 1\n    else:\n        if alarm:\n            if value <= 70:\n                low_count = low_count + 1\n            else:\n                low_count = 0\n            if low_count == 2:\n                alarm = False\n                low_count = 0\n                changes.append([index, \"OFF\"])\n        else:\n            if value >= 80:\n                high_count = high_count + 1\n            else:\n                high_count = 0\n            if high_count == 2:\n                alarm = True\n                high_count = 0\n                changes.append([index, \"ON\"])\n    print(index, alarm, high_count, low_count)\nprint(changes)\nprint(invalid_count)\n",
+          "starter_code": "measurements = [82, 85, 69, -1, 68, 67, 83, 84]\nalarm = False\nhigh_count = 0\nlow_count = 0\ninvalid_count = 0\nchanges = []\nfor index in range(len(measurements)):\n    value = measurements[index]\n    if value < 0 or value > 100:\n        high_count = 0\n        low_count = 0\n        invalid_count = invalid_count + 1\n    else:\n        if alarm:\n            if value <= 70:\n                low_count = low_count + 1\n            else:\n                low_count = 0\n            if low_count == 2:\n                alarm = False\n                low_count = 0\n                changes.append([index, \"OFF\"])\n        else:\n            if value >= 80:\n                high_count = high_count + 1\n            else:\n                high_count = 0\n            if high_count == 2:\n                alarm = True\n                high_count = 0\n                changes.append([index, \"ON\"])\n    print(index, alarm, high_count, low_count)\nprint(changes)\nprint(invalid_count)\n",
+          "tests": [
+            {
+              "code": "assert changes == [[1, \"ON\"], [5, \"OFF\"], [7, \"ON\"]]\nassert invalid_count == 1 and alarm is True\n",
+              "name": "תוצאה וחוזה של נתוני השאלה"
+            }
+          ],
+          "title": "אזעקה שמחכה לאישור נוסף",
+          "topic": "conditions",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לחשב את כל השינויים על עותק עבודה של available ורק לאחר הצלחה להעתיק כל תא בחזרה למקור. יש לשמר גם אז את ההתחייבות לשינוי במקום ואת בדיקת התחום לפני הגישה."
+          ],
+          "answer": "הקוד השגוי משאיר [2,2,7] אף שהבקשה נכשלה. הפתרון צובר needed ובודק את כל הבקשה לפני שמשנים תא כלשהו ב־available.",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "for",
+            "lists",
+            "projects",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 25,
+          "expected_stdout": "False\n[5, 4, 7]\n",
+          "explanation": "השלב הראשון מאמת פרטים וצובר ביקוש לפי מזהה, כך ששתי בקשות לאותו משאב אינן בודקות כל אחת בנפרד את כל המלאי ההתחלתי. השלב השני משווה את הביקוש המצטבר למלאי. רק אם שתי הבדיקות הסתיימו בהצלחה נכנסים לשלב הכתיבה. הנתונים הנתונים דורשים 6 יחידות ממשאב 0, ויש רק 5, ולכן התוצאה היא כישלון ללא שינוי. מזהה שלילי נבדק לפני גישה לרשימה כדי שלא יבחר בטעות משאב מהסוף. זו הפרדה בין בדיקה לביצוע בתוך התוכנית; היא אינה מבטיחה התנהגות אטומית של כמה תהליכים שפועלים במקביל.",
+          "family_id": "authored_engineering_atomic_reservation",
+          "fingerprint": "755deb03b2f64567885abf619561ee737587b0f1daa3e9398b9daa507e46f854",
+          "hints": [
+            "האם אפשר לדעת שהבקשה כולה תקינה בזמן שכבר שיניתם את המשאב הראשון?",
+            "החזיקו רשימת ביקוש באותו אורך כמו available וצברו אליה את כל ההופעות.",
+            "בדקו מזהה לפני שמשתמשים בו כאינדקס, ורכזו את הכתיבה בענף הצלחה אחד."
+          ],
+          "id": "A02",
+          "kind": "debug",
+          "mistakes": [
+            "שינוי מלאי לפני שהתברר שכל הבקשה תקינה.",
+            "בדיקת כל הופעה של משאב מול המלאי המקורי בלי לצבור את הכמות הכוללת.",
+            "גישה לאינדקס שלילי או לאינדקס גדול לפני בדיקת תחום."
+          ],
+          "points": 17,
+          "prompt": "available מכילה מלאי שלם שאינו שלילי לכל משאב; האינדקס הוא מזהה המשאב. resource_ids ו־quantities הן רשימות שלמים מקבילות באותו אורך. מזהה משאב חייב להיות בתחום הרשימה וכמות חייבת להיות חיובית. אותו משאב עשוי להופיע כמה פעמים באותה בקשה.\n\nא. עקבו אחר הקוד השגוי בקלט הנתון: הוא מודיע על כישלון, אך מה קרה בינתיים למלאי? הסבירו גם למה מזהה ‎-1 מסוכן כאן אף שהוא אינדקס חוקי ב־Python.\n\nב. תקנו כך שכל הבקשה תתקבל רק אם כל פרטיה חוקיים והמלאי מספיק לסכום הבקשות לכל משאב. בכישלון available חייבת להישאר בדיוק כפי שהייתה. בהצלחה משנים אותה במקום. אין לשנות את שתי רשימות הבקשה.\n\nג. הדפיסו committed כבוליאני ואחריו את available בשורה נפרדת. בקשה ריקה היא הצלחה שאינה משנה דבר.\n\nד. הגדירו מה בודקים לפני כל כתיבה למלאי וכתבו בדיקות למשאב חוזר, לכמות אפס ולצריכה מדויקת של כל המלאי. אין מילונים, פונקציות או חריגות.",
+          "rubric": [
+            {
+              "criterion": "אבחון שינוי חלקי ואינדקס שלילי",
+              "points": 3,
+              "weight": 20
+            },
+            {
+              "criterion": "צבירת ביקוש ובדיקת כל הבקשה",
+              "points": 6,
+              "weight": 35
+            },
+            {
+              "criterion": "ביצוע מותנה ללא שינוי בכישלון",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "מקרי קצה וחוזה מצב",
+              "points": 3,
+              "weight": 15
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "available = [5, 4, 7]\nresource_ids = [0, 1, 0]\nquantities = [3, 2, 3]\nneeded = [0] * len(available)\ncommitted = True\nfor index in range(len(resource_ids)):\n    resource = resource_ids[index]\n    quantity = quantities[index]\n    if resource < 0 or resource >= len(available) or quantity <= 0:\n        committed = False\n    else:\n        needed[resource] = needed[resource] + quantity\nfor resource in range(len(available)):\n    if needed[resource] > available[resource]:\n        committed = False\nif committed:\n    for resource in range(len(available)):\n        available[resource] = available[resource] - needed[resource]\nprint(committed)\nprint(available)\n",
+          "starter_code": "available = [5, 4, 7]\nresource_ids = [0, 1, 0]\nquantities = [3, 2, 3]\ncommitted = True\nfor index in range(len(resource_ids)):\n    resource = resource_ids[index]\n    quantity = quantities[index]\n    if quantity <= available[resource]:\n        available[resource] = available[resource] - quantity\n    else:\n        committed = False\nprint(committed)\nprint(available)\n",
+          "tests": [
+            {
+              "code": "assert committed is False\nassert available == [5, 4, 7]\nassert needed == [6, 2, 0]\nassert resource_ids == [0, 1, 0] and quantities == [3, 2, 3]\n",
+              "name": "תוצאה וחוזה של נתוני השאלה"
+            }
+          ],
+          "title": "בקשה שמתקבלת בשלמותה או אינה משנה דבר",
+          "topic": "projects",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לשמור רשימת אינדקסים של פריטים שעדיין זמינים ולמחוק ממנה את האינדקס שנבחר. גם אז יש להשאיר את שתי רשימות המקור ללא שינוי ולבחור את ההופעה המוקדמת הזמינה."
+          ],
+          "answer": "הסריקות 0,1,3 מתאימות בהתאמה לפריטים 0,2,1. הסריקות 2 ו־4 עודפות, והפריט הצפוי 3 חסר.",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "conditions",
+            "for",
+            "lists",
+            "nested_loops",
+            "variables",
+            "while"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 24,
+          "expected_stdout": "[[0, 0], [1, 2], [3, 1]]\n[2, 4]\n[3]\n",
+          "explanation": "רשימת used שומרת מצב עבור כל הופעה צפויה בנפרד. מחפשים משמאל לימין ועוצרים את תנאי הלולאה ברגע שנמצאה התאמה פנויה. כך אפשר להתאים שני X שונים לשני הפריטים המתאימים, אבל ה־X השלישי אינו יכול לצרוך שוב אחד מהם. matches שומרת אינדקסים, ולכן אפשר להתחקות אחרי כל החלטה בלי לשנות את נתוני המקור. בסוף סריקה נוספת מוצאת את כל ההופעות שלא נצרכו. בדיקת חברות בלבד עונה האם התווית קיימת לפחות פעם אחת, ואינה עונה כמה מופעים עוד זמינים.",
+          "family_id": "authored_engineering_scan_reconciliation",
+          "fingerprint": "0aa5b99f99402be5680e3f1f6db41d337a5fc01960064061e84b26ad3d1b7159",
+          "hints": [
+            "הפרידו בין תווית של פריט לבין המיקום שמייצג הופעה אחת שלו.",
+            "סמנו צריכה של פריט צפוי רק אחרי שנמצאה התאמה.",
+            "בסיום, כל מקום שעדיין לא סומן מתאים בדיוק לפריט חסר."
+          ],
+          "id": "A03",
+          "kind": "write",
+          "mistakes": [
+            "שימוש באותה הופעה צפויה לכמה סריקות.",
+            "מחיקת איברים מ־expected ואובדן האינדקסים המקוריים.",
+            "דיווח על תוויות במקום על אינדקסים, שמסתיר איזה עותק חסר."
+          ],
+          "points": 16,
+          "prompt": "expected היא רשימת תוויות הפריטים הצפויים, ו־scanned היא רשימת תוויות שנקראו לפי סדר הגעתן. התוויות הן מחרוזות לא ריקות, וייתכנו כמה פריטים בעלי אותה תווית. כל מקום ברשימה מייצג פריט נפרד.\n\nא. לכל סריקה התאימו את המקום הראשון ב־expected בעל אותה תווית שטרם הותאם. צרו matches כרשימת זוגות המיוצגים ברשימות [scan_index, expected_index], לפי סדר הסריקות.\n\nב. צרו unexpected עם אינדקסי הסריקות שלא נמצאה להן התאמה, ו־missing עם אינדקסי הפריטים הצפויים שנותרו ללא התאמה, בסדר עולה. הדפיסו את שלוש הרשימות בשורות נפרדות.\n\nג. אסור לשנות, למחוק או למיין את expected ואת scanned. מותר להשתמש ברשימת בוליאנים ובחיפוש בלולאות.\n\nד. הסבירו מדוע בדיקה scanned[i] in expected אינה מספיקה. כתבו בדיקות לתווית שחוזרת יותר פעמים בסריקות מאשר במקור, ולכל אחת מהרשימות כשהיא ריקה.",
+          "rubric": [
+            {
+              "criterion": "התאמה אחת לכל הופעה וסדר קדימות",
+              "points": 6,
+              "weight": 40
+            },
+            {
+              "criterion": "דיווח עודפים וחוסרים באינדקסים נכונים",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "שמירת מקור ומקרי קצה",
+              "points": 3,
+              "weight": 20
+            },
+            {
+              "criterion": "נימוק מדוע חברות אינה מספיקה",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "expected = [\"X\", \"Y\", \"X\", \"Z\"]\nscanned = [\"X\", \"X\", \"W\", \"Y\", \"X\"]\nused = [False] * len(expected)\nmatches = []\nunexpected = []\nfor scan_index in range(len(scanned)):\n    match_index = -1\n    expected_index = 0\n    while expected_index < len(expected) and match_index == -1:\n        if not used[expected_index] and expected[expected_index] == scanned[scan_index]:\n            match_index = expected_index\n        expected_index = expected_index + 1\n    if match_index == -1:\n        unexpected.append(scan_index)\n    else:\n        used[match_index] = True\n        matches.append([scan_index, match_index])\nmissing = []\nfor expected_index in range(len(expected)):\n    if not used[expected_index]:\n        missing.append(expected_index)\nprint(matches)\nprint(unexpected)\nprint(missing)\n",
+          "starter_code": "expected = [\"X\", \"Y\", \"X\", \"Z\"]\nscanned = [\"X\", \"X\", \"W\", \"Y\", \"X\"]\n",
+          "tests": [
+            {
+              "code": "assert matches == [[0, 0], [1, 2], [3, 1]]\nassert unexpected == [2, 4] and missing == [3]\nassert expected == [\"X\", \"Y\", \"X\", \"Z\"]\nassert scanned == [\"X\", \"X\", \"W\", \"Y\", \"X\"]\n",
+              "name": "תוצאה וחוזה של נתוני השאלה"
+            }
+          ],
+          "title": "סריקה כפולה אינה אותו פריט פעמיים",
+          "topic": "lists",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לספור בנפרד אישורים, התנגדויות והימנעויות ולוודא שסכומם 3. זו בדיקת תקינות חלופית שמועילה במיוחד כשממשיכים לממש את מדיניות הרוב החדשה."
+          ],
+          "answer": "תוצאות השורות הן APPROVE, REJECT, REVIEW, INVALID, APPROVE, INVALID. לפי הדרישה החדשה [0,1,0] תעבור מ־REVIEW ל־APPROVE.",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "conditions",
+            "for",
+            "lists",
+            "matrices",
+            "nested_loops",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 20,
+          "expected_stdout": "['APPROVE', 'REJECT', 'REVIEW', 'INVALID', 'APPROVE', 'INVALID']\n",
+          "explanation": "האימות סורק את כל שלושת הנתונים לפני בחירת החלטה, ולכן ערך 2 אינו מוסתר מאחורי וטו. רק בשורה חוקית בודקים את סוקר הבטיחות, ורק בלי וטו בודקים מספר אישורים. valid ו־approvals שייכים לשורה הנוכחית ולכן מתאפסים בתחילת כל מחזור. בזוג השורות [[2,0,0],[1,1,0]], אי־איפוס valid היה גורר פסילה שגויה של השורה השנייה. בדרישה החדשה מספר האישורים צריך להיות גדול ממספר ההתנגדויות של המצביעים בפועל; כשכולם נמנעים אין רוב ואין אישור. [-1,1,1] עדיין נדחית בגלל הווטו.",
+          "family_id": "authored_engineering_quorum_veto",
+          "fingerprint": "7f9415fa3fd1951cd846a4362a51d02c3ab26a632d610c17a5db8ef1ccae93b8",
+          "hints": [
+            "כתבו את סדר העדיפות לפני שממלאים תנאים.",
+            "אפשר לספור אישורים גם לפני שיודעים אם כל השורה חוקית, אך אסור להשתמש בספירה לפני בדיקת valid.",
+            "רוב בין המצביעים בפועל אינו מחייב תמיד שני אישורים."
+          ],
+          "id": "A04",
+          "kind": "complete",
+          "mistakes": [
+            "בדיקת רוב לפני זכות הווטו.",
+            "הכרעת וטו לפני אימות שורה וכיסוי נתון פגום.",
+            "שיתוף valid או approvals בין שורות שונות."
+          ],
+          "points": 14,
+          "prompt": "כל שורה ב־votes מכילה בדיוק שלושה מספרים שלמים: ‎-1 להתנגדות, 0 להימנעות ו־1 לאישור. הסוקר בעמודה 0 הוא סוקר הבטיחות ויש לו זכות וטו. רשימת השורות עשויה להיות ריקה.\n\nא. השלימו את התנאים לפי סדר העדיפות: אם יש בשורה ערך שאינו ‎-1,0,1 התוצאה INVALID; אחרת, התנגדות סוקר הבטיחות גוררת REJECT; אחרת, שני אישורים לפחות גוררים APPROVE; בכל מקרה אחר REVIEW. החלטה אחת בלבד לכל שורה.\n\nב. הסבירו מדוע השורה האחרונה חייבת להיות INVALID גם כשיש בה וטו, ומדוע [-1,1,1] אינה מאושרת.\n\nג. תכננו בדיקה אחת לכל תוצאה, ובדיקה שבה השארת valid ממחזור קודם הייתה משנה תוצאה של שורה תקינה.\n\nד. הדרישה משתנה: אישור יינתן לפי רוב מוחלט בין מי שלא נמנעו, עם לפחות מצביע אחד; הווטו והפסילה עדיין קודמים. תנו שורה שתשתנה ונסחו במילים את תנאי הרוב החדש. אין צורך לשנות את המימוש בסעיף זה.",
+          "rubric": [
+            {
+              "criterion": "אימות וסדר החלטות",
+              "points": 6,
+              "weight": 40
+            },
+            {
+              "criterion": "מצב עצמאי לכל שורה ופלט",
+              "points": 3,
+              "weight": 25
+            },
+            {
+              "criterion": "בדיקות מבחינות",
+              "points": 3,
+              "weight": 20
+            },
+            {
+              "criterion": "ניתוח שינוי הדרישה",
+              "points": 2,
+              "weight": 15
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "votes = [[1, 1, 0], [-1, 1, 1], [0, 1, 0], [1, 2, -1], [0, 1, 1], [-1, 2, 1]]\ndecisions = []\nfor row in range(len(votes)):\n    valid = True\n    approvals = 0\n    for reviewer in range(3):\n        vote = votes[row][reviewer]\n        if vote != -1 and vote != 0 and vote != 1:\n            valid = False\n        elif vote == 1:\n            approvals = approvals + 1\n    if not valid:\n        status = \"INVALID\"\n    elif votes[row][0] == -1:\n        status = \"REJECT\"\n    elif approvals >= 2:\n        status = \"APPROVE\"\n    else:\n        status = \"REVIEW\"\n    decisions.append(status)\nprint(decisions)\n",
+          "starter_code": "votes = [[1, 1, 0], [-1, 1, 1], [0, 1, 0], [1, 2, -1], [0, 1, 1], [-1, 2, 1]]\ndecisions = []\nfor row in range(len(votes)):\n    valid = True\n    approvals = 0\n    for reviewer in range(3):\n        vote = votes[row][reviewer]\n        if ...:\n            valid = False\n        elif ...:\n            approvals = approvals + 1\n    if ...:\n        status = \"INVALID\"\n    elif ...:\n        status = \"REJECT\"\n    elif ...:\n        status = \"APPROVE\"\n    else:\n        status = \"REVIEW\"\n    decisions.append(status)\nprint(decisions)\n",
+          "tests": [
+            {
+              "code": "assert decisions == [\"APPROVE\", \"REJECT\", \"REVIEW\", \"INVALID\", \"APPROVE\", \"INVALID\"]\nassert len(decisions) == len(votes)\n",
+              "name": "תוצאה וחוזה של נתוני השאלה"
+            }
+          ],
+          "title": "רוב, וטו ונתונים פגומים אינם אותה החלטה",
+          "topic": "conditions",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר להשוות רכיבים בלולאה עם דגל של ההבדל הראשון במקום לכתוב תנאים עבור minor ו־patch. במספר קבוע של שלושה רכיבים הפתרון הישיר קל יותר לקריאה."
+          ],
+          "answer": "נבחר אינדקס 2, המייצג [2,10,0]. אינדקס 4 זהה לו אך מופיע מאוחר יותר; [2,20,0] אינה מאופשרת ו־[3,0,0] אינה תואמת.",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "conditions",
+            "for",
+            "lists",
+            "matrices",
+            "projects",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 25,
+          "expected_stdout": "2\n",
+          "explanation": "קודם מסננים הרשאה ותאימות major, ורק אז בודקים שיפור לעומת הגרסה המותקנת. אחרי סינון major מספיק להשוות minor, ובשוויון להשוות patch. אותה השוואה בוחרת את הטובה בין המועמדות החוקיות. החלפה מתבצעת רק בשיפור ממש ולכן המופע הראשון נשמר בשוויון. patch גדול אינו מפצה על minor קטן: למשל [2,3,99] ישנה מ־[2,4,1]. אין הנחה שמספרי רכיבים מוגבלים לספרה אחת או ש־patch עובר אוטומטית ל־minor.",
+          "family_id": "authored_engineering_compatible_versions",
+          "fingerprint": "74a3c5ff12e7a9b36a82300c946d1ea8f5a7a56cf7f078385ba25af9e658d105",
+          "hints": [
+            "הפרידו בין תנאי כניסה לרשימת המועמדות לבין דירוג מועמדות שכבר עומדות בהם.",
+            "השוו רכיב שני, ורק אם הוא שווה עברו לשלישי.",
+            "best_index=-1 מתאר שאין עדיין מועמדת; אל תשתמשו בו כאינדקס לפני שבדקתם זאת."
+          ],
+          "id": "A05",
+          "kind": "write",
+          "mistakes": [
+            "בחירת major חדש יותר אף שהחוזה אוסר מעבר כזה.",
+            "השוואת הגרסה כמחרוזת או כסכום שלושת הרכיבים.",
+            "החלפת המועמדת הקודמת גם בגרסה זהה ואובדן קדימות המופע הראשון."
+          ],
+          "points": 17,
+          "prompt": "גרסה מיוצגת ברשימת שלושה שלמים אי־שליליים [major,minor,patch]. גרסאות מושוות לפי המספרים משמאל לימין: הרכיב הראשון ששונה קובע מי חדשה יותר. installed היא הגרסה המותקנת, versions רשימת גרסאות מועמדות, ו־enabled רשימת בוליאנים מקבילה.\n\nא. כתבו קוד המדפיס את אינדקס הגרסה החדשה ביותר שהיא גם מאופשרת, גם חדשה ממש מ־installed וגם בעלת אותו major. אם אין מועמדת כזו, הדפיסו ‎-1. גרסה זהה אינה עדכון.\n\nב. אם הגרסה הגבוהה מופיעה בכמה מקומות, בחרו את המקום הראשון. אין למיין או לשנות אף רשימת קלט.\n\nג. הסבירו למה 2.10.0 חדשה מ־2.4.9 אף שהשוואת מחרוזות עלולה להטעות, ולמה 3.0.0 נפסלת במקרה הנתון.\n\nד. תנו בדיקות למועמדת זהה, לגרסה ישנה עם patch גדול, לכל המועמדות כשאינן מאופשרות ולרשימת מועמדות ריקה.",
+          "rubric": [
+            {
+              "criterion": "סינון הרשאה, תאימות וגרסה חדשה ממש",
+              "points": 6,
+              "weight": 35
+            },
+            {
+              "criterion": "השוואה מספרית וקדימות בשוויון",
+              "points": 6,
+              "weight": 35
+            },
+            {
+              "criterion": "קלט ריק ושמירת המקור",
+              "points": 3,
+              "weight": 15
+            },
+            {
+              "criterion": "בדיקות והסבר חוזה העדכון",
+              "points": 2,
+              "weight": 15
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "installed = [2, 4, 1]\nversions = [[2, 4, 1], [3, 0, 0], [2, 10, 0], [2, 4, 9], [2, 10, 0], [2, 20, 0]]\nenabled = [True, True, True, True, True, False]\nbest_index = -1\nfor index in range(len(versions)):\n    version = versions[index]\n    if enabled[index] and version[0] == installed[0]:\n        newer = version[1] > installed[1] or (version[1] == installed[1] and version[2] > installed[2])\n        if newer:\n            if best_index == -1:\n                best_index = index\n            else:\n                best = versions[best_index]\n                if version[1] > best[1] or (version[1] == best[1] and version[2] > best[2]):\n                    best_index = index\nprint(best_index)\n",
+          "starter_code": "installed = [2, 4, 1]\nversions = [[2, 4, 1], [3, 0, 0], [2, 10, 0], [2, 4, 9], [2, 10, 0], [2, 20, 0]]\nenabled = [True, True, True, True, True, False]\n",
+          "tests": [
+            {
+              "code": "assert best_index == 2\nassert installed == [2, 4, 1]\nassert versions[2] == versions[4] == [2, 10, 0]\nassert enabled == [True, True, True, True, True, False]\n",
+              "name": "תוצאה וחוזה של נתוני השאלה"
+            }
+          ],
+          "title": "הגרסה החדשה ביותר אינה תמיד עדכון מותר",
+          "topic": "projects",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לנסות את כל תתי־הקבוצות במספר קטן מאוד של בדיקות כדי לחשב פתרון מיטבי ולהשוות למדיניות. זהו כלי בדיקה רעיוני; הוא אינו מחליף את המדיניות שהשאלה דורשת לממש."
+          ],
+          "answer": "המדיניות בוחרת בדיקה 0, מוציאה 4 דקות ומשאירה דרישות 4 ו־5 ללא כיסוי. בחירת בדיקות 1 ו־2 עולה 6 דקות ומכסה את כל שש הדרישות, ולכן המדיניות אינה מבטיחה מיטביות.",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "conditions",
+            "for",
+            "lists",
+            "matrices",
+            "nested_loops",
+            "projects",
+            "variables",
+            "while"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 35,
+          "expected_stdout": "[0]\n4\n[4, 5]\n",
+          "explanation": "selected מונעת שימוש חוזר בבדיקה, covered מתארת את איחוד הכיסוי שכבר נבחר, ו־spent מכיל רק משכים שאושרו. gain נספר מחדש מול covered בכל צעד; מספר ה־1 הכולל בשורה אינו התרומה החדשה שלה. הסריקה עולה באינדקסים והחלפה בשוויון נעשית רק למשך קצר יותר, ולכן שוויון מלא משאיר את המוקדמת. כל מחזור מצליח מסמן בדיקה חדשה, וכל מחזור ללא מועמדת מכבה searching, כך שיש לכל היותר מספר הבדיקות מחזורי בחירה ועוד מחזור סיום. בקלט הנתון הבחירה המקומית הגדולה חוסמת את צירוף הבדיקות 1 ו־2, המדגים את ההבדל בין עמידה במדיניות לבין פתרון מיטבי.",
+          "family_id": "authored_engineering_budgeted_test_coverage",
+          "fingerprint": "60262014422545660c45e24873cb116fc64c967c65ecb45a02ce724f7f8810bc",
+          "hints": [
+            "הפרידו בין בדיקות שכבר נבחרו לבין דרישות שכבר כוסו.",
+            "בכל מועמדת ספרו רק 1 בעמודה שעדיין אינה מסומנת ב־covered.",
+            "מציאת מועמדת ושינוי המצב הם שני שלבים שונים; אל תעדכנו כיסוי בזמן שאתם עדיין משווים מועמדות."
+          ],
+          "id": "A06",
+          "kind": "project",
+          "mistakes": [
+            "ספירת כל הדרישות בשורה במקום רק כיסוי חדש.",
+            "עדכון covered במהלך חיפוש המועמדת ושינוי תנאי ההשוואה לאחרות.",
+            "בחירה שחורגת מהתקציב או בחירה חוזרת של אותה בדיקה.",
+            "טענה שהאלגוריתם מיטבי רק מפני שהבחירה הראשונה מכסה הכי הרבה."
+          ],
+          "points": 23,
+          "prompt": "יש requirement_count דרישות, שממוספרות מ־0. כל שורה ב־coverage היא בדיקה: 1 בעמודה מציין שהיא מכסה את הדרישה, ו־0 שלא. מספר העמודות בכל שורה הוא requirement_count. durations מכילה משך שלם חיובי לכל בדיקה, ו־budget הוא תקציב דקות שלם שאינו שלילי. גם אפס דרישות ואפס בדיקות הם קלטים חוקיים.\n\nא. ממשו את מדיניות הבחירה הבאה: בכל צעד בחנו בדיקות שטרם נבחרו ושנכנסות בזמן שנותר. בחרו בדיקה שמוסיפה הכי הרבה דרישות שעדיין לא כוסו. בשוויון בחרו משך קצר יותר, ובשוויון נוסף את האינדקס הראשון. בדיקה שלא מוסיפה כיסוי אינה נבחרת.\n\nב. הפסיקו כשאין בדיקה מתאימה. הדפיסו את selected_indexes לפי סדר הבחירה, את spent ואת uncovered כאינדקסי הדרישות שלא כוסו, בשלוש שורות. אין לשנות את טבלת הכיסוי ואת משכי הבדיקות.\n\nג. פרטו את רכיבי המצב ואת הכללים שנשמרים אחרי כל בחירה: תקציב, היעדר בחירה כפולה ומשמעות covered. הסבירו מדוע התהליך מסתיים בלי break.\n\nד. המדיניות היא שיטת בחירה מקומית, ולא הבטחה לכיסוי מיטבי. עקבו אחריה בקלט הנתון, ואז הציגו בחירה אחרת באותו תקציב שמכסה יותר דרישות.\n\nה. בדקו שוויון בכיסוי אך הבדל במשך, שוויון מלא, תקציב אפס ובדיקה שכל דרישותיה כבר מכוסות. אין להשתמש בקבוצות, במילונים, בפונקציות או במיון.",
+          "rubric": [
+            {
+              "criterion": "בחירה לפי תרומה, תקציב ושוברי שוויון",
+              "points": 8,
+              "weight": 35
+            },
+            {
+              "criterion": "ניהול מצב, דיווח וסיום",
+              "points": 6,
+              "weight": 25
+            },
+            {
+              "criterion": "תכנון בדיקות ושמירת הקלט",
+              "points": 5,
+              "weight": 20
+            },
+            {
+              "criterion": "דוגמה נגדית למיטביות והסבר",
+              "points": 4,
+              "weight": 20
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "requirement_count = 6\ncoverage = [[1, 1, 1, 1, 0, 0], [1, 1, 0, 0, 1, 0], [0, 0, 1, 1, 0, 1], [0, 0, 0, 0, 1, 1]]\ndurations = [4, 3, 3, 5]\nbudget = 6\ncovered = [False] * requirement_count\nselected = [False] * len(coverage)\nselected_indexes = []\nspent = 0\nsearching = True\nwhile searching:\n    best_index = -1\n    best_gain = 0\n    best_duration = 0\n    for index in range(len(coverage)):\n        if not selected[index] and spent + durations[index] <= budget:\n            gain = 0\n            for requirement in range(requirement_count):\n                if coverage[index][requirement] == 1 and not covered[requirement]:\n                    gain = gain + 1\n            if gain > 0:\n                if best_index == -1 or gain > best_gain or (gain == best_gain and durations[index] < best_duration):\n                    best_index = index\n                    best_gain = gain\n                    best_duration = durations[index]\n    if best_index == -1:\n        searching = False\n    else:\n        selected[best_index] = True\n        selected_indexes.append(best_index)\n        spent = spent + durations[best_index]\n        for requirement in range(requirement_count):\n            if coverage[best_index][requirement] == 1:\n                covered[requirement] = True\nuncovered = []\nfor requirement in range(requirement_count):\n    if not covered[requirement]:\n        uncovered.append(requirement)\nprint(selected_indexes)\nprint(spent)\nprint(uncovered)\n",
+          "starter_code": "requirement_count = 6\ncoverage = [[1, 1, 1, 1, 0, 0], [1, 1, 0, 0, 1, 0], [0, 0, 1, 1, 0, 1], [0, 0, 0, 0, 1, 1]]\ndurations = [4, 3, 3, 5]\nbudget = 6\n",
+          "tests": [
+            {
+              "code": "assert selected_indexes == [0]\nassert spent == 4 and uncovered == [4, 5]\nassert selected == [True, False, False, False]\nassert covered == [True, True, True, True, False, False]\nassert durations == [4, 3, 3, 5]\n",
+              "name": "תוצאה וחוזה של נתוני השאלה"
+            }
+          ],
+          "title": "תוכנית בדיקות בתקציב מוגבל",
+          "topic": "projects",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "דרגות הקושי וזמני הפתרון הם הערכות הוראה ויש להתאים אותם לכיתה"
+  ]
+}

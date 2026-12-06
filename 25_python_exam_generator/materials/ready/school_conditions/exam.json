@@ -1,0 +1,480 @@
+{
+  "config": {
+    "avoid_history": false,
+    "blocked_constructs": [
+      "break",
+      "continue",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "global",
+      "nonlocal",
+      "imports",
+      "with",
+      "decorators",
+      "advanced_arguments"
+    ],
+    "context": "מבחן חדש שנכתב כמכלול מדורג; פתרונות, רמזים ומחוון מופיעים בעותק המורה בלבד.",
+    "difficulty_max": 4,
+    "difficulty_min": 1,
+    "duration_minutes": 75,
+    "kinds": [
+      "trace",
+      "write",
+      "debug",
+      "complete",
+      "explain"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions"
+    ],
+    "max_loop_depth": 0,
+    "profile": "school_conditions",
+    "provider": "import",
+    "question_count": 6,
+    "seed": "authored-v1-school_conditions",
+    "title": "תיכון · תנאים וקבלת החלטות · מבחן חשיבה ויישום",
+    "topics": [
+      "conditions",
+      "input",
+      "arithmetic"
+    ],
+    "total_points": 100,
+    "variants": 1
+  },
+  "id": "authored-school_conditions-547a48aadba7",
+  "provenance": {
+    "kind": "repository_authored",
+    "source": "authored/school_conditions.json",
+    "source_sha256": "547a48aadba7b2a256aa691b49962ab29dce27740f5b59e5118c660932c28b33"
+  },
+  "quality": {
+    "coverage": [
+      "conditions",
+      "input",
+      "arithmetic"
+    ],
+    "curriculum_version": 1,
+    "originality": "repository_authored",
+    "review_status": "authored",
+    "source_hash": "547a48aadba7b2a256aa691b49962ab29dce27740f5b59e5118c660932c28b33"
+  },
+  "schema_version": 1,
+  "title": "תיכון · תנאים וקבלת החלטות · מבחן חשיבה ויישום",
+  "variants": [
+    {
+      "estimated_minutes": 73,
+      "label": "A",
+      "questions": [
+        {
+          "alternatives": [
+            "אפשר לצייר שני צומתי החלטה עוקבים ולציין את ערך balance לפני כל צומת; לאחר ההחלפה ב־elif מתקבל צומת עם ענפים חלופיים."
+          ],
+          "answer": "50 1\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 2,
+          "estimated_minutes": 9,
+          "expected_stdout": "50 1\n",
+          "explanation": "התנאי הראשון נכון, ולכן balance נעשה 56 ו־bonus נעשה 1. התנאי השני הוא if נפרד ובודק את המצב החדש: 56≥55. מפחיתים 6 ומקבלים 50. ה־else שייך ל־if השני ואינו מופעל. החלפה ב־elif גורמת לדילוג על כל הענף השני לאחר הצלחת התנאי הראשון, ולכן הפלט יהיה 56 1.",
+          "family_id": "authored_school_conditions_branch_sequence",
+          "fingerprint": "7bfbf47632ab7cb1385a7a8a1aefc2a420724bdbc2c090d224381839fad44fef",
+          "hints": [
+            "כל if עצמאי עשוי לפעול גם אם if קודם כבר פעל.",
+            "שייכו את else לתנאי הנכון לפי ההזחה.",
+            "בשרשרת if/elif נבחר לכל היותר ענף אחד."
+          ],
+          "id": "A01",
+          "kind": "trace",
+          "mistakes": [
+            "בדיקת התנאי השני על 48 במקום על 56.",
+            "חיבור else ל־if הראשון."
+          ],
+          "points": 13,
+          "prompt": "א. בנו טבלת מעקב וכתבו את הפלט.\n\nב. הסבירו על איזה ערך של balance נבדק התנאי השני.\n\nג. אם מחליפים את ה־if השני ב־elif המחובר ל־if הראשון, מה יהיה הפלט ומדוע? אין לשנות את ההשמות.",
+          "rubric": [
+            {
+              "criterion": "מעקב ופלט",
+              "points": 5,
+              "weight": 40
+            },
+            {
+              "criterion": "הבחנה בין שני if לשרשרת",
+              "points": 5,
+              "weight": 35
+            },
+            {
+              "criterion": "פלט ונימוק לאחר השינוי",
+              "points": 3,
+              "weight": 25
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "balance = 48\nbonus = 0\nif balance < 50:\n    balance = balance + 8\n    bonus = 1\nif balance >= 55:\n    balance = balance - 6\nelse:\n    bonus = bonus + 2\nprint(balance, bonus)\n",
+          "starter_code": "balance = 48\nbonus = 0\nif balance < 50:\n    balance = balance + 8\n    bonus = 1\nif balance >= 55:\n    balance = balance - 6\nelse:\n    bonus = bonus + 2\nprint(balance, bonus)\n",
+          "tests": [],
+          "title": "שתי החלטות על מצב משתנה",
+          "topic": "conditions",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר להשתמש בתנאים מקוננים בתוך הענף score_a==score_b; זה שומר על אותה קדימות כמו שרשרת ה־elif."
+          ],
+          "answer": "בקלט הנתון A מנצח עם 30 נקודות לעומת 20, למרות שזמנו 100 לעומת 1. הזמן משמש רק לשבירת שוויון בניקוד.",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "input",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 15,
+          "expected_stdout": "A\n30 20\n",
+          "explanation": "מחשבים תחילה את הניקוד של כל משתתף. שני הענפים הראשונים מכריעים בכל מצב שבו הניקוד שונה. רק אחרי ששניהם נכשלו מותר להשוות זמנים. חיסור זמן מניקוד משנה את סדר הקדימויות: בדוגמה 30-100=-70 לעומת 20-1=19 היה בוחר בטעות ב־B. הכרעה לפי זמן מתקבלת למשל כשהניקודים שניהם 20 והזמנים 7 ו־9; אז A מנצח. בשוויון גם בניקוד וגם בזמן הפלט TIE.",
+          "family_id": "authored_school_conditions_lexicographic_winner",
+          "fingerprint": "e0fb0cabed138916e52982eef7a1e550caeb9ddb04322865a51e46fd5f3b1aa1",
+          "hints": [
+            "חלקו את ההחלטה לקריטריון ראשי ולקריטריון שובר שוויון.",
+            "השוואת זמן מותרת רק אחרי שהניקודים התגלו כשווים.",
+            "בנו קלט שבו הזמן נבדל מאוד אבל הניקוד נבדל מעט."
+          ],
+          "id": "A02",
+          "kind": "write",
+          "mistakes": [
+            "שילוב זמן וניקוד למדד מספרי שלא הוגדר בדרישה.",
+            "הכרעת שוויון לטובת B בגלל else מוקדם מדי."
+          ],
+          "points": 20,
+          "prompt": "שני משתתפים A ו־B מקבלים 10 נקודות לכל פגיעה ומפסידים 4 לכל החטאה. קודם משווים ניקוד: הגדול יותר מנצח. רק אם הניקוד זהה, הזמן הקצר יותר מנצח. אם גם הזמנים שווים, יש תיקו.\nהקלט מכיל שש שורות: מספר פגיעות, מספר החטאות וזמן של A, ואחריהם אותם שלושה נתונים של B. פגיעות והחטאות הן מספרים שלמים שאינם שליליים, וזמנים שלמים חיוביים.\n\nא. הדפיסו A, B או TIE, ואחר כך בשורה נוספת את שני הניקודים.\n\nב. הסבירו למה אסור להפחית את הזמן מהניקוד ולבחור את התוצאה הגדולה.\n\nג. בדקו ניצחון בניקוד למרות זמן ארוך, הכרעה בזמן ותיקו מלא.",
+          "rubric": [
+            {
+              "criterion": "חישוב הניקודים",
+              "points": 5,
+              "weight": 25
+            },
+            {
+              "criterion": "קדימות ניקוד ושבירת שוויון",
+              "points": 9,
+              "weight": 45
+            },
+            {
+              "criterion": "קלט נגדי ובדיקות שלוש הכרעות",
+              "points": 6,
+              "weight": 30
+            }
+          ],
+          "sample_input": "3\n0\n100\n2\n0\n1\n",
+          "solution_code": "hits_a = int(input())\nmisses_a = int(input())\ntime_a = int(input())\nhits_b = int(input())\nmisses_b = int(input())\ntime_b = int(input())\nscore_a = hits_a * 10 - misses_a * 4\nscore_b = hits_b * 10 - misses_b * 4\nif score_a > score_b:\n    winner = \"A\"\nelif score_b > score_a:\n    winner = \"B\"\nelif time_a < time_b:\n    winner = \"A\"\nelif time_b < time_a:\n    winner = \"B\"\nelse:\n    winner = \"TIE\"\nprint(winner)\nprint(score_a, score_b)\n",
+          "starter_code": "",
+          "tests": [],
+          "title": "מנצח לפי ניקוד ואז זמן",
+          "topic": "arithmetic",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לחשב משתנה status אחד בכל ענף ולהדפיס אותו פעם אחת בסוף; עדיין נדרשת קדימות לבדיקת התקינות."
+          ],
+          "answer": "יש להשתמש ב־or לחריגה מאחד הספים ובשרשרת if/elif/else כדי למנוע יותר מתוצאה אחת.",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "conditions",
+            "input",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 12,
+          "expected_stdout": "MANUAL\n",
+          "explanation": "תנאי החריגה המקורי דורש ששני הספים ייחצו יחד ולכן מחמיץ למשל 6000 גרם ופריט יחיד. בנוסף, ה־if השני נבדק גם לאחר הדפסת INVALID, וה־else שלו עשוי להדפיס AUTO. בקלט 0 ו־1 מתקבלות שתי תוצאות בקוד השגוי. שרשרת אחת מתחילה בנתונים פסולים, אחריה חריגה מאחד הספים ולבסוף טיפול אוטומטי. 5000 גרם ו־10 פריטים עדיין בתחום AUTO.",
+          "family_id": "authored_school_conditions_exclusive_status",
+          "fingerprint": "415befcff6058aec93d6f128407e2d0b45994fd7eda5f4c565bd46da31d69c03",
+          "hints": [
+            "בדקו משלוח כבד עם מעט פריטים.",
+            "בדקו האם ה־else יכול לפעול אחרי שהודפס INVALID.",
+            "סדר העדיפות הוא פסול, טיפול ידני, טיפול אוטומטי."
+          ],
+          "id": "A03",
+          "kind": "debug",
+          "mistakes": [
+            "תיקון and ל־or בלי לתקן את מבנה הענפים.",
+            "שימוש ב־>= אף שהדרישה היא מעל הסף."
+          ],
+          "points": 17,
+          "prompt": "קולטים משקל בגרמים ומספר פריטים. ערכים שאינם חיוביים הם INVALID. אחרת: משקל מעל 5000 או יותר מ־10 פריטים מחייבים MANUAL; בכל מצב תקין אחר התוצאה AUTO. יש להדפיס מילה אחת בלבד.\n\nא. מצאו בקוד שתי טעויות לוגיות שונות והציגו קלט שמדגים כל אחת.\n\nב. תקנו את התנאים ואת מבנה הענפים.\n\nג. בדקו את הגבולות 5000 ו־10.",
+          "rubric": [
+            {
+              "criterion": "שני קלטים חושפי באג",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "תיקון לוגיקה ובלעדיות",
+              "points": 8,
+              "weight": 45
+            },
+            {
+              "criterion": "שמירת גבולות כוללניים",
+              "points": 4,
+              "weight": 25
+            }
+          ],
+          "sample_input": "6000\n1\n",
+          "solution_code": "weight = int(input())\nitems = int(input())\nif weight <= 0 or items <= 0:\n    print(\"INVALID\")\nelif weight > 5000 or items > 10:\n    print(\"MANUAL\")\nelse:\n    print(\"AUTO\")\n",
+          "starter_code": "weight = int(input())\nitems = int(input())\nif weight <= 0 or items <= 0:\n    print(\"INVALID\")\nif weight > 5000 and items > 10:\n    print(\"MANUAL\")\nelse:\n    print(\"AUTO\")\n",
+          "tests": [],
+          "title": "מצב משלוח שאינו יכול להיות גם תקין וגם חסום",
+          "topic": "conditions",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לכתוב תנאים מקוננים: קודם תעודה, בתוך הענף המאושר הזמנה, ורק אז מקומות פנויים. יש לשמור על אותו סדר קדימות."
+          ],
+          "answer": "בקלט yes, yes, 0 התוצאה RESERVED. ארבע התוצאות נקבעות לפי סדר העדיפות המוגדר.",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "conditions",
+            "input",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 2,
+          "estimated_minutes": 10,
+          "expected_stdout": "RESERVED\n",
+          "explanation": "בודקים תעודה קודם מפני שזו דרישה שאינה ניתנת לעקיפה. לאחר מכן מטפלים בהזמנה, שכבר שומרת מקום ואינה תלויה במספר המקומות למזדמנים. רק מי שיש לו תעודה וללא הזמנה מגיע לבדיקת seats. בדיקות נוספות: yes,no,5→DENIED; no,yes,1→WALK_IN; no,yes,0→WAIT.",
+          "family_id": "authored_school_conditions_reservation_priority",
+          "fingerprint": "580738eae0621af4fd23ec0f5f9a632daff7004f082c80e8d9bab6bf63b1d009",
+          "hints": [
+            "התחילו מהתנאי שחוסם כל אפשרות אחרת.",
+            "הזמנה מאושרת אינה תלויה במקומות הפנויים למזדמנים.",
+            "ה־else האחרון מתאר בדיוק מי שנותר אחרי שלוש הבדיקות."
+          ],
+          "id": "A04",
+          "kind": "complete",
+          "mistakes": [
+            "בדיקת מקומות פנויים לפני תעודה או הזמנה.",
+            "השוואת seats למחרוזת במקום למספר."
+          ],
+          "points": 14,
+          "prompt": "קולטים has_reservation ו־has_id, כאשר כל אחד מהם הוא yes או no, ואז seats כמספר שלם שאינו שלילי. ללא תעודה התוצאה DENIED. עם תעודה והזמנה התוצאה RESERVED גם כאשר seats=0. עם תעודה וללא הזמנה מתקבלים רק אם נשאר מקום, ואז התוצאה WALK_IN; אחרת WAIT.\n\nא. השלימו את התנאים.\n\nב. הסבירו למה לא נכון לבדוק תחילה אם seats=0 ולהדפיס WAIT לכולם.\n\nג. תנו בדיקה לכל תוצאה אפשרית.",
+          "rubric": [
+            {
+              "criterion": "השלמת שלושת התנאים",
+              "points": 6,
+              "weight": 45
+            },
+            {
+              "criterion": "נימוק קדימות ההחלטות",
+              "points": 4,
+              "weight": 25
+            },
+            {
+              "criterion": "בדיקה לכל תוצאה",
+              "points": 4,
+              "weight": 30
+            }
+          ],
+          "sample_input": "yes\nyes\n0\n",
+          "solution_code": "has_reservation = input()\nhas_id = input()\nseats = int(input())\nif has_id == \"no\":\n    print(\"DENIED\")\nelif has_reservation == \"yes\":\n    print(\"RESERVED\")\nelif seats > 0:\n    print(\"WALK_IN\")\nelse:\n    print(\"WAIT\")\n",
+          "starter_code": "has_reservation = input()\nhas_id = input()\nseats = int(input())\nif ...:\n    print(\"DENIED\")\nelif ...:\n    print(\"RESERVED\")\nelif ...:\n    print(\"WALK_IN\")\nelse:\n    print(\"WAIT\")\n",
+          "tests": [],
+          "title": "קדימות בקבלת משתתף לסדנה",
+          "topic": "input",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לחשב מנה ושארית של דקות החריגה, ולהוסיף חצי שעה לתשלום רק אם השארית חיובית; זהו פתרון שקול עם תנאי נוסף."
+          ],
+          "answer": "ב־91 דקות המחיר 14. הגבולות המבוקשים נותנים בהתאמה 0, 8, 8, 11, 11, 14 שקלים.",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "input",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 15,
+          "expected_stdout": "14\n",
+          "explanation": "שני הענפים הראשונים מכסים את החניה החינמית ואת השעה הראשונה. מעבר לשעה מחשבים רק את דקות החריגה. תוספת 29 לפני חלוקה שלמה ב־30 מעגלת כל חריגה חיובית לחצי שעה שלמה לתשלום. אחרי חישוב המחיר מפעילים תקרה; הסדר חשוב כי התקרה חלה על המחיר הכולל. לדוגמה 1000 דקות עדיין מחויבות ב־23 שקלים.",
+          "family_id": "authored_school_conditions_tiered_parking",
+          "fingerprint": "0d9e52d337f56e4b013adac3a93edcbe55380fcb4b499f963a55e5436fa4c0d1",
+          "hints": [
+            "הפרידו את זמן החניה לשלושת תחומי התעריף.",
+            "חצאי השעה מחושבים רק על minutes - 60.",
+            "החילו את התקרה אחרי שחישבתם את התעריף המדורג."
+          ],
+          "id": "A05",
+          "kind": "write",
+          "mistakes": [
+            "ספירת חצאי שעה על כל משך החניה.",
+            "חיוב נוסף ב־90 דקות או אי־חיוב נוסף ב־61 דקות."
+          ],
+          "points": 20,
+          "prompt": "קולטים minutes כמספר שלם שאינו שלילי. עד 15 דקות כולל אין תשלום. בין 16 ל־60 דקות כולל המחיר 8 שקלים. מעל שעה מוסיפים 3 שקלים לכל חצי שעה נוספת או חלק ממנה. התשלום המרבי הוא 23 שקלים.\n\nא. חשבו והדפיסו את המחיר.\n\nב. הסבירו איך מעגלים חצי שעה חלקית כלפי מעלה בחשבון שלם.\n\nג. בדקו את הדקות 15, 16, 60, 61, 90 ו־91.",
+          "rubric": [
+            {
+              "criterion": "תחומי התעריף",
+              "points": 6,
+              "weight": 30
+            },
+            {
+              "criterion": "עיגול נכון ותקרה",
+              "points": 8,
+              "weight": 40
+            },
+            {
+              "criterion": "בדיקות גבול והסבר",
+              "points": 6,
+              "weight": 30
+            }
+          ],
+          "sample_input": "91\n",
+          "solution_code": "minutes = int(input())\nif minutes <= 15:\n    price = 0\nelif minutes <= 60:\n    price = 8\nelse:\n    extra_blocks = (minutes - 60 + 29) // 30\n    price = 8 + 3 * extra_blocks\n    if price > 23:\n        price = 23\nprint(price)\n",
+          "starter_code": "",
+          "tests": [],
+          "title": "תעריף חניה מדורג עם תקרה",
+          "topic": "arithmetic",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר להתחיל בתנאי 0<=level<=100 ובתוכו לסווג התראה; ה־else החיצוני ידפיס INVALID."
+          ],
+          "answer": "101 מודפס בטעות כ־ALERT ו־‎-1 מודפס כ־NORMAL. צריך לבדוק תחום חוקי לפני מיון לרמות התראה. 0 הוא NORMAL ו־100 הוא ALERT.",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "conditions",
+            "input",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 12,
+          "expected_stdout": "INVALID\n",
+          "explanation": "תנאי ההתראה הרחב level>=80 כולל גם מספרים שאינם מדידות חוקיות, כמו 101. ענף ברירת המחדל בולע ערכים שליליים ומציג אותם כתקינים. בדיקת התקינות מצמצמת תחילה את העולם ל־0..100. לאחר מכן level>=80 מציין רק 80..100, וה־else נשאר עם 0..79. בדיקות 0 ו־100 מדגימות שהקצוות החוקיים נשארו כלולים.",
+          "family_id": "authored_school_conditions_priority_counterexamples",
+          "fingerprint": "5f7a1330255da9111b9052a87817cd79bd32980cbdcd239af74275d1675f2df8",
+          "hints": [
+            "נסו מספר אחד גדול מהערך המותר הגדול ביותר.",
+            "בדקו איזה ענף מקבל מספר שלילי.",
+            "מה צריך להיות נכון לפני שמותר לפרש מדידה כהתראה?"
+          ],
+          "id": "A06",
+          "kind": "explain",
+          "mistakes": [
+            "הזזת תנאי הפסילה לסוף, אחרי שערך כבר סווג.",
+            "שימוש ב־level <= 0 או level >= 100 ופסילת קצוות חוקיים."
+          ],
+          "points": 16,
+          "prompt": "קולטים ערך חיישן level, שאמור להיות שלם בין 0 ל־100. הדרישה: מחוץ לתחום INVALID; בתחום 80–100 ALERT; בתחום 0–79 NORMAL.\n\nא. הסבירו למה הקוד הנתון אינו מקיים את הדרישה והציגו קלט נגדי מינימלי מעל התחום.\n\nב. תנו קלט נגדי מתחת לתחום.\n\nג. כתבו תנאים מתוקנים ושתי בדיקות גבול שמוודאות שלא נפסל ערך תקין. יש להסביר את הכיסוי של כל תחום.",
+          "rubric": [
+            {
+              "criterion": "שני קלטים נגדיים",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "תיקון כולל שלושת התחומים",
+              "points": 6,
+              "weight": 40
+            },
+            {
+              "criterion": "נימוק ובדיקות קצוות חוקיים",
+              "points": 5,
+              "weight": 30
+            }
+          ],
+          "sample_input": "101\n",
+          "solution_code": "level = int(input())\nif level < 0 or level > 100:\n    print(\"INVALID\")\nelif level >= 80:\n    print(\"ALERT\")\nelse:\n    print(\"NORMAL\")\n",
+          "starter_code": "level = int(input())\nif level >= 80:\n    print(\"ALERT\")\nelse:\n    print(\"NORMAL\")\n",
+          "tests": [],
+          "title": "למה בדיקת תקינות חייבת לבוא קודם",
+          "topic": "conditions",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "דרגות הקושי וזמני הפתרון הם הערכות הוראה ויש להתאים אותם לכיתה"
+  ]
+}

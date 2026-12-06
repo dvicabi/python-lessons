@@ -1,0 +1,12 @@
+{
+  "id": "all-levels-first-run",
+  "profile": "all",
+  "provider": "local",
+  "count": 0,
+  "minutes": 0,
+  "variants": 1,
+  "difficulty_min": 1,
+  "difficulty_max": 5,
+  "topics": [],
+  "seed": "github-native-initial-2026-12-07"
+}

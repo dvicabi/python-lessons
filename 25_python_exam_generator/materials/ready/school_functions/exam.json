@@ -1,0 +1,529 @@
+{
+  "config": {
+    "avoid_history": false,
+    "blocked_constructs": [
+      "break",
+      "continue",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "global",
+      "nonlocal",
+      "imports",
+      "with",
+      "decorators",
+      "advanced_arguments"
+    ],
+    "context": "מבחן חדש שנכתב כמכלול מדורג; פתרונות, רמזים ומחוון מופיעים בעותק המורה בלבד.",
+    "difficulty_max": 4,
+    "difficulty_min": 1,
+    "duration_minutes": 120,
+    "kinds": [
+      "trace",
+      "write",
+      "complete",
+      "debug",
+      "improve",
+      "project"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for",
+      "lists",
+      "nested_loops",
+      "matrices",
+      "functions",
+      "recursion",
+      "mutability"
+    ],
+    "max_loop_depth": 3,
+    "profile": "school_functions",
+    "provider": "import",
+    "question_count": 6,
+    "seed": "authored-v1-school_functions",
+    "title": "תיכון · פעולות ורקורסיה · מבחן חשיבה ויישום",
+    "topics": [
+      "functions",
+      "recursion",
+      "mutability"
+    ],
+    "total_points": 100,
+    "variants": 1
+  },
+  "id": "authored-school_functions-3858f1901ac7",
+  "provenance": {
+    "kind": "repository_authored",
+    "source": "authored/school_functions.json",
+    "source_sha256": "3858f1901ac71c42623515474294a1bb0fbe626ea38048b31fa1947809165d9b"
+  },
+  "quality": {
+    "coverage": [
+      "functions",
+      "recursion",
+      "mutability"
+    ],
+    "curriculum_version": 1,
+    "originality": "repository_authored",
+    "review_status": "authored",
+    "source_hash": "3858f1901ac71c42623515474294a1bb0fbe626ea38048b31fa1947809165d9b"
+  },
+  "schema_version": 1,
+  "title": "תיכון · פעולות ורקורסיה · מבחן חשיבה ויישום",
+  "variants": [
+    {
+      "estimated_minutes": 116,
+      "label": "A",
+      "questions": [
+        {
+          "alternatives": [
+            "כדי שמקבל התוצאה יראה צילום מצב קבוע של רשימת מספרים, מחזירים חיתוך מלא; אם רוצים לעקוב אחר המצב החי, מחזירים את הרשימה עצמה."
+          ],
+          "answer": "[4, 7]\n[2]\n[2]\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "functions",
+            "lists",
+            "mutability",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 14,
+          "expected_stdout": "[4, 7]\n[2]\n[2]\n",
+          "explanation": "בקריאה הראשונה 2 עובר מ־first אל סוף second: הראשונה היא [4] והשנייה [7,2]. returned מפנה לרשימה השנייה עצמה, לא לצילום שלה. בקריאה השנייה 7 עובר ממנה לסוף first, ולכן בסיום first=[4,7] ו־second=[2]. returned מציג גם הוא [2]. אם מחזירים target[:], returned הוא צילום [7,2] שנוצר אחרי הקריאה הראשונה ואינו משתנה בשנייה. העברת אותה רשימה בשני הפרמטרים מוציאה את האיבר הראשון ומוסיפה אותו בסוף: סיבוב של מקום אחד שמאלה.",
+          "family_id": "authored_school_functions_returned_live_list",
+          "fingerprint": "728f60469702c3dab3f09ea12ad8f7bf086dd62feea69e66ffbf7ed019006b88",
+          "hints": [
+            "ציירו שתי רשימות וציינו לאיזו מהן returned מפנה.",
+            "return של רשימה אינו יוצר עותק שלה.",
+            "במקרה שהפרמטרים מפנים לאותה רשימה, pop מתבצע לפני append."
+          ],
+          "id": "A01",
+          "kind": "trace",
+          "mistakes": [
+            "התייחסות לערך מוחזר כאל צילום מצב אוטומטי.",
+            "אובדן האיבר כאשר המקור והיעד הם אותה רשימה, אף שנשמר במשתנה item."
+          ],
+          "points": 12,
+          "prompt": "א. בנו טבלת מעקב של שתי הרשימות ושל ההפניות וכתבו את הפלט המדויק.\n\nב. הסבירו מדוע returned מציגה את המצב שאחרי הקריאה השנייה, אף שנקבעה בקריאה הראשונה.\n\nג. מה יהיה הפלט השלישי אם מחליפים את return target ב־return target[:]?\n\nד. הסבירו מה עושה transfer_first(values,values) עבור רשימה לא ריקה. אין להריץ קוד לצורך המעקב.",
+          "rubric": [
+            {
+              "criterion": "מעקב העברות ופלט",
+              "points": 5,
+              "weight": 40
+            },
+            {
+              "criterion": "זהות לעומת צילום מצב",
+              "points": 4,
+              "weight": 35
+            },
+            {
+              "criterion": "מקור ויעד זהים",
+              "points": 3,
+              "weight": 25
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def transfer_first(source, target):\n    item = source.pop(0)\n    target.append(item)\n    return target\nfirst = [2, 4]\nsecond = [7]\nreturned = transfer_first(first, second)\ntransfer_first(second, first)\nprint(first)\nprint(second)\nprint(returned)\n",
+          "starter_code": "def transfer_first(source, target):\n    item = source.pop(0)\n    target.append(item)\n    return target\nfirst = [2, 4]\nsecond = [7]\nreturned = transfer_first(first, second)\ntransfer_first(second, first)\nprint(first)\nprint(second)\nprint(returned)\n",
+          "tests": [],
+          "title": "רשימה מוחזרת שעדיין משתנה אחר כך",
+          "topic": "mutability",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לכתוב פונקציית עזר רגילה שמקבלת בקשה ומלאי ומחזירה את הכמות המאושרת; אין צורך בשינוי הקלט."
+          ],
+          "answer": "allocate([4,7,0,2],8) מחזירה [4,4,0,0], והרשימה המקורית נשארת ללא שינוי.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "for",
+            "functions",
+            "lists",
+            "mutability",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 19,
+          "expected_stdout": "",
+          "explanation": "לכל בקשה בוחרים את הקטן מבין גודלה והמלאי שנותר באמצעות תנאי. מצרפים כמות אחת לרשימת התוצאה גם כאשר היא אפס. remaining קטן בדיוק בכמות שניתנה ולעולם אינו שלילי. אחרי כל מחזור, המלאי שנותר ועוד סכום ההקצאות שבוצעו שווה למלאי ההתחלתי. יוצרים result בנפרד ולכן אין שינוי באיברי requests.",
+          "family_id": "authored_school_functions_allocate_without_mutation",
+          "fingerprint": "371a9c0b0de5fc579b12a3f4b863945992c22aa56168fa5377af1caec60b1fbd",
+          "hints": [
+            "הפרידו בין גודל בקשה לבין הכמות שניתנת בפועל.",
+            "רשימת התוצאה צריכה להיות באותו אורך כמו requests.",
+            "הפחיתו מהמלאי רק granted, לא את הבקשה המלאה."
+          ],
+          "id": "A02",
+          "kind": "write",
+          "mistakes": [
+            "דחייה של בקשה גדולה במקום הקצאה חלקית לפי הדרישה.",
+            "שינוי requests או החסרת מלוא הבקשה מהמלאי."
+          ],
+          "points": 16,
+          "prompt": "כתבו allocate(requests, stock). requests היא רשימת בקשות שלמות שאינן שליליות ו־stock מלאי שלם שאינו שלילי. מטפלים בבקשות לפי הסדר; כל בקשה מקבלת כמה שאפשר עד לגודלה, ואת היתרה משאירים לבקשות הבאות.\n\nא. החזירו רשימה חדשה של הכמויות שהוקצו. אל תשנו את requests.\n\nב. הגדירו את תנאי המצב שנשמר אחרי כל בקשה.\n\nג. בדקו בקשה גדולה מהמלאי, בקשת אפס ורשימה ריקה. אין להשתמש ב־min.",
+          "rubric": [
+            {
+              "criterion": "חוזה הפונקציה והקצאה חלקית",
+              "points": 6,
+              "weight": 40
+            },
+            {
+              "criterion": "שמירת מקור ומלאי לא שלילי",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "תנאי מצב ובדיקות",
+              "points": 5,
+              "weight": 30
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def allocate(requests, stock):\n    result = []\n    remaining = stock\n    for request in requests:\n        if request <= remaining:\n            granted = request\n        else:\n            granted = remaining\n        result.append(granted)\n        remaining = remaining - granted\n    return result\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "source = [4, 7, 0, 2]\nassert allocate(source, 8) == [4, 4, 0, 0]\nassert source == [4, 7, 0, 2]\nassert allocate([], 4) == []\nassert allocate([0, 0], 0) == [0, 0]\nassert allocate([9, 1], 3) == [3, 0]\nassert allocate([2, 3], 10) == [2, 3]\n",
+              "name": "בדיקת התוצאה ומקרי קצה"
+            }
+          ],
+          "title": "חלוקת מלאי בלי לשנות את בקשות המקור",
+          "topic": "functions",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לנסח שתי פונקציות רקורסיביות נפרדות לפי סוג התנועה הקודמת; הפרמטר הבוליאני מרכז את שני המצבים בפונקציה אחת."
+          ],
+          "answer": "count_routes(4,False) מחזירה 3: המסלולים הם [1,1,1,1], [1,3], [3,1]. עבור n=6 מתקבל 5, כי [3,3] אסור.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "functions",
+            "recursion",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 23,
+          "expected_stdout": "",
+          "explanation": "המצב כולל גם את המרחק שנותר וגם האם התנועה הקודמת הייתה 3. תנועה של 1 מותרת תמיד כאשר n>0 ומאפסת את האיסור לתנועה הבאה. תנועה של 3 מותרת רק אם נשאר מרחק מספיק והיא אינה עוקבת אחרי 3. ב־n=0 השלמנו מסלול אחד; זהו בסיס הספירה של כל ענף מצליח. אין קריאות עם n שלילי מפני שהענף של 3 נבדק מראש. בעץ של n=4, השורש מתפצל ל־(3,False) ול־(1,True). הענף (3,False) מתפצל לשרשרת (2,False)→(1,False)→(0,False), שערכה 1, ולעלה (0,True), שערכו 1. הענף (1,True) מגיע ל־(0,False), שערכו 1. לכן סכום שלושת העלים הוא 3.",
+          "family_id": "authored_school_functions_constrained_stairs",
+          "fingerprint": "7f85c491a860c9c0328184f13c52e5bd4da7439319ad5c3a9dd2a5018736b728",
+          "hints": [
+            "מספר המסלולים הוא סכום האפשרויות לתנועה הבאה.",
+            "הפרמטר הבוליאני מתאר רק את התנועה האחרונה.",
+            "תנאי העצירה צריך לספור השלמה מוצלחת של מסלול."
+          ],
+          "id": "A03",
+          "kind": "complete",
+          "mistakes": [
+            "החזרת 0 בבסיס ואיפוס כל הספירה.",
+            "שכחת False אחרי תנועה של 1 או התרת [3,3]."
+          ],
+          "points": 20,
+          "prompt": "אפשר לעלות מרחק של n צעדים באמצעות תנועה של 1 או 3 בכל פעם, אך אסור לבצע שתי תנועות של 3 ברצף. סדר התנועות משמעותי. n הוא שלם שאינו שלילי.\n\nא. השלימו count_routes(n, previous_three), המחזירה את מספר המסלולים. בקריאה הראשית previous_three=False.\n\nב. הסבירו מדוע כש־n=0 יש מסלול אחד, ולא אפס.\n\nג. ציירו בעצמכם עץ קריאות עבור n=4 ורשמו את המסלולים. אין להשתמש בלולאות או בזיכרון מטמון.",
+          "rubric": [
+            {
+              "criterion": "בסיס וספירת ענפים",
+              "points": 8,
+              "weight": 40
+            },
+            {
+              "criterion": "הגבלת שתי תנועות של 3",
+              "points": 6,
+              "weight": 30
+            },
+            {
+              "criterion": "עץ קריאות והסבר מסלול ריק",
+              "points": 6,
+              "weight": 30
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def count_routes(n, previous_three):\n    if n == 0:\n        return 1\n    total = count_routes(n - 1, False)\n    if n >= 3 and not previous_three:\n        total = total + count_routes(n - 3, True)\n    return total\n",
+          "starter_code": "def count_routes(n, previous_three):\n    if ...:\n        return ...\n    total = count_routes(..., ...)\n    if ...:\n        total = total + count_routes(..., ...)\n    return total\n",
+          "tests": [
+            {
+              "code": "assert count_routes(0, False) == 1\nassert count_routes(1, False) == 1\nassert count_routes(3, False) == 2\nassert count_routes(3, True) == 1\nassert count_routes(4, False) == 3\nassert count_routes(6, False) == 5\nassert count_routes(7, False) == 7\nassert count_routes(8, False) == 10\n",
+              "name": "בדיקת התוצאה ומקרי קצה"
+            }
+          ],
+          "title": "מסלולים בצעדים של 1 או 3",
+          "topic": "recursion",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "פתרון איטרטיבי יכול לבדוק אינדקסים מ־0 עד len(values)-2; הוא שימושי להשוואה, אך אינו עומד בדרישת הרקורסיה בשאלה."
+          ],
+          "answer": "עבור [2,5,7,7] התוצאה 2. תוצאה של קריאה רקורסיבית חייבת לעבור בחזרה דרך כל הקריאות הקודמות.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "functions",
+            "recursion"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 17,
+          "expected_stdout": "",
+          "explanation": "כדי להשוות index ו־index+1 צריך ששניהם יהיו בתוך הרשימה; לכן עוצרים כאשר index>=len(values)-1. אותו תנאי מכסה ריק ואיבר יחיד. אם הזוג הנוכחי אינו שווה, הקריאה הבאה עשויה למצוא תשובה, אך ללא return הקריאה הנוכחית תחזיר None. במקרה הנתון הקריאה עם index=2 מחזירה 2, וקריאות 1 ו־0 מחזירות אותו ערך הלאה.",
+          "family_id": "authored_school_functions_propagate_recursive_result",
+          "fingerprint": "7c9cc151fb46a8332eaa60e4e39ab8778a7023304ab2f0fef47ce59b64203fb9",
+          "hints": [
+            "אילו שני אינדקסים נגישים בכל השוואה?",
+            "בדקו מה מחזירה פונקציה שמגיעה לסופה בלי return.",
+            "העבירו את תוצאת הקריאה הבאה למי שקרא לכם."
+          ],
+          "id": "A04",
+          "kind": "debug",
+          "mistakes": [
+            "תנאי עצירה index==len(values), שמגיע מאוחר מדי.",
+            "ביצוע הקריאה הרקורסיבית בלי להחזיר את תוצאתה."
+          ],
+          "points": 15,
+          "prompt": "first_repeat(values,index) צריכה להחזיר את האינדקס הראשון שממנו מתחיל זוג איברים סמוכים שווים, החל מ־index. אם אין זוג כזה, היא מחזירה ‎-1. הקריאה הראשית תמיד עם index=0.\n\nא. הסבירו את שתי השגיאות בקוד: גישה מחוץ לרשימה ואובדן תשובה בקריאה חוזרת.\n\nב. תקנו כך שיפעל גם ברשימה ריקה ובאיבר יחיד.\n\nג. עקבו אחר ההחזרות עבור [2,5,7,7]. אין להשתמש בלולאה.",
+          "rubric": [
+            {
+              "criterion": "שני אבחוני הבאג",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "תיקון תנאי עצירה והחזרה",
+              "points": 6,
+              "weight": 40
+            },
+            {
+              "criterion": "מעקב החזרות ובדיקות קצה",
+              "points": 4,
+              "weight": 30
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def first_repeat(values, index):\n    if index >= len(values) - 1:\n        return -1\n    if values[index] == values[index + 1]:\n        return index\n    return first_repeat(values, index + 1)\n",
+          "starter_code": "def first_repeat(values, index):\n    if index == len(values):\n        return -1\n    if values[index] == values[index + 1]:\n        return index\n    first_repeat(values, index + 1)\n",
+          "tests": [
+            {
+              "code": "assert first_repeat([], 0) == -1\nassert first_repeat([8], 0) == -1\nassert first_repeat([2, 5, 7, 7], 0) == 2\nassert first_repeat([4, 4, 9, 9], 0) == 0\nassert first_repeat([1, 2, 3], 0) == -1\n",
+              "name": "בדיקת התוצאה ומקרי קצה"
+            }
+          ],
+          "title": "התשובה שנמצאה עמוק ואבדה בדרך חזרה",
+          "topic": "recursion",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לעבור ישירות על הערכים ולהחזיק מונה count נפרד; מתקבלת אותה עבודה ליניארית."
+          ],
+          "answer": "עבור [2,4,9] התוצאה [2.0,3.0,5.0]. באורך 4 הקוד המקורי מבצע 1+2+3+4=10 חיבורים של איברי הרשימה לצובר, והמשופר 4 בלבד. חישובי אינדקסים ומכנים אינם נספרים כאן.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "for",
+            "functions",
+            "lists",
+            "mutability",
+            "nested_loops",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 18,
+          "expected_stdout": "",
+          "explanation": "הסכום של prefix חדש שווה לסכום שכבר חושב בתוספת האיבר הבא. לכן שומרים running_total מחוץ ללולאה ואינם מאפסים אותו בכל איטרציה. מספר האיברים שנכלל בו הוא index+1, וזה המכנה. ברשימה ריקה לא מתבצעת חלוקה והתוצאה ריקה. הפתרון מקצר את מספר חיבורי איברי הרשימה לצובר מ־n(n+1)/2 ל־n בלי לשנות את התוצאה; זו אינה ספירה של פעולות חשבון באינדקסים ובמכנים.",
+          "family_id": "authored_school_functions_prefix_averages",
+          "fingerprint": "31ff01636e167f0cbffecad5688699db51252eb17c955fe87b962799413adf49",
+          "hints": [
+            "איזה מידע מהמחזור הקודם אפשר לשמור?",
+            "ל־prefix באינדקס index יש index+1 איברים.",
+            "הצובר צריך להיווצר לפני הלולאה ולא בתוכה."
+          ],
+          "id": "A05",
+          "kind": "improve",
+          "mistakes": [
+            "שמירת סכום אך חלוקה באורך הרשימה המלאה בכל שלב.",
+            "דריסת איברי המקור בממוצעים."
+          ],
+          "points": 16,
+          "prompt": "prefix_averages(values) מחזירה את ממוצע האיבר הראשון, ממוצע שני האיברים הראשונים, וכן הלאה.\n\nא. שפרו את הקוד כך שכל איבר יתווסף לסכום פעם אחת בלבד. שמרו על רשימת תוצאה חדשה ועל מקור ללא שינוי.\n\nב. כמה חיבורים של איברי values לצובר מבצע הקוד המקורי ברשימה באורך 4, וכמה הפתרון שלכם? בספירה זו אין לכלול חישובי אינדקסים ומכנים.\n\nג. בדקו מספרים שליליים, רשימה ריקה ואיבר יחיד. אין להשתמש ב־sum.",
+          "rubric": [
+            {
+              "criterion": "סכום מצטבר ומכנה נכון",
+              "points": 7,
+              "weight": 45
+            },
+            {
+              "criterion": "הפחתת חיבורים והסבר",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "שמירת מקור ובדיקות קצה",
+              "points": 4,
+              "weight": 25
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def prefix_averages(values):\n    result = []\n    running_total = 0\n    for index in range(len(values)):\n        running_total = running_total + values[index]\n        result.append(running_total / (index + 1))\n    return result\n",
+          "starter_code": "def prefix_averages(values):\n    result = []\n    for end in range(len(values)):\n        total = 0\n        for index in range(end + 1):\n            total = total + values[index]\n        result.append(total / (end + 1))\n    return result\n",
+          "tests": [
+            {
+              "code": "source = [2, 4, 9]\nassert prefix_averages(source) == [2.0, 3.0, 5.0]\nassert source == [2, 4, 9]\nassert prefix_averages([]) == []\nassert prefix_averages([-6]) == [-6.0]\nassert prefix_averages([-2, 2]) == [-2.0, 0.0]\n",
+              "name": "בדיקת התוצאה ומקרי קצה"
+            }
+          ],
+          "title": "ממוצעים מצטברים בלי לחשב שוב את העבר",
+          "topic": "functions",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר תחילה להעתיק כל שורה בנפרד ואז לעדכן את העותק לפי המקור בלבד; חיתוך חיצוני בלבד אינו מספיק להעתקת שורות עצמאיות."
+          ],
+          "answer": "עבור [[1,0,0],[0,0,0]] מתקבל [[1,1,0],[1,0,0]]. התא הימני העליון אינו נדלק בסבב זה, כי שכנו היה 0 במצב המקורי.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "for",
+            "functions",
+            "lists",
+            "mutability",
+            "nested_loops",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 25,
+          "expected_stdout": "",
+          "explanation": "כל תנאי קורא רק מ־board, בעוד כל כתיבה נעשית ב־new_row. כך כל התאים משתמשים באותו צילום מצב קודם. אילו היינו כותבים ישירות למקור, התא הבא היה עלול לראות שינוי שנעשה באותו סבב ולהפיץ אותו הלאה. new_row נוצר מחדש בכל שורה, ולכן שינוי בשורה אחת של התוצאה אינו משנה אחרת. מטריצה ריקה ושורות ריקות מכוסות על ידי לולאות שאינן נכנסות.",
+          "family_id": "authored_school_functions_simultaneous_spread",
+          "fingerprint": "a50b702f67f072e94ccd2189990f069a54bc83088f15df68143b79bad694d58a",
+          "hints": [
+            "הפרידו בבירור את המטריצה שקוראים ממנה מזו שכותבים אליה.",
+            "בדקו גבול לפני גישה לשכן.",
+            "צרו רשימה חדשה בכל שורה, לא פעם אחת עבור כל המטריצה."
+          ],
+          "id": "A06",
+          "kind": "project",
+          "mistakes": [
+            "עדכון board במקום ויצירת שרשרת התפשטות באותו סבב.",
+            "שימוש באותה new_row לכל השורות."
+          ],
+          "points": 21,
+          "prompt": "board היא מטריצה מלבנית של 0 ו־1. בסבב אחד תא 0 הופך ל־1 אם בסבב הקודם היה לו שכן 1 מעל, מתחת, משמאל או מימין. תא 1 נשאר 1. אין שכנים אלכסוניים.\n\nא. כתבו spread(board) שמחזירה מטריצה חדשה של סבב אחד, בלי לשנות את board.\n\nב. הסבירו למה שינוי המקור תוך כדי סריקה עלול להתפשט יותר מסבב אחד.\n\nג. טפלו גם ב־[] ובשורות ריקות, ובדקו מקור שלא משתנה ושורות תוצאה שאינן אותה רשימה.",
+          "rubric": [
+            {
+              "criterion": "כללי שכנות וגבולות",
+              "points": 7,
+              "weight": 35
+            },
+            {
+              "criterion": "עדכון בו־זמני והפרדת רשימות",
+              "points": 9,
+              "weight": 40
+            },
+            {
+              "criterion": "בדיקות ריק, מקור ושיתוף שורות",
+              "points": 5,
+              "weight": 25
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def spread(board):\n    result = []\n    rows = len(board)\n    for row in range(rows):\n        new_row = []\n        for column in range(len(board[row])):\n            value = board[row][column]\n            if row > 0 and board[row - 1][column] == 1:\n                value = 1\n            if row + 1 < rows and board[row + 1][column] == 1:\n                value = 1\n            if column > 0 and board[row][column - 1] == 1:\n                value = 1\n            if column + 1 < len(board[row]) and board[row][column + 1] == 1:\n                value = 1\n            new_row.append(value)\n        result.append(new_row)\n    return result\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "source = [[1, 0, 0], [0, 0, 0]]\nresult = spread(source)\nassert result == [[1, 1, 0], [1, 0, 0]]\nassert source == [[1, 0, 0], [0, 0, 0]]\nassert result is not source\nassert result[0] is not result[1]\nresult[0][2] = 9\nassert result[1][2] == 0 and source[0][2] == 0\nassert spread([]) == []\nassert spread([[], []]) == [[], []]\nassert spread([[0]]) == [[0]]\nassert spread([[1]]) == [[1]]\n",
+              "name": "בדיקת התוצאה ומקרי קצה"
+            }
+          ],
+          "title": "עדכון מטריצה שמתרחש בו־זמנית",
+          "topic": "mutability",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "דרגות הקושי וזמני הפתרון הם הערכות הוראה ויש להתאים אותם לכיתה"
+  ]
+}

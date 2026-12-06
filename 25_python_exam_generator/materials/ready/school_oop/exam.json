@@ -1,0 +1,531 @@
+{
+  "config": {
+    "avoid_history": false,
+    "blocked_constructs": [
+      "break",
+      "continue",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "global",
+      "nonlocal",
+      "imports",
+      "with",
+      "decorators",
+      "advanced_arguments"
+    ],
+    "context": "מבחן חדש שנכתב כמכלול מדורג; פתרונות, רמזים ומחוון מופיעים בעותק המורה בלבד.",
+    "difficulty_max": 4,
+    "difficulty_min": 1,
+    "duration_minutes": 120,
+    "kinds": [
+      "trace",
+      "write",
+      "complete",
+      "debug",
+      "project"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for",
+      "lists",
+      "nested_loops",
+      "matrices",
+      "functions",
+      "recursion",
+      "mutability",
+      "oop",
+      "inheritance"
+    ],
+    "max_loop_depth": 3,
+    "profile": "school_oop",
+    "provider": "import",
+    "question_count": 6,
+    "seed": "authored-v1-school_oop",
+    "title": "תיכון · מחלקות וירושה · מבחן חשיבה ויישום",
+    "topics": [
+      "oop",
+      "inheritance",
+      "functions"
+    ],
+    "total_points": 100,
+    "variants": 1
+  },
+  "id": "authored-school_oop-783769b2363a",
+  "provenance": {
+    "kind": "repository_authored",
+    "source": "authored/school_oop.json",
+    "source_sha256": "783769b2363a202a3ccc6b8747bfe0d090b7f28f7cbbbd6ff538e9bfe646b68f"
+  },
+  "quality": {
+    "coverage": [
+      "oop",
+      "inheritance",
+      "functions"
+    ],
+    "curriculum_version": 1,
+    "originality": "repository_authored",
+    "review_status": "authored",
+    "source_hash": "783769b2363a202a3ccc6b8747bfe0d090b7f28f7cbbbd6ff538e9bfe646b68f"
+  },
+  "schema_version": 1,
+  "title": "תיכון · מחלקות וירושה · מבחן חשיבה ויישום",
+  "variants": [
+    {
+      "estimated_minutes": 120,
+      "label": "A",
+      "questions": [
+        {
+          "alternatives": [
+            "אפשר ליצור שלושה Meter(9) ישירות ברשימה; הקריאות יפעלו אז על שלושה מצבים עצמאיים."
+          ],
+          "answer": "True\nFalse\n5 5 9\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "lists",
+            "mutability",
+            "oop",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 13,
+          "expected_stdout": "True\nFalse\n5 5 9\n",
+          "explanation": "שני המקומות הראשונים ברשימה מפנים ל־first. הקריאה דרך מקום 1 מפחיתה את ערכו מ־9 ל־5 ומחזירה True. הקריאה דרך מקום 0 מבקשת 6 כשהיתרה 5, ולכן מחזירה False ללא שינוי. second עדיין מכיל 9. כדי ליצור עצמאות אפשר לכתוב meters=[first,Meter(9),second]; אז צריכה באיבר השני אינה משנה את הראשון. שוויון בערכים ההתחלתיים אינו זהות של אובייקט.",
+          "family_id": "authored_school_oop_shared_reference",
+          "fingerprint": "2cf355c8ed3802aaa7aa868e8a10e0950c112c53258823840a32356be749f87b",
+          "hints": [
+            "ציירו אובייקט אחד עבור first ואובייקט אחר עבור second.",
+            "שתי הופעות של first ברשימה אינן יוצרות עותק.",
+            "בדקו את יתרת האובייקט לפני כל קריאה."
+          ],
+          "id": "A01",
+          "kind": "trace",
+          "mistakes": [
+            "הנחה שכל מקום ברשימה מכיל אובייקט נפרד.",
+            "הפחתת היתרה גם כאשר consume מחזירה False."
+          ],
+          "points": 11,
+          "prompt": "א. בנו טבלת מעקב של האובייקטים עצמם, לא רק של שמות המשתנים, וכתבו את הפלט.\n\nב. הסבירו מדוע שינוי דרך meters[1] משפיע על meters[0] אך לא על meters[2].\n\nג. כיצד יש לשנות רק את יצירת הרשימה כדי ששני האיברים הראשונים יהיו מדים עצמאיים עם אותו מצב התחלתי?",
+          "rubric": [
+            {
+              "criterion": "מעקב אובייקטים ופלט",
+              "points": 5,
+              "weight": 45
+            },
+            {
+              "criterion": "הבחנת זהות מערך",
+              "points": 3,
+              "weight": 30
+            },
+            {
+              "criterion": "יצירת אובייקטים עצמאיים",
+              "points": 3,
+              "weight": 25
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "class Meter:\n    def __init__(self, value):\n        self.value = value\n    def consume(self, amount):\n        if amount <= self.value:\n            self.value = self.value - amount\n            return True\n        return False\nfirst = Meter(9)\nsecond = Meter(9)\nmeters = [first, first, second]\nprint(meters[1].consume(4))\nprint(meters[0].consume(6))\nprint(meters[0].value, meters[1].value, meters[2].value)\n",
+          "starter_code": "class Meter:\n    def __init__(self, value):\n        self.value = value\n    def consume(self, amount):\n        if amount <= self.value:\n            self.value = self.value - amount\n            return True\n        return False\nfirst = Meter(9)\nsecond = Meter(9)\nmeters = [first, first, second]\nprint(meters[1].consume(4))\nprint(meters[0].consume(6))\nprint(meters[0].value, meters[1].value, meters[2].value)\n",
+          "tests": [],
+          "title": "שני שמות לאותו מד וחיישן נוסף",
+          "topic": "oop",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לשמור צובר ולתקן אותו בהוספה ובהסרה כדי לחשב ממוצע בלי סריקה. זה שיפור אפשרי, אך דורש לשמור על עקביות בין הצובר לרשימה."
+          ],
+          "answer": "חלון בקיבולת 3 שאליו נוספו 4,8,10,2 מחזיק [8,10,2], והממוצע שלו 20/3. snapshot מחזירה עותק של הרשימה.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "for",
+            "lists",
+            "mutability",
+            "oop",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 23,
+          "expected_stdout": "",
+          "explanation": "הבנאי יוצר values חדשה לכל מופע. add מוסיפה בסוף; אם יש חריגה, pop(0) מוציא את המדידה הוותיקה ביותר. מאחר שכל קריאה מוסיפה מדידה אחת, נדרשת לכל היותר הסרה אחת. average בודקת ריק לפני החלוקה. snapshot מחזירה חיתוך מלא של רשימת מספרים, ולכן שינוי איבר בעותק אינו משנה את המקור. בקיבולת 1 נשארת תמיד המדידה האחרונה בלבד.",
+          "family_id": "authored_school_oop_reading_window",
+          "fingerprint": "60d9016ab9690d42c042f62e61cecf8ac0f0877a2cda1ec07aefccad7b69b3b7",
+          "hints": [
+            "צרו את רשימת המצב בתוך __init__.",
+            "אחרי הוספת מדידה בדקו חריגה מהקיבולת.",
+            "החזרת self.values עצמה מאפשרת למשתמש לשנות את המצב מבחוץ."
+          ],
+          "id": "A02",
+          "kind": "write",
+          "mistakes": [
+            "יצירת רשימה כתכונת מחלקה המשותפת לכל החלונות.",
+            "חלוקה באפס או החזרת הרשימה הפנימית מ־snapshot."
+          ],
+          "points": 19,
+          "prompt": "ממשו ReadingWindow(capacity) כאשר capacity הוא שלם חיובי. לכל אובייקט רשימת מדידות עצמאית.\n\nא. add(value) מוסיפה מדידה שלמה; אם מספר המדידות חורג מהקיבולת, מסירים רק את הישנה ביותר.\n\nב. average() מחזירה ממוצע של המדידות הנוכחיות, או None אם החלון ריק.\n\nג. snapshot() מחזירה רשימה חדשה של המדידות, כך ששינוי שלה מבחוץ לא ישנה את האובייקט.\n\nד. הסבירו ובדקו קיבולת 1 ושני חלונות עצמאיים. אין להשתמש ב־sum.",
+          "rubric": [
+            {
+              "criterion": "מצב עצמאי והסרת מדידה ישנה",
+              "points": 7,
+              "weight": 35
+            },
+            {
+              "criterion": "ממוצע ומקרה ריק",
+              "points": 6,
+              "weight": 30
+            },
+            {
+              "criterion": "צילום מצב ובדיקות עצמאות",
+              "points": 6,
+              "weight": 35
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "class ReadingWindow:\n    def __init__(self, capacity):\n        self.capacity = capacity\n        self.values = []\n    def add(self, value):\n        self.values.append(value)\n        if len(self.values) > self.capacity:\n            self.values.pop(0)\n    def average(self):\n        if len(self.values) == 0:\n            return None\n        total = 0\n        for value in self.values:\n            total = total + value\n        return total / len(self.values)\n    def snapshot(self):\n        return self.values[:]\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "window = ReadingWindow(3)\nassert window.average() is None\nfor value in [4, 8, 10, 2]:\n    window.add(value)\nassert window.snapshot() == [8, 10, 2]\nassert abs(window.average() - 20 / 3) < 1e-10\ncopy = window.snapshot()\ncopy[0] = 999\nassert window.snapshot() == [8, 10, 2]\none = ReadingWindow(1)\none.add(-4)\none.add(6)\nassert one.snapshot() == [6] and one.average() == 6.0\nassert window.snapshot() == [8, 10, 2]\n",
+              "name": "בדיקת התוצאה ומקרי קצה"
+            }
+          ],
+          "title": "חלון המדידות האחרון",
+          "topic": "oop",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לממש את תקרת המחיר ישירות במחלקת הבן בלי super, אבל אז נשכפל את נוסחת התעריף הבסיסי; כאן שימוש חוזר מתאים יותר."
+          ],
+          "answer": "כרטיס רגיל עם יתרה 8 אינו מספיק לנסיעה של 5 תחנות; CappedCard עם אותה יתרה משלם 6 ונשאר עם 2. ride משתמשת ב־self.cost ולכן נבחר מימוש מחלקת האובייקט.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "inheritance",
+            "oop",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 22,
+          "expected_stdout": "",
+          "explanation": "ride מרכזת את תהליך האימות והחיוב. היא קוראת ל־self.cost ולא ישירות ל־RouteCard.cost, ולכן ההחלפה במחלקת הבן נשמרת גם בתוך מתודה בירושה. CappedCard מקבלת את המחיר הרגיל דרך super ואז מגבילה אותו. תחנות לא חיוביות נבדקות לפני חישוב המחיר, ויתרה מתעדכנת רק אחרי שהנסיעה אושרה. כך שני סוגי הכרטיסים מקיימים אותו חוזה חיוב.",
+          "family_id": "authored_school_oop_inherited_charge",
+          "fingerprint": "88330d89332642e1ab64744a125f707940361ec3d6aba524f8ab1a69ed630041",
+          "hints": [
+            "איזה חלק בתהליך זהה בשני הכרטיסים ואיזה חלק משתנה?",
+            "קריאה דרך self מאפשרת למתודה המוחלפת להשתתף.",
+            "עדכנו את היתרה רק אחרי בדיקת המחיר."
+          ],
+          "id": "A03",
+          "kind": "complete",
+          "mistakes": [
+            "שכפול ride במחלקת הבן.",
+            "קריאה קשיחה ל־RouteCard.cost מתוך ride וביטול החלפת התעריף."
+          ],
+          "points": 18,
+          "prompt": "RouteCard שומרת balance שאינו שלילי. ride(stops) מקבלת מספר תחנות שלם חיובי; קלט שאינו חיובי נדחה. אם היתרה מספיקה לעלות הנסיעה, מפחיתים ומחזירים True; אחרת מחזירים False בלי לשנות יתרה. cost(stops) במחלקת הבסיס עולה 2 לכל תחנה.\n\nא. השלימו את מחלקת הבסיס.\n\nב. השלימו CappedCard שבה העלות לנסיעה היא לכל היותר 6, בלי להעתיק את ride.\n\nג. הסבירו איזו cost תופעל מתוך ride כאשר האובייקט הוא CappedCard.",
+          "rubric": [
+            {
+              "criterion": "חוזה חיוב ושמירת מצב בכשל",
+              "points": 6,
+              "weight": 35
+            },
+            {
+              "criterion": "החלפת cost בלי שכפול ride",
+              "points": 6,
+              "weight": 35
+            },
+            {
+              "criterion": "הסבר בחירת המתודה ובדיקות",
+              "points": 6,
+              "weight": 30
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "class RouteCard:\n    def __init__(self, balance):\n        self.balance = balance\n    def cost(self, stops):\n        return 2 * stops\n    def ride(self, stops):\n        if stops <= 0:\n            return False\n        price = self.cost(stops)\n        if price > self.balance:\n            return False\n        self.balance = self.balance - price\n        return True\nclass CappedCard(RouteCard):\n    def cost(self, stops):\n        price = super().cost(stops)\n        if price > 6:\n            price = 6\n        return price\n",
+          "starter_code": "class RouteCard:\n    def __init__(self, balance):\n        self.balance = balance\n    def cost(self, stops):\n        return 2 * stops\n    def ride(self, stops):\n        ...\nclass CappedCard(RouteCard):\n    def cost(self, stops):\n        ...\n",
+          "tests": [
+            {
+              "code": "regular = RouteCard(8)\ncapped = CappedCard(8)\nassert regular.ride(5) is False and regular.balance == 8\nassert capped.ride(5) is True and capped.balance == 2\nassert capped.ride(1) is True and capped.balance == 0\nassert capped.ride(1) is False and capped.balance == 0\nassert regular.ride(0) is False and regular.balance == 8\nassert regular.ride(-2) is False and regular.balance == 8\nassert regular.ride(4) is True and regular.balance == 0\n",
+              "name": "בדיקת התוצאה ומקרי קצה"
+            }
+          ],
+          "title": "נסיעה בירושה עם תעריף אחר",
+          "topic": "inheritance",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לקבל רשימת פתיחה בבנאי ולשמור עותק שלה, אך במקרה הזה בנאי שיוצר רשימה ריקה הוא הפתרון הישיר ביותר."
+          ],
+          "answer": "הרשימה חייבת להיווצר מחדש עבור כל מופע בתוך __init__. איפוס בתוך add היה מוחק את ההערות הקודמות בכל הוספה.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "lists",
+            "mutability",
+            "oop",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 15,
+          "expected_stdout": "",
+          "explanation": "notes שנוצרה בגוף המחלקה היא רשימה משותפת. כל self.notes שלא הוגדרה כתכונה של מופע מגיעה לאותה רשימת מחלקה, ולכן append נראה מכל המופעים. לאחר התיקון הבנאי מצמיד לכל אובייקט רשימה חדשה. add רק מאריכה אותה ואינה מאפסת אותה. בדיקה צריכה לבדוק גם עצמאות בין אובייקטים וגם שימור של יותר מהערה אחת באותו אובייקט.",
+          "family_id": "authored_school_oop_independent_notebooks",
+          "fingerprint": "90441b27b6e63b6ca066f42263bcb1fb2b7b413a1cf58101993f570b2b5f759a",
+          "hints": [
+            "חפשו היכן נוצרת הרשימה בפעם הראשונה.",
+            "בנאי פועל לכל אובייקט חדש; גוף מחלקה אינו בנאי.",
+            "התיקון צריך למנוע שיתוף בלי למחוק את ההיסטוריה."
+          ],
+          "id": "A04",
+          "kind": "debug",
+          "mistakes": [
+            "איפוס הרשימה בכל add והיעלמות הערות קודמות.",
+            "הוספת self לשם בלי להעביר את יצירת הרשימה לבנאי."
+          ],
+          "points": 13,
+          "prompt": "כל Notebook אמור לשמור את notes של הבעלים שלו בלבד.\n\nא. הסבירו למה הוספת הערה ליומן אחד מופיעה גם ביומן אחר בקוד הנתון.\n\nב. תקנו את הבנאי כך שהמצב יהיה עצמאי, בלי לשנות את שמות המתודות.\n\nג. הסבירו למה self.notes=[] בתוך add אינו תיקון תקין.\n\nד. כתבו בדיקה ששתי הוספות ליומן אחד נשמרות ושיומן שני נשאר ריק.",
+          "rubric": [
+            {
+              "criterion": "אבחון מצב משותף",
+              "points": 4,
+              "weight": 30
+            },
+            {
+              "criterion": "תיקון ושימור היסטוריה",
+              "points": 5,
+              "weight": 40
+            },
+            {
+              "criterion": "בדיקת שני מופעים ושתי הוספות",
+              "points": 4,
+              "weight": 30
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "class Notebook:\n    def __init__(self, owner):\n        self.owner = owner\n        self.notes = []\n    def add(self, text):\n        self.notes.append(text)\n    def count(self):\n        return len(self.notes)\n",
+          "starter_code": "class Notebook:\n    notes = []\n    def __init__(self, owner):\n        self.owner = owner\n    def add(self, text):\n        self.notes.append(text)\n    def count(self):\n        return len(self.notes)\n",
+          "tests": [
+            {
+              "code": "first = Notebook(\"Dana\")\nsecond = Notebook(\"Amir\")\nfirst.add(\"Plan\")\nfirst.add(\"Review\")\nassert first.count() == 2 and second.count() == 0\nassert first.notes == [\"Plan\", \"Review\"]\nsecond.add(\"Start\")\nassert first.count() == 2 and second.count() == 1\nassert first.notes is not second.notes\n",
+              "name": "בדיקת התוצאה ומקרי קצה"
+            }
+          ],
+          "title": "יומן אחד שמופיע בטעות אצל כולם",
+          "topic": "oop",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר להחזיר את האובייקט עצמו במקום אינדקס בממשק אחר, אך כאן החוזה דורש אינדקס ויש לשמור עליו."
+          ],
+          "answer": "לעבודה של 10 עמודים, מדפסת של 20 עמודים לדקה עם תור 70 תסיים ב־4 דקות; מדפסת של 10 עמודים לדקה עם תור ריק תסיים בדקה ולכן תיבחר.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "conditions",
+            "for",
+            "functions",
+            "oop",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 22,
+          "expected_stdout": "",
+          "explanation": "הזמן מבוסס על סך העמודים שכבר ממתינים ועל העבודה החדשה. מחלקים בקצב ומעגלים כלפי מעלה בחשבון שלם. הפונקציה בוחנת רק מדפסות מוכנות; הראשונה המתאימה מאתחלת את הבחירה, ואחר כך מחליפים רק בשיפור ממש. שימוש ב־< ולא ב־<= שומר על המדפסת הראשונה במקרה שוויון. מכיוון שרק קוראים שדות, שום תור אינו משתנה במהלך הבחירה.",
+          "family_id": "authored_school_oop_choose_printer",
+          "fingerprint": "7eb19d84fc8f86089bdcdc06af70340e155ded10676853de0b962571c694e54f",
+          "hints": [
+            "זמן הסיום כולל גם עבודה שכבר ממתינה.",
+            "שמרו אינדקס נבחר ואת הזמן שלו, לא רק קצב.",
+            "האם צריך להחליף בחירה קיימת כאשר הזמנים שווים?"
+          ],
+          "id": "A05",
+          "kind": "write",
+          "mistakes": [
+            "בחירה לפי rate בלבד.",
+            "שימוש ב־<= ובחירת המדפסת האחרונה בשוויון."
+          ],
+          "points": 18,
+          "prompt": "כל Printer מחזיקה rate שלם חיובי בעמודים לדקה, queued_pages שלם שאינו שלילי ו־ready בוליאני. גם pages הוא מספר שלם שאינו שלילי. finish_minutes(pages) מחשבת את מספר הדקות השלמות הדרוש לסיום התור והעבודה החדשה, בעיגול כלפי מעלה.\n\nא. ממשו את המתודה.\n\nב. כתבו choose_printer(printers,pages), המחזירה את אינדקס המדפסת המוכנה שמסיימת הכי מוקדם. במקרה שוויון בוחרים את המוקדמת ברשימה; אם אין מדפסת מוכנה, מחזירים ‎-1.\n\nג. אסור לשנות תורים או למיין את הרשימה. הסבירו מדוע המדפסת המהירה ביותר אינה תמיד הבחירה הנכונה.",
+          "rubric": [
+            {
+              "criterion": "נוסחת זמן סיום",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "בחירה, זמינות ושבירת שוויון",
+              "points": 8,
+              "weight": 45
+            },
+            {
+              "criterion": "אי־שינוי תורים ובדיקות",
+              "points": 5,
+              "weight": 25
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "class Printer:\n    def __init__(self, rate, queued_pages, ready):\n        self.rate = rate\n        self.queued_pages = queued_pages\n        self.ready = ready\n    def finish_minutes(self, pages):\n        return (self.queued_pages + pages + self.rate - 1) // self.rate\n\ndef choose_printer(printers, pages):\n    best_index = -1\n    best_minutes = 0\n    for index in range(len(printers)):\n        printer = printers[index]\n        if printer.ready:\n            minutes = printer.finish_minutes(pages)\n            if best_index == -1 or minutes < best_minutes:\n                best_index = index\n                best_minutes = minutes\n    return best_index\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "printers = [Printer(20, 70, True), Printer(10, 0, True), Printer(100, 0, False)]\nassert choose_printer(printers, 10) == 1\nassert printers[0].queued_pages == 70 and printers[1].queued_pages == 0\nassert choose_printer([], 10) == -1\nassert choose_printer([Printer(10, 0, False)], 10) == -1\nassert choose_printer([Printer(10, 0, True), Printer(20, 0, True)], 10) == 0\nassert Printer(3, 0, True).finish_minutes(0) == 0\nassert Printer(3, 0, True).finish_minutes(4) == 2\n",
+              "name": "בדיקת התוצאה ומקרי קצה"
+            }
+          ],
+          "title": "בחירת מדפסת לפי זמן סיום ולא לפי מהירות בלבד",
+          "topic": "functions",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר להפריד חישוב מוכנות וביצוע לשתי פונקציות נפרדות; כאן מממשים רק את החישוב, ומשאירים את עדכון ההשלמות לשלב ביצוע עתידי."
+          ],
+          "answer": "מוכנות להתחיל אינה השלמה. אם A ללא דרישות ו־B תלויה ב־A, כאשר completed ריקה רק A מוכנה. משימה מושהית בודקת גם את דרישות הקדם וגם את הזמן.",
+          "check_stdout": false,
+          "choices": [],
+          "concepts": [
+            "conditions",
+            "for",
+            "functions",
+            "inheritance",
+            "lists",
+            "mutability",
+            "oop",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 25,
+          "expected_stdout": "",
+          "explanation": "הבנאי מעתיק את רשימת השמות כדי להפריד מצב פנימי מהקלט. תחילה בודקים שהמשימה עצמה לא הושלמה, ואז בודקים את דרישות הקדם. משימה חדשה ללא דרישות מוכנה, אבל משימה שהושלמה אינה מוצעת שוב. מחלקת הבן מוסיפה תנאי באמצעות super במקום לשכפל את הלולאה. ready_names מפעילה את אותה מתודה על כל אובייקט, כך שההחלפה של DelayedTask נבחרת כראוי. כל הבדיקות מתייחסות לאותו completed; משימות שנבחרו טרם הסתיימו ולכן אסור לצרף אותן אליו.",
+          "family_id": "authored_school_oop_task_readiness",
+          "fingerprint": "b3c0995fb34e613a13018048e7a53cbf9dd9f03e3ef6ae81656037da15e115ff",
+          "hints": [
+            "הפרידו בין מוכנות להתחיל לבין סיום משימה.",
+            "מחלקת הבן צריכה להוסיף תנאי לבדיקת הבסיס, לא להחליף אותה.",
+            "כל המשימות בגל חייבות להיבדק מול אותה רשימת completed."
+          ],
+          "id": "A06",
+          "kind": "project",
+          "mistakes": [
+            "הוספת משימה מוכנה ל־completed ופתיחת תלות מוקדם מדי.",
+            "בדיקת זמן בלבד ב־DelayedTask בלי דרישות קדם."
+          ],
+          "points": 21,
+          "prompt": "Task(name, prerequisites) מייצגת משימה עם רשימת שמות של דרישות קדם, ללא כפילויות. can_start(completed,now) מחזירה True אם המשימה עצמה טרם הושלמה וכל דרישות הקדם כבר ב־completed.\n\nא. ממשו Task כך ששינוי ברשימת דרישות הקדם המקורית לאחר הבנייה לא ישנה אותה.\n\nב. ממשו DelayedTask היורשת מ־Task ומוסיפה not_before; היא מוכנה רק אם תנאי הבסיס מתקיים וגם now≥not_before.\n\nג. כתבו ready_names(tasks,completed,now) שמחזירה את שמות כל המשימות המוכנות לפי סדרן. אין להוסיף משימות ל־completed במהלך הבדיקה.\n\nד. הסבירו למה משימה A שמוכנה להתחיל אינה הופכת מיד את משימה B התלויה בה למוכנה באותו גל. כל הזמנים מספרים שלמים.",
+          "rubric": [
+            {
+              "criterion": "Task וחוזה דרישות קדם עצמאי",
+              "points": 6,
+              "weight": 30
+            },
+            {
+              "criterion": "ירושה ותוספת תנאי זמן",
+              "points": 6,
+              "weight": 30
+            },
+            {
+              "criterion": "גל עקבי, סדר ואי־שינוי מקור",
+              "points": 9,
+              "weight": 40
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "class Task:\n    def __init__(self, name, prerequisites):\n        self.name = name\n        self.prerequisites = prerequisites[:]\n    def can_start(self, completed, now):\n        ready = self.name not in completed\n        for name in self.prerequisites:\n            if name not in completed:\n                ready = False\n        return ready\n\nclass DelayedTask(Task):\n    def __init__(self, name, prerequisites, not_before):\n        super().__init__(name, prerequisites)\n        self.not_before = not_before\n    def can_start(self, completed, now):\n        return super().can_start(completed, now) and now >= self.not_before\n\ndef ready_names(tasks, completed, now):\n    result = []\n    for task in tasks:\n        if task.can_start(completed, now):\n            result.append(task.name)\n    return result\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "dependencies = [\"A\"]\nb = Task(\"B\", dependencies)\ndependencies.append(\"X\")\nassert b.can_start([\"A\"], 0) is True\njobs = [Task(\"A\", []), b, DelayedTask(\"C\", [\"A\"], 10)]\ncompleted = []\nassert ready_names(jobs, completed, 20) == [\"A\"]\nassert completed == []\nassert ready_names(jobs, [\"A\"], 9) == [\"B\"]\nassert ready_names(jobs, [\"A\"], 10) == [\"B\", \"C\"]\nassert DelayedTask(\"D\", [\"X\"], 0).can_start([], 100) is False\nassert ready_names([], [], 0) == []\n",
+              "name": "בדיקת התוצאה ומקרי קצה"
+            }
+          ],
+          "title": "גל משימות שמוכן להתחיל עכשיו",
+          "topic": "inheritance",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "דרגות הקושי וזמני הפתרון הם הערכות הוראה ויש להתאים אותם לכיתה"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "avoid_history": false,
+  "blocked_constructs": [],
+  "context": "",
+  "difficulty_max": 5,
+  "difficulty_min": 1,
+  "duration_minutes": 158,
+  "kinds": [
+    "write"
+  ],
+  "learned_topics": [
+    "output",
+    "variables",
+    "arithmetic",
+    "input",
+    "strings",
+    "conditions",
+    "while",
+    "for",
+    "lists",
+    "nested_loops",
+    "matrices",
+    "functions",
+    "tuples",
+    "dicts",
+    "modules",
+    "builtins",
+    "numpy",
+    "numpy_random",
+    "numpy_ufunc",
+    "pandas"
+  ],
+  "max_loop_depth": 3,
+  "profile": "data_analysis",
+  "provider": "import",
+  "question_count": 6,
+  "seed": "authored-v1-data_analysis",
+  "title": "נתונים · NumPy ו-pandas · מבחן עומק",
+  "topics": [
+    "numpy",
+    "numpy_random",
+    "numpy_ufunc",
+    "pandas"
+  ],
+  "total_points": 100,
+  "variants": 1
+}

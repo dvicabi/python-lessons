@@ -1,0 +1,499 @@
+{
+  "config": {
+    "avoid_history": false,
+    "blocked_constructs": [
+      "break",
+      "continue",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "global",
+      "nonlocal",
+      "imports",
+      "with",
+      "decorators",
+      "advanced_arguments"
+    ],
+    "context": "מבחן חדש שנכתב כמכלול מדורג; פתרונות, רמזים ומחוון מופיעים בעותק המורה בלבד.",
+    "difficulty_max": 4,
+    "difficulty_min": 1,
+    "duration_minutes": 60,
+    "kinds": [
+      "trace",
+      "write",
+      "debug",
+      "complete"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings"
+    ],
+    "max_loop_depth": 0,
+    "profile": "school_start",
+    "provider": "import",
+    "question_count": 6,
+    "seed": "authored-v1-school_start",
+    "title": "תיכון · צעדים ראשונים · מבחן חשיבה ויישום",
+    "topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input"
+    ],
+    "total_points": 100,
+    "variants": 1
+  },
+  "id": "authored-school_start-b6bf69f7160f",
+  "provenance": {
+    "kind": "repository_authored",
+    "source": "authored/school_start.json",
+    "source_sha256": "b6bf69f7160f5547ab0595dcc9990aa25c7dcb2aab7c0032d06275a64c4dcfb2"
+  },
+  "quality": {
+    "coverage": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input"
+    ],
+    "curriculum_version": 1,
+    "originality": "repository_authored",
+    "review_status": "authored",
+    "source_hash": "b6bf69f7160f5547ab0595dcc9990aa25c7dcb2aab7c0032d06275a64c4dcfb2"
+  },
+  "schema_version": 1,
+  "title": "תיכון · צעדים ראשונים · מבחן חשיבה ויישום",
+  "variants": [
+    {
+      "estimated_minutes": 57,
+      "label": "A",
+      "questions": [
+        {
+          "alternatives": [
+            "אפשר לתאר את הפלט כמחרוזת אחת עם תווי \\n, ואז לפרוס אותה לשורות; יש להראות גם את הנימוק על שני מעברי השורה."
+          ],
+          "answer": "RUN-4:7\n\nREADY! GO\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 1,
+          "estimated_minutes": 7,
+          "expected_stdout": "RUN-4:7\n\nREADY! GO\n",
+          "explanation": "שלוש ההדפסות הראשונות יוצרות RUN-4:7 ואחריו שורה ריקה. end של ההדפסה הראשונה משאיר את הסמן באותה שורה; ברירת המחדל של ההדפסה השנייה מעבירה שורה. print() מוסיף מעבר נוסף. READY! ו־ GO מתחברים משום שההדפסה הרביעית מסתיימת בסימן קריאה. בסעיף ג אין פתרון בשינוי end יחיד: יש להסיר גם את מעבר השורה של ההדפסה השנייה וגם את המעבר של print() הריק.",
+          "family_id": "authored_school_start_label_layout",
+          "fingerprint": "0d54d503257331ff0662104ef1d2316416caecb47852c5c8cd049ada77897974",
+          "hints": [
+            "עקבו אחרי מיקום הסמן לאחר כל print.",
+            "sep מפריד בין שני הארגומנטים המספריים, ואילו end נוסף אחריהם.",
+            "ספרו בנפרד את שני מעברי השורה שלפני READY."
+          ],
+          "id": "A01",
+          "kind": "trace",
+          "mistakes": [
+            "החלפת התפקידים של sep ושל end.",
+            "השמטת השורה הריקה או הרווח שלפני GO."
+          ],
+          "points": 13,
+          "prompt": "א. בנו טבלת מעקב משלכם וכתבו את הפלט המדויק, כולל רווחים ושורה ריקה.\n\nב. הסבירו איזה חלק בקוד קובע את מעבר השורה אחרי המספרים.\n\nג. שנו רק ערך אחד של end כך שגם השורה הריקה תיעלם וגם READY יופיע באותה שורה עם המספרים. נמקו מדוע שינוי יחיד כזה אפשרי או אינו אפשרי.",
+          "rubric": [
+            {
+              "criterion": "פלט מדויק ורווחים",
+              "points": 6,
+              "weight": 45
+            },
+            {
+              "criterion": "מעקב אחר מיקום הסמן",
+              "points": 3,
+              "weight": 25
+            },
+            {
+              "criterion": "הוכחת אי־אפשרות בשינוי end יחיד",
+              "points": 4,
+              "weight": 30
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "print(\"RUN\", end=\"-\")\nprint(4, 7, sep=\":\")\nprint()\nprint(\"READY\", end=\"!\")\nprint(\" GO\")\n",
+          "starter_code": "print(\"RUN\", end=\"-\")\nprint(4, 7, sep=\":\")\nprint()\nprint(\"READY\", end=\"!\")\nprint(\" GO\")\n",
+          "tests": [],
+          "title": "תווית שנבנית בכמה הדפסות",
+          "topic": "output",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לחשב את כל הביטויים ידנית לפי סדר השורות, תוך שמירת מצב קודם ומצב חדש לכל משתנה."
+          ],
+          "answer": "13 5\n18\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 2,
+          "estimated_minutes": 8,
+          "expected_stdout": "13 5\n18\n",
+          "explanation": "available מתחיל ב־18 ו־planned מקבל את הערך 18. אחר כך available נעשה 13, וההפרש המתקבל ב־reserved הוא 5. ההשמה האחרונה מחשבת 13+5 ולכן planned חוזר ל־18. משתנה מספרי אחר אינו מתעדכן בעקבות השמה לשם הראשון. בסעיף ג מחליפים בין planned = available הראשונה לבין available = available - 5: אז planned מקבל 13, reserved יהיה 0, וההשמה האחרונה תחזיר 13.",
+          "family_id": "authored_school_start_state_snapshot",
+          "fingerprint": "edd412d41561337f5172ac1c3825187763d4a1d1ab5340e76b341059499825df",
+          "hints": [
+            "רשמו ערך חדש רק למשתנה שמשמאל לסימן השוויון.",
+            "הביטוי planned - available משתמש בערכים התקפים באותו רגע.",
+            "בדקו מה יקרה אם העתקת available תתרחש אחרי ההפחתה."
+          ],
+          "id": "A02",
+          "kind": "trace",
+          "mistakes": [
+            "התייחסות להשמה כאל משוואה הנשמרת לאורך התוכנית.",
+            "שינוי planned מיד כשמשנים available."
+          ],
+          "points": 14,
+          "prompt": "א. בנו טבלת מעקב לכל השמה וכתבו את הפלט.\n\nב. הסבירו מדוע שינוי available אינו משנה אוטומטית את planned.\n\nג. אילו שתי שורות יש להחליף ביניהן כדי שהשורה האחרונה תציג 13 במקום 18? אין לשנות מספרים או ביטויים.",
+          "rubric": [
+            {
+              "criterion": "טבלת השמות ופלט",
+              "points": 6,
+              "weight": 45
+            },
+            {
+              "criterion": "הסבר על שמירת ערך",
+              "points": 4,
+              "weight": 25
+            },
+            {
+              "criterion": "החלפת שתי השורות והוכחת התוצאה",
+              "points": 4,
+              "weight": 30
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "available = 18\nplanned = available\navailable = available - 5\nreserved = planned - available\nplanned = available + reserved\nprint(available, reserved)\nprint(planned)\n",
+          "starter_code": "available = 18\nplanned = available\navailable = available - 5\nreserved = planned - available\nplanned = available + reserved\nprint(available, reserved)\nprint(planned)\n",
+          "tests": [],
+          "title": "עותק של ערך לפני שינוי",
+          "topic": "variables",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לחשב scale=100/span ואז percent=(reading-zero)*scale ו־required_reading=zero+target_percent/scale; זהו אותו מיפוי בשני הכיוונים."
+          ],
+          "answer": "בקלט 200,800,350,75 האחוז הוא 25.0 והקריאה המתאימה ל־75% היא 650.0.",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "input",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 10,
+          "expected_stdout": "25.0\n650.0\n",
+          "explanation": "נקודת האפס של החיישן אינה בהכרח המספר 0. לכן מפחיתים zero מהקריאה, ומחלקים בטווח full-zero לפני הכפלה ב־100. בחישוב ההפוך מוצאים את החלק הרצוי של הטווח ומוסיפים בחזרה את ההיסט zero. חלוקה ב־full בלבד מתעלמת מההיסט. קריאה מתחת ל־zero מפיקה אחוז שלילי וקריאה מעל full מפיקה יותר מ־100; כך נדרש בחוזה ואין צורך בתנאים.",
+          "family_id": "authored_school_start_calibration_inverse",
+          "fingerprint": "0b81527db9c169d341068a660ace2fcc8fb3ad955b073e471982feaabcc3f0d9",
+          "hints": [
+            "איזה ערך צריך להיעשות אפס אחרי ההזזה?",
+            "גודל טווח הכיול הוא full פחות zero.",
+            "בחישוב ההפוך מבטלים את החלוקה בטווח ואז מוסיפים את ההיסט."
+          ],
+          "id": "A03",
+          "kind": "write",
+          "mistakes": [
+            "שימוש ב־full כמכנה והתעלמות מנקודת האפס.",
+            "שכחת הוספת zero בחישוב הקריאה ההפוכה."
+          ],
+          "points": 18,
+          "prompt": "חיישן מחזיר zero ביחס של 0% ו־full ביחס של 100%, והקשר בין הקריאה לאחוז הוא קו ישר. full גדול מ־zero. קלטו בארבע שורות את zero, full, reading ו־target_percent, כולם מספרים שלמים. reading ו־target_percent יכולים להיות גם מחוץ לטווח הכיול.\n\nא. חשבו והדפיסו את האחוז המתאים ל־reading.\n\nב. חשבו והדפיסו בשורה נוספת איזו קריאת חיישן מתאימה ל־target_percent.\n\nג. הסבירו למה אי אפשר פשוט לחשב reading/full*100. אין להשתמש בתנאים, ואין לחסום תוצאות לאחוזים 0–100.",
+          "rubric": [
+            {
+              "criterion": "מיפוי קריאה לאחוז",
+              "points": 6,
+              "weight": 35
+            },
+            {
+              "criterion": "מיפוי הפוך",
+              "points": 6,
+              "weight": 35
+            },
+            {
+              "criterion": "הסבר היסט ומקרי קצה",
+              "points": 6,
+              "weight": 30
+            }
+          ],
+          "sample_input": "200\n800\n350\n75\n",
+          "solution_code": "zero = int(input())\nfull = int(input())\nreading = int(input())\ntarget_percent = int(input())\nspan = full - zero\npercent = (reading - zero) * 100 / span\nrequired_reading = zero + target_percent * span / 100\nprint(percent)\nprint(required_reading)\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "assert percent == 25.0\nassert required_reading == 650.0\n",
+              "name": "בדיקת התוצאה ומקרי קצה"
+            }
+          ],
+          "title": "כיול חיישן וחישוב קריאה הפוכה",
+          "topic": "arithmetic",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לקלוט תחילה את כל הטקסטים, להמיר אותם בשורות נפרדות ורק אז לחשב; רצף הפעולות חייב להישמר."
+          ],
+          "answer": "הפתרון ממיר את שלושת ערכי הקלט למספרים לפני החישוב. בקלט 3, 4, 12 התוצאה היא 7 חבילות ו־84 שקלים.",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "input",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 2,
+          "estimated_minutes": 10,
+          "expected_stdout": "7\n84\n",
+          "explanation": "input מחזירה מחרוזת. בקוד השגוי blue + red מחבר את הטקסטים ל־34; כפל מחרוזת ב־12 חוזר על הטקסט 12 פעמים. ההמרה צריכה להתרחש לפני החיבור. אחרי int בשני המשתנים מתקבל חיבור מספרי, וכפל במחיר נותן עלות. בדיקות מתאימות הן 0,0,12 שמפיקים 0 ו־0, וכן 0,5,12 שמפיקים 5 ו־60.",
+          "family_id": "authored_school_start_numeric_input",
+          "fingerprint": "739c57331a7f945f0c56d2cef24cb1afbfdd9b6ba14592f60c59f915f5b309e7",
+          "hints": [
+            "זהו את הטיפוס של כל משתנה אחרי input.",
+            "הסימן + פועל אחרת על שתי מחרוזות ועל שני מספרים.",
+            "בצעו int לפני blue + red, לא אחרי חיבור הטקסט."
+          ],
+          "id": "A04",
+          "kind": "debug",
+          "mistakes": [
+            "כתיבת int(blue + red), שממירה את 34 אחרי שהחיבור השגוי כבר נעשה.",
+            "המרה של משתנה אחד בלבד."
+          ],
+          "points": 17,
+          "prompt": "הקלט מכיל מספר חבילות כחולות, מספר חבילות אדומות ומחיר חבילה בשקלים שלמים, כל אחד בשורה. כל הערכים שלמים ואינם שליליים. הדרישה היא להדפיס את מספר החבילות הכולל ואת המחיר הכולל, בשורות נפרדות.\n\nא. הסבירו מה עושה התוכנית הנתונה בקלט 3, 4, 12 ומדוע הפלט שגוי.\n\nב. תקנו את הקוד.\n\nג. הגדירו שתי בדיקות: הזמנה ללא חבילות והזמנה עם צבע אחד בלבד. אין להשתמש בתנאים.",
+          "rubric": [
+            {
+              "criterion": "אבחון שני סוגי הפעולות השגויות",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "תיקון ההמרות והחישוב",
+              "points": 8,
+              "weight": 45
+            },
+            {
+              "criterion": "בדיקות אפס וצבע יחיד",
+              "points": 4,
+              "weight": 25
+            }
+          ],
+          "sample_input": "3\n4\n12\n",
+          "solution_code": "blue = int(input())\nred = int(input())\nprice = int(input())\npackages = blue + red\ncost = packages * price\nprint(packages)\nprint(cost)\n",
+          "starter_code": "blue = input()\nred = input()\nprice = int(input())\npackages = blue + red\ncost = packages * price\nprint(packages)\nprint(cost)\n",
+          "tests": [
+            {
+              "code": "assert packages == 7\nassert cost == 84\n",
+              "name": "בדיקת התוצאה ומקרי קצה"
+            }
+          ],
+          "title": "דוח הזמנה שאוסף טקסט במקום כמויות",
+          "topic": "input",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לחשב leftover=tokens%5 אחרי חישוב הסבבים; זה שקול להפחתת שני חלקי הצוותים מהסכום הכולל."
+          ],
+          "answer": "עבור 13 אסימונים: 4 לצוות הראשון, 6 לשני ו־3 בצד. חישוב נפרד של האחוזים היה נותן 5 ו־7, שאינם ביחס 2:3.",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "input",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 12,
+          "expected_stdout": "4 6 3\n",
+          "explanation": "כל סבב צורך בדיוק חמישה אסימונים ומשמר יחס של 2:3. לכן מספר הסבבים הוא tokens//5. מכפילים אותו ב־2 וב־3 כדי לחשב את חלקי הצוותים, והיתרה היא מה שלא חולק. חישוב נפרד של החלקים ואחריו עיגול מטה מעגל כל צד באופן שונה ואינו משמר את היחס. כאשר tokens<5 מספר הסבבים אפס וכל האסימונים נשארים בצד; עבור tokens=0 גם השארית אפס.",
+          "family_id": "authored_school_start_whole_ratio",
+          "fingerprint": "0f2c90a3cd59b046a261b3668665a8f363a9ebc8ff0a476a8dfc1b16b1f3432a",
+          "hints": [
+            "כמה אסימונים צורך סבב אחד מלא?",
+            "כדי לשמור יחס מדויק צריך ששני הצדדים יקבלו אותו מספר סבבים.",
+            "השארית היא הסכום המקורי פחות מה שחולק לשני הצדדים."
+          ],
+          "id": "A05",
+          "kind": "complete",
+          "mistakes": [
+            "עיגול כל חלק בנפרד ופגיעה ביחס המדויק.",
+            "חלוקת אסימון נוסף לאחד הצוותים אף שאין סבב שלם."
+          ],
+          "points": 21,
+          "prompt": "שני צוותים מחלקים אסימונים שלמים ביחס מדויק 2:3. בכל סבב חלוקה הצוות הראשון מקבל 2 והשני 3. מחלקים כמה שיותר סבבים שלמים, והאסימונים שנותרו נשארים בצד. הקלט הוא tokens, מספר שלם שאינו שלילי.\n\nא. השלימו את מספר הסבבים, חלקו של כל צוות והשארית. הדפיסו את שלוש הכמויות האחרונות בשורה אחת.\n\nב. הסבירו מדוע חישוב נפרד tokens*2//5 ו־tokens*3//5 אינו מבטיח יחס 2:3. הדגימו עבור 13 אסימונים.\n\nג. בדקו אפס אסימונים ופחות מ־5. אין להשתמש בתנאים.",
+          "rubric": [
+            {
+              "criterion": "סבבים שלמים ושמירת יחס",
+              "points": 10,
+              "weight": 45
+            },
+            {
+              "criterion": "חישוב שארית ושימור סכום",
+              "points": 5,
+              "weight": 25
+            },
+            {
+              "criterion": "קלט נגדי לעיגול נפרד ובדיקות",
+              "points": 6,
+              "weight": 30
+            }
+          ],
+          "sample_input": "13\n",
+          "solution_code": "tokens = int(input())\nrounds = tokens // 5\nfirst_team = 2 * rounds\nsecond_team = 3 * rounds\nleftover = tokens - first_team - second_team\nprint(first_team, second_team, leftover)\n",
+          "starter_code": "tokens = int(input())\nrounds = ...\nfirst_team = ...\nsecond_team = ...\nleftover = ...\nprint(first_team, second_team, leftover)\n",
+          "tests": [
+            {
+              "code": "assert first_team * 3 == second_team * 2\nassert first_team + second_team + leftover == tokens\nassert 0 <= leftover < 5\n",
+              "name": "בדיקת התוצאה ומקרי קצה"
+            }
+          ],
+          "title": "חלוקת אסימונים ביחס מדויק",
+          "topic": "arithmetic",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר להדפיס את שלושת חלקי התג באמצעות print(branch, \"/\", shipment, sep=\"\") במקום לחבר מחרוזות."
+          ],
+          "answer": "בקלט הנתון: תג HA/0058, ולאחריו 2 75.",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "input",
+            "strings",
+            "variables"
+          ],
+          "correct_choice": -1,
+          "difficulty": 2,
+          "estimated_minutes": 10,
+          "expected_stdout": "HA/0058\n2 75\n",
+          "explanation": "קוד הסניף ומספר המשלוח הם מזהים, ולכן מטרתם לשמר בדיוק את הסימנים שהוקלדו. המרה של 0058 למספר הייתה מאבדת את האפסים המובילים. לעומת זאת, את המשקל ממירים למספר כדי לחלק ליחידות. חלוקה שלמה ב־1000 נותנת קילוגרמים והשארית נותנת גרמים. בהדפסת התג משתמשים בחיבור מחרוזות כדי לא להכניס רווחי הפרדה.",
+          "family_id": "authored_school_start_identifier_and_units",
+          "fingerprint": "e1704f7713f35292b69145c132a7fa3a8acb1a4b966382b046275cbcfa81448f",
+          "hints": [
+            "הבחינו בין נתון שמשמש לחישוב לבין מזהה.",
+            "חיבור מחרוזות מאפשר להוסיף את / בדיוק במקום הדרוש.",
+            "1000 גרמים הם קילוגרם אחד; חשבו מנה ושארית."
+          ],
+          "id": "A06",
+          "kind": "write",
+          "mistakes": [
+            "המרת מזהה המשלוח למספר ופגיעה באפסים מובילים.",
+            "הדפסת התג בכמה ארגומנטים עם רווחים לא רצויים."
+          ],
+          "points": 17,
+          "prompt": "מערכת משלוחים קולטת בשלוש שורות: קוד סניף כמחרוזת, מספר משלוח כמחרוזת שעשוי להתחיל באפס, ומשקל כולל בגרמים כמספר שלם שאינו שלילי.\n\nא. הדפיסו תג בפורמט branch/shipment ללא רווחים.\n\nב. בשורה הבאה הדפיסו קילוגרמים שלמים וגרמים שנותרו, בהפרדת רווח.\n\nג. הסבירו מדוע ממירים רק את המשקל ל־int ומדוע 0058 חייב להישאר כך בתג.",
+          "rubric": [
+            {
+              "criterion": "שמירת המזהים ועיצוב התג",
+              "points": 7,
+              "weight": 40
+            },
+            {
+              "criterion": "המרת משקל ופירוק יחידות",
+              "points": 6,
+              "weight": 35
+            },
+            {
+              "criterion": "הסבר הבחירה בטיפוסים",
+              "points": 4,
+              "weight": 25
+            }
+          ],
+          "sample_input": "HA\n0058\n2075\n",
+          "solution_code": "branch = input()\nshipment = input()\ngrams = int(input())\nprint(branch + \"/\" + shipment)\nkilograms = grams // 1000\nremaining_grams = grams % 1000\nprint(kilograms, remaining_grams)\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "assert kilograms * 1000 + remaining_grams == grams\n",
+              "name": "בדיקת התוצאה ומקרי קצה"
+            }
+          ],
+          "title": "תג משלוח והפרדת יחידות",
+          "topic": "input",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "דרגות הקושי וזמני הפתרון הם הערכות הוראה ויש להתאים אותם לכיתה"
+  ]
+}

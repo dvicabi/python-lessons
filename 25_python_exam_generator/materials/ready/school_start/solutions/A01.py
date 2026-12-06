@@ -1,0 +1,5 @@
+print("RUN", end="-")
+print(4, 7, sep=":")
+print()
+print("READY", end="!")
+print(" GO")
