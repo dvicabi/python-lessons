@@ -10,7 +10,7 @@
 
 **ניקוד:** 100 נקודות
 
-[המבחן הקודם](exam_053.md) | [כל מבחני הדוגמה](README.md) | [המבחן הבא](exam_055.md)
+[המבחן הקודם](exam_053.md) | [כל מבחני הדוגמה](README.md) | [המבחן הבא](exam_055.md) | [לפתרון המלא](solution_054.md)
 
 ---
 
@@ -456,6 +456,6 @@ process_return_requests(receipts, previous_returns, [])
 
 ---
 
-[המבחן הקודם](exam_053.md) | [כל מבחני הדוגמה](README.md) | [המבחן הבא](exam_055.md)
+[המבחן הקודם](exam_053.md) | [כל מבחני הדוגמה](README.md) | [המבחן הבא](exam_055.md) | [לפתרון המלא](solution_054.md)
 
 </div>
