@@ -1,0 +1,425 @@
+{
+  "config": {
+    "avoid_history": false,
+    "blocked_constructs": [
+      "break",
+      "continue",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "global",
+      "nonlocal",
+      "imports",
+      "with",
+      "decorators",
+      "advanced_arguments"
+    ],
+    "context": "",
+    "difficulty_max": 5,
+    "difficulty_min": 1,
+    "duration_minutes": 60,
+    "kinds": [
+      "write",
+      "trace",
+      "debug",
+      "complete",
+      "explain",
+      "improve",
+      "mcq",
+      "project"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings"
+    ],
+    "max_loop_depth": 0,
+    "profile": "school_start",
+    "provider": "local",
+    "question_count": 4,
+    "seed": "github-native-initial-2026-12-07:school_start",
+    "title": "תיכון · צעדים ראשונים · מבחן תרגול",
+    "topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input"
+    ],
+    "total_points": 100,
+    "variants": 1
+  },
+  "created_at": "2026-12-06T22:55:52.036080+00:00",
+  "id": "dea1459a3014971ae2e7504f",
+  "provenance": {
+    "kind": "github_generation",
+    "method": "local",
+    "request_id": "all-levels-first-run",
+    "run_id": "47713040798",
+    "source_commit": "ecdf1d3e84188aa58ffd9544da78112d86aac378"
+  },
+  "quality": {
+    "blueprint": [
+      {
+        "difficulty": 2,
+        "family_id": "input_shipping",
+        "kind": "write",
+        "topic": "input"
+      },
+      {
+        "difficulty": 3,
+        "family_id": "arithmetic_clock",
+        "kind": "trace",
+        "topic": "arithmetic"
+      },
+      {
+        "difficulty": 2,
+        "family_id": "variables_rotation",
+        "kind": "debug",
+        "topic": "variables"
+      },
+      {
+        "difficulty": 1,
+        "family_id": "output_badge",
+        "kind": "write",
+        "topic": "output"
+      }
+    ],
+    "config_hash": "40333c94eb8a6732bc7fed918edc83b32e74c068fb2ab52999dec6a25d774534",
+    "coverage": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input"
+    ],
+    "curriculum_version": 1,
+    "difficulty_distribution": {
+      "1": 1,
+      "2": 2,
+      "3": 1,
+      "4": 0,
+      "5": 0
+    },
+    "novelty_scope": "הימנעות מחזרה מקומית לפי משפחה/דמיון; אינה הוכחה למקוריות בעולם",
+    "originality": "new_authored_families",
+    "review_status": "draft",
+    "source_commit": "9a196e77b7ec8d7c5c7e27365f67c209e222df22"
+  },
+  "schema_version": 1,
+  "title": "תיכון · צעדים ראשונים · מבחן תרגול",
+  "variants": [
+    {
+      "estimated_minutes": 32,
+      "label": "A",
+      "questions": [
+        {
+          "alternatives": [
+            "אפשר לשמור את מכפלת הכמות במחיר במשתנה subtotal, ואז להוסיף את המשלוח במשתנה total. החלוקה לשני חישובים מקלה לבדוק שהמשלוח נוסף פעם אחת."
+          ],
+          "answer": "130\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "input",
+            "variables",
+            "arithmetic",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 2,
+          "estimated_minutes": 9,
+          "expected_stdout": "130\n",
+          "explanation": "דמי משלוח מתווספים פעם אחת להזמנה כולה, אחרי כפל הכמות במחיר לפריט.",
+          "family_id": "input_shipping",
+          "fingerprint": "9b3967189c3f4efe7266d92fc51cceedb9649550cca5c46d5065377a1a72dd4c",
+          "hints": [
+            "איזה חלק מחושב לכל פריט?",
+            "איזה חלק מחושב פעם אחת?",
+            "הפרידו קלט, חישוב ופלט."
+          ],
+          "id": "A01",
+          "kind": "write",
+          "mistakes": [
+            "הכפלת דמי המשלוח בכמות.",
+            "חיבור מחרוזות במקום חישוב מספרי."
+          ],
+          "points": 28,
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nקלטו לפי הסדר כמות, מחיר לפריט ודמי משלוח, כולם שלמים ולא שליליים ובשורות נפרדות. חישבו total = כמות כפול מחיר ועוד דמי משלוח, והדפיסו אותו. קלט הדוגמה: 8, 15, 10. אין להדפיס הנחיות קלט.",
+          "rubric": [
+            {
+              "criterion": "הבנת הדרישות והקלט",
+              "points": 6,
+              "weight": 20
+            },
+            {
+              "criterion": "פתרון נכון ונימוק השיטה",
+              "points": 14,
+              "weight": 50
+            },
+            {
+              "criterion": "טיפול במקרי קצה ובדיקות",
+              "points": 5,
+              "weight": 20
+            },
+            {
+              "criterion": "בהירות ושמות משתנים",
+              "points": 3,
+              "weight": 10
+            }
+          ],
+          "sample_input": "8\n15\n10\n",
+          "solution_code": "quantity = int(input())\nunit_price = int(input())\nshipping = int(input())\ntotal = quantity * unit_price + shipping\nprint(total)\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "assert total == 130\n",
+              "name": "order_total"
+            }
+          ],
+          "title": "חישוב מחיר הזמנה",
+          "topic": "input",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לחשב שעה ישירות כ־(total // 60) % 24 ודקות כ־total % 60, בלי משתנה remaining. מספר הימים נשאר total // 1440."
+          ],
+          "answer": "0 22 8\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "variables",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 10,
+          "expected_stdout": "0 22 8\n",
+          "explanation": "ממירים את הכול ליחידה אחת. חלוקה ב־1,440 מחזירה ימים, והשארית מייצגת את הדקות בתוך יום הסיום.",
+          "family_id": "arithmetic_clock",
+          "fingerprint": "e0cb7a286de2c26ee57d8587d2aae498a5ed4cae9e1376e2c1ab7d1b1c6e1ab9",
+          "hints": [
+            "התחילו במספר הדקות מתחילת היום.",
+            "הפרידו ימים שלמים באמצעות //.",
+            "השתמשו ב־% כדי להשאיר דקות בתוך היום והשעה."
+          ],
+          "id": "A02",
+          "kind": "trace",
+          "mistakes": [
+            "מודולו 24 על מספר דקות.",
+            "איבוד מספר הימים כאשר מצמצמים לשעה בלבד."
+          ],
+          "points": 31,
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "points": 13,
+              "weight": 40
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "points": 9,
+              "weight": 30
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "points": 6,
+              "weight": 20
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "points": 3,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "start_hour = 20\nstart_minute = 17\nduration = 111\ntotal = start_hour * 60 + start_minute + duration\nelapsed_days = total // 1440\nremaining = total % 1440\nhour = remaining // 60\nminute = remaining % 60\nprint(elapsed_days, hour, minute)\n",
+          "starter_code": "start_hour = 20\nstart_minute = 17\nduration = 111\ntotal = start_hour * 60 + start_minute + duration\nelapsed_days = total // 1440\nremaining = total % 1440\nhour = remaining // 60\nminute = remaining % 60\nprint(elapsed_days, hour, minute)\n",
+          "tests": [
+            {
+              "code": "assert elapsed_days == 0\nassert hour == 22\nassert minute == 8\n",
+              "name": "clock"
+            }
+          ],
+          "title": "משימה שחוצה חצות",
+          "topic": "arithmetic",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לשמור דווקא את first במשתנה עזר, להציב first=third, אחר כך third=second, ולבסוף second=temporary. סדר העדכונים שונה אך נשמר אותו מחזור."
+          ],
+          "answer": "11 17 14\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "variables",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 2,
+          "estimated_minutes": 8,
+          "expected_stdout": "11 17 14\n",
+          "explanation": "לאחר first = third אובד הערך המקורי של first. בהמשך גם second נדרס לפני שנשמר.\n\nשומרים ערך שעומד להידרס, ואז מזיזים את שאר הערכים בסדר שאינו מוחק מידע נחוץ.",
+          "family_id": "variables_rotation",
+          "fingerprint": "1f9a87d35d741c58f04d9d9e594457ee9f0a6c4f444f3c3c99903737f25d17dc",
+          "hints": [
+            "אילו ערכים עדיין נחוצים לאחר ההשמה הראשונה?",
+            "שמרו את third לפני שדורסים אותו.",
+            "הזיזו שלישי, שני, ראשון בסדר המתאים."
+          ],
+          "id": "A03",
+          "kind": "debug",
+          "mistakes": [
+            "השמה אינה קשר מתמשך בין שני משתנים.",
+            "הדפסת ערכים מקוריים במקום שינוי המשתנים אינה מממשת את ההעברה."
+          ],
+          "points": 25,
+          "prompt": "בתוכנית שלפניכם יש תקלה. מצאו אותה, הסבירו כיצד היא משפיעה ותקנו את הקוד כך שיקיים את הדרישות.\n\nבתחילה first=17, second=14, third=11. העבירו את ערך third אל first, את ערך first המקורי אל second, ואת ערך second המקורי אל third. השתמשו במשתנה עזר ובהשמות רגילות בלבד, והדפיסו את שלושת הערכים בסדר first, second, third.",
+          "rubric": [
+            {
+              "criterion": "איתור מקור השגיאה",
+              "points": 5,
+              "weight": 20
+            },
+            {
+              "criterion": "הסבר הכשל ודוגמה הממחישה אותו",
+              "points": 6,
+              "weight": 25
+            },
+            {
+              "criterion": "תיקון תקין השומר על החוזה",
+              "points": 10,
+              "weight": 40
+            },
+            {
+              "criterion": "בדיקה שהכשל לא חוזר",
+              "points": 4,
+              "weight": 15
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "first = 17\nsecond = 14\nthird = 11\ntemporary = third\nthird = second\nsecond = first\nfirst = temporary\nprint(first, second, third)\n",
+          "starter_code": "first = 17\nsecond = 14\nthird = 11\nfirst = third\nsecond = first\nthird = second\nprint(first, second, third)\n",
+          "tests": [
+            {
+              "code": "assert first == 11\nassert second == 17\nassert third == 14\n",
+              "name": "rotation"
+            }
+          ],
+          "title": "החלפת תפקידים במחזור",
+          "topic": "variables",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר להדפיס את השורה הראשונה כמחרוזת מילולית אחת הכוללת את המפרידים, ואז לבצע print נפרד ל־GO. זה מתאים כאשר המספר הוא נתון קבוע, כפי שהוא בשאלה."
+          ],
+          "answer": "LAB|41|READY\nGO\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 1,
+          "estimated_minutes": 5,
+          "expected_stdout": "LAB|41|READY\nGO\n",
+          "explanation": "sep קובע את המפריד בין הפריטים באותה קריאה. כל print מסיים כאן בירידת שורה.",
+          "family_id": "output_badge",
+          "fingerprint": "3a401f9d9a9f106145c89aedc607f2b75dfa4b545abaf7a1220ecba918cd5852",
+          "hints": [
+            "מספר פריטים יכולים להופיע בקריאת print אחת.",
+            "המפריד נבחר באמצעות sep.",
+            "השורה השנייה נוצרת בקריאה נפרדת."
+          ],
+          "id": "A04",
+          "kind": "write",
+          "mistakes": [
+            "הוספת רווחים סביב | משנה את הפלט המבוקש.",
+            "sep אינו מחליף את סוף השורה."
+          ],
+          "points": 16,
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nהציגו בשורה אחת את הטקסט LAB, המספר 41 והטקסט READY, עם הסימן | ביניהם וללא רווחים. בשורה הבאה הציגו GO.",
+          "rubric": [
+            {
+              "criterion": "הבנת הדרישות והקלט",
+              "points": 3,
+              "weight": 20
+            },
+            {
+              "criterion": "פתרון נכון ונימוק השיטה",
+              "points": 8,
+              "weight": 50
+            },
+            {
+              "criterion": "טיפול במקרי קצה ובדיקות",
+              "points": 3,
+              "weight": 20
+            },
+            {
+              "criterion": "בהירות ושמות משתנים",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "print(\"LAB\", 41, \"READY\", sep=\"|\")\nprint(\"GO\")\n",
+          "starter_code": "",
+          "tests": [],
+          "title": "תג כניסה בשלושה חלקים",
+          "topic": "output",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "גרסה A: זמן הפתרון המשוער הוא 32 דקות מתוך 60; אפשר להוסיף שאלות",
+    "דירוגי קושי וזמני פתרון הם הערכות הוראה; יש להתאים לכיתה לפני חלוקה"
+  ]
+}

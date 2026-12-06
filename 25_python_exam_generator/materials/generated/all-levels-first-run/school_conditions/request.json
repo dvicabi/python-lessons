@@ -1,0 +1,53 @@
+{
+  "avoid_history": false,
+  "blocked_constructs": [
+    "break",
+    "continue",
+    "tuples",
+    "dicts",
+    "sets",
+    "comprehensions",
+    "lambda",
+    "global",
+    "nonlocal",
+    "imports",
+    "with",
+    "decorators",
+    "advanced_arguments"
+  ],
+  "context": "",
+  "difficulty_max": 5,
+  "difficulty_min": 1,
+  "duration_minutes": 60,
+  "kinds": [
+    "write",
+    "trace",
+    "debug",
+    "complete",
+    "explain",
+    "improve",
+    "mcq",
+    "project"
+  ],
+  "learned_topics": [
+    "output",
+    "variables",
+    "arithmetic",
+    "input",
+    "strings",
+    "conditions"
+  ],
+  "max_loop_depth": 0,
+  "profile": "school_conditions",
+  "provider": "local",
+  "question_count": 4,
+  "seed": "github-native-initial-2026-12-07:school_conditions",
+  "title": "תיכון · תנאים וקבלת החלטות · מבחן תרגול",
+  "topics": [
+    "conditions",
+    "input",
+    "arithmetic"
+  ],
+  "total_points": 100,
+  "variants": 1
+}

@@ -1,0 +1,444 @@
+{
+  "config": {
+    "avoid_history": false,
+    "blocked_constructs": [],
+    "context": "",
+    "difficulty_max": 5,
+    "difficulty_min": 1,
+    "duration_minutes": 120,
+    "kinds": [
+      "write",
+      "trace",
+      "debug",
+      "complete",
+      "explain",
+      "improve",
+      "mcq",
+      "project"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for",
+      "lists",
+      "nested_loops",
+      "matrices",
+      "functions",
+      "tuples",
+      "dicts",
+      "modules",
+      "builtins",
+      "numpy",
+      "numpy_random",
+      "numpy_ufunc",
+      "pandas",
+      "matplotlib",
+      "seaborn"
+    ],
+    "max_loop_depth": 3,
+    "profile": "data_visualization",
+    "provider": "local",
+    "question_count": 4,
+    "seed": "github-native-initial-2026-12-07:data_visualization",
+    "title": "נתונים · המחשה ופרשנות · מבחן תרגול",
+    "topics": [
+      "matplotlib",
+      "seaborn",
+      "pandas"
+    ],
+    "total_points": 100,
+    "variants": 1
+  },
+  "created_at": "2026-12-06T22:55:55.084540+00:00",
+  "id": "45183a115a78cfa8a754bbf4",
+  "provenance": {
+    "kind": "github_generation",
+    "method": "local",
+    "request_id": "all-levels-first-run",
+    "run_id": "47713040798",
+    "source_commit": "ecdf1d3e84188aa58ffd9544da78112d86aac378"
+  },
+  "quality": {
+    "blueprint": [
+      {
+        "difficulty": 3,
+        "family_id": "matplotlib_compare_panels",
+        "kind": "write",
+        "topic": "matplotlib"
+      },
+      {
+        "difficulty": 3,
+        "family_id": "seaborn_heatmap_counts",
+        "kind": "trace",
+        "topic": "seaborn"
+      },
+      {
+        "difficulty": 2,
+        "family_id": "matplotlib_line_labels",
+        "kind": "trace",
+        "topic": "matplotlib"
+      },
+      {
+        "difficulty": 4,
+        "family_id": "pandas_merge_missing_category",
+        "kind": "trace",
+        "topic": "pandas"
+      }
+    ],
+    "config_hash": "a4192a4729968c0ff2b6a7df7e4fffb5e6605727bd1a20b603d37bb51f9d948b",
+    "coverage": [
+      "matplotlib",
+      "seaborn",
+      "pandas"
+    ],
+    "curriculum_version": 1,
+    "difficulty_distribution": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 1,
+      "5": 0
+    },
+    "novelty_scope": "הימנעות מחזרה מקומית לפי משפחה/דמיון; אינה הוכחה למקוריות בעולם",
+    "originality": "new_authored_families",
+    "review_status": "draft",
+    "source_commit": "9a196e77b7ec8d7c5c7e27365f67c209e222df22"
+  },
+  "schema_version": 1,
+  "title": "נתונים · המחשה ופרשנות · מבחן תרגול",
+  "variants": [
+    {
+      "estimated_minutes": 86,
+      "label": "A",
+      "questions": [
+        {
+          "alternatives": [
+            "להשוואה בלבד, אפשר לחשב גבול y עליון משותף ולהחיל ax.set_ylim על שני הלוחות. התוצאה החזותית יכולה להיות זהה, אך דרך זו אינה ממלאת את הדרישה ל־sharey=True, ויש לעדכן את שני הטווחים בכל שינוי."
+          ],
+          "answer": "3 3\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "matplotlib",
+            "modules",
+            "lists",
+            "tuples",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 22,
+          "expected_stdout": "3 3\n",
+          "explanation": "sharey=True מקשר את גבולות ציר y. ללא סולם משותף, עמודות בגבהים חזותיים דומים עלולות לייצג כמויות שונות.",
+          "family_id": "matplotlib_compare_panels",
+          "fingerprint": "15465b4ae2b8ed3e5053738828deef9c440fc37a954fa38e2e9bc7edd2b92ccc",
+          "hints": [
+            "כל צד הוא Axes נפרד.",
+            "בחרו שיתוף y בעת יצירת הצירים.",
+            "בדקו גם את גובה כל עמודה באובייקט התרשים."
+          ],
+          "id": "A01",
+          "kind": "write",
+          "mistakes": [
+            "אותו figsize אינו מבטיח סולם ערכים משותף.",
+            "ציור שתי הסדרות באותו ax אינו יוצר שני לוחות."
+          ],
+          "points": 26,
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nצרו fig, axes באמצעות plt.subplots(1,2,sharey=True). בצד הראשון בנו תרשים עמודות של before=[8, 10, 10], ובשני after=[6, 8, 8], במיקומים [0,1,2]. כותרות: Before ו־After. אין לפתוח חלון או לכתוב קובץ. הדפיסו את מספר העמודות בכל צד. הסבירו מדוע סולם y משותף נחוץ להשוואה חזותית הוגנת.",
+          "rubric": [
+            {
+              "criterion": "הבנת הדרישות והקלט",
+              "points": 5,
+              "weight": 20
+            },
+            {
+              "criterion": "פתרון נכון ונימוק השיטה",
+              "points": 13,
+              "weight": 50
+            },
+            {
+              "criterion": "טיפול במקרי קצה ובדיקות",
+              "points": 5,
+              "weight": 20
+            },
+            {
+              "criterion": "בהירות ושמות משתנים",
+              "points": 3,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "import matplotlib.pyplot as plt\n\nbefore = [8, 10, 10]\nafter = [6, 8, 8]\nfig, axes = plt.subplots(1, 2, sharey=True)\naxes[0].bar([0, 1, 2], before)\naxes[1].bar([0, 1, 2], after)\naxes[0].set_title(\"Before\")\naxes[1].set_title(\"After\")\nprint(len(axes[0].patches), len(axes[1].patches))\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "assert [bar.get_height() for bar in axes[0].patches] == [8, 10, 10]\nassert [bar.get_height() for bar in axes[1].patches] == [6, 8, 8]\nassert axes[0].get_shared_y_axes().joined(axes[0], axes[1])\nplt.close(fig)\n",
+              "name": "panels"
+            }
+          ],
+          "title": "שני תרשימים עם סולם משותף",
+          "topic": "matplotlib",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "להשוואה בלבד, אפשר ליצור מפה עם Matplotlib imshow ולהוסיף טקסט לכל תא בלולאות. הדבר נותן שליטה מלאה אך דורש יותר קוד, ואינו ממלא את דרישת השאלה להשתמש ב־sns.heatmap."
+          ],
+          "answer": "6\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "seaborn",
+            "matplotlib",
+            "numpy",
+            "modules",
+            "lists",
+            "matrices",
+            "tuples",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 22,
+          "expected_stdout": "6\n",
+          "explanation": "annot מוסיפה את הערך של כל תא, כך שהקורא אינו תלוי רק בצבע. fmt='d' מתאים לנתונים שלמים. בשאלה הוגדר להסיר את סרגל הצבע ולהציג את המספרים במפורש.",
+          "family_id": "seaborn_heatmap_counts",
+          "fingerprint": "5bfb544fd11c2c7313658ff0d3b14c8a855b93ab57f6475f852feff73202fde8",
+          "hints": [
+            "העבירו ax כדי לקבוע היכן יופיע הגרף.",
+            "בחרו פורמט שמתאים לסוג הנתונים.",
+            "מספר התוויות צריך להיות מספר התאים."
+          ],
+          "id": "A02",
+          "kind": "trace",
+          "mistakes": [
+            "fmt='d' עם נתוני float אינו מתאים ללא המרה.",
+            "אובדן משמעות הצירים כאשר אין תוויות."
+          ],
+          "points": 25,
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "points": 10,
+              "weight": 40
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "points": 8,
+              "weight": 30
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "points": 5,
+              "weight": 20
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "import numpy as np\nimport matplotlib.pyplot as plt\nimport seaborn as sns\n\ncounts = np.array([[2, 9, 0], [3, 3, 4]])\nfig, ax = plt.subplots()\nsns.heatmap(counts, annot=True, fmt=\"d\", cbar=False, ax=ax)\nax.set_xlabel(\"Slot\")\nax.set_ylabel(\"Team\")\nprint(len(ax.texts))\n",
+          "starter_code": "import numpy as np\nimport matplotlib.pyplot as plt\nimport seaborn as sns\n\ncounts = np.array([[2, 9, 0], [3, 3, 4]])\nfig, ax = plt.subplots()\nsns.heatmap(counts, annot=True, fmt=\"d\", cbar=False, ax=ax)\nax.set_xlabel(\"Slot\")\nax.set_ylabel(\"Team\")\nprint(len(ax.texts))\n",
+          "tests": [
+            {
+              "code": "assert len(ax.texts) == 6\nassert [label.get_text() for label in ax.texts] == ['2', '9', '0', '3', '3', '4']\nassert ax.get_xlabel() == 'Slot'\nassert ax.get_ylabel() == 'Team'\nplt.close(fig)\n",
+              "name": "heatmap"
+            }
+          ],
+          "title": "מפת חום עם ערכים מפורשים",
+          "topic": "seaborn",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לקבוע xlabel, ylabel ו־title בקריאה אחת ל־ax.set במקום בשלוש מתודות. הנתונים ואובייקט Axes נשארים זהים."
+          ],
+          "answer": "1 Day\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "matplotlib",
+            "modules",
+            "lists",
+            "tuples",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 2,
+          "estimated_minutes": 18,
+          "expected_stdout": "1 Day\n",
+          "explanation": "ממשק העצמים של Matplotlib קושר את כל השינויים ל־ax מוגדר. התוויות הן חלק מקריאות הגרף, ובדיקת נתוני Line2D משלימה בדיקה חזותית.",
+          "family_id": "matplotlib_line_labels",
+          "fingerprint": "a4731f92824d90b3eb0d4891148c29344ffd8fb065cecf4c03351e54aaf84184",
+          "hints": [
+            "plt.subplots מחזירה Figure ו־Axes.",
+            "הפעילו את פעולות הגרף על ax.",
+            "אובייקט הקו שומר את נתוני x ו־y."
+          ],
+          "id": "A03",
+          "kind": "trace",
+          "mistakes": [
+            "היפוך x ו־y משנה את משמעות הגרף.",
+            "גרף תקין טכנית עם תוויות חסרות עדיין אינו מסביר את הנתונים."
+          ],
+          "points": 21,
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "points": 9,
+              "weight": 40
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "points": 6,
+              "weight": 30
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "points": 4,
+              "weight": 20
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "import matplotlib.pyplot as plt\n\ndays = [1, 2, 3, 4]\ncounts = [5, 4, 7, 5]\nfig, ax = plt.subplots()\nax.plot(days, counts, marker=\"o\")\nax.set_xlabel(\"Day\")\nax.set_ylabel(\"Count\")\nax.set_title(\"Daily observations\")\nprint(len(ax.lines), ax.get_xlabel())\n",
+          "starter_code": "import matplotlib.pyplot as plt\n\ndays = [1, 2, 3, 4]\ncounts = [5, 4, 7, 5]\nfig, ax = plt.subplots()\nax.plot(days, counts, marker=\"o\")\nax.set_xlabel(\"Day\")\nax.set_ylabel(\"Count\")\nax.set_title(\"Daily observations\")\nprint(len(ax.lines), ax.get_xlabel())\n",
+          "tests": [
+            {
+              "code": "assert len(ax.lines) == 1\nassert ax.lines[0].get_xdata().tolist() == [1, 2, 3, 4]\nassert ax.lines[0].get_ydata().tolist() == [5, 4, 7, 5]\nassert ax.get_ylabel() == 'Count'\nassert ax.get_title() == 'Daily observations'\nplt.close(fig)\n",
+              "name": "plot_contract"
+            }
+          ],
+          "title": "גרף עם צירים ונתונים נבדקים",
+          "topic": "matplotlib",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "להשוואה בלבד, כאשר מפתח הקטלוג ייחודי, אפשר לבנות Series ממופתח לפי product ולהשתמש ב־orders['product'].map. יש לאמת ייחודיות ולטפל בחסרים; זו חלופה רעיונית שאינה ממלאת את דרישת השאלה להשתמש ב־merge עם validate."
+          ],
+          "answer": "['office', 'unknown', 'lab']\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "pandas",
+            "modules",
+            "dicts",
+            "lists",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 24,
+          "expected_stdout": "['office', 'unknown', 'lab']\n",
+          "explanation": "left join שומר את רשומות ההזמנות, גם בלי התאמה בקטלוג. validate בודקת שלכל מוצר יש לכל היותר שורת קטלוג אחת, כדי למנוע הכפלת הזמנות.",
+          "family_id": "pandas_merge_missing_category",
+          "fingerprint": "52c4f9e40e895aaafc0b3ea523a380745e0f122900fa3cb6d4d74a34dbd3f4b2",
+          "hints": [
+            "איזו טבלה מגדירה את הרשומות שאסור לאבד?",
+            "החלפת החסר נעשית אחרי הצירוף.",
+            "יחס many_to_one הוא חלק מחוזה הנתונים."
+          ],
+          "id": "A04",
+          "kind": "trace",
+          "mistakes": [
+            "inner join משמיט את p3.",
+            "קטלוג עם כפילות מפתח יכול להכפיל שורות ללא validate."
+          ],
+          "points": 28,
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "points": 11,
+              "weight": 40
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "points": 8,
+              "weight": 30
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "points": 6,
+              "weight": 20
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "points": 3,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "import pandas as pd\n\norders = pd.DataFrame({'product': ['p1', 'p3', 'p2'], 'units': [1, 2, 8]})\ncatalog = pd.DataFrame({'product': ['p1', 'p2'], 'category': ['office', 'lab']})\njoined = orders.merge(catalog, on=\"product\", how=\"left\", sort=False, validate=\"many_to_one\")\njoined[\"category\"] = joined[\"category\"].fillna(\"unknown\")\nprint(joined[\"category\"].tolist())\n",
+          "starter_code": "import pandas as pd\n\norders = pd.DataFrame({'product': ['p1', 'p3', 'p2'], 'units': [1, 2, 8]})\ncatalog = pd.DataFrame({'product': ['p1', 'p2'], 'category': ['office', 'lab']})\njoined = orders.merge(catalog, on=\"product\", how=\"left\", sort=False, validate=\"many_to_one\")\njoined[\"category\"] = joined[\"category\"].fillna(\"unknown\")\nprint(joined[\"category\"].tolist())\n",
+          "tests": [
+            {
+              "code": "assert joined['category'].tolist() == ['office', 'unknown', 'lab']\nassert joined['product'].tolist() == ['p1', 'p3', 'p2']\nassert joined['units'].tolist() == [1, 2, 8]\nassert len(joined) == len(orders)\n",
+              "name": "left_join"
+            }
+          ],
+          "title": "צירוף עם מוצר ללא קטגוריה",
+          "topic": "pandas",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "דירוגי קושי וזמני פתרון הם הערכות הוראה; יש להתאים לכיתה לפני חלוקה"
+  ]
+}

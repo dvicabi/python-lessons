@@ -1,0 +1,646 @@
+{
+  "config": {
+    "avoid_history": false,
+    "blocked_constructs": [],
+    "context": "",
+    "difficulty_max": 5,
+    "difficulty_min": 1,
+    "duration_minutes": 120,
+    "kinds": [
+      "write",
+      "trace",
+      "debug",
+      "complete",
+      "explain",
+      "improve",
+      "mcq",
+      "project"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for",
+      "lists",
+      "nested_loops",
+      "matrices",
+      "functions",
+      "recursion",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "scope",
+      "advanced_arguments",
+      "mutability",
+      "modules",
+      "files",
+      "exceptions",
+      "builtins",
+      "oop",
+      "inheritance"
+    ],
+    "max_loop_depth": 3,
+    "profile": "university_core",
+    "provider": "local",
+    "question_count": 6,
+    "seed": "github-native-initial-2026-12-07:university_core",
+    "title": "אקדמיה · Python ליבה · מבחן תרגול",
+    "topics": [
+      "functions",
+      "dicts",
+      "recursion",
+      "oop",
+      "files",
+      "exceptions"
+    ],
+    "total_points": 100,
+    "variants": 1
+  },
+  "created_at": "2026-12-06T22:55:52.383538+00:00",
+  "id": "4503d9fed85694a35a45a1a6",
+  "provenance": {
+    "kind": "github_generation",
+    "method": "local",
+    "request_id": "all-levels-first-run",
+    "run_id": "47713040798",
+    "source_commit": "ecdf1d3e84188aa58ffd9544da78112d86aac378"
+  },
+  "quality": {
+    "blueprint": [
+      {
+        "difficulty": 2,
+        "family_id": "oop_temperature_range",
+        "kind": "trace",
+        "topic": "oop"
+      },
+      {
+        "difficulty": 4,
+        "family_id": "recursion_palindrome_interval",
+        "kind": "write",
+        "topic": "recursion"
+      },
+      {
+        "difficulty": 3,
+        "family_id": "dicts_reconcile",
+        "kind": "trace",
+        "topic": "dicts"
+      },
+      {
+        "difficulty": 3,
+        "family_id": "exceptions_nonnegative_parse",
+        "kind": "debug",
+        "topic": "exceptions"
+      },
+      {
+        "difficulty": 3,
+        "family_id": "functions_print_return_choice",
+        "kind": "mcq",
+        "topic": "functions"
+      },
+      {
+        "difficulty": 3,
+        "family_id": "files_numeric_stream",
+        "kind": "trace",
+        "topic": "files"
+      }
+    ],
+    "config_hash": "c71e01af844d5600b5909224d4a543a2eff9e19492a8b23db9c2c3f9d9d81325",
+    "coverage": [
+      "functions",
+      "dicts",
+      "recursion",
+      "oop",
+      "files",
+      "exceptions"
+    ],
+    "curriculum_version": 1,
+    "difficulty_distribution": {
+      "1": 0,
+      "2": 1,
+      "3": 4,
+      "4": 1,
+      "5": 0
+    },
+    "novelty_scope": "הימנעות מחזרה מקומית לפי משפחה/דמיון; אינה הוכחה למקוריות בעולם",
+    "originality": "new_authored_families",
+    "review_status": "draft",
+    "source_commit": "9a196e77b7ec8d7c5c7e27365f67c209e222df22"
+  },
+  "schema_version": 1,
+  "title": "אקדמיה · Python ליבה · מבחן תרגול",
+  "variants": [
+    {
+      "estimated_minutes": 105,
+      "label": "A",
+      "questions": [
+        {
+          "alternatives": [
+            "אפשר לאתחל result=value, לעדכן אותו ל־low או ל־high לפי הצורך, ולהחזיר פעם אחת בסוף. אין צורך לשנות שום תכונה של העצם."
+          ],
+          "answer": "14\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "oop",
+            "functions",
+            "conditions",
+            "arithmetic",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 2,
+          "estimated_minutes": 18,
+          "expected_stdout": "14\n",
+          "explanation": "העצם מחזיק את הגבולות, והמתודה מחשבת תוצאה בהתאם להם. אין צורך לעדכן שום תכונה בעת הבדיקה.",
+          "family_id": "oop_temperature_range",
+          "fingerprint": "e06987347e7414ae605912a33a8c957fae942586d677a27d98e9011828b8bb49",
+          "hints": [
+            "שמרו את הגבולות בבנאי.",
+            "טפלו בשני צדי התחום בנפרד.",
+            "שוויון לגבול הוא ערך תקף בתוך התחום."
+          ],
+          "id": "A01",
+          "kind": "trace",
+          "mistakes": [
+            "שינוי low או high כדי להתאים לערך.",
+            "שימוש בשם low בלי self בתוך מתודה."
+          ],
+          "points": 17,
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "points": 7,
+              "weight": 40
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "points": 3,
+              "weight": 20
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "class AllowedRange:\n    def __init__(self, low, high):\n        self.low = low\n        self.high = high\n\n    def clamp(self, value):\n        if value < self.low:\n            return self.low\n        if value > self.high:\n            return self.high\n        return value\n\nallowed = AllowedRange(14, 23)\nresult = allowed.clamp(12)\nprint(result)\n",
+          "starter_code": "class AllowedRange:\n    def __init__(self, low, high):\n        self.low = low\n        self.high = high\n\n    def clamp(self, value):\n        if value < self.low:\n            return self.low\n        if value > self.high:\n            return self.high\n        return value\n\nallowed = AllowedRange(14, 23)\nresult = allowed.clamp(12)\nprint(result)\n",
+          "tests": [
+            {
+              "code": "assert result == 14\nassert allowed.low == 14\nassert allowed.high == 23\n",
+              "name": "example"
+            },
+            {
+              "code": "r = AllowedRange(2, 5)\nassert r.clamp(2) == 2\nassert r.clamp(5) == 5\nassert r.clamp(3) == 3\nassert r.clamp(9) == 5\nassert AllowedRange(4, 4).clamp(0) == 4\n",
+              "name": "boundaries"
+            }
+          ],
+          "title": "תחום מותר כעצם",
+          "topic": "oop",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אם נלמדו לולאות, אפשר להחזיק שני אינדקסים ולעדכנם בתוך while עד שהם נפגשים או עד שנמצא הבדל. הזמן נשאר ליניארי והזיכרון הנוסף קבוע, אך זו אינה תשובה לדרישת הרקורסיה המקורית."
+          ],
+          "answer": "False\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "recursion",
+            "functions",
+            "strings",
+            "conditions",
+            "arithmetic",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 22,
+          "expected_stdout": "False\n",
+          "explanation": "בכל קריאה בודקים את שני הקצוות ומצמצמים את התחום. תנאי הבסיס מופיע לפני הגישה לאינדקסים, ולכן גם טקסט ריק מטופל. הזמן O(n), ומחסנית הקריאות O(n).",
+          "family_id": "recursion_palindrome_interval",
+          "fingerprint": "9a7774d3da58989b9dcd4a2809bf17382e1a8ee72c288fb91bfd3122974d74c4",
+          "hints": [
+            "טווח ריק או תו יחיד כבר סימטריים.",
+            "אי־התאמה בקצוות מאפשרת תשובה מיידית.",
+            "הזיזו את שני הגבולות פנימה."
+          ],
+          "id": "A02",
+          "kind": "write",
+          "mistakes": [
+            "בדיקת text[left] לפני תנאי הבסיס נכשלת בריק.",
+            "חיתוכים בכל קריאה מוסיפים הקצאות שאינן נדרשות."
+          ],
+          "points": 21,
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nכתבו is_mirror(text, left, right) הבודקת רקורסיבית אם המקטע הסגור [left,right] סימטרי. כאשר left>=right התוצאה True. אין ליצור חיתוכים, ואין להשתמש בלולאות. הנתונים הם text='abcda'; בדקו את כל המחרוזת ושמרו והדפיסו result. הטקסט מורכב מתווים פשוטים, והבדיקה רגישה לאותיות.",
+          "rubric": [
+            {
+              "criterion": "הבנת הדרישות והקלט",
+              "points": 4,
+              "weight": 20
+            },
+            {
+              "criterion": "פתרון נכון ונימוק השיטה",
+              "points": 11,
+              "weight": 50
+            },
+            {
+              "criterion": "טיפול במקרי קצה ובדיקות",
+              "points": 4,
+              "weight": 20
+            },
+            {
+              "criterion": "בהירות ושמות משתנים",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def is_mirror(text, left, right):\n    if left >= right:\n        return True\n    if text[left] != text[right]:\n        return False\n    return is_mirror(text, left + 1, right - 1)\n\ntext = 'abcda'\nresult = is_mirror(text, 0, len(text) - 1)\nprint(result)\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "assert result is False\n",
+              "name": "example"
+            },
+            {
+              "code": "assert is_mirror('', 0, -1) is True\nassert is_mirror('x', 0, 0) is True\nassert is_mirror('ab', 0, 1) is False\nassert is_mirror('xabax', 1, 3) is True\n",
+              "name": "boundaries"
+            }
+          ],
+          "title": "בדיקת סימטריה באמצעות גבולות",
+          "topic": "recursion",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לבנות מילון ריק, להעתיק אליו את current בסריקה ראשונה, ואז לצבור incoming בסריקה שנייה. כך התהליך מפורש גם ללא copy."
+          ],
+          "answer": "{'pens': 8, 'pads': 4, 'clips': 6}\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "dicts",
+            "functions",
+            "for",
+            "conditions",
+            "arithmetic",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 18,
+          "expected_stdout": "{'pens': 8, 'pads': 4, 'clips': 6}\n",
+          "explanation": "העתקה מפרידה את מילון התוצאה מהמקור. מוצר קיים מצריך חיבור, ומוצר חדש מצריך הכנסה. הערכים מספריים, ולכן העתקה רדודה מספיקה כאן.",
+          "family_id": "dicts_reconcile",
+          "fingerprint": "59d38b3fbd2fce7a64e7e9f8776c09dcad7beb3bf835dfe4b5d0818db884e6cf",
+          "hints": [
+            "אל תתחילו ב־result = current.",
+            "בדקו אם המפתח כבר קיים.",
+            "בדקו גם שני מילונים ריקים."
+          ],
+          "id": "A03",
+          "kind": "trace",
+          "mistakes": [
+            "update דורסת כמויות במקום לחבר.",
+            "שינוי מילון המקור כאשר החוזה מבטיח תוצאה חדשה."
+          ],
+          "points": 17,
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "points": 7,
+              "weight": 40
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "points": 3,
+              "weight": 20
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def combine_stock(current, incoming):\n    result = current.copy()\n    for product in incoming:\n        if product in result:\n            result[product] = result[product] + incoming[product]\n        else:\n            result[product] = incoming[product]\n    return result\n\ncurrent = {'pens': 6, 'pads': 4}\nincoming = {'pens': 2, 'clips': 6}\nresult = combine_stock(current, incoming)\nprint(result)\n",
+          "starter_code": "def combine_stock(current, incoming):\n    result = current.copy()\n    for product in incoming:\n        if product in result:\n            result[product] = result[product] + incoming[product]\n        else:\n            result[product] = incoming[product]\n    return result\n\ncurrent = {'pens': 6, 'pads': 4}\nincoming = {'pens': 2, 'clips': 6}\nresult = combine_stock(current, incoming)\nprint(result)\n",
+          "tests": [
+            {
+              "code": "assert result == {'pens': 8, 'pads': 4, 'clips': 6}\nassert current == {'pens': 6, 'pads': 4}\nassert incoming == {'pens': 2, 'clips': 6}\nassert result is not current\n",
+              "name": "example"
+            },
+            {
+              "code": "assert combine_stock({}, {}) == {}\nassert combine_stock({'x': 0}, {'x': 2}) == {'x': 2}\nassert combine_stock({}, {'a': 3}) == {'a': 3}\n",
+              "name": "empty_and_overlap"
+            }
+          ],
+          "title": "איחוד כמויות בלי שינוי המקור",
+          "topic": "dicts",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לשים את בדיקת value<0 בענף else של try/except. ענף else רץ רק אם ההמרה הצליחה, ומפריד בין כשל ההמרה לבין בדיקת התחום."
+          ],
+          "answer": "22\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "exceptions",
+            "functions",
+            "strings",
+            "conditions",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 18,
+          "expected_stdout": "22\n",
+          "explanation": "התנאי <=0 דוחה גם אפס, אף שהחוזה מתיר אותו.\n\nההמרה והבדיקה העסקית נפרדות: חריגה מתארת טקסט שאינו מספר שלם, ושליליות היא ערך תקין תחבירית שאינו מותר בחוזה.",
+          "family_id": "exceptions_nonnegative_parse",
+          "fingerprint": "7af433bc841aef2f406cacbe0d35122d95ed29db1160c1e2521e15c3a41b61fd",
+          "hints": [
+            "שימו בתוך try רק את ההמרה שעלולה להיכשל.",
+            "האם מספר שלילי יוצר חריגה ב־int?",
+            "אפס אינו שלילי."
+          ],
+          "id": "A04",
+          "kind": "debug",
+          "mistakes": [
+            "except ללא סוג חריגה מסתיר תקלות אחרות.",
+            "המרת 3.5 דרך float משנה את החוזה שדורש int(text)."
+          ],
+          "points": 17,
+          "prompt": "בתוכנית שלפניכם יש תקלה. מצאו אותה, הסבירו כיצד היא משפיעה ותקנו את הקוד כך שיקיים את הדרישות.\n\nכתבו read_nonnegative(text, fallback). text היא מחרוזת. אם int(text) מצליחה והתוצאה אינה שלילית, החזירו אותה; אחרת החזירו fallback, מספר שלם לא שלילי. טפלו ב־ValueError במפורש. הדפיסו result עבור text='3.5', fallback=22.",
+          "rubric": [
+            {
+              "criterion": "איתור מקור השגיאה",
+              "points": 3,
+              "weight": 20
+            },
+            {
+              "criterion": "הסבר הכשל ודוגמה הממחישה אותו",
+              "points": 4,
+              "weight": 25
+            },
+            {
+              "criterion": "תיקון תקין השומר על החוזה",
+              "points": 7,
+              "weight": 40
+            },
+            {
+              "criterion": "בדיקה שהכשל לא חוזר",
+              "points": 3,
+              "weight": 15
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def read_nonnegative(text, fallback):\n    try:\n        value = int(text)\n    except ValueError:\n        return fallback\n    if value < 0:\n        return fallback\n    return value\n\nresult = read_nonnegative('3.5', 22)\nprint(result)\n",
+          "starter_code": "def read_nonnegative(text, fallback):\n    try:\n        value = int(text)\n    except ValueError:\n        return fallback\n    if value <= 0:\n        return fallback\n    return value\n\nresult = read_nonnegative('3.5', 22)\nprint(result)\n",
+          "tests": [
+            {
+              "code": "assert result == 22\n",
+              "name": "example"
+            },
+            {
+              "code": "assert read_nonnegative('0', 9) == 0\nassert read_nonnegative('-1', 9) == 9\nassert read_nonnegative('4.5', 9) == 9\nassert read_nonnegative(' 7 ', 9) == 7\nassert read_nonnegative('', 9) == 9\n",
+              "name": "edges"
+            }
+          ],
+          "title": "המרה עם ברירת מחדל",
+          "topic": "exceptions",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לבנות שני טורים נפרדים: טור 'פלט למסך' וטור 'ערך מוחזר'. מילוי הטורים לכל קריאה מונע את הערבוב בין print לבין return."
+          ],
+          "answer": "6\nNone",
+          "check_stdout": true,
+          "choices": [
+            "6\n6",
+            "6\nNone",
+            "6",
+            "None\n6"
+          ],
+          "concepts": [
+            "functions",
+            "arithmetic",
+            "variables",
+            "output"
+          ],
+          "correct_choice": 1,
+          "difficulty": 3,
+          "estimated_minutes": 11,
+          "expected_stdout": "6\nNone\n",
+          "explanation": "announce מדפיסה את הסכום, אך אין בה return עם ערך. לכן הקריאה מחזירה None, שנשמר ב־result ומודפס בשורה השנייה.",
+          "family_id": "functions_print_return_choice",
+          "fingerprint": "dc0456a65b3a922eb3e80e65c5c520cd0323bc1b7c45dcd052646a6adf4d3c33",
+          "hints": [
+            "עקבו בנפרד אחרי מה שמופיע על המסך ואחרי מה שחוזר לקורא.",
+            "האם יש return בגוף הפונקציה?",
+            "print עצמה אינה קובעת את ערך החזרה של announce."
+          ],
+          "id": "A05",
+          "kind": "mcq",
+          "mistakes": [
+            "הנחה שמה שהודפס הוא בהכרח ערך החזרה.",
+            "התעלמות מהדפסה שמתרחשת בתוך הפונקציה."
+          ],
+          "points": 11,
+          "prompt": "מהו הפלט המלא של התוכנית? בחרו תשובה אחת והסבירו מהו הערך של result.",
+          "rubric": [
+            {
+              "criterion": "בחירת התשובה הנכונה",
+              "points": 4,
+              "weight": 40
+            },
+            {
+              "criterion": "הנמקה התואמת את התנהגות הקוד",
+              "points": 6,
+              "weight": 50
+            },
+            {
+              "criterion": "בהירות ההסבר",
+              "points": 1,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def announce(number):\n    print(number + 3)\n\nresult = announce(3)\nprint(result)\n",
+          "starter_code": "def announce(number):\n    print(number + 3)\n\nresult = announce(3)\nprint(result)\n",
+          "tests": [
+            {
+              "code": "assert result is None\n",
+              "name": "return_value"
+            }
+          ],
+          "title": "הדפסה לעומת ערך מוחזר",
+          "topic": "functions",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לקרוא את כל הטקסט, לפצל לשורות באמצעות splitlines ולסכום לאחר ניקוי. הדבר פשוט לקובץ קטן, אך דורש זיכרון לכל התוכן במקום מעבר שורה־שורה."
+          ],
+          "answer": "17\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "files",
+            "modules",
+            "functions",
+            "strings",
+            "for",
+            "conditions",
+            "arithmetic",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 18,
+          "expected_stdout": "17\n",
+          "explanation": "StringIO מממש ממשק קריאה דומה לקובץ בלי תלות בדיסק. strip מסירה רווחים וירידת שורה לפני בדיקת הריק וההמרה.",
+          "family_id": "files_numeric_stream",
+          "fingerprint": "0bc58d7e74acacabdccfbc85165d55072b135ffdbe6cf5e16781f895800d0ed7",
+          "hints": [
+            "כל איטרציה מחזירה שורה כולל אפשרות לירידת שורה.",
+            "בדקו ריק לפני int.",
+            "מי שיצר את המשאב אחראי על מחזור חייו."
+          ],
+          "id": "A06",
+          "kind": "trace",
+          "mistakes": [
+            "int על שורה ריקה מעלה ValueError.",
+            "סגירת משאב של הקורא בלי שהחוזה מתיר זאת."
+          ],
+          "points": 17,
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "points": 7,
+              "weight": 40
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "points": 5,
+              "weight": 30
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "points": 3,
+              "weight": 20
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "import io\n\ndef sum_stream(stream):\n    total = 0\n    for line in stream:\n        cleaned = line.strip()\n        if cleaned != \"\":\n            total = total + int(cleaned)\n    return total\n\nstream = io.StringIO('2\\n\\n 6 \\n9\\n')\nresult = sum_stream(stream)\nprint(result)\n",
+          "starter_code": "import io\n\ndef sum_stream(stream):\n    total = 0\n    for line in stream:\n        cleaned = line.strip()\n        if cleaned != \"\":\n            total = total + int(cleaned)\n    return total\n\nstream = io.StringIO('2\\n\\n 6 \\n9\\n')\nresult = sum_stream(stream)\nprint(result)\n",
+          "tests": [
+            {
+              "code": "assert result == 17\nassert stream.closed is False\n",
+              "name": "example"
+            },
+            {
+              "code": "assert sum_stream(io.StringIO('')) == 0\nassert sum_stream(io.StringIO(' ' + chr(10) + chr(9))) == 0\nassert sum_stream(io.StringIO('-2' + chr(10) + '3')) == 1\n",
+              "name": "empty_and_negative"
+            }
+          ],
+          "title": "סכימת קובץ טקסט בזיכרון",
+          "topic": "files",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "דירוגי קושי וזמני פתרון הם הערכות הוראה; יש להתאים לכיתה לפני חלוקה"
+  ]
+}

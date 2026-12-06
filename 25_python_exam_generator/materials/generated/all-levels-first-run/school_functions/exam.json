@@ -1,0 +1,460 @@
+{
+  "config": {
+    "avoid_history": false,
+    "blocked_constructs": [
+      "break",
+      "continue",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "global",
+      "nonlocal",
+      "imports",
+      "with",
+      "decorators",
+      "advanced_arguments"
+    ],
+    "context": "",
+    "difficulty_max": 5,
+    "difficulty_min": 1,
+    "duration_minutes": 90,
+    "kinds": [
+      "write",
+      "trace",
+      "debug",
+      "complete",
+      "explain",
+      "improve",
+      "mcq",
+      "project"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for",
+      "lists",
+      "nested_loops",
+      "matrices",
+      "functions",
+      "recursion",
+      "mutability"
+    ],
+    "max_loop_depth": 3,
+    "profile": "school_functions",
+    "provider": "local",
+    "question_count": 4,
+    "seed": "github-native-initial-2026-12-07:school_functions",
+    "title": "תיכון · פעולות ורקורסיה · מבחן תרגול",
+    "topics": [
+      "functions",
+      "recursion",
+      "mutability"
+    ],
+    "total_points": 100,
+    "variants": 1
+  },
+  "created_at": "2026-12-06T22:55:52.250960+00:00",
+  "id": "ebb9d064ce3c4efc148ae11a",
+  "provenance": {
+    "kind": "github_generation",
+    "method": "local",
+    "request_id": "all-levels-first-run",
+    "run_id": "47713040798",
+    "source_commit": "ecdf1d3e84188aa58ffd9544da78112d86aac378"
+  },
+  "quality": {
+    "blueprint": [
+      {
+        "difficulty": 4,
+        "family_id": "recursion_palindrome_interval",
+        "kind": "write",
+        "topic": "recursion"
+      },
+      {
+        "difficulty": 3,
+        "family_id": "mutability_parameter_effect",
+        "kind": "explain",
+        "topic": "mutability"
+      },
+      {
+        "difficulty": 3,
+        "family_id": "recursion_step_routes",
+        "kind": "trace",
+        "topic": "recursion"
+      },
+      {
+        "difficulty": 2,
+        "family_id": "functions_capped_transfer",
+        "kind": "debug",
+        "topic": "functions"
+      }
+    ],
+    "config_hash": "db2100840a4efbf662974e900d5f2489f2d6db82f41670fbd2785fcb0e856105",
+    "coverage": [
+      "functions",
+      "recursion",
+      "mutability"
+    ],
+    "curriculum_version": 1,
+    "difficulty_distribution": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 1,
+      "5": 0
+    },
+    "novelty_scope": "הימנעות מחזרה מקומית לפי משפחה/דמיון; אינה הוכחה למקוריות בעולם",
+    "originality": "new_authored_families",
+    "review_status": "draft",
+    "source_commit": "9a196e77b7ec8d7c5c7e27365f67c209e222df22"
+  },
+  "schema_version": 1,
+  "title": "תיכון · פעולות ורקורסיה · מבחן תרגול",
+  "variants": [
+    {
+      "estimated_minutes": 71,
+      "label": "A",
+      "questions": [
+        {
+          "alternatives": [
+            "אם נלמדו לולאות, אפשר להחזיק שני אינדקסים ולעדכנם בתוך while עד שהם נפגשים או עד שנמצא הבדל. הזמן נשאר ליניארי והזיכרון הנוסף קבוע, אך זו אינה תשובה לדרישת הרקורסיה המקורית."
+          ],
+          "answer": "False\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "recursion",
+            "functions",
+            "strings",
+            "conditions",
+            "arithmetic",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 22,
+          "expected_stdout": "False\n",
+          "explanation": "בכל קריאה בודקים את שני הקצוות ומצמצמים את התחום. תנאי הבסיס מופיע לפני הגישה לאינדקסים, ולכן גם טקסט ריק מטופל. הזמן O(n), ומחסנית הקריאות O(n).",
+          "family_id": "recursion_palindrome_interval",
+          "fingerprint": "9a7774d3da58989b9dcd4a2809bf17382e1a8ee72c288fb91bfd3122974d74c4",
+          "hints": [
+            "טווח ריק או תו יחיד כבר סימטריים.",
+            "אי־התאמה בקצוות מאפשרת תשובה מיידית.",
+            "הזיזו את שני הגבולות פנימה."
+          ],
+          "id": "A01",
+          "kind": "write",
+          "mistakes": [
+            "בדיקת text[left] לפני תנאי הבסיס נכשלת בריק.",
+            "חיתוכים בכל קריאה מוסיפים הקצאות שאינן נדרשות."
+          ],
+          "points": 31,
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nכתבו is_mirror(text, left, right) הבודקת רקורסיבית אם המקטע הסגור [left,right] סימטרי. כאשר left>=right התוצאה True. אין ליצור חיתוכים, ואין להשתמש בלולאות. הנתונים הם text='abcda'; בדקו את כל המחרוזת ושמרו והדפיסו result. הטקסט מורכב מתווים פשוטים, והבדיקה רגישה לאותיות.",
+          "rubric": [
+            {
+              "criterion": "הבנת הדרישות והקלט",
+              "points": 6,
+              "weight": 20
+            },
+            {
+              "criterion": "פתרון נכון ונימוק השיטה",
+              "points": 16,
+              "weight": 50
+            },
+            {
+              "criterion": "טיפול במקרי קצה ובדיקות",
+              "points": 6,
+              "weight": 20
+            },
+            {
+              "criterion": "בהירות ושמות משתנים",
+              "points": 3,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def is_mirror(text, left, right):\n    if left >= right:\n        return True\n    if text[left] != text[right]:\n        return False\n    return is_mirror(text, left + 1, right - 1)\n\ntext = 'abcda'\nresult = is_mirror(text, 0, len(text) - 1)\nprint(result)\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "assert result is False\n",
+              "name": "example"
+            },
+            {
+              "code": "assert is_mirror('', 0, -1) is True\nassert is_mirror('x', 0, 0) is True\nassert is_mirror('ab', 0, 1) is False\nassert is_mirror('xabax', 1, 3) is True\n",
+              "name": "boundaries"
+            }
+          ],
+          "title": "בדיקת סימטריה באמצעות גבולות",
+          "topic": "recursion",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר להמחיש עם שתי הפניות לאותה רשימה בתחילת הקריאה, ואז לפצל את ההפניה המקומית לאחר ההשמה. תרשים העצמים מסביר את ההבדל בין mutation לבין rebinding."
+          ],
+          "answer": "original היא [6, 10], returned היא [0], והן שני אובייקטים שונים. append שינתה את האובייקט המשותף; ההשמה שינתה רק את ההפניה המקומית values.",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "mutability",
+            "functions",
+            "lists",
+            "variables",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 15,
+          "expected_stdout": "[6, 10]\n[0]\n",
+          "explanation": "הפרמטר values מתחיל כהפניה לאותה רשימה כמו original. פעולה המשנה את הרשימה נראית מכל ההפניות. השמה לשם values בוחרת אובייקט חדש עבור השם המקומי בלבד.",
+          "family_id": "mutability_parameter_effect",
+          "fingerprint": "f0b51052aeb8e52273a5519b89590a761b5d889967af9983e9988e396f243acb",
+          "hints": [
+            "סמנו מהו האובייקט שאליו כל שם מפנה בכניסה.",
+            "append אינה יוצרת כאן רשימה חדשה.",
+            "ההשמה השנייה מחליפה את ההפניה המקומית בלבד."
+          ],
+          "id": "A02",
+          "kind": "explain",
+          "mistakes": [
+            "תיאור ההתנהגות כ'העברה לפי הפניה' בלי להבחין בין השמה לשם לשינוי אובייקט.",
+            "הנחה ש־return משנה בעצמו את רשימת הקורא."
+          ],
+          "points": 21,
+          "prompt": "הסבירו מדוע append משנה את original אצל הקורא, אך ההשמה values = [0] אינה מחליפה אותה. ציינו את תוכן original ואת returned בסיום, והאם הן אותו אובייקט. יש להבחין בין שינוי רשימה לבין קישור שם מקומי.",
+          "rubric": [
+            {
+              "criterion": "נימוק סיבתי מדויק",
+              "points": 11,
+              "weight": 50
+            },
+            {
+              "criterion": "הנחות ומקרי קצה",
+              "points": 4,
+              "weight": 20
+            },
+            {
+              "criterion": "שימוש נכון במושגים",
+              "points": 4,
+              "weight": 20
+            },
+            {
+              "criterion": "הצגה בהירה",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def revise(values):\n    values.append(10)\n    values = [0]\n    return values\n\noriginal = [6]\nreturned = revise(original)\nprint(original)\nprint(returned)\n",
+          "starter_code": "def revise(values):\n    values.append(10)\n    values = [0]\n    return values\n\noriginal = [6]\nreturned = revise(original)\nprint(original)\nprint(returned)\n",
+          "tests": [
+            {
+              "code": "assert original == [6, 10]\nassert returned == [0]\nassert original is not returned\n",
+              "name": "objects"
+            }
+          ],
+          "title": "שינוי אובייקט לעומת קישור מקומי",
+          "topic": "mutability",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אם נלמדו רשימות ולולאות, אפשר לחשב טבלת תוצאות מהמרחק 0 כלפי מעלה וכך להימנע מעבודה חוזרת."
+          ],
+          "answer": "2\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "recursion",
+            "functions",
+            "conditions",
+            "arithmetic",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 20,
+          "expected_stdout": "2\n",
+          "explanation": "כל מסלול מתחיל ב־2 או ב־3. אלה קבוצות זרות, ולכן מחברים את מספרי המסלולים שנותרו לאחר בחירת הצעד הראשון. זו רקורסיה נאיבית עם עבודה חוזרת, לא פתרון יעיל למרחקים גדולים.",
+          "family_id": "recursion_step_routes",
+          "fingerprint": "5d4e32160b9198a061b61290b3076f4ad26d2c42ce93ae9be1cb7033fcc617ab",
+          "hints": [
+            "מתי המרחק הושלם בדיוק?",
+            "מה משמעות מרחק שנותר שלילי?",
+            "פצלו לפי הצעד הראשון, לא לפי מיקום הצעד האחרון ברשימה."
+          ],
+          "id": "A03",
+          "kind": "trace",
+          "mistakes": [
+            "החזרת 0 עבור distance=0 מוחקת את כל המסלולים התקפים.",
+            "הנחה שהרקורסיה ליניארית למרות שני ענפים."
+          ],
+          "points": 28,
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "points": 11,
+              "weight": 40
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "points": 8,
+              "weight": 30
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "points": 6,
+              "weight": 20
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "points": 3,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def count_routes(distance):\n    if distance == 0:\n        return 1\n    if distance < 0:\n        return 0\n    return count_routes(distance - 2) + count_routes(distance - 3)\n\nresult = count_routes(6)\nprint(result)\n",
+          "starter_code": "def count_routes(distance):\n    if distance == 0:\n        return 1\n    if distance < 0:\n        return 0\n    return count_routes(distance - 2) + count_routes(distance - 3)\n\nresult = count_routes(6)\nprint(result)\n",
+          "tests": [
+            {
+              "code": "assert result == 2\n",
+              "name": "example"
+            },
+            {
+              "code": "assert count_routes(0) == 1\nassert count_routes(-1) == 0\nassert count_routes(1) == 0\nassert count_routes(2) == 1\nassert count_routes(5) == 2\nassert count_routes(6) == 2\n",
+              "name": "bases"
+            }
+          ],
+          "title": "מסלולים בצעדים של שתיים ושלוש",
+          "topic": "recursion",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר להתחיל בתוצאה 0, לעדכן אותה רק אם שני הפרמטרים אינם שליליים, ולהשתמש ב־return יחיד בסוף. הענפים צריכים עדיין להבחין בין בקשה בתוך היתרה לבקשה גדולה ממנה."
+          ],
+          "answer": "12\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "functions",
+            "conditions",
+            "arithmetic",
+            "variables",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 2,
+          "estimated_minutes": 14,
+          "expected_stdout": "12\n",
+          "explanation": "כאשר הבקשה גדולה מהיתרה, החזרת requested מאפשרת חריגה מהמסגרת.\n\nבודקים קלט שלילי תחילה, ואז מבחינים בין בקשה שנכנסת ביתרה לבין בקשה שחייבים להגביל.",
+          "family_id": "functions_capped_transfer",
+          "fingerprint": "82862b4ce3815ddbc4d8e4e1694c3867aeca4747ec411fed7f88afcb78793c43",
+          "hints": [
+            "הפרידו את מקרה הקלט השלילי.",
+            "מה מחזירים כאשר הבקשה קטנה מהיתרה?",
+            "return מחזיר ערך לקורא; print אינו תחליף."
+          ],
+          "id": "A04",
+          "kind": "debug",
+          "mistakes": [
+            "הדפסת התוצאה במקום החזרתה.",
+            "טיפול בשוויון כאילו הבקשה אינה מותרת."
+          ],
+          "points": 20,
+          "prompt": "בתוכנית שלפניכם יש תקלה. מצאו אותה, הסבירו כיצד היא משפיעה ותקנו את הקוד כך שיקיים את הדרישות.\n\nכתבו approved_amount(requested, remaining) שמחזירה את הכמות המרבית שאפשר לאשר מתוך הבקשה בלי לעבור את היתרה. אם אחד הפרמטרים שלילי, החזירו 0. אין להדפיס מתוך הפונקציה. לאחר ההגדרה שמרו ב־result את הקריאה עם 12, 15 והדפיסו result.",
+          "rubric": [
+            {
+              "criterion": "איתור מקור השגיאה",
+              "points": 4,
+              "weight": 20
+            },
+            {
+              "criterion": "הסבר הכשל ודוגמה הממחישה אותו",
+              "points": 5,
+              "weight": 25
+            },
+            {
+              "criterion": "תיקון תקין השומר על החוזה",
+              "points": 8,
+              "weight": 40
+            },
+            {
+              "criterion": "בדיקה שהכשל לא חוזר",
+              "points": 3,
+              "weight": 15
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def approved_amount(requested, remaining):\n    if requested < 0 or remaining < 0:\n        return 0\n    if requested <= remaining:\n        return requested\n    return remaining\n\nresult = approved_amount(12, 15)\nprint(result)\n",
+          "starter_code": "def approved_amount(requested, remaining):\n    if requested < 0 or remaining < 0:\n        return 0\n    if requested <= remaining:\n        return requested\n    return requested\n\nresult = approved_amount(12, 15)\nprint(result)\n",
+          "tests": [
+            {
+              "code": "assert result == 12\nassert approved_amount(6, 10) == 6\n",
+              "name": "ordinary"
+            },
+            {
+              "code": "assert approved_amount(10, 10) == 10\nassert approved_amount(0, 5) == 0\nassert approved_amount(5, 0) == 0\nassert approved_amount(-1, 7) == 0\nassert approved_amount(2, -3) == 0\n",
+              "name": "boundaries"
+            }
+          ],
+          "title": "כמות מאושרת במסגרת יתרה",
+          "topic": "functions",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "דירוגי קושי וזמני פתרון הם הערכות הוראה; יש להתאים לכיתה לפני חלוקה"
+  ]
+}

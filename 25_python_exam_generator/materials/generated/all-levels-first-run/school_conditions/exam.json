@@ -1,0 +1,433 @@
+{
+  "config": {
+    "avoid_history": false,
+    "blocked_constructs": [
+      "break",
+      "continue",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "global",
+      "nonlocal",
+      "imports",
+      "with",
+      "decorators",
+      "advanced_arguments"
+    ],
+    "context": "",
+    "difficulty_max": 5,
+    "difficulty_min": 1,
+    "duration_minutes": 60,
+    "kinds": [
+      "write",
+      "trace",
+      "debug",
+      "complete",
+      "explain",
+      "improve",
+      "mcq",
+      "project"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions"
+    ],
+    "max_loop_depth": 0,
+    "profile": "school_conditions",
+    "provider": "local",
+    "question_count": 4,
+    "seed": "github-native-initial-2026-12-07:school_conditions",
+    "title": "תיכון · תנאים וקבלת החלטות · מבחן תרגול",
+    "topics": [
+      "conditions",
+      "input",
+      "arithmetic"
+    ],
+    "total_points": 100,
+    "variants": 1
+  },
+  "created_at": "2026-12-06T22:55:52.088935+00:00",
+  "id": "8499ac12d48ebeac2b452de1",
+  "provenance": {
+    "kind": "github_generation",
+    "method": "local",
+    "request_id": "all-levels-first-run",
+    "run_id": "47713040798",
+    "source_commit": "ecdf1d3e84188aa58ffd9544da78112d86aac378"
+  },
+  "quality": {
+    "blueprint": [
+      {
+        "difficulty": 3,
+        "family_id": "conditions_overlap",
+        "kind": "debug",
+        "topic": "conditions"
+      },
+      {
+        "difficulty": 1,
+        "family_id": "input_measurements",
+        "kind": "write",
+        "topic": "input"
+      },
+      {
+        "difficulty": 4,
+        "family_id": "conditions_exactly_one",
+        "kind": "trace",
+        "topic": "conditions"
+      },
+      {
+        "difficulty": 2,
+        "family_id": "arithmetic_crates",
+        "kind": "complete",
+        "topic": "arithmetic"
+      }
+    ],
+    "config_hash": "b8f826d1cd772061dd5c008ab6731ac2c5485ffd77758d504182e32e0c7e0b5d",
+    "coverage": [
+      "conditions",
+      "input",
+      "arithmetic"
+    ],
+    "curriculum_version": 1,
+    "difficulty_distribution": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 0
+    },
+    "novelty_scope": "הימנעות מחזרה מקומית לפי משפחה/דמיון; אינה הוכחה למקוריות בעולם",
+    "originality": "new_authored_families",
+    "review_status": "draft",
+    "source_commit": "9a196e77b7ec8d7c5c7e27365f67c209e222df22"
+  },
+  "schema_version": 1,
+  "title": "תיכון · תנאים וקבלת החלטות · מבחן תרגול",
+  "variants": [
+    {
+      "estimated_minutes": 42,
+      "label": "A",
+      "questions": [
+        {
+          "alternatives": [
+            "אפשר להתחיל בבדיקת היעדר חפיפה: end_a<=start_b או end_b<=start_a נותנים 0. רק במקרה האחר בוחרים בתנאים את ההתחלה המאוחרת והסיום המוקדם."
+          ],
+          "answer": "1\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "conditions",
+            "variables",
+            "arithmetic",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 12,
+          "expected_stdout": "1\n",
+          "explanation": "לחלונות נפרדים right-left שלילי. חישוב ללא התנאי אינו מייצג משך זמן תקף.\n\nהחלק המשותף מתחיל במאוחר מבין זמני ההתחלה ומסתיים במוקדם מבין זמני הסיום. משך שלילי מומר לאפס.",
+          "family_id": "conditions_overlap",
+          "fingerprint": "a018c2978639403497ad2940e07b4f25491482f35c3d439a20d192ecc051d65b",
+          "hints": [
+            "מתי שני החדרים כבר התחילו להיות תפוסים?",
+            "מתי אחד מהם כבר התפנה?",
+            "בדקו אם הסיום נמצא אחרי ההתחלה המשותפת."
+          ],
+          "id": "A01",
+          "kind": "debug",
+          "mistakes": [
+            "ספירת שעה נוספת עבור קצה ימני שאינו כלול.",
+            "הנחה שהחלון הראשון תמיד מתחיל מוקדם יותר."
+          ],
+          "points": 29,
+          "prompt": "בתוכנית שלפניכם יש תקלה. מצאו אותה, הסבירו כיצד היא משפיעה ותקנו את הקוד כך שיקיים את הדרישות.\n\nשני חדרים תפוסים בחלונות הזמן [1,4) ו־[3,7). חשבו overlap, משך הזמן שבו שניהם תפוסים. קצה ימני אינו כלול; אם החלונות רק נוגעים או נפרדים, התוצאה 0. אין להשתמש ב־min או max.",
+          "rubric": [
+            {
+              "criterion": "איתור מקור השגיאה",
+              "points": 6,
+              "weight": 20
+            },
+            {
+              "criterion": "הסבר הכשל ודוגמה הממחישה אותו",
+              "points": 7,
+              "weight": 25
+            },
+            {
+              "criterion": "תיקון תקין השומר על החוזה",
+              "points": 12,
+              "weight": 40
+            },
+            {
+              "criterion": "בדיקה שהכשל לא חוזר",
+              "points": 4,
+              "weight": 15
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "start_a = 1\nend_a = 4\nstart_b = 3\nend_b = 7\nleft = start_a\nif start_b > left:\n    left = start_b\nright = end_a\nif end_b < right:\n    right = end_b\noverlap = 0\nif right > left:\n    overlap = right - left\nprint(overlap)\n",
+          "starter_code": "start_a = 1\nend_a = 4\nstart_b = 3\nend_b = 7\nleft = start_a\nif start_b > left:\n    left = start_b\nright = end_a\nif end_b < right:\n    right = end_b\noverlap = 0\noverlap = right - left\nprint(overlap)\n",
+          "tests": [
+            {
+              "code": "assert overlap == 1\nassert overlap >= 0\n",
+              "name": "overlap"
+            }
+          ],
+          "title": "משך שימוש משותף",
+          "topic": "conditions",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לקלוט תחילה שתי מחרוזות בשם first_text ו־second_text, ורק בשלב חישוב difference להמיר כל אחת ב־int. כך שלב הקלט נפרד מההמרה."
+          ],
+          "answer": "17\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "input",
+            "variables",
+            "arithmetic",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 1,
+          "estimated_minutes": 7,
+          "expected_stdout": "17\n",
+          "explanation": "input מחזירה טקסט. int ממירה כל שורה למספר לפני החיסור.",
+          "family_id": "input_measurements",
+          "fingerprint": "cf041bced55ffae2dafea57e246bb59188cc6ffa878e2daede34eea1720db4e7",
+          "hints": [
+            "נדרשות שתי קריאות input.",
+            "המירו כל ערך למספר שלם.",
+            "הקפידו על סדר החיסור."
+          ],
+          "id": "A02",
+          "kind": "write",
+          "mistakes": [
+            "חיסור מחרוזות ללא המרה.",
+            "הוספת הודעות לקלט משנה את הפלט המבוקש."
+          ],
+          "points": 17,
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nקלטו שני מספרים שלמים, כל אחד בשורה נפרדת, ללא הודעות הנחיה. שמרו ב־difference את המספר השני פחות הראשון והדפיסו אותו. קלט הדוגמה הוא 34 ולאחריו 51.",
+          "rubric": [
+            {
+              "criterion": "הבנת הדרישות והקלט",
+              "points": 3,
+              "weight": 20
+            },
+            {
+              "criterion": "פתרון נכון ונימוק השיטה",
+              "points": 9,
+              "weight": 50
+            },
+            {
+              "criterion": "טיפול במקרי קצה ובדיקות",
+              "points": 3,
+              "weight": 20
+            },
+            {
+              "criterion": "בהירות ושמות משתנים",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "34\n51\n",
+          "solution_code": "first = int(input())\nsecond = int(input())\ndifference = second - first\nprint(difference)\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "assert difference == 17\n",
+              "name": "difference"
+            }
+          ],
+          "title": "הפרש בין שתי מדידות",
+          "topic": "input",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לפצל בתנאים מקוננים לפי manager: אם הוא True, שני האחרים חייבים להיות False; אחרת יש לבחור בדיוק אחד מבין tutor ו־coordinator."
+          ],
+          "answer": "False\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "conditions",
+            "variables",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 15,
+          "expected_stdout": "False\n",
+          "explanation": "מפרטים שלושה מצבים זרים: כל פעם דגל אחר הוא היחיד שדולק. חיבור המצבים ב־or מכסה בדיוק אישור יחיד.",
+          "family_id": "conditions_exactly_one",
+          "fingerprint": "26e5cd4867e026ef0ef46aeb1d75f8a51cfe25db68fb1f6bed71291051a02b23",
+          "hints": [
+            "פרטו איזה דגל יכול להיות היחיד.",
+            "בכל מצב שני הדגלים האחרים חייבים להיות False.",
+            "חברו את שלושת המצבים ב־or."
+          ],
+          "id": "A03",
+          "kind": "trace",
+          "mistakes": [
+            "or פשוט בודק לפחות דגל אחד, לא בדיוק אחד.",
+            "שרשרת השוואות אינה XOR של שלושה ערכים."
+          ],
+          "points": 35,
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "points": 14,
+              "weight": 40
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "points": 11,
+              "weight": 30
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "points": 7,
+              "weight": 20
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "points": 3,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "manager = True\ntutor = True\ncoordinator = True\nallowed = (manager and not tutor and not coordinator) or (tutor and not manager and not coordinator) or (coordinator and not manager and not tutor)\nprint(allowed)\n",
+          "starter_code": "manager = True\ntutor = True\ncoordinator = True\nallowed = (manager and not tutor and not coordinator) or (tutor and not manager and not coordinator) or (coordinator and not manager and not tutor)\nprint(allowed)\n",
+          "tests": [
+            {
+              "code": "assert allowed is False\n",
+              "name": "exactly_one"
+            }
+          ],
+          "title": "אישור יחיד מתוך שלושה",
+          "topic": "conditions",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "עבור items לא שלילי ו־capacity חיובי, הביטוי -(-items // capacity) נותן אותה תקרה באמצעות עיגול החלוקה השלמה של מספר שלילי כלפי מטה."
+          ],
+          "answer": "17\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "arithmetic",
+            "variables",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 2,
+          "estimated_minutes": 8,
+          "expected_stdout": "17\n",
+          "explanation": "הוספת capacity-1 לפני חלוקה שלמה מעגלת כל מנה חיובית כלפי מעלה ומשאירה 0 עבור אפס פריטים.",
+          "family_id": "arithmetic_crates",
+          "fingerprint": "aee30990a7bd6ed64f07bb7efc5c054afcc61c9c1fbc91ccdb2a55b3ad4b2a6f",
+          "hints": [
+            "חלקו תחילה למארזים שלמים.",
+            "צריך מקום גם לשארית שאינה אפס.",
+            "בדקו את הביטוי (items + capacity - 1) // capacity במקרי חלוקה מדויקת."
+          ],
+          "id": "A04",
+          "kind": "complete",
+          "mistakes": [
+            "הוספת מארז אחד גם כשאין שארית.",
+            "שימוש ב־/ מחזיר מספר שאינו מספר המארזים השלם."
+          ],
+          "points": 19,
+          "prompt": "השלימו את המקומות המסומנים ב־... כך שהתוכנית תקיים את הדרישות.\n\nיש 65 פריטים. בכל מארז מקום ל־4 פריטים. חשבו במשתנה crates את מספר המארזים המזערי והדפיסו אותו. הנוסחה צריכה לעבוד גם עבור אפס פריטים, ללא if וללא שימוש בספריות; capacity חיובי.",
+          "rubric": [
+            {
+              "criterion": "השלמות נכונות לכל המקומות החסרים",
+              "points": 9,
+              "weight": 50
+            },
+            {
+              "criterion": "שילוב ההשלמות בזרימת התוכנית",
+              "points": 5,
+              "weight": 25
+            },
+            {
+              "criterion": "טיפול בגבולות ובמקרי קצה",
+              "points": 3,
+              "weight": 15
+            },
+            {
+              "criterion": "הסבר תפקיד ההשלמות",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "items = 65\ncapacity = 4\ncrates = (items + capacity - 1) // capacity\nprint(crates)\n",
+          "starter_code": "items = 65\ncapacity = 4\ncrates = ...\nprint(crates)\n",
+          "tests": [
+            {
+              "code": "assert crates == 17\nassert (4 + 4 - 1) // 4 == 1\nassert (0 + 4 - 1) // 4 == 0\n",
+              "name": "crates"
+            }
+          ],
+          "title": "מארזים ללא תנאי",
+          "topic": "arithmetic",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "דירוגי קושי וזמני פתרון הם הערכות הוראה; יש להתאים לכיתה לפני חלוקה"
+  ]
+}

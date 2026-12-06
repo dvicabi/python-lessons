@@ -1,0 +1,449 @@
+{
+  "config": {
+    "avoid_history": false,
+    "blocked_constructs": [
+      "break",
+      "continue",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "global",
+      "nonlocal",
+      "imports",
+      "with",
+      "decorators",
+      "advanced_arguments"
+    ],
+    "context": "",
+    "difficulty_max": 5,
+    "difficulty_min": 1,
+    "duration_minutes": 75,
+    "kinds": [
+      "write",
+      "trace",
+      "debug",
+      "complete",
+      "explain",
+      "improve",
+      "mcq",
+      "project"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for",
+      "lists",
+      "nested_loops",
+      "matrices"
+    ],
+    "max_loop_depth": 3,
+    "profile": "school_lists",
+    "provider": "local",
+    "question_count": 4,
+    "seed": "github-native-initial-2026-12-07:school_lists",
+    "title": "תיכון · רשימות ומטריצות · מבחן תרגול",
+    "topics": [
+      "lists",
+      "matrices",
+      "nested_loops"
+    ],
+    "total_points": 100,
+    "variants": 1
+  },
+  "created_at": "2026-12-06T22:55:52.199600+00:00",
+  "id": "5ea8dd70580144779d80196a",
+  "provenance": {
+    "kind": "github_generation",
+    "method": "local",
+    "request_id": "all-levels-first-run",
+    "run_id": "47713040798",
+    "source_commit": "ecdf1d3e84188aa58ffd9544da78112d86aac378"
+  },
+  "quality": {
+    "blueprint": [
+      {
+        "difficulty": 4,
+        "family_id": "nested_triangle_signal",
+        "kind": "write",
+        "topic": "nested_loops"
+      },
+      {
+        "difficulty": 3,
+        "family_id": "lists_partition_copy",
+        "kind": "complete",
+        "topic": "lists"
+      },
+      {
+        "difficulty": 3,
+        "family_id": "matrices_row_spread",
+        "kind": "trace",
+        "topic": "matrices"
+      },
+      {
+        "difficulty": 3,
+        "family_id": "lists_crossings",
+        "kind": "write",
+        "topic": "lists"
+      }
+    ],
+    "config_hash": "ba4a3a8d46d1e1b59bbf1a4940cdd71ec319d4744bece0065629a47cb318a66e",
+    "coverage": [
+      "lists",
+      "matrices",
+      "nested_loops"
+    ],
+    "curriculum_version": 1,
+    "difficulty_distribution": {
+      "1": 0,
+      "2": 0,
+      "3": 3,
+      "4": 1,
+      "5": 0
+    },
+    "novelty_scope": "הימנעות מחזרה מקומית לפי משפחה/דמיון; אינה הוכחה למקוריות בעולם",
+    "originality": "new_authored_families",
+    "review_status": "draft",
+    "source_commit": "9a196e77b7ec8d7c5c7e27365f67c209e222df22"
+  },
+  "schema_version": 1,
+  "title": "תיכון · רשימות ומטריצות · מבחן תרגול",
+  "variants": [
+    {
+      "estimated_minutes": 63,
+      "label": "A",
+      "questions": [
+        {
+          "alternatives": [
+            "אפשר לבחור בלולאה הפנימית רק עמודות באותה זוגיות של row, בקפיצות של 2. כך נמנעים מבדיקת הזוגיות בכל תא; יש לקבוע בנפרד את העמודה הראשונה לכל שורה."
+          ],
+          "answer": "10\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "nested_loops",
+            "for",
+            "conditions",
+            "arithmetic",
+            "variables",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 17,
+          "expected_stdout": "10\n",
+          "explanation": "גבול הלולאה הפנימית תלוי בשורה. הצבירה נעשית רק לאחר סינון בזוגיות סכום האינדקסים.",
+          "family_id": "nested_triangle_signal",
+          "fingerprint": "80d8564225b1144fcf56a3ce87cd5b896847c33b0aacd8e1c7e73d57e189bb4b",
+          "hints": [
+            "כתבו תחילה את תחום row.",
+            "מספר העמודות בכל שורה משתנה.",
+            "אל תחליפו בין זוגיות סכום לזוגיות הפרש בלי לבדוק את המשמעות."
+          ],
+          "id": "A01",
+          "kind": "write",
+          "mistakes": [
+            "לולאה פנימית קבועה עד size משנה את אזור הסריקה.",
+            "הדפסה בתוך הלולאה מוסיפה פלט ביניים."
+          ],
+          "points": 27,
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nעבור row מ־1 עד 5, עברו על column מ־1 עד row. רק כאשר row+column זוגי, הוסיפו ל־signal את row-column. אין להשתמש ברשימות. הדפיסו signal לאחר סיום כל הלולאות.",
+          "rubric": [
+            {
+              "criterion": "הבנת הדרישות והקלט",
+              "points": 5,
+              "weight": 20
+            },
+            {
+              "criterion": "פתרון נכון ונימוק השיטה",
+              "points": 14,
+              "weight": 50
+            },
+            {
+              "criterion": "טיפול במקרי קצה ובדיקות",
+              "points": 5,
+              "weight": 20
+            },
+            {
+              "criterion": "בהירות ושמות משתנים",
+              "points": 3,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "size = 5\nsignal = 0\nfor row in range(1, size + 1):\n    for column in range(1, row + 1):\n        if (row + column) % 2 == 0:\n            signal = signal + row - column\nprint(signal)\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "assert signal == 10\n",
+              "name": "triangular_signal"
+            }
+          ],
+          "title": "צבירה במשולש אינדקסים",
+          "topic": "nested_loops",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר בסריקה אחת לבנות negatives ו־others, ואז לחבר את שתי הרשימות. זו עדיין חלוקה יציבה ובזמן ליניארי, עם שתי רשימות עזר במקום שתי סריקות."
+          ],
+          "answer": "[-2, -5, -4, -5, 4, 1, 1]\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "lists",
+            "for",
+            "conditions",
+            "variables",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 14,
+          "expected_stdout": "[-2, -5, -4, -5, 4, 1, 1]\n",
+          "explanation": "שתי סריקות שומרות את הסדר היחסי בלי מיון. אפס שייך לקבוצה השנייה.",
+          "family_id": "lists_partition_copy",
+          "fingerprint": "580859346f73b6b6feb38eb0981f083201f76bc33abbdbd791572f2bd45dba19",
+          "hints": [
+            "אפשר לסרוק אותה רשימה יותר מפעם אחת.",
+            "במעבר הראשון אספו שליליים.",
+            "במעבר השני אספו את כל השאר."
+          ],
+          "id": "A02",
+          "kind": "complete",
+          "mistakes": [
+            "מיון משנה את הסדר בתוך הקבוצות.",
+            "השמטת אפס או הוספתו לשתי קבוצות."
+          ],
+          "points": 22,
+          "prompt": "השלימו את המקומות המסומנים ב־... כך שהתוכנית תקיים את הדרישות.\n\nנתונה values=[4, -2, 1, -5, -4, -5, 1]. בנו רשימה חדשה result שבה כל השליליים קודמים לכל האיברים שאינם שליליים. הסדר בתוך כל קבוצה נשמר; אין למיין ואין לשנות values. הדפיסו result.",
+          "rubric": [
+            {
+              "criterion": "השלמות נכונות לכל המקומות החסרים",
+              "points": 11,
+              "weight": 50
+            },
+            {
+              "criterion": "שילוב ההשלמות בזרימת התוכנית",
+              "points": 6,
+              "weight": 25
+            },
+            {
+              "criterion": "טיפול בגבולות ובמקרי קצה",
+              "points": 3,
+              "weight": 15
+            },
+            {
+              "criterion": "הסבר תפקיד ההשלמות",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "values = [4, -2, 1, -5, -4, -5, 1]\nresult = []\nfor value in values:\n    if value < 0:\n        result.append(value)\nfor value in values:\n    if value >= 0:\n        result.append(value)\nprint(result)\n",
+          "starter_code": "values = [4, -2, 1, -5, -4, -5, 1]\nresult = []\nfor value in values:\n    if ...:\n        result.append(value)\nfor value in values:\n    if ...:\n        result.append(value)\nprint(result)\n",
+          "tests": [
+            {
+              "code": "assert result == [-2, -5, -4, -5, 4, 1, 1]\nassert values == [4, -2, 1, -5, -4, -5, 1]\nassert result is not values\n",
+              "name": "stable_partition"
+            }
+          ],
+          "title": "חלוקה יציבה לשתי קבוצות",
+          "topic": "lists",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לבצע לכל שורה שתי סריקות נפרדות: אחת למציאת הקטן ואחת לגדול. זה פחות חסכוני במספר המעברים, אך עדיין זמן ליניארי באורך השורה וקל יותר למעקב ראשוני."
+          ],
+          "answer": "[10, 11, 5]\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "matrices",
+            "lists",
+            "nested_loops",
+            "for",
+            "conditions",
+            "arithmetic",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 18,
+          "expected_stdout": "[10, 11, 5]\n",
+          "explanation": "בכל שורה מאתחלים מינימום ומקסימום לערך אמיתי מהשורה, ולא לאפס. הלולאה הפנימית מעדכנת את שני הגבולות, והחיצונית מוסיפה תוצאה אחת לכל שורה.",
+          "family_id": "matrices_row_spread",
+          "fingerprint": "606cd13f01e310ec767f674ac416e4e3e91260dfcbb126a2f8f014f3ce891211",
+          "hints": [
+            "המינימום והמקסימום מתאפסים מחדש בתחילת כל שורה.",
+            "אתחול מהאיבר הראשון עובד גם כאשר כל הערכים שליליים.",
+            "הוסיפו ל־spreads רק לאחר סיום הסריקה של השורה."
+          ],
+          "id": "A03",
+          "kind": "trace",
+          "mistakes": [
+            "אתחול הגבולות ל־0 שגוי בשורות שאין בהן 0.",
+            "הוספת תוצאה לכל תא במקום לכל שורה.",
+            "שכחת איפוס הגבולות במעבר לשורה הבאה."
+          ],
+          "points": 29,
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "points": 11,
+              "weight": 40
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "points": 9,
+              "weight": 30
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "points": 6,
+              "weight": 20
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "points": 3,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "matrix = [[-2, 8, 3, 0], [9, 4, -2, 4], [8, 3, 6, 5]]\nspreads = []\nfor row in matrix:\n    lowest = row[0]\n    highest = row[0]\n    for value in row:\n        if value < lowest:\n            lowest = value\n        if value > highest:\n            highest = value\n    spreads.append(highest - lowest)\nprint(spreads)\n",
+          "starter_code": "matrix = [[-2, 8, 3, 0], [9, 4, -2, 4], [8, 3, 6, 5]]\nspreads = []\nfor row in matrix:\n    lowest = row[0]\n    highest = row[0]\n    for value in row:\n        if value < lowest:\n            lowest = value\n        if value > highest:\n            highest = value\n    spreads.append(highest - lowest)\nprint(spreads)\n",
+          "tests": [
+            {
+              "code": "assert spreads == [10, 11, 5]\nassert matrix == [[-2, 8, 3, 0], [9, 4, -2, 4], [8, 3, 6, 5]]\nassert len(spreads) == len(matrix)\n",
+              "name": "row_spreads"
+            }
+          ],
+          "title": "טווח מדידות בכל שורה",
+          "topic": "matrices",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לשמור דגל below עבור המדידה הקודמת ולעדכן אותו אחרי כל מדידה. כאשר below היה True והמדידה החדשה לפחות הסף, מוסיפים חציה. יש לטפל בנפרד במדידה הראשונה."
+          ],
+          "answer": "1\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "lists",
+            "for",
+            "conditions",
+            "arithmetic",
+            "variables",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 14,
+          "expected_stdout": "1\n",
+          "explanation": "הסריקה מתחילה באינדקס 1, כך שלכל איבר יש קודמו. הגבול כולל את הסף רק בצד הנוכחי.",
+          "family_id": "lists_crossings",
+          "fingerprint": "041741d92bfa321432181de7e4e50329a5aaf0c9bec7fe0f028f356736cd0b49",
+          "hints": [
+            "חציה תלויה בזוג סמוך, לא באיבר יחיד.",
+            "התחילו מהאיבר השני.",
+            "רצף של איברים מעל הסף אינו כמה חציות."
+          ],
+          "id": "A04",
+          "kind": "write",
+          "mistakes": [
+            "ספירת כל קריאה מעל הסף.",
+            "כלילת מעבר מהסף אל מעליו למרות שלא התחיל מתחתיו."
+          ],
+          "points": 22,
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nנתונה readings=[14, 15, 10, 15, 18, 18, 16, 12] וסף threshold=14. ספרו ב־crossings מעברים בין שני איברים עוקבים שבהם הקודם קטן מהסף והנוכחי לפחות הסף. אין לספור ירידות, ואין לשנות את readings. רשימה קצרה משני איברים צריכה לתת 0. הדפיסו crossings.",
+          "rubric": [
+            {
+              "criterion": "הבנת הדרישות והקלט",
+              "points": 5,
+              "weight": 20
+            },
+            {
+              "criterion": "פתרון נכון ונימוק השיטה",
+              "points": 11,
+              "weight": 50
+            },
+            {
+              "criterion": "טיפול במקרי קצה ובדיקות",
+              "points": 4,
+              "weight": 20
+            },
+            {
+              "criterion": "בהירות ושמות משתנים",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "readings = [14, 15, 10, 15, 18, 18, 16, 12]\nthreshold = 14\ncrossings = 0\nfor index in range(1, len(readings)):\n    if readings[index - 1] < threshold and readings[index] >= threshold:\n        crossings = crossings + 1\nprint(crossings)\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "assert crossings == 1\nassert readings == [14, 15, 10, 15, 18, 18, 16, 12]\n",
+              "name": "crossings"
+            }
+          ],
+          "title": "חציות של סף כלפי מעלה",
+          "topic": "lists",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "דירוגי קושי וזמני פתרון הם הערכות הוראה; יש להתאים לכיתה לפני חלוקה"
+  ]
+}

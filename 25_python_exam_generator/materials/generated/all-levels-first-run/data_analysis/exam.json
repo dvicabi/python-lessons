@@ -1,0 +1,441 @@
+{
+  "config": {
+    "avoid_history": false,
+    "blocked_constructs": [],
+    "context": "",
+    "difficulty_max": 5,
+    "difficulty_min": 1,
+    "duration_minutes": 120,
+    "kinds": [
+      "write",
+      "trace",
+      "debug",
+      "complete",
+      "explain",
+      "improve",
+      "mcq",
+      "project"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for",
+      "lists",
+      "nested_loops",
+      "matrices",
+      "functions",
+      "tuples",
+      "dicts",
+      "modules",
+      "builtins",
+      "numpy",
+      "numpy_random",
+      "numpy_ufunc",
+      "pandas"
+    ],
+    "max_loop_depth": 3,
+    "profile": "data_analysis",
+    "provider": "local",
+    "question_count": 4,
+    "seed": "github-native-initial-2026-12-07:data_analysis",
+    "title": "נתונים · NumPy ו-pandas · מבחן תרגול",
+    "topics": [
+      "numpy",
+      "numpy_random",
+      "numpy_ufunc",
+      "pandas"
+    ],
+    "total_points": 100,
+    "variants": 1
+  },
+  "created_at": "2026-12-06T22:55:52.924369+00:00",
+  "id": "d3e8155b22d5ee2c9b99e058",
+  "provenance": {
+    "kind": "github_generation",
+    "method": "local",
+    "request_id": "all-levels-first-run",
+    "run_id": "47713040798",
+    "source_commit": "ecdf1d3e84188aa58ffd9544da78112d86aac378"
+  },
+  "quality": {
+    "blueprint": [
+      {
+        "difficulty": 3,
+        "family_id": "numpy_random_repeatable_trials",
+        "kind": "trace",
+        "topic": "numpy_random"
+      },
+      {
+        "difficulty": 4,
+        "family_id": "numpy_broadcast_center",
+        "kind": "write",
+        "topic": "numpy"
+      },
+      {
+        "difficulty": 4,
+        "family_id": "numpy_ufunc_guarded_divide",
+        "kind": "trace",
+        "topic": "numpy_ufunc"
+      },
+      {
+        "difficulty": 4,
+        "family_id": "pandas_merge_missing_category",
+        "kind": "trace",
+        "topic": "pandas"
+      }
+    ],
+    "config_hash": "364cfecc0e96928d72f6d5097330ed95dd1ba098cb2163e9b23809c81ce1348e",
+    "coverage": [
+      "numpy",
+      "numpy_random",
+      "numpy_ufunc",
+      "pandas"
+    ],
+    "curriculum_version": 1,
+    "difficulty_distribution": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 3,
+      "5": 0
+    },
+    "novelty_scope": "הימנעות מחזרה מקומית לפי משפחה/דמיון; אינה הוכחה למקוריות בעולם",
+    "originality": "new_authored_families",
+    "review_status": "draft",
+    "source_commit": "9a196e77b7ec8d7c5c7e27365f67c209e222df22"
+  },
+  "schema_version": 1,
+  "title": "נתונים · NumPy ו-pandas · מבחן תרגול",
+  "variants": [
+    {
+      "estimated_minutes": 85,
+      "label": "A",
+      "questions": [
+        {
+          "alternatives": [
+            "להשוואה בלבד, אפשר לשחזר באמצעות שמירת מצב ה־bit_generator והחזרתו לפני הקריאה החוזרת. זה שימושי לשחזור קטע בניסוי ארוך, אך אינו ממלא את הדרישה ליצור Generator חדש עם אותו seed, ומחייב ניהול מדויק של המצב וגרסת הסביבה."
+          ],
+          "answer": "480\nTrue\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "numpy_random",
+            "numpy",
+            "modules",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 20,
+          "expected_stdout": "480\nTrue\n",
+          "explanation": "שני מחוללים נפרדים עם אותו seed ואותה סדרת קריאות מאפשרים שחזור בסביבה ובגרסת ספרייה קבועות. זה אינו מבטיח התפלגות מדגמית מדויקת או זהות בין כל גרסאות הספרייה.",
+          "family_id": "numpy_random_repeatable_trials",
+          "fingerprint": "409ab980cec6d3191500b14fd92f821f6059925b16cff60677b36efa56128932",
+          "hints": [
+            "השתמשו במופע Generator ולא בפונקציות גלובליות.",
+            "המחולל השני צריך להתחיל מחדש מאותו seed.",
+            "בדקו תכונות דטרמיניסטיות בלי לדרוש תוצאה סטטיסטית מדויקת."
+          ],
+          "id": "A01",
+          "kind": "trace",
+          "mistakes": [
+            "שתי קריאות עוקבות לאותו מחולל אינן מתחילות מאותו מצב.",
+            "מבחן שדורש mean()==p עלול להיכשל באופן טבעי."
+          ],
+          "points": 24,
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "points": 10,
+              "weight": 40
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "points": 7,
+              "weight": 30
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "points": 5,
+              "weight": 20
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "import numpy as np\n\ngenerator = np.random.default_rng(172)\nsamples = generator.binomial(1, 0.8, size=480)\nrepeated = np.random.default_rng(172).binomial(1, 0.8, size=480)\nprint(samples.size)\nprint(bool(np.array_equal(samples, repeated)))\n",
+          "starter_code": "import numpy as np\n\ngenerator = np.random.default_rng(172)\nsamples = generator.binomial(1, 0.8, size=480)\nrepeated = np.random.default_rng(172).binomial(1, 0.8, size=480)\nprint(samples.size)\nprint(bool(np.array_equal(samples, repeated)))\n",
+          "tests": [
+            {
+              "code": "assert samples.shape == (480,)\nassert bool(np.array_equal(samples, repeated))\nassert bool(np.all((samples == 0) | (samples == 1)))\n",
+              "name": "reproducibility"
+            }
+          ],
+          "title": "ניסוי בינומי שניתן לשחזר",
+          "topic": "numpy_random",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר להשתמש ב־mean(axis=0, keepdims=True), כך שהממוצעים יהיו בצורה (1,columns). השידור לאותן שורות נשאר תקין, והצורה המפורשת מקלה להסביר את התאמת הממדים."
+          ],
+          "answer": "[[-4.0, -4.0], [0.0, 0.0], [4.0, 4.0]]\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "numpy",
+            "modules",
+            "lists",
+            "matrices",
+            "arithmetic",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 20,
+          "expected_stdout": "[[-4.0, -4.0], [0.0, 0.0], [4.0, 4.0]]\n",
+          "explanation": "data בצורה (3,2), ו־means בצורה (2,). NumPy מתאים את הממד האחרון ומשדר את שני הממוצעים לכל שורה.",
+          "family_id": "numpy_broadcast_center",
+          "fingerprint": "4a4bb596415990e155c000b8a73f7096400398a19943fe506351cf68373331f2",
+          "hints": [
+            "ממוצע נדרש לכל עמודה ולא לכל המערך.",
+            "רשמו את shape של כל צד.",
+            "חיסור רגיל יוצר תוצאה חדשה; -= היה משנה את המקור."
+          ],
+          "id": "A02",
+          "kind": "write",
+          "mistakes": [
+            "mean ללא axis יוצר ממוצע כולל.",
+            "הנחה ש־broadcasting מחייב להעתיק ידנית את שורת הממוצעים."
+          ],
+          "points": 23,
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nצרו data כמערך float מהנתונים [[6, 8], [10, 12], [14, 16]]. חשבו means עבור כל עמודה, ובנו centered = data - means ללא לולאות. אין לשנות data. הדפיסו centered.tolist(). הסבירו מדוע הצורות מתאימות ל־broadcasting.",
+          "rubric": [
+            {
+              "criterion": "הבנת הדרישות והקלט",
+              "points": 5,
+              "weight": 20
+            },
+            {
+              "criterion": "פתרון נכון ונימוק השיטה",
+              "points": 11,
+              "weight": 50
+            },
+            {
+              "criterion": "טיפול במקרי קצה ובדיקות",
+              "points": 5,
+              "weight": 20
+            },
+            {
+              "criterion": "בהירות ושמות משתנים",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "import numpy as np\n\ndata = np.array([[6, 8], [10, 12], [14, 16]], dtype=float)\nmeans = data.mean(axis=0)\ncentered = data - means\nprint(centered.tolist())\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "assert centered.tolist() == [[-4.0, -4.0], [0.0, 0.0], [4.0, 4.0]]\nassert data.tolist() == [[6.0, 8.0], [10.0, 12.0], [14.0, 16.0]]\nassert np.allclose(centered.mean(axis=0), [0, 0])\n",
+              "name": "centered"
+            }
+          ],
+          "title": "מרכוז לפי עמודה עם שידור",
+          "topic": "numpy",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "להשוואה בלבד, אפשר לאתחל rates לאפס ואז להציב רק באינדקסי המסכה: rates[mask]=counts[mask]/seconds[mask]. החלוקה מתבצעת רק על מכנים תקינים, אך דרך זו אינה ממלאת את הדרישה לתרגל np.divide עם out ו־where."
+          ],
+          "answer": "[4.0, 0.0, 4.0, 0.0]\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "numpy_ufunc",
+            "numpy",
+            "modules",
+            "lists",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 21,
+          "expected_stdout": "[4.0, 0.0, 4.0, 0.0]\n",
+          "explanation": "where מונעת ביצוע חלוקה במיקומים המסומנים False. out מאותחל לאפס מבטיח שערכים שנדילגו יהיו מוגדרים.",
+          "family_id": "numpy_ufunc_guarded_divide",
+          "fingerprint": "e86a19c1f62bace1eacc5e41f5ec1272b1747e361691226fae98acd01ed90a6e",
+          "hints": [
+            "מסכת ההיתר תלויה במכנה.",
+            "where אינה קובעת לבדה את ערכי המיקומים שנדילגו.",
+            "הכינו מראש מערך out מלא באפסים."
+          ],
+          "id": "A03",
+          "kind": "trace",
+          "mistakes": [
+            "out לא מאותחל עלול להשאיר זיכרון לא מוגדר במיקומים שנדילגו.",
+            "חלוקה לפני המסכה עדיין מחלקת באפס."
+          ],
+          "points": 25,
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "points": 10,
+              "weight": 40
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "points": 8,
+              "weight": 30
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "points": 5,
+              "weight": 20
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "import numpy as np\n\ncounts = np.array([8, 9, 16, 0], dtype=float)\nseconds = np.array([2, 0, 4, 0], dtype=float)\nrates = np.zeros_like(counts)\nnp.divide(counts, seconds, out=rates, where=seconds != 0)\nprint(rates.tolist())\n",
+          "starter_code": "import numpy as np\n\ncounts = np.array([8, 9, 16, 0], dtype=float)\nseconds = np.array([2, 0, 4, 0], dtype=float)\nrates = np.zeros_like(counts)\nnp.divide(counts, seconds, out=rates, where=seconds != 0)\nprint(rates.tolist())\n",
+          "tests": [
+            {
+              "code": "assert rates.tolist() == [4.0, 0.0, 4.0, 0.0]\nassert bool(np.all(np.isfinite(rates)))\nassert rates[1] == 0\nassert rates[3] == 0\n",
+              "name": "safe_rates"
+            }
+          ],
+          "title": "חלוקה עם מסכה וללא ערכים לא מוגדרים",
+          "topic": "numpy_ufunc",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "להשוואה בלבד, כאשר מפתח הקטלוג ייחודי, אפשר לבנות Series ממופתח לפי product ולהשתמש ב־orders['product'].map. יש לאמת ייחודיות ולטפל בחסרים; זו חלופה רעיונית שאינה ממלאת את דרישת השאלה להשתמש ב־merge עם validate."
+          ],
+          "answer": "['office', 'unknown', 'lab']\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "pandas",
+            "modules",
+            "dicts",
+            "lists",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 24,
+          "expected_stdout": "['office', 'unknown', 'lab']\n",
+          "explanation": "left join שומר את רשומות ההזמנות, גם בלי התאמה בקטלוג. validate בודקת שלכל מוצר יש לכל היותר שורת קטלוג אחת, כדי למנוע הכפלת הזמנות.",
+          "family_id": "pandas_merge_missing_category",
+          "fingerprint": "202dd176fe03f317e6f0cd733fca7a1be0317f52a7e9c77fb53103288ace2055",
+          "hints": [
+            "איזו טבלה מגדירה את הרשומות שאסור לאבד?",
+            "החלפת החסר נעשית אחרי הצירוף.",
+            "יחס many_to_one הוא חלק מחוזה הנתונים."
+          ],
+          "id": "A04",
+          "kind": "trace",
+          "mistakes": [
+            "inner join משמיט את p3.",
+            "קטלוג עם כפילות מפתח יכול להכפיל שורות ללא validate."
+          ],
+          "points": 28,
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "points": 11,
+              "weight": 40
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "points": 8,
+              "weight": 30
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "points": 6,
+              "weight": 20
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "points": 3,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "import pandas as pd\n\norders = pd.DataFrame({'product': ['p1', 'p3', 'p2'], 'units': [2, 4, 6]})\ncatalog = pd.DataFrame({'product': ['p1', 'p2'], 'category': ['office', 'lab']})\njoined = orders.merge(catalog, on=\"product\", how=\"left\", sort=False, validate=\"many_to_one\")\njoined[\"category\"] = joined[\"category\"].fillna(\"unknown\")\nprint(joined[\"category\"].tolist())\n",
+          "starter_code": "import pandas as pd\n\norders = pd.DataFrame({'product': ['p1', 'p3', 'p2'], 'units': [2, 4, 6]})\ncatalog = pd.DataFrame({'product': ['p1', 'p2'], 'category': ['office', 'lab']})\njoined = orders.merge(catalog, on=\"product\", how=\"left\", sort=False, validate=\"many_to_one\")\njoined[\"category\"] = joined[\"category\"].fillna(\"unknown\")\nprint(joined[\"category\"].tolist())\n",
+          "tests": [
+            {
+              "code": "assert joined['category'].tolist() == ['office', 'unknown', 'lab']\nassert joined['product'].tolist() == ['p1', 'p3', 'p2']\nassert joined['units'].tolist() == [2, 4, 6]\nassert len(joined) == len(orders)\n",
+              "name": "left_join"
+            }
+          ],
+          "title": "צירוף עם מוצר ללא קטגוריה",
+          "topic": "pandas",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "דירוגי קושי וזמני פתרון הם הערכות הוראה; יש להתאים לכיתה לפני חלוקה"
+  ]
+}

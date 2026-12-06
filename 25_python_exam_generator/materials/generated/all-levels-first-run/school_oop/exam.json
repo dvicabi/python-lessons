@@ -1,0 +1,462 @@
+{
+  "config": {
+    "avoid_history": false,
+    "blocked_constructs": [
+      "break",
+      "continue",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "global",
+      "nonlocal",
+      "imports",
+      "with",
+      "decorators",
+      "advanced_arguments"
+    ],
+    "context": "",
+    "difficulty_max": 5,
+    "difficulty_min": 1,
+    "duration_minutes": 90,
+    "kinds": [
+      "write",
+      "trace",
+      "debug",
+      "complete",
+      "explain",
+      "improve",
+      "mcq",
+      "project"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for",
+      "lists",
+      "nested_loops",
+      "matrices",
+      "functions",
+      "recursion",
+      "mutability",
+      "oop",
+      "inheritance"
+    ],
+    "max_loop_depth": 3,
+    "profile": "school_oop",
+    "provider": "local",
+    "question_count": 4,
+    "seed": "github-native-initial-2026-12-07:school_oop",
+    "title": "תיכון · מחלקות וירושה · מבחן תרגול",
+    "topics": [
+      "oop",
+      "inheritance",
+      "functions"
+    ],
+    "total_points": 100,
+    "variants": 1
+  },
+  "created_at": "2026-12-06T22:55:52.304272+00:00",
+  "id": "03dc5190878fbcbe09d53c6d",
+  "provenance": {
+    "kind": "github_generation",
+    "method": "local",
+    "request_id": "all-levels-first-run",
+    "run_id": "47713040798",
+    "source_commit": "ecdf1d3e84188aa58ffd9544da78112d86aac378"
+  },
+  "quality": {
+    "blueprint": [
+      {
+        "difficulty": 4,
+        "family_id": "functions_alarm_streak",
+        "kind": "write",
+        "topic": "functions"
+      },
+      {
+        "difficulty": 3,
+        "family_id": "inheritance_processing_fee",
+        "kind": "trace",
+        "topic": "inheritance"
+      },
+      {
+        "difficulty": 2,
+        "family_id": "oop_temperature_range",
+        "kind": "trace",
+        "topic": "oop"
+      },
+      {
+        "difficulty": 3,
+        "family_id": "functions_print_return_choice",
+        "kind": "mcq",
+        "topic": "functions"
+      }
+    ],
+    "config_hash": "b6973cb4db521a44a32b78bca5d86a7dd4dc2e07daa2c3b4708ccbfb5a3ded98",
+    "coverage": [
+      "oop",
+      "inheritance",
+      "functions"
+    ],
+    "curriculum_version": 1,
+    "difficulty_distribution": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 1,
+      "5": 0
+    },
+    "novelty_scope": "הימנעות מחזרה מקומית לפי משפחה/דמיון; אינה הוכחה למקוריות בעולם",
+    "originality": "new_authored_families",
+    "review_status": "draft",
+    "source_commit": "9a196e77b7ec8d7c5c7e27365f67c209e222df22"
+  },
+  "schema_version": 1,
+  "title": "תיכון · מחלקות וירושה · מבחן תרגול",
+  "variants": [
+    {
+      "estimated_minutes": 71,
+      "label": "A",
+      "questions": [
+        {
+          "alternatives": [
+            "אפשר לשמור את אינדקס הערך האחרון שהיה מתחת לסף. לכל ערך מתאים, ההפרש בין האינדקס הנוכחי לבין אותו אינדקס נותן את אורך הרצף הנוכחי, וממנו מעדכנים שיא."
+          ],
+          "answer": "3\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "functions",
+            "lists",
+            "for",
+            "conditions",
+            "arithmetic",
+            "variables",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 22,
+          "expected_stdout": "3\n",
+          "explanation": "current מתאר רק את הרצף שמסתיים במיקום הנוכחי. longest שומר את השיא בכל הקידומת שכבר נסרקה.",
+          "family_id": "functions_alarm_streak",
+          "fingerprint": "11018cfd62abaec2cb3facd55cb0cf5f9b21e6a41be2c550a920d1cbae783577",
+          "hints": [
+            "נדרשים שני מונים בעלי תפקידים שונים.",
+            "ערך נמוך מהסף מאפס רק את הרצף הנוכחי.",
+            "עדכנו את השיא בזמן הארכת רצף."
+          ],
+          "id": "A01",
+          "kind": "write",
+          "mistakes": [
+            "עדכון השיא רק לאחר סיום רצף מפספס רצף שמגיע לסוף.",
+            "ספירת כל הערכים המתאימים בלי דרישת רציפות."
+          ],
+          "points": 31,
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nכתבו longest_alert(readings, threshold) המחזירה את אורך הרצף הרציף הארוך ביותר של ערכים שלפחות threshold. רשימה ריקה מחזירה 0. אין לשנות את הרשימה או להשתמש ב־max. חשבו result עבור readings=[7, 10, 7, 10, 12, 12, 7, 11], threshold=9, והדפיסו אותו.",
+          "rubric": [
+            {
+              "criterion": "הבנת הדרישות והקלט",
+              "points": 6,
+              "weight": 20
+            },
+            {
+              "criterion": "פתרון נכון ונימוק השיטה",
+              "points": 16,
+              "weight": 50
+            },
+            {
+              "criterion": "טיפול במקרי קצה ובדיקות",
+              "points": 6,
+              "weight": 20
+            },
+            {
+              "criterion": "בהירות ושמות משתנים",
+              "points": 3,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def longest_alert(readings, threshold):\n    longest = 0\n    current = 0\n    for value in readings:\n        if value >= threshold:\n            current = current + 1\n            if current > longest:\n                longest = current\n        else:\n            current = 0\n    return longest\n\nreadings = [7, 10, 7, 10, 12, 12, 7, 11]\nresult = longest_alert(readings, 9)\nprint(result)\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "assert result == 3\nassert readings == [7, 10, 7, 10, 12, 12, 7, 11]\n",
+              "name": "example"
+            },
+            {
+              "code": "assert longest_alert([], 4) == 0\nassert longest_alert([4, 4, 4], 4) == 3\nassert longest_alert([2, 3], 4) == 0\nassert longest_alert([4, 1, 4, 4], 4) == 2\n",
+              "name": "edge_cases"
+            }
+          ],
+          "title": "רצף התראות ממושך",
+          "topic": "functions",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לממש את כלל ההנחה בהרכבה של עצם ProcessingPlan בתוך עצם אחר. כך מפרידים אחריות בלי ירושה, אך זו חלופה תכנונית ואינה ממלאת את דרישת הירושה בשאלה."
+          ],
+          "answer": "38\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "inheritance",
+            "oop",
+            "functions",
+            "arithmetic",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 20,
+          "expected_stdout": "38\n",
+          "explanation": "המחלקה הנגזרת משתמשת בחישוב המחיר של האב ומוסיפה שינוי מוגדר. super מפנה למימוש הבא בשרשרת הירושה בלי לשכפל את הנוסחה.",
+          "family_id": "inheritance_processing_fee",
+          "fingerprint": "26b4ab341ab0e5f6c2575a0f0f2faa893ad9ea55be4a4ba884f1be62c4e25021",
+          "hints": [
+            "אתחלו את חלק האב בעזרת super.",
+            "שמרו רק את ההנחה בחלק הנגזר.",
+            "ההנחה קבועה להזמנה, לא לכל יחידה."
+          ],
+          "id": "A02",
+          "kind": "trace",
+          "mistakes": [
+            "קריאה ל־self.price מתוך price יוצרת רקורסיה.",
+            "הפחתת ההנחה לפני הכפלה הופכת אותה להנחה לכל יחידה."
+          ],
+          "points": 28,
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "points": 11,
+              "weight": 40
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "points": 8,
+              "weight": 30
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "points": 6,
+              "weight": 20
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "points": 3,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "class ProcessingPlan:\n    def __init__(self, unit_price):\n        self.unit_price = unit_price\n\n    def price(self, units):\n        return self.unit_price * units\n\nclass DiscountPlan(ProcessingPlan):\n    def __init__(self, unit_price, discount):\n        super().__init__(unit_price)\n        self.discount = discount\n\n    def price(self, units):\n        return super().price(units) - self.discount\n\nplan = DiscountPlan(14, 4)\nresult = plan.price(3)\nprint(result)\n",
+          "starter_code": "class ProcessingPlan:\n    def __init__(self, unit_price):\n        self.unit_price = unit_price\n\n    def price(self, units):\n        return self.unit_price * units\n\nclass DiscountPlan(ProcessingPlan):\n    def __init__(self, unit_price, discount):\n        super().__init__(unit_price)\n        self.discount = discount\n\n    def price(self, units):\n        return super().price(units) - self.discount\n\nplan = DiscountPlan(14, 4)\nresult = plan.price(3)\nprint(result)\n",
+          "tests": [
+            {
+              "code": "assert result == 38\n",
+              "name": "example"
+            },
+            {
+              "code": "assert ProcessingPlan(10).price(3) == 30\nassert DiscountPlan(10, 4).price(3) == 26\nassert DiscountPlan(10, 0).price(2) == 20\n",
+              "name": "polymorphism"
+            }
+          ],
+          "title": "הרחבת מחיר באמצעות ירושה",
+          "topic": "inheritance",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לאתחל result=value, לעדכן אותו ל־low או ל־high לפי הצורך, ולהחזיר פעם אחת בסוף. אין צורך לשנות שום תכונה של העצם."
+          ],
+          "answer": "14\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "oop",
+            "functions",
+            "conditions",
+            "arithmetic",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 2,
+          "estimated_minutes": 18,
+          "expected_stdout": "14\n",
+          "explanation": "העצם מחזיק את הגבולות, והמתודה מחשבת תוצאה בהתאם להם. אין צורך לעדכן שום תכונה בעת הבדיקה.",
+          "family_id": "oop_temperature_range",
+          "fingerprint": "3237389975d54119ec52debea7885e189dccc96b7860e94c35c1b926b54eccd4",
+          "hints": [
+            "שמרו את הגבולות בבנאי.",
+            "טפלו בשני צדי התחום בנפרד.",
+            "שוויון לגבול הוא ערך תקף בתוך התחום."
+          ],
+          "id": "A03",
+          "kind": "trace",
+          "mistakes": [
+            "שינוי low או high כדי להתאים לערך.",
+            "שימוש בשם low בלי self בתוך מתודה."
+          ],
+          "points": 25,
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "points": 10,
+              "weight": 40
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "points": 8,
+              "weight": 30
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "points": 5,
+              "weight": 20
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "class AllowedRange:\n    def __init__(self, low, high):\n        self.low = low\n        self.high = high\n\n    def clamp(self, value):\n        if value < self.low:\n            return self.low\n        if value > self.high:\n            return self.high\n        return value\n\nallowed = AllowedRange(14, 22)\nresult = allowed.clamp(12)\nprint(result)\n",
+          "starter_code": "class AllowedRange:\n    def __init__(self, low, high):\n        self.low = low\n        self.high = high\n\n    def clamp(self, value):\n        if value < self.low:\n            return self.low\n        if value > self.high:\n            return self.high\n        return value\n\nallowed = AllowedRange(14, 22)\nresult = allowed.clamp(12)\nprint(result)\n",
+          "tests": [
+            {
+              "code": "assert result == 14\nassert allowed.low == 14\nassert allowed.high == 22\n",
+              "name": "example"
+            },
+            {
+              "code": "r = AllowedRange(2, 5)\nassert r.clamp(2) == 2\nassert r.clamp(5) == 5\nassert r.clamp(3) == 3\nassert r.clamp(9) == 5\nassert AllowedRange(4, 4).clamp(0) == 4\n",
+              "name": "boundaries"
+            }
+          ],
+          "title": "תחום מותר כעצם",
+          "topic": "oop",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לבנות שני טורים נפרדים: טור 'פלט למסך' וטור 'ערך מוחזר'. מילוי הטורים לכל קריאה מונע את הערבוב בין print לבין return."
+          ],
+          "answer": "5\nNone",
+          "check_stdout": true,
+          "choices": [
+            "None\n5",
+            "5\n5",
+            "5\nNone",
+            "5"
+          ],
+          "concepts": [
+            "functions",
+            "arithmetic",
+            "variables",
+            "output"
+          ],
+          "correct_choice": 2,
+          "difficulty": 3,
+          "estimated_minutes": 11,
+          "expected_stdout": "5\nNone\n",
+          "explanation": "announce מדפיסה את הסכום, אך אין בה return עם ערך. לכן הקריאה מחזירה None, שנשמר ב־result ומודפס בשורה השנייה.",
+          "family_id": "functions_print_return_choice",
+          "fingerprint": "8f5505c8e0ac3d27728f2c395c39dd00c3b52cc8dca83d63f5121a42acf79d58",
+          "hints": [
+            "עקבו בנפרד אחרי מה שמופיע על המסך ואחרי מה שחוזר לקורא.",
+            "האם יש return בגוף הפונקציה?",
+            "print עצמה אינה קובעת את ערך החזרה של announce."
+          ],
+          "id": "A04",
+          "kind": "mcq",
+          "mistakes": [
+            "הנחה שמה שהודפס הוא בהכרח ערך החזרה.",
+            "התעלמות מהדפסה שמתרחשת בתוך הפונקציה."
+          ],
+          "points": 16,
+          "prompt": "מהו הפלט המלא של התוכנית? בחרו תשובה אחת והסבירו מהו הערך של result.",
+          "rubric": [
+            {
+              "criterion": "בחירת התשובה הנכונה",
+              "points": 6,
+              "weight": 40
+            },
+            {
+              "criterion": "הנמקה התואמת את התנהגות הקוד",
+              "points": 8,
+              "weight": 50
+            },
+            {
+              "criterion": "בהירות ההסבר",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def announce(number):\n    print(number + 3)\n\nresult = announce(2)\nprint(result)\n",
+          "starter_code": "def announce(number):\n    print(number + 3)\n\nresult = announce(2)\nprint(result)\n",
+          "tests": [
+            {
+              "code": "assert result is None\n",
+              "name": "return_value"
+            }
+          ],
+          "title": "הדפסה לעומת ערך מוחזר",
+          "topic": "functions",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "דירוגי קושי וזמני פתרון הם הערכות הוראה; יש להתאים לכיתה לפני חלוקה"
+  ]
+}

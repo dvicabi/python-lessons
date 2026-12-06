@@ -1,0 +1,438 @@
+{
+  "config": {
+    "avoid_history": false,
+    "blocked_constructs": [
+      "break",
+      "continue",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "global",
+      "nonlocal",
+      "imports",
+      "with",
+      "decorators",
+      "advanced_arguments"
+    ],
+    "context": "",
+    "difficulty_max": 5,
+    "difficulty_min": 1,
+    "duration_minutes": 60,
+    "kinds": [
+      "write",
+      "trace",
+      "debug",
+      "complete",
+      "explain",
+      "improve",
+      "mcq",
+      "project"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for"
+    ],
+    "max_loop_depth": 1,
+    "profile": "school_loops",
+    "provider": "local",
+    "question_count": 4,
+    "seed": "github-native-initial-2026-12-07:school_loops",
+    "title": "תיכון · לולאות ומעקב · מבחן תרגול",
+    "topics": [
+      "while",
+      "for",
+      "conditions"
+    ],
+    "total_points": 100,
+    "variants": 1
+  },
+  "created_at": "2026-12-06T22:55:52.142027+00:00",
+  "id": "148e7505441c1fbd4f71c44b",
+  "provenance": {
+    "kind": "github_generation",
+    "method": "local",
+    "request_id": "all-levels-first-run",
+    "run_id": "47713040798",
+    "source_commit": "ecdf1d3e84188aa58ffd9544da78112d86aac378"
+  },
+  "quality": {
+    "blueprint": [
+      {
+        "difficulty": 3,
+        "family_id": "conditions_overlap",
+        "kind": "debug",
+        "topic": "conditions"
+      },
+      {
+        "difficulty": 4,
+        "family_id": "conditions_exactly_one",
+        "kind": "trace",
+        "topic": "conditions"
+      },
+      {
+        "difficulty": 3,
+        "family_id": "for_alternating_cost",
+        "kind": "write",
+        "topic": "for"
+      },
+      {
+        "difficulty": 2,
+        "family_id": "while_charging",
+        "kind": "complete",
+        "topic": "while"
+      }
+    ],
+    "config_hash": "a6c4728240daa94c7318a1e879b185b0c9b984b65fe62247e2f0a340c1af149c",
+    "coverage": [
+      "while",
+      "for",
+      "conditions"
+    ],
+    "curriculum_version": 1,
+    "difficulty_distribution": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 1,
+      "5": 0
+    },
+    "novelty_scope": "הימנעות מחזרה מקומית לפי משפחה/דמיון; אינה הוכחה למקוריות בעולם",
+    "originality": "new_authored_families",
+    "review_status": "draft",
+    "source_commit": "9a196e77b7ec8d7c5c7e27365f67c209e222df22"
+  },
+  "schema_version": 1,
+  "title": "תיכון · לולאות ומעקב · מבחן תרגול",
+  "variants": [
+    {
+      "estimated_minutes": 49,
+      "label": "A",
+      "questions": [
+        {
+          "alternatives": [
+            "אפשר להתחיל בבדיקת היעדר חפיפה: end_a<=start_b או end_b<=start_a נותנים 0. רק במקרה האחר בוחרים בתנאים את ההתחלה המאוחרת והסיום המוקדם."
+          ],
+          "answer": "2\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "conditions",
+            "variables",
+            "arithmetic",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 12,
+          "expected_stdout": "2\n",
+          "explanation": "לחלונות נפרדים right-left שלילי. חישוב ללא התנאי אינו מייצג משך זמן תקף.\n\nהחלק המשותף מתחיל במאוחר מבין זמני ההתחלה ומסתיים במוקדם מבין זמני הסיום. משך שלילי מומר לאפס.",
+          "family_id": "conditions_overlap",
+          "fingerprint": "07e83b097eceabeb6cebfa827a8584e8c8093f345cb149a09eda0bd65957fba5",
+          "hints": [
+            "מתי שני החדרים כבר התחילו להיות תפוסים?",
+            "מתי אחד מהם כבר התפנה?",
+            "בדקו אם הסיום נמצא אחרי ההתחלה המשותפת."
+          ],
+          "id": "A01",
+          "kind": "debug",
+          "mistakes": [
+            "ספירת שעה נוספת עבור קצה ימני שאינו כלול.",
+            "הנחה שהחלון הראשון תמיד מתחיל מוקדם יותר."
+          ],
+          "points": 25,
+          "prompt": "בתוכנית שלפניכם יש תקלה. מצאו אותה, הסבירו כיצד היא משפיעה ותקנו את הקוד כך שיקיים את הדרישות.\n\nשני חדרים תפוסים בחלונות הזמן [3,6) ו־[4,8). חשבו overlap, משך הזמן שבו שניהם תפוסים. קצה ימני אינו כלול; אם החלונות רק נוגעים או נפרדים, התוצאה 0. אין להשתמש ב־min או max.",
+          "rubric": [
+            {
+              "criterion": "איתור מקור השגיאה",
+              "points": 5,
+              "weight": 20
+            },
+            {
+              "criterion": "הסבר הכשל ודוגמה הממחישה אותו",
+              "points": 6,
+              "weight": 25
+            },
+            {
+              "criterion": "תיקון תקין השומר על החוזה",
+              "points": 10,
+              "weight": 40
+            },
+            {
+              "criterion": "בדיקה שהכשל לא חוזר",
+              "points": 4,
+              "weight": 15
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "start_a = 3\nend_a = 6\nstart_b = 4\nend_b = 8\nleft = start_a\nif start_b > left:\n    left = start_b\nright = end_a\nif end_b < right:\n    right = end_b\noverlap = 0\nif right > left:\n    overlap = right - left\nprint(overlap)\n",
+          "starter_code": "start_a = 3\nend_a = 6\nstart_b = 4\nend_b = 8\nleft = start_a\nif start_b > left:\n    left = start_b\nright = end_a\nif end_b < right:\n    right = end_b\noverlap = 0\noverlap = right - left\nprint(overlap)\n",
+          "tests": [
+            {
+              "code": "assert overlap == 2\nassert overlap >= 0\n",
+              "name": "overlap"
+            }
+          ],
+          "title": "משך שימוש משותף",
+          "topic": "conditions",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לפצל בתנאים מקוננים לפי manager: אם הוא True, שני האחרים חייבים להיות False; אחרת יש לבחור בדיוק אחד מבין tutor ו־coordinator."
+          ],
+          "answer": "False\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "conditions",
+            "variables",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 15,
+          "expected_stdout": "False\n",
+          "explanation": "מפרטים שלושה מצבים זרים: כל פעם דגל אחר הוא היחיד שדולק. חיבור המצבים ב־or מכסה בדיוק אישור יחיד.",
+          "family_id": "conditions_exactly_one",
+          "fingerprint": "560adb3ddcc4517eac2716649cdaebadb3c80508ca2019712fda7e1d5f0cb4b6",
+          "hints": [
+            "פרטו איזה דגל יכול להיות היחיד.",
+            "בכל מצב שני הדגלים האחרים חייבים להיות False.",
+            "חברו את שלושת המצבים ב־or."
+          ],
+          "id": "A02",
+          "kind": "trace",
+          "mistakes": [
+            "or פשוט בודק לפחות דגל אחד, לא בדיוק אחד.",
+            "שרשרת השוואות אינה XOR של שלושה ערכים."
+          ],
+          "points": 30,
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "points": 12,
+              "weight": 40
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "points": 9,
+              "weight": 30
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "points": 6,
+              "weight": 20
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "points": 3,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "manager = True\ntutor = True\ncoordinator = False\nallowed = (manager and not tutor and not coordinator) or (tutor and not manager and not coordinator) or (coordinator and not manager and not tutor)\nprint(allowed)\n",
+          "starter_code": "manager = True\ntutor = True\ncoordinator = False\nallowed = (manager and not tutor and not coordinator) or (tutor and not manager and not coordinator) or (coordinator and not manager and not tutor)\nprint(allowed)\n",
+          "tests": [
+            {
+              "code": "assert allowed is False\n",
+              "name": "exactly_one"
+            }
+          ],
+          "title": "אישור יחיד מתוך שלושה",
+          "topic": "conditions",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "ללא דרישת for אפשר לספור (length+1)//2 מיקומים אי־זוגיים ו־length//2 מיקומים זוגיים, ואז להכפיל במחירים ולחבר."
+          ],
+          "answer": "50\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "for",
+            "conditions",
+            "arithmetic",
+            "variables",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 12,
+          "expected_stdout": "50\n",
+          "explanation": "זוגיות המיקום קובעת את המחיר. המיקום מתחיל ב־1, ולכן העמדה הראשונה משתמשת במחיר האי־זוגי.",
+          "family_id": "for_alternating_cost",
+          "fingerprint": "e0297720d5c50488148a187e197214e819c43140929580ea0b050862b61adbb5",
+          "hints": [
+            "המספור מתחיל ב־1 ולא ב־0.",
+            "השארית בחלוקה ל־2 מבחינה בין שני המצבים.",
+            "הוסיפו בדיוק מחיר אחד בכל סיבוב."
+          ],
+          "id": "A03",
+          "kind": "write",
+          "mistakes": [
+            "זוגיות של total במקום של המיקום.",
+            "שני תנאי if לא משלימים שעלולים להחסיר או להכפיל עלות."
+          ],
+          "points": 24,
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nבפס ייצור יש 7 עמדות הממוספרות מ־1. עמדה במיקום אי־זוגי עולה 5, ועמדה במיקום זוגי עולה 10. חשבו total באמצעות for ו־if, והדפיסו אותו.",
+          "rubric": [
+            {
+              "criterion": "הבנת הדרישות והקלט",
+              "points": 5,
+              "weight": 20
+            },
+            {
+              "criterion": "פתרון נכון ונימוק השיטה",
+              "points": 12,
+              "weight": 50
+            },
+            {
+              "criterion": "טיפול במקרי קצה ובדיקות",
+              "points": 5,
+              "weight": 20
+            },
+            {
+              "criterion": "בהירות ושמות משתנים",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "length = 7\ntotal = 0\nfor position in range(1, length + 1):\n    if position % 2 == 1:\n        total = total + 5\n    else:\n        total = total + 10\nprint(total)\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "assert total == 50\n",
+              "name": "alternating"
+            }
+          ],
+          "title": "תמחור מתחלף לפי מיקום",
+          "topic": "for",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אם אין חובה להשתמש בלולאה, עבור היעד הגבוה מהמצב ההתחלתי אפשר לחשב מספר סבבים בתקרת החלוקה: (target-level+step-1)//step. במקרה הכללי יש לטפל גם במצב שבו היעד כבר הושג."
+          ],
+          "answer": "5 42\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "while",
+            "conditions",
+            "variables",
+            "arithmetic",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 2,
+          "estimated_minutes": 10,
+          "expected_stdout": "5 42\n",
+          "explanation": "התנאי נבדק לפני כל סבב. כל סבב מגדיל גם את הרמה וגם את המונה; step חיובי ולכן הלולאה מסתיימת.",
+          "family_id": "while_charging",
+          "fingerprint": "1b65f96de91342b8c3cf749859e572b94c78d3b8d4bec14d8732aa0c1626fe2d",
+          "hints": [
+            "מה צריך להיות נכון כדי לבצע עוד סבב?",
+            "אתחלו מונה לפני הלולאה.",
+            "עקבו אחרי הערך הראשון שעומד ביעד."
+          ],
+          "id": "A04",
+          "kind": "complete",
+          "mistakes": [
+            "שימוש ב־<= מוסיף סבב מיותר כאשר מגיעים בדיוק ליעד.",
+            "שכחת עדכון level יוצרת לולאה שאינה מסתיימת."
+          ],
+          "points": 21,
+          "prompt": "השלימו את המקומות המסומנים ב־... כך שהתוכנית תקיים את הדרישות.\n\nרמת הטעינה מתחילה ב־12, וכל סבב מוסיף 6. המשיכו עד שהרמה לפחות 37. שמרו את מספר הסבבים ב־rounds והדפיסו rounds ו־level. אין להפחית את הסבב האחרון גם אם חורגים מהיעד.",
+          "rubric": [
+            {
+              "criterion": "השלמות נכונות לכל המקומות החסרים",
+              "points": 11,
+              "weight": 50
+            },
+            {
+              "criterion": "שילוב ההשלמות בזרימת התוכנית",
+              "points": 5,
+              "weight": 25
+            },
+            {
+              "criterion": "טיפול בגבולות ובמקרי קצה",
+              "points": 3,
+              "weight": 15
+            },
+            {
+              "criterion": "הסבר תפקיד ההשלמות",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "level = 12\nstep = 6\ntarget = 37\nrounds = 0\nwhile level < target:\n    level = level + step\n    rounds = rounds + 1\nprint(rounds, level)\n",
+          "starter_code": "level = 12\nstep = 6\ntarget = 37\nrounds = 0\nwhile ...:\n    level = level + step\n    rounds = ...\nprint(rounds, level)\n",
+          "tests": [
+            {
+              "code": "assert rounds == 5\nassert level == 42\nassert level >= target\nassert level - step < target\n",
+              "name": "charging"
+            }
+          ],
+          "title": "טעינה עד יעד",
+          "topic": "while",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "דירוגי קושי וזמני פתרון הם הערכות הוראה; יש להתאים לכיתה לפני חלוקה"
+  ]
+}

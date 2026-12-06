@@ -1,0 +1,477 @@
+{
+  "config": {
+    "avoid_history": false,
+    "blocked_constructs": [],
+    "context": "",
+    "difficulty_max": 5,
+    "difficulty_min": 1,
+    "duration_minutes": 120,
+    "kinds": [
+      "write",
+      "trace",
+      "debug",
+      "complete",
+      "explain",
+      "improve",
+      "mcq",
+      "project"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for",
+      "lists",
+      "nested_loops",
+      "matrices",
+      "functions",
+      "recursion",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "scope",
+      "advanced_arguments",
+      "mutability",
+      "modules",
+      "files",
+      "exceptions",
+      "builtins",
+      "oop",
+      "inheritance",
+      "advanced_oop",
+      "iterators",
+      "algorithms"
+    ],
+    "max_loop_depth": 3,
+    "profile": "university_advanced",
+    "provider": "local",
+    "question_count": 4,
+    "seed": "github-native-initial-2026-12-07:university_advanced",
+    "title": "אקדמיה · Python מתקדם · מבחן תרגול",
+    "topics": [
+      "advanced_oop",
+      "iterators",
+      "algorithms",
+      "recursion"
+    ],
+    "total_points": 100,
+    "variants": 1
+  },
+  "created_at": "2026-12-06T22:55:52.440105+00:00",
+  "id": "353a9db709e39646ec5cd42d",
+  "provenance": {
+    "kind": "github_generation",
+    "method": "local",
+    "request_id": "all-levels-first-run",
+    "run_id": "47713040798",
+    "source_commit": "ecdf1d3e84188aa58ffd9544da78112d86aac378"
+  },
+  "quality": {
+    "blueprint": [
+      {
+        "difficulty": 3,
+        "family_id": "recursion_step_routes",
+        "kind": "trace",
+        "topic": "recursion"
+      },
+      {
+        "difficulty": 4,
+        "family_id": "iterators_bounded_steps",
+        "kind": "write",
+        "topic": "iterators"
+      },
+      {
+        "difficulty": 5,
+        "family_id": "algorithms_shortest_route_count",
+        "kind": "write",
+        "topic": "algorithms"
+      },
+      {
+        "difficulty": 4,
+        "family_id": "advanced_oop_nonnegative_descriptor",
+        "kind": "trace",
+        "topic": "advanced_oop"
+      }
+    ],
+    "config_hash": "8479baf04167c088d65dcde56794062a015b1d100d4b174e4fca8dbe88f46340",
+    "coverage": [
+      "advanced_oop",
+      "iterators",
+      "algorithms",
+      "recursion"
+    ],
+    "curriculum_version": 1,
+    "difficulty_distribution": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 2,
+      "5": 1
+    },
+    "novelty_scope": "הימנעות מחזרה מקומית לפי משפחה/דמיון; אינה הוכחה למקוריות בעולם",
+    "originality": "new_authored_families",
+    "review_status": "draft",
+    "source_commit": "9a196e77b7ec8d7c5c7e27365f67c209e222df22"
+  },
+  "schema_version": 1,
+  "title": "אקדמיה · Python מתקדם · מבחן תרגול",
+  "variants": [
+    {
+      "estimated_minutes": 104,
+      "label": "A",
+      "questions": [
+        {
+          "alternatives": [
+            "אם נלמדו רשימות ולולאות, אפשר לחשב טבלת תוצאות מהמרחק 0 כלפי מעלה וכך להימנע מעבודה חוזרת."
+          ],
+          "answer": "2\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "recursion",
+            "functions",
+            "conditions",
+            "arithmetic",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 3,
+          "estimated_minutes": 20,
+          "expected_stdout": "2\n",
+          "explanation": "כל מסלול מתחיל ב־2 או ב־3. אלה קבוצות זרות, ולכן מחברים את מספרי המסלולים שנותרו לאחר בחירת הצעד הראשון. זו רקורסיה נאיבית עם עבודה חוזרת, לא פתרון יעיל למרחקים גדולים.",
+          "family_id": "recursion_step_routes",
+          "fingerprint": "5d4e32160b9198a061b61290b3076f4ad26d2c42ce93ae9be1cb7033fcc617ab",
+          "hints": [
+            "מתי המרחק הושלם בדיוק?",
+            "מה משמעות מרחק שנותר שלילי?",
+            "פצלו לפי הצעד הראשון, לא לפי מיקום הצעד האחרון ברשימה."
+          ],
+          "id": "A01",
+          "kind": "trace",
+          "mistakes": [
+            "החזרת 0 עבור distance=0 מוחקת את כל המסלולים התקפים.",
+            "הנחה שהרקורסיה ליניארית למרות שני ענפים."
+          ],
+          "points": 20,
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "points": 8,
+              "weight": 40
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "points": 6,
+              "weight": 30
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "points": 4,
+              "weight": 20
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def count_routes(distance):\n    if distance == 0:\n        return 1\n    if distance < 0:\n        return 0\n    return count_routes(distance - 2) + count_routes(distance - 3)\n\nresult = count_routes(6)\nprint(result)\n",
+          "starter_code": "def count_routes(distance):\n    if distance == 0:\n        return 1\n    if distance < 0:\n        return 0\n    return count_routes(distance - 2) + count_routes(distance - 3)\n\nresult = count_routes(6)\nprint(result)\n",
+          "tests": [
+            {
+              "code": "assert result == 2\n",
+              "name": "example"
+            },
+            {
+              "code": "assert count_routes(0) == 1\nassert count_routes(-1) == 0\nassert count_routes(1) == 0\nassert count_routes(2) == 1\nassert count_routes(5) == 2\nassert count_routes(6) == 2\n",
+              "name": "bases"
+            }
+          ],
+          "title": "מסלולים בצעדים של שתיים ושלוש",
+          "topic": "recursion",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "להשוואה בלבד, אם נלמדו פונקציות יוצרות ו־yield, אפשר לממש את אותו רצף ב־generator. הוא חוסך מתודות מצב מפורשות, אך אינו ממלא את דרישת השאלה לממש StepIterator. עדיין יש לשמור על עצירה לפני stop ועל חד־פעמיות."
+          ],
+          "answer": "[1, 5, 9, 13]\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "iterators",
+            "oop",
+            "exceptions",
+            "functions",
+            "conditions",
+            "arithmetic",
+            "lists",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 24,
+          "expected_stdout": "[1, 5, 9, 13]\n",
+          "explanation": "__next__ שומרת את הערך להחזרה לפני ההתקדמות. לאחר מיצוי, כל קריאה נוספת ממשיכה להעלות StopIteration.",
+          "family_id": "iterators_bounded_steps",
+          "fingerprint": "5569b8cefd147962e20e0fcc979e50b323b0249b027c5173ac4ac9ac5e309724",
+          "hints": [
+            "חוזה האיטרטור מחייב להחזיר ערך אחד בכל next.",
+            "הבדיקה מתבצעת לפני ההחזרה.",
+            "איטרטור ואוסף שניתן לאיטרציה מחדש אינם אותו חוזה."
+          ],
+          "id": "A02",
+          "kind": "write",
+          "mistakes": [
+            "איפוס current בכל __iter__ משבש חד־פעמיות.",
+            "החזרת None במקום העלאת StopIteration."
+          ],
+          "points": 23,
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nממשו StepIterator(start, stop, step), עם step חיובי. __iter__ מחזירה self. __next__ מחזירה את הערך הנוכחי ומקדמת ב־step, ועוצרת ב־StopIteration כאשר current>=stop. האיטרטור חד־פעמי; אין לאפסו ב־__iter__. צרו אותו עבור 1,14,4, המירו לרשימה בשם result והדפיסו.",
+          "rubric": [
+            {
+              "criterion": "הבנת הדרישות והקלט",
+              "points": 5,
+              "weight": 20
+            },
+            {
+              "criterion": "פתרון נכון ונימוק השיטה",
+              "points": 11,
+              "weight": 50
+            },
+            {
+              "criterion": "טיפול במקרי קצה ובדיקות",
+              "points": 5,
+              "weight": 20
+            },
+            {
+              "criterion": "בהירות ושמות משתנים",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "class StepIterator:\n    def __init__(self, start, stop, step):\n        self.current = start\n        self.stop = stop\n        self.step = step\n\n    def __iter__(self):\n        return self\n\n    def __next__(self):\n        if self.current >= self.stop:\n            raise StopIteration\n        value = self.current\n        self.current = self.current + self.step\n        return value\n\niterator = StepIterator(1, 14, 4)\nresult = list(iterator)\nprint(result)\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "assert result == [1, 5, 9, 13]\nassert list(iterator) == []\n",
+              "name": "example"
+            },
+            {
+              "code": "assert list(StepIterator(4, 4, 2)) == []\nassert list(StepIterator(1, 2, 3)) == [1]\nassert list(StepIterator(0, 5, 2)) == [0, 2, 4]\n",
+              "name": "empty_and_boundary"
+            }
+          ],
+          "title": "איטרטור של דגימות חסומות",
+          "topic": "iterators",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לבצע שני שלבים: BFS לחישוב מרחקים בלבד, ואז לספור דרכים בסדר שכבות בעזרת קשתות שמעלות את המרחק בדיוק ב־1. ההפרדה מקלה להוכיח נכונות ושומרת זמן O(V+E) במודל שנקבע."
+          ],
+          "answer": "2\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "algorithms",
+            "functions",
+            "dicts",
+            "lists",
+            "while",
+            "for",
+            "nested_loops",
+            "conditions",
+            "arithmetic",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 5,
+          "estimated_minutes": 35,
+          "expected_stdout": "2\n",
+          "explanation": "BFS מעבד צמתים לפי מרחק עולה. בגילוי ראשון שומרים מרחק ומספר דרכים; כאשר מוצאים דרך נוספת באותו מרחק, מוסיפים את מספר הדרכים של הקודם. דרך ארוכה יותר אינה משפיעה. אינדקס ראש מונע הזזת איברי התור. מספר המסלולים עשוי להיות גדול, ולכן עלות הביטים של חיבורים אינה כלולה בניתוח יחידת־העלות.",
+          "family_id": "algorithms_shortest_route_count",
+          "fingerprint": "26105e5c89e70e967d7e3be4b836a3fbdf7a2dfa83f204a3a91706707b438904",
+          "hints": [
+            "מרחק לבדו אינו מספיק; נדרש גם מונה דרכים לכל צומת.",
+            "הבחינו בין גילוי ראשון לבין מסלול נוסף באותו אורך.",
+            "אל תוסיפו שוב לתור צומת שכבר התגלה."
+          ],
+          "id": "A03",
+          "kind": "write",
+          "mistakes": [
+            "ספירת כל מסלול, גם אם הוא ארוך מהמזערי.",
+            "איפוס ways כאשר מתגלה מסלול נוסף קצר באותה מידה.",
+            "שימוש בתור עם pop(0) פוגע בחסם הזמן."
+          ],
+          "points": 33,
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nהגרף המכוון הלא־ממושקל מיוצג במילון רשימות שכנות: {'hub1': ['hub2', 'hub3'], 'hub2': ['hub4'], 'hub3': ['hub4'], 'hub4': ['hub5'], 'hub5': []}. כל צומת מופיע כמפתח, וללא קשתות כפולות. start ו־target הם מפתחות קיימים. כתבו shortest_route_count(graph,start,target) המחזירה את מספר המסלולים בעלי מספר הקשתות המזערי. ללא מסלול החזירו 0; אם start==target ספרו מסלול ריק יחיד. השתמשו ב־BFS ותור עם אינדקס ראש, בלי pop(0), בלי לשנות את הקלט. זמן O(V+E), תחת מודל פעולות מילון קבועות וחיבור מספרים בעלות יחידה. הדפיסו result עבור 'hub1' אל 'hub5'.",
+          "rubric": [
+            {
+              "criterion": "הבנת הדרישות והקלט",
+              "points": 7,
+              "weight": 20
+            },
+            {
+              "criterion": "פתרון נכון ונימוק השיטה",
+              "points": 16,
+              "weight": 50
+            },
+            {
+              "criterion": "טיפול במקרי קצה ובדיקות",
+              "points": 7,
+              "weight": 20
+            },
+            {
+              "criterion": "בהירות ושמות משתנים",
+              "points": 3,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "def shortest_route_count(graph, start, target):\n    distance = {start: 0}\n    ways = {start: 1}\n    queue = [start]\n    head = 0\n    while head < len(queue):\n        current = queue[head]\n        head = head + 1\n        for neighbor in graph[current]:\n            next_distance = distance[current] + 1\n            if neighbor not in distance:\n                distance[neighbor] = next_distance\n                ways[neighbor] = ways[current]\n                queue.append(neighbor)\n            elif distance[neighbor] == next_distance:\n                ways[neighbor] = ways[neighbor] + ways[current]\n    if target not in ways:\n        return 0\n    return ways[target]\n\ngraph = {'hub1': ['hub2', 'hub3'], 'hub2': ['hub4'], 'hub3': ['hub4'], 'hub4': ['hub5'], 'hub5': []}\nresult = shortest_route_count(graph, 'hub1', 'hub5')\nprint(result)\n",
+          "starter_code": "",
+          "tests": [
+            {
+              "code": "assert result == 2\nassert graph == {'hub1': ['hub2', 'hub3'], 'hub2': ['hub4'], 'hub3': ['hub4'], 'hub4': ['hub5'], 'hub5': []}\n",
+              "name": "example"
+            },
+            {
+              "code": "assert shortest_route_count({'s': []}, 's', 's') == 1\nassert shortest_route_count({'s': [], 't': []}, 's', 't') == 0\nassert shortest_route_count({'s': ['a', 'b'], 'a': ['t'], 'b': ['t'], 't': []}, 's', 't') == 2\nassert shortest_route_count({'s': ['a'], 'a': ['s', 't'], 't': []}, 's', 't') == 1\n",
+              "name": "graph_boundaries"
+            }
+          ],
+          "title": "ספירת מסלולים קצרים ביותר בגרף",
+          "topic": "algorithms",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        },
+        {
+          "alternatives": [
+            "אפשר לבנות property במפורש באמצעות פונקציות get_quantity ו־set_quantity וקריאה ל־property, במקום תחביר decorators. בשתי הצורות האימות נעשה לפני עדכון _quantity."
+          ],
+          "answer": "15\n",
+          "check_stdout": true,
+          "choices": [],
+          "concepts": [
+            "advanced_oop",
+            "oop",
+            "exceptions",
+            "functions",
+            "conditions",
+            "output"
+          ],
+          "correct_choice": -1,
+          "difficulty": 4,
+          "estimated_minutes": 25,
+          "expected_stdout": "15\n",
+          "explanation": "הבנאי משתמש באותה property ולכן האימות אינו משוכפל. הערך נכתב ל־_quantity כדי לא להפעיל שוב את ה־setter של quantity.",
+          "family_id": "advanced_oop_nonnegative_descriptor",
+          "fingerprint": "2ea6ea2c395546300bce2239e61c0982f98bd643321b12208712ff33ff99c015",
+          "hints": [
+            "property מאפשרת גישה כמו תכונה עם לוגיקה של מתודה.",
+            "שם האחסון הפנימי חייב להיות שונה.",
+            "בדקו תקינות לפני שינוי המצב."
+          ],
+          "id": "A04",
+          "kind": "trace",
+          "mistakes": [
+            "self.quantity = value בתוך ה־setter גורם לרקורסיה.",
+            "כתיבה לפני raise משאירה מצב לא תקין לאחר החריגה."
+          ],
+          "points": 24,
+          "prompt": "קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.\n\nכל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.",
+          "rubric": [
+            {
+              "criterion": "הפלט המדויק וסדר השורות",
+              "points": 10,
+              "weight": 40
+            },
+            {
+              "criterion": "מעקב נכון אחר מצב המשתנים",
+              "points": 7,
+              "weight": 30
+            },
+            {
+              "criterion": "הסבר זרימת הבקרה",
+              "points": 5,
+              "weight": 20
+            },
+            {
+              "criterion": "דיוק ברווחים ובסוגי הערכים",
+              "points": 2,
+              "weight": 10
+            }
+          ],
+          "sample_input": "",
+          "solution_code": "class Stock:\n    def __init__(self, quantity):\n        self.quantity = quantity\n\n    @property\n    def quantity(self):\n        return self._quantity\n\n    @quantity.setter\n    def quantity(self, value):\n        if value < 0:\n            raise ValueError(\"quantity must be nonnegative\")\n        self._quantity = value\n\nstock = Stock(2)\nstock.quantity = 15\nprint(stock.quantity)\n",
+          "starter_code": "class Stock:\n    def __init__(self, quantity):\n        self.quantity = quantity\n\n    @property\n    def quantity(self):\n        return self._quantity\n\n    @quantity.setter\n    def quantity(self, value):\n        if value < 0:\n            raise ValueError(\"quantity must be nonnegative\")\n        self._quantity = value\n\nstock = Stock(2)\nstock.quantity = 15\nprint(stock.quantity)\n",
+          "tests": [
+            {
+              "code": "assert stock.quantity == 15\n",
+              "name": "example"
+            },
+            {
+              "code": "edge = Stock(0)\nassert edge.quantity == 0\nrejected = False\ntry:\n    edge.quantity = -1\nexcept ValueError:\n    rejected = True\nassert rejected is True\nassert edge.quantity == 0\n",
+              "name": "rejected_update"
+            }
+          ],
+          "title": "תכונה מנוהלת עם אימות",
+          "topic": "advanced_oop",
+          "validation": {
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests",
+              "stdout"
+            ],
+            "status": "passed",
+            "warnings": []
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "דירוגי קושי וזמני פתרון הם הערכות הוראה; יש להתאים לכיתה לפני חלוקה"
+  ]
+}

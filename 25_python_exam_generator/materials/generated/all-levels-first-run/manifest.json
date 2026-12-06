@@ -1,0 +1,237 @@
+{
+  "created_at": "2026-12-07T00:55:55+02:00",
+  "files_sha256": {
+    "README.md": "3141d2fa6bbc1b114ca8be920c7a5339f1d93596a96a42943aa0ef6b3d8ea991",
+    "data_analysis/README.md": "55ae48b582be1d37168fcef3f45e4936e29786a198236b07ccce567282156a13",
+    "data_analysis/exam.json": "a7276907a6899568526ecddbed35b5168be83d7995caf7075093a84f3077b88d",
+    "data_analysis/practice_A.md": "fd0d0751b23a5facb573381a807538b9063b2a9beb1957d938207e30ad1dfd9e",
+    "data_analysis/quality.md": "fa9d4dd696b30b122245d7ce4a47c475daa34bec18540bd0e1ed300c1909b5b6",
+    "data_analysis/request.json": "39f34c78725c62b7872c124d60cf21782fee62ada4e8965af237fab3530c43b8",
+    "data_analysis/solutions/A01.py": "791f3f2ad8cee1e98641386796c5b8eaa9f5f4c74d48095e4359c431572ab894",
+    "data_analysis/solutions/A02.py": "5bf15eba69d5030345c38d958d8c59a38b57332a92abae8bd1d6b30f35187c93",
+    "data_analysis/solutions/A03.py": "019cef661b3aba0629a930dc875794d34220169bce117ffcd2bd522a0ee8b51d",
+    "data_analysis/solutions/A04.py": "e77c874f37c702fac39350e60343456e5345ec88dbf02686d5c57804c1f76948",
+    "data_analysis/student_A.md": "9001702cc1e8c8a755d93ae1a490b1ae094b730feec5ccd32711ad1b5ac8ad79",
+    "data_analysis/teacher_A.md": "71d93fe388043a7bd0822495ab34b2a6e5ee39e47b7c8073a80fe9fea376bf5c",
+    "data_visualization/README.md": "f25584af221a93dc489e664af6484e5ccf3333857f5ec2b692ffb556cde5fca8",
+    "data_visualization/exam.json": "47884e801b7622b970fbd97f56ce78d771d1fc61948f10d12c95cba5e6faf6b9",
+    "data_visualization/practice_A.md": "b04e9b4ed1a991f1dd3372811605d1782bc12e415335b79c55ea7503cd31ca0b",
+    "data_visualization/quality.md": "186b6b166ddf44f7b82e89bf76f9cf36fd37df89c7818d00499fb4458cad8de5",
+    "data_visualization/request.json": "d240f3f31d8b14190b2324fa19378ce4a18991862c57ea0ce68f3bd1a3c7eabc",
+    "data_visualization/solutions/A01.py": "d7a83daa05c30ad9e6b728ece1e97d18715989f32deb330690a524866c7a6812",
+    "data_visualization/solutions/A02.py": "4cc5049ad4ecfa5dd598631177ae3b8d640e198de0d99fe9cda73fed71dd9f44",
+    "data_visualization/solutions/A03.py": "b04358796184d17106051c48795bfe31afcac3f4bd2816fc09e02c0515cda80d",
+    "data_visualization/solutions/A04.py": "d7c080ef27719c4e7848f8c20a8a061769ea9b9b5783a48a3fe39c81f6753755",
+    "data_visualization/student_A.md": "a5ffa788e57724de801b265262505b813d387198355b0ba4efb14b0d43fdda9e",
+    "data_visualization/teacher_A.md": "ffd7ed43dfb993dacd430be632d9b5cbe2ed06960ca1173b352081b5b70828cf",
+    "engineering_projects/README.md": "4ff2f3a3f28f0c4a91784cd876e9cdacb92675967c35cb23f0e65b8d011a1164",
+    "engineering_projects/exam.json": "6aba88bf0f29d9d51b6c144ec79b3e22b3d5cc496a96cde97b197519e526d27a",
+    "engineering_projects/practice_A.md": "c7ae02f6efb8a04bb549f1c3e546aab443ee80f3322479c47ef665b54f7b382a",
+    "engineering_projects/quality.md": "a69234f935c79d7ddc70c597184a6d28ab6fb0b614f7118a3dfd75e2dd0f83a4",
+    "engineering_projects/request.json": "be34aac049cbd091bb959bda871d0d0de9709ec187946f5b5df1c5669c466c4c",
+    "engineering_projects/solutions/A01.py": "b2b51b50dd72b8a758539661b1d0f37d035720257446cf3852f4634a5674738f",
+    "engineering_projects/solutions/A02.py": "ab8bcb0cda1ead380d2adaf1955cd602b2f9d599adb26cad2144ca05e2c86b9b",
+    "engineering_projects/solutions/A03.py": "be687fc55b84a035ac732fc59c0dfb3cd5e0924420146a26cd9e7757c147d550",
+    "engineering_projects/solutions/A04.py": "584ab54043962f5b2d8e3d0b891f34635ab1ef2759620bb58ba63e11bfa336c3",
+    "engineering_projects/student_A.md": "587043fd8013b5a50cb53a774a2c9fc3e74a7547eaa9749c9b09d70b1bbde9c1",
+    "engineering_projects/teacher_A.md": "9bf91c74cdf754487da45aa9e82d9c1d72cfd58326a0dbb79e1151cf859476c0",
+    "school_conditions/README.md": "4f7faf22fb67921800fe5a96a81fcfb261d6f096ae7c7ad05816eeed4a8ee184",
+    "school_conditions/exam.json": "3d513b79b54518c5a3e1dd00da2565665a3848abc384a9c996ca6c41f70f40d9",
+    "school_conditions/practice_A.md": "4afc2e2675f0c9f5cd004b3e32150f2d7586320109c93dad2094924e9515a8c4",
+    "school_conditions/quality.md": "96a4391dd4a5de5fed7a524e26651493b755b2031f3ccc51ad231cd001d1e345",
+    "school_conditions/request.json": "4555049029e9bd6cba7bd81edf746ced310d7570c085538e6a77a4863ae1baaa",
+    "school_conditions/solutions/A01.py": "56a05daa0a69d2f84e0de482531b9e03e628eba4407626d0ba4551e3046abd71",
+    "school_conditions/solutions/A02.py": "b279e79fbad5c2688d51b1fb65443ca687dc096ba4fae85d37ee372f11f40bb1",
+    "school_conditions/solutions/A03.py": "fe5a69b38f6d4be030688db7af3d2787c6a43ca5c850e45f5611dad79beaa8f9",
+    "school_conditions/solutions/A04.py": "571bb88c82ba70b2ac3c786f3284bed6d199745feae934e44b124aced9527a4b",
+    "school_conditions/student_A.md": "58e1b360949ffedfb384e90377e1e6d18530456b597217fdb957f6c3dc200697",
+    "school_conditions/teacher_A.md": "ef5a9dd5cc1a0e1f5782ee90c4bcda14a0ad0b5f1fa50d00e10fa870d4fd2b90",
+    "school_functions/README.md": "1c56f26e7eab48f1bea3fda7fad756cf082a834ad7065dfceb103e17cec820df",
+    "school_functions/exam.json": "b31eaa3038435d2b569079c5858889fa44fc5e97d0d21ddb403cf1c9d878f1b3",
+    "school_functions/practice_A.md": "a890a7b7bff7346193d275e09859c145f3cd2cd77d2cfccbfe5b6e7abef4bfc8",
+    "school_functions/quality.md": "f7188514d09d6c404d3e75a7e35b5eeff21d6ba2ad5292d561e4fe66e2dd3ee5",
+    "school_functions/request.json": "c2caf3c56f7cd59e2559e8b687261ad0ae4e6e4ba21e3329b75cf2b8f62f370c",
+    "school_functions/solutions/A01.py": "8b2e6cf10dbddeac6b7c5b452474b6c789101227e7e7c5ef437a25df21a60b0a",
+    "school_functions/solutions/A02.py": "c46a7a95da0fb5ef2bd99f6ab06cf8ff2281f9f8ec044fabb579c60c42158b71",
+    "school_functions/solutions/A03.py": "26cc1ae564606e66c412cfbb957e32d9fa0e697f9f25f18d5099d6957721480f",
+    "school_functions/solutions/A04.py": "4a4c519cbc6c4b6f1d1ac61dc770fc114998a1f549d6ca301bf53ccd464f5abc",
+    "school_functions/student_A.md": "8574df3d511371364e9ee5a097b7dcb3460a87516e279a8b3306b4f6ce815b63",
+    "school_functions/teacher_A.md": "f55ab25c99451cb008977f30573016f63b3d480d822834a01f4e54b09a3ac1d7",
+    "school_lists/README.md": "16c784f1470f4a1ad550cf2155307a6452735f474c4b03169c7a6234faa435d0",
+    "school_lists/exam.json": "a81db874ac7569c3176a186ada176a2334ebcee2ff1c41adb1dd32369ac5c518",
+    "school_lists/practice_A.md": "8635ce0c6b30a2f91073a40056db38d30d04aab7bfd6b00337afdb5b84f08e61",
+    "school_lists/quality.md": "774c6d1143e5d7881a01c5cde673e115feae1fb942562054d1896c079e5d5712",
+    "school_lists/request.json": "d8832816c5a387b432d7477f5461795d26a10de8b0b30694ca0e1b5bd43327fc",
+    "school_lists/solutions/A01.py": "80f44b39e26e223384a26c84f0a8c5169341e3a7114b8d5d8eb82f02f217eaa4",
+    "school_lists/solutions/A02.py": "c78f82cb7961616ec5859961c42b6d1e9bb78cf8e1eeac8b8f6ed4bad7996baf",
+    "school_lists/solutions/A03.py": "288ea07a9bbd2e336c5069d2e93a6cd3717e4e0ad5cbc9b1260bd67553a43dd1",
+    "school_lists/solutions/A04.py": "9e75fd854c83b1aee716cc74addb7301fad55a445046453cae2df6dd7f32a637",
+    "school_lists/student_A.md": "3f1011295d79ae035b853aa4d54f547c5dd368168c8d36f74aab2e46a2438d2e",
+    "school_lists/teacher_A.md": "574a567fd20cafaf08d870694d5be4e10c06d460908edec0e24dfd17cd9e226a",
+    "school_loops/README.md": "197d399e5021f9ab454d8b6b24584970fc494fbf01f7bf440fca73eed9cb0407",
+    "school_loops/exam.json": "783f3296b90d33577321b31706907b3cf84cd3b4629d069b050a44317a8db8fe",
+    "school_loops/practice_A.md": "6d5bf5b361a61217044f36dc3d835138ffe036fee59cc0a9b5dcc6960f2d9a7f",
+    "school_loops/quality.md": "e223ec65e4a81a21ab89a3c0ad028c13f59bc62413b76e5d18e144ea5d479aa8",
+    "school_loops/request.json": "8504706905039e6cc589fd975472af1b0a0c11cc626bcdb6f722c34327257dbb",
+    "school_loops/solutions/A01.py": "c90790c180e662d48394693f90365f3772205bf57c689c1fd0bc677e6e1db2af",
+    "school_loops/solutions/A02.py": "c3cceb162eb219a0249da801fec36c615c309d4b7c24d2f5ee331704ddbae966",
+    "school_loops/solutions/A03.py": "074b9a06c40d9c4e3c190cc0bee63cfadc93d2b11a73df5f773d923b2af3b2f3",
+    "school_loops/solutions/A04.py": "6507dbc05fe1a70f3c9579971913750d5d482eaad9ff4198fb624ccdff09bc55",
+    "school_loops/student_A.md": "913cf7f27388e61b2d1c7d342fd7bf706868b66b18b58ba3ea21e9e580ba42d7",
+    "school_loops/teacher_A.md": "8027138828297dcb85bac53d14fbc5492734ef757ffab5e034560fc8a6f54b20",
+    "school_oop/README.md": "a867b9fc32080339751d4a439cd43f914b4283f46242ffb4d1635ac825bdcf29",
+    "school_oop/exam.json": "b58675b70f4732b20faad54bca37d70cead664d481b41a828333ea269bb81738",
+    "school_oop/practice_A.md": "f21e5bcf9d5001ede434df6d170f6b03c9ac47b89626f810a5292b4d4dea1bc2",
+    "school_oop/quality.md": "dc4d262b229b34c251c7e768c29e7a2326cede75e7a2fb23a172a5fee1b789c8",
+    "school_oop/request.json": "bb29664c21f9bda0f00c31c92ec676a0bc7ac15677701cb62bd67e6e2e40df8f",
+    "school_oop/solutions/A01.py": "631431b9b8b4e337345115f81f655804e0012d9d4e26da0559517da23eb0c03d",
+    "school_oop/solutions/A02.py": "d38c767c7032669d5815b29c7727bef83a087d268da5315662636bceb9c62e90",
+    "school_oop/solutions/A03.py": "aa13ef4aa20c84a2fa7d6aa7e3ff7677cac82e9f08beb07674327bf0e39b6868",
+    "school_oop/solutions/A04.py": "8549ab09278b9e08ed7e0a855702e58ba7f118e4a1b724251bc95e43bfcf696c",
+    "school_oop/student_A.md": "dfbc217c28ef642a3d500bd7a4b11f2d659de9593f19b68cf31d6ab3d4721988",
+    "school_oop/teacher_A.md": "257af84fdc144ec46f2f4657280f162bb06fe58fdfe798a7ccb4fb6bd472ae36",
+    "school_start/README.md": "36f04709cfce21354a24a779e848d243465ce3671a7d2a7ab6ee86f49364cc00",
+    "school_start/exam.json": "e55d50fb42b3a53afb79981fba0575f7c1ab9ee13b2a5d370bfe079038e2a616",
+    "school_start/practice_A.md": "44299ad05f0b756987824c8a683c57cd4e10987aca8ba2e2a63ae7b4c48b44b5",
+    "school_start/quality.md": "efe7e6fb3fb374a50025834285e9d31e0d817a41f224e9eee372f2a72e3a6b9f",
+    "school_start/request.json": "deda5c08498c442e35c5f976b80daae42795071edce2947a39d1da7cc7f8ca28",
+    "school_start/solutions/A01.py": "b3e6b609f4bf5d61b46dfa606bf32eec5891dbe2a5b56c34113e7ea6afe65f26",
+    "school_start/solutions/A02.py": "6725006cd98cdf999523f61873104dda7e3565024fb7f0f1b693c47066c594ff",
+    "school_start/solutions/A03.py": "7ea4babac6f380939c7dcc4f0a8de5f23d19b91469747c461601c4b9762edc2e",
+    "school_start/solutions/A04.py": "9a40a3cd39f1bf3ed740e82b3939709301cb85da0224c62ca64c07378c20999f",
+    "school_start/student_A.md": "6e9457fb4be2e3ca03b7b2c271d27367b80f9038d967c6cf793fb56a540a0333",
+    "school_start/teacher_A.md": "9f23870f8f305dbb23b97070afee2df50ab513927611620c15041ce02f8b238b",
+    "university_advanced/README.md": "dc8068e3e0fa0b46451dc21bd601e4a28e48c8d65b2440ec41c8a4bfa0267d18",
+    "university_advanced/exam.json": "8db061394c8cb0d830af0af7cc9a6feb29b7db14452d4e438c6906f5b29207bc",
+    "university_advanced/practice_A.md": "dd0832fea30d814cf33697ca87fbe49414cd321eebc96c3581b8cf8a5aca3388",
+    "university_advanced/quality.md": "25db320f1ad0c11c68e9808927bbf2a2046d67c37ec9abb6b2f9756f38119145",
+    "university_advanced/request.json": "3b197e3c7aca7d1eaaf9d7cf2100714e404a32dabe005145fbc32eb1472d5ec2",
+    "university_advanced/solutions/A01.py": "26cc1ae564606e66c412cfbb957e32d9fa0e697f9f25f18d5099d6957721480f",
+    "university_advanced/solutions/A02.py": "eecf9d43317fcb42b2ef614d3449dd78ba41dc2b207e247059e0ea84e1a1402c",
+    "university_advanced/solutions/A03.py": "69c597e347860c2786aa651b963e227cf0f696cd2de3aa2793a650259c7f8da8",
+    "university_advanced/solutions/A04.py": "b1b3bf35cd086d52e1ad4ad794d1d43a725a73b296d06905b20dec289966d9bb",
+    "university_advanced/student_A.md": "c07407fb7dcebeac4572cdb0bdb02be07a1ec0aad2b9b05de452e167e5d2114a",
+    "university_advanced/teacher_A.md": "30d89ded6040ee04eab4bdc0fef984b49f8cdfdcb5b77be6580126dae29075a9",
+    "university_core/README.md": "c4500e7ac8714598fd646f7b3b0bef67afd33908816dc56979feb50796a34aa7",
+    "university_core/exam.json": "06acd2550fe5c38a9b814a97c07f487ee1e7ced1b3c3490ee016908f3f45ba10",
+    "university_core/practice_A.md": "76b04d16b2ac7377d26efd92168429c86fc1ac2b89af1731ebcd891f23a64caf",
+    "university_core/quality.md": "922a4d3a3ffa880506f9d2e20fd01d33739f07cd3de6d98c9be2c6f2038c66d3",
+    "university_core/request.json": "54c05f92915205379267fc6b487424b2144c6fdf23b6c1b5da20db44adb4170f",
+    "university_core/solutions/A01.py": "4f5e21605aa3705bafac03bf24161bda83c1b508591cec1b1c3fde367537b3fa",
+    "university_core/solutions/A02.py": "8b2e6cf10dbddeac6b7c5b452474b6c789101227e7e7c5ef437a25df21a60b0a",
+    "university_core/solutions/A03.py": "5f5386f1fb0f6c2d602d0f48cd4ae8cab11913fa4cba04d89159595154206e79",
+    "university_core/solutions/A04.py": "8e5b692c7b2fc6c7ddb5bb2c4f8d50587f2157f6726e6350e20377847f8a25ba",
+    "university_core/solutions/A05.py": "c6965541386c3286f29f273a5e004dae8933584a6ab4fa433d42f30468a1aebb",
+    "university_core/solutions/A06.py": "53f32be54a150e23bb1acea58b56f0b417c80784e0daf4644a3c68b6aa2ca492",
+    "university_core/student_A.md": "8f1482b74020a5e938ffd6618e8ef2598f673bc394753a048c5266bc1f60552c",
+    "university_core/teacher_A.md": "fababaccce69216da9214db2929d1102d119189b60eba50b74164612a7bf3144"
+  },
+  "id": "all-levels-first-run",
+  "method_label": "וריאציות ממשפחות כתובות",
+  "profiles": [
+    {
+      "id": "school_start",
+      "label": "תיכון · צעדים ראשונים",
+      "question_count": 4,
+      "variants": [
+        "A"
+      ]
+    },
+    {
+      "id": "school_conditions",
+      "label": "תיכון · תנאים וקבלת החלטות",
+      "question_count": 4,
+      "variants": [
+        "A"
+      ]
+    },
+    {
+      "id": "school_loops",
+      "label": "תיכון · לולאות ומעקב",
+      "question_count": 4,
+      "variants": [
+        "A"
+      ]
+    },
+    {
+      "id": "school_lists",
+      "label": "תיכון · רשימות ומטריצות",
+      "question_count": 4,
+      "variants": [
+        "A"
+      ]
+    },
+    {
+      "id": "school_functions",
+      "label": "תיכון · פעולות ורקורסיה",
+      "question_count": 4,
+      "variants": [
+        "A"
+      ]
+    },
+    {
+      "id": "school_oop",
+      "label": "תיכון · מחלקות וירושה",
+      "question_count": 4,
+      "variants": [
+        "A"
+      ]
+    },
+    {
+      "id": "university_core",
+      "label": "אקדמיה · Python ליבה",
+      "question_count": 6,
+      "variants": [
+        "A"
+      ]
+    },
+    {
+      "id": "university_advanced",
+      "label": "אקדמיה · Python מתקדם",
+      "question_count": 4,
+      "variants": [
+        "A"
+      ]
+    },
+    {
+      "id": "data_analysis",
+      "label": "נתונים · NumPy ו-pandas",
+      "question_count": 4,
+      "variants": [
+        "A"
+      ]
+    },
+    {
+      "id": "data_visualization",
+      "label": "נתונים · המחשה ופרשנות",
+      "question_count": 4,
+      "variants": [
+        "A"
+      ]
+    },
+    {
+      "id": "engineering_projects",
+      "label": "יישום · חשיבה הנדסית",
+      "question_count": 4,
+      "variants": [
+        "A"
+      ]
+    }
+  ],
+  "request": {
+    "count": 0,
+    "difficulty_max": 5,
+    "difficulty_min": 1,
+    "id": "all-levels-first-run",
+    "minutes": 0,
+    "profile": "all",
+    "provider": "local",
+    "seed": "github-native-initial-2026-12-07",
+    "topics": [],
+    "variants": 1
+  },
+  "request_hash": "fa9feb589e20f3e906d981816e0a64340e279db159fde5909e35dfe07f13671f",
+  "run_id": "47713040798",
+  "schema_version": 1,
+  "source_commit": "ecdf1d3e84188aa58ffd9544da78112d86aac378"
+}
