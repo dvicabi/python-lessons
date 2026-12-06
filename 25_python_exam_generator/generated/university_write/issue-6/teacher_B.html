@@ -1,0 +1,132 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>אקדמיה · מבחן כתיבת קוד במבנה ארבע שאלות</title><style>*{box-sizing:border-box}body{margin:0;background:#edf1f4;color:#152638;font:17px/1.75 Arial,sans-serif}main{max-width:900px;background:white;margin:28px auto;padding:48px}h1{line-height:1.3;font-size:32px}h2{font-size:22px;margin-top:2em;border-bottom:1px solid #dce5e8;padding-bottom:.5em}h3{font-size:17px;color:#235f64}pre{direction:ltr;text-align:left;unicode-bidi:embed;white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f8;padding:16px;border:1px solid #dce5e8;border-radius:8px;font:14px/1.55 monospace;break-inside:avoid}p{white-space:pre-wrap}table{width:100%;border-collapse:collapse}td,th{border:1px solid #dce5e8;padding:8px;text-align:right}.meta{color:#526c7e}.notice{padding:12px;border:1px solid #d4aa50;background:#fff9e8}.space{height:110px;border-bottom:1px dotted #ced7df}li{margin:.4em 0}@media print{body{background:white;font-size:12pt}main{margin:0;padding:0;max-width:none}.notice{background:white}pre{font-size:10pt}h2,h3{break-after:avoid}.space{height:100px}@page{size:A4;margin:17mm}}</style></head><body><main><h1>אקדמיה · מבחן כתיבת קוד במבנה ארבע שאלות</h1><p class="meta">גרסה B · 120 דקות · 100 נקודות</p><p class="notice">עותק מורה: כולל פתרונות. יש לבדוק התאמה לכיתה לפני חלוקה.</p><p>קראו את כל ההוראות. יש להסביר בחירות ולבדוק מקרי קצה כאשר השאלה דורשת זאת.</p><p>עומק קינון לולאות מרבי: 3.</p><h2>שאלה 1: רקורסיה: קידומות החורגות מסף <small>(20 נקודות)</small></h2><p>כתבו תוכנית המקיימת את הדרישות הבאות.
+
+כתבו פונקציה count_prefix_excess המקבלת רשימת מספרים שלמים וסף שלם. קידומת היא מקטע לא ריק שמתחיל באינדקס 0. החזירו את מספר הקידומות שסכום איבריהן גדול ממש מהסף. הרשימה עשויה לכלול מספרים שליליים. אין לשנות את הקלט.
+
+חובה להשתמש ברקורסיה בלבד, ללא לולאות, חיתוך רשימות או sum. נדרש זמן O(n).
+
+דוגמה: עבור values=[7, -2, 3, -10, 11] ו־limit=6, התוצאה 3. רשימה ריקה מחזירה 0.</p><pre><code>def count_prefix_excess(values, limit):
+    pass
+</code></pre><h3>פתרון והסבר</h3><p>מעבירים סכום קידומת מצטבר לכל קריאה. בודקים את הקידומת לאחר הוספת האיבר הנוכחי, ולכן אין סריקות חוזרות.</p><pre><code>def count_prefix_excess(values, limit):
+    def scan(i, total):
+        if i == len(values):
+            return 0
+        total += values[i]
+        return int(total &gt; limit) + scan(i + 1, total)
+    return scan(0, 0)
+</code></pre><p>מעבירים סכום קידומת מצטבר לכל קריאה. בודקים את הקידומת לאחר הוספת האיבר הנוכחי, ולכן אין סריקות חוזרות.</p><h3>רמזים מדורגים</h3><ol><li>רק קידומות שמתחילות באפס נספרות.</li><li>שמרו אינדקס וסכום מצטבר.</li><li>הוסיפו את תרומת הקידומת החדשה לתוצאת הקריאה הבאה.</li></ol><h3>טעויות נפוצות</h3><ol><li>ספירת הקידומת הריקה.</li><li>עצירה כשסכום עובר את הסף למרות שייתכנו ירידות.</li><li>שימוש ב־sum בכל קריאה.</li></ol><h3>דרך חלופית</h3><ol><li>אפשר להעביר גם מונה מצטבר ולעדכן אותו בכל צעד במקום לחבר בזמן החזרה מהקריאות.</li></ol><h3>מחוון</h3><table><thead><tr><th>קריטריון</th><th>נקודות</th></tr></thead><tbody><tr><td>תנאי עצירה</td><td>4</td></tr><tr><td>עדכון הקידומת</td><td>7</td></tr><tr><td>ספירה נכונה</td><td>6</td></tr><tr><td>סיבוכיות ומקרי קצה</td><td>3</td></tr></tbody></table><h3>בדיקות פתרון</h3><p>passed</p><p>example</p><pre><code>assert count_prefix_excess([7, -2, 3, -10, 11], 6) == 3
+</code></pre><p>boundaries</p><pre><code>assert count_prefix_excess([], -1) == 0
+assert count_prefix_excess([2, -2, 3], 2) == 1
+assert count_prefix_excess([0,0], -1) == 2
+</code></pre><h2>שאלה 2: מחרוזות: הסתרת אות בכל מילה <small>(15 נקודות)</small></h2><p>כתבו תוכנית המקיימת את הדרישות הבאות.
+
+כתבו mask_every_letter(text, step). בכל מילה (רצף מרבי של אותיות באנגלית) החליפו כל אות שמיקומה במילה מתחלק ב־step בכוכבית. המיקום הראשון הוא 1. כל מפריד נשמר בדיוק. step חיובי. אין לשנות אותיות אחרות או להשתמש בביטויים רגולריים.
+
+דוגמה: mask_every_letter(&#x27;Abc, seven! XY&#x27;, 3) מחזירה &#x27;Ab*, se*en! XY&#x27;. נדרש זמן ליניארי באורך הטקסט.</p><pre><code>def mask_every_letter(text, step):
+    pass
+</code></pre><h3>פתרון והסבר</h3><p>מונה המיקום מתאפס בכל מפריד. לכל אות יש בדיוק תרומה אחת לפלט, ולכן האורך נשמר.</p><pre><code>def mask_every_letter(text, step):
+    parts = []
+    position = 0
+    for char in text:
+        if &#x27;a&#x27; &lt;= char &lt;= &#x27;z&#x27; or &#x27;A&#x27; &lt;= char &lt;= &#x27;Z&#x27;:
+            position += 1
+            if position % step == 0:
+                parts.append(&#x27;*&#x27;)
+            else:
+                parts.append(char)
+        else:
+            position = 0
+            parts.append(char)
+    return &#x27;&#x27;.join(parts)
+</code></pre><p>מונה המיקום מתאפס בכל מפריד. לכל אות יש בדיוק תרומה אחת לפלט, ולכן האורך נשמר.</p><h3>רמזים מדורגים</h3><ol><li>כל מילה מתחילה במיקום 1.</li><li>שמרו מונה נפרד מאינדקס הטקסט.</li><li>במפריד העתיקו את התו ואפסו את המונה.</li></ol><h3>טעויות נפוצות</h3><ol><li>המשך הספירה בין מילים.</li><li>פיצול הטקסט שמאבד מפרידים.</li><li>בדיקת אינדקס אפס במקום מיקום 1.</li></ol><h3>דרך חלופית</h3><ol><li>אפשר לאתר את תחילת וסוף כל מילה, ולבנות את חלקיה באמצעות היסט יחסי מתחילתה לפני חיבור המפרידים המקוריים.</li></ol><h3>מחוון</h3><table><thead><tr><th>קריטריון</th><th>נקודות</th></tr></thead><tbody><tr><td>זיהוי גבולות</td><td>5</td></tr><tr><td>מיקום נכון</td><td>5</td></tr><tr><td>שמירת מפרידים</td><td>4</td></tr><tr><td>מקרי קצה</td><td>1</td></tr></tbody></table><h3>בדיקות פתרון</h3><p>passed</p><p>example</p><pre><code>assert mask_every_letter(&#x27;Abc, seven! XY&#x27;, 3) == &#x27;Ab*, se*en! XY&#x27;
+</code></pre><p>boundaries</p><pre><code>assert mask_every_letter(&#x27;&#x27;, 2) == &#x27;&#x27;
+assert mask_every_letter(&#x27;ABC-1de&#x27;, 2) == &#x27;A*C-1d*&#x27;
+assert mask_every_letter(&#x27;a B&#x27;, 1) == &#x27;* *&#x27;
+</code></pre><h2>שאלה 3: מטריצות: היקף אזורי פעילות <small>(35 נקודות)</small></h2><p>כתבו תוכנית המקיימת את הדרישות הבאות.
+
+נתונה מטריצה מלבנית של אפסים ואחדות. אחד מייצג תא פעילות. צלע חשופה של תא פעילות היא צלע הגובלת באפס או מחוץ למטריצה. אלכסונים אינם צלעות.
+
+סעיף א (15 נקודות): כתבו exposed_edges(matrix, row, col). אם התא אינו תא פעילות החזירו 0, אחרת החזירו את מספר צלעותיו החשופות. row ו־col חוקיים.
+
+סעיף ב (20 נקודות): כתבו activity_perimeter(matrix). חובה להשתמש בסעיף א. החזירו זוג (total_edges, border_cells): סכום הצלעות החשופות ורשימת קואורדינטות של כל תאי הפעילות שלהם לפחות צלע חשופה, בסדר שורות ועמודות. אין לשנות את המטריצה. מטריצה ללא תאים מחזירה (0, []). נדרש O(rows*cols).
+
+דוגמה: עבור matrix=[[1, 1, 1, 1], [1, 0, 0, 0]], היקף הפעילות הוא 12.</p><pre><code>def exposed_edges(matrix, row, col):
+    pass
+
+
+def activity_perimeter(matrix):
+    pass
+</code></pre><h3>פתרון והסבר</h3><p>כל תא תורם צלע אחת לכל שכן מחוץ לאזור. סעיף ב מרכז את התרומות פעם אחת לכל תא, כולל קואורדינטות של תאים חשופים.</p><pre><code>def exposed_edges(matrix, row, col):
+    if matrix[row][col] == 0:
+        return 0
+    count = 0
+    for dr, dc in [(-1,0),(1,0),(0,-1),(0,1)]:
+        r, c = row + dr, col + dc
+        if r &lt; 0 or r &gt;= len(matrix) or c &lt; 0 or c &gt;= len(matrix[0]):
+            count += 1
+        elif matrix[r][c] == 0:
+            count += 1
+    return count
+
+def activity_perimeter(matrix):
+    total = 0
+    border = []
+    for r in range(len(matrix)):
+        for c in range(len(matrix[r])):
+            exposed = exposed_edges(matrix, r, c)
+            total += exposed
+            if exposed:
+                border.append((r, c))
+    return total, border
+</code></pre><p>כל תא תורם צלע אחת לכל שכן מחוץ לאזור. סעיף ב מרכז את התרומות פעם אחת לכל תא, כולל קואורדינטות של תאים חשופים.</p><h3>רמזים מדורגים</h3><ol><li>חשבו על ארבעה כיוונים בלבד.</li><li>בדקו גבולות לפני גישה לשכן.</li><li>זמנו את סעיף א לכל תא וחברו תרומות.</li></ol><h3>טעויות נפוצות</h3><ol><li>ספירת אלכסונים.</li><li>אינדקס שלילי בפייתון.</li><li>ספירת תאי גבול במקום צלעות.</li></ol><h3>דרך חלופית</h3><ol><li>אפשר לבדוק ארבעה תנאים נפרדים במקום לולאת היסטים. בסעיף ב אפשר לצרף רק תאים שאינם אפס ולזמן את סעיף א עבורם.</li></ol><h3>מחוון</h3><table><thead><tr><th>קריטריון</th><th>נקודות</th></tr></thead><tbody><tr><td>סעיף א: טיפול בתא ובגבולות</td><td>9</td></tr><tr><td>סעיף א: ספירת צלעות</td><td>6</td></tr><tr><td>סעיף ב: זימון וסכימה</td><td>12</td></tr><tr><td>סעיף ב: קואורדינטות וסדר</td><td>8</td></tr></tbody></table><h3>בדיקות פתרון</h3><p>passed</p><p>example</p><pre><code>assert activity_perimeter([[1, 1, 1, 1], [1, 0, 0, 0]]) == (12, [(0, 0), (0, 1), (0, 2), (0, 3), (1, 0)])
+</code></pre><p>edges</p><pre><code>assert exposed_edges([[1]], 0, 0) == 4
+assert exposed_edges([[0]], 0, 0) == 0
+assert activity_perimeter([]) == (0, [])
+assert activity_perimeter([[1,1],[1,1]]) == (8, [(0,0),(0,1),(1,0),(1,1)])
+</code></pre><h2>שאלה 4: מילונים: ביקורת עומס יומי <small>(30 נקודות)</small></h2><p>כתבו תוכנית המקיימת את הדרישות הבאות.
+
+נתונים rooms (מילונים עם id,name,capacity) ו־sessions (מילונים עם room_id,day,seats). כל מזהה חדר ייחודי, כל הפגישות משויכות לחדר קיים, day מספר שלם חיובי ו־seats חיובי. כל הפגישות באותו יום נסכמות יחד לפי חוזה השאלה.
+
+סעיף א (15 נקודות): כתבו room_daily_totals(rooms,sessions,room_id). החזירו מילון מיום לסך המקומות המבוקשים בחדר באותו יום. חדר שאינו קיים מחזיר None. חדר ללא פגישות מחזיר מילון ריק.
+
+סעיף ב (15 נקודות): כתבו overloaded_room_days(rooms,sessions). חובה להשתמש בסעיף א. החזירו מילון משם חדר לרשימת זוגות (day, excess) עבור ימים שבהם סך הביקוש גדול מהקיבולת. סדר הימים לפי הופעתם הראשונה בדיווחים. כל חדר מופיע, כולל חדרים ללא חריגות. אין לשנות קלט.
+
+דוגמה: rooms=[{&#x27;id&#x27;: 10, &#x27;name&#x27;: &#x27;R&#x27;, &#x27;capacity&#x27;: 4}, {&#x27;id&#x27;: 20, &#x27;name&#x27;: &#x27;S&#x27;, &#x27;capacity&#x27;: 2}]
+
+sessions=[{&#x27;room_id&#x27;: 10, &#x27;day&#x27;: 1, &#x27;seats&#x27;: 3}, {&#x27;room_id&#x27;: 10, &#x27;day&#x27;: 1, &#x27;seats&#x27;: 3}, {&#x27;room_id&#x27;: 10, &#x27;day&#x27;: 2, &#x27;seats&#x27;: 1}, {&#x27;room_id&#x27;: 20, &#x27;day&#x27;: 1, &#x27;seats&#x27;: 2}]
+
+התוצאה היא {&#x27;R&#x27;: [(1, 2)], &#x27;S&#x27;: []}.</p><pre><code>def room_daily_totals(rooms, sessions, room_id):
+    pass
+
+
+def overloaded_room_days(rooms, sessions):
+    pass
+</code></pre><h3>פתרון והסבר</h3><p>כל דיווח תורם לסכום של חדר ויום. החישוב אינו הערכת חפיפה בשעות, אלא סכימה יומית בהתאם לחוזה.</p><pre><code>def room_daily_totals(rooms, sessions, room_id):
+    found = False
+    for room in rooms:
+        if room[&#x27;id&#x27;] == room_id:
+            found = True
+    if not found:
+        return None
+    totals = {}
+    for session in sessions:
+        if session[&#x27;room_id&#x27;] == room_id:
+            day = session[&#x27;day&#x27;]
+            totals[day] = totals.get(day, 0) + session[&#x27;seats&#x27;]
+    return totals
+
+def overloaded_room_days(rooms, sessions):
+    report = {}
+    for room in rooms:
+        totals = room_daily_totals(rooms, sessions, room[&#x27;id&#x27;])
+        days = []
+        for day in totals:
+            if totals[day] &gt; room[&#x27;capacity&#x27;]:
+                days.append((day, totals[day] - room[&#x27;capacity&#x27;]))
+        report[room[&#x27;name&#x27;]] = days
+    return report
+</code></pre><p>כל דיווח תורם לסכום של חדר ויום. החישוב אינו הערכת חפיפה בשעות, אלא סכימה יומית בהתאם לחוזה.</p><h3>רמזים מדורגים</h3><ol><li>סננו לפי חדר לפני קיבוץ לימים.</li><li>חברו את כל הדיווחים באותו יום.</li><li>הפרידו בין ביקוש לבין כמות החריגה.</li></ol><h3>טעויות נפוצות</h3><ol><li>ספירת פגישות במקום מושבים.</li><li>החזרת ביקוש מלא במקום חריגה.</li><li>מיון ימים במקום שמירת סדר הופעה.</li></ol><h3>דרך חלופית</h3><ol><li>אפשר לאסוף את ימי החדר הייחודיים ואז לחשב עבור כל יום את סכום הדיווחים במעבר נפרד. בסעיף ב אפשר לשמור את התוצאות של סעיף א לפני בניית רשימות החריגה.</li></ol><h3>מחוון</h3><table><thead><tr><th>קריטריון</th><th>נקודות</th></tr></thead><tbody><tr><td>סעיף א: סינון חדר</td><td>6</td></tr><tr><td>סעיף א: צבירה</td><td>9</td></tr><tr><td>סעיף ב: שימוש בעזר וחישוב</td><td>9</td></tr><tr><td>סעיף ב: מבנה וסדר</td><td>6</td></tr></tbody></table><h3>בדיקות פתרון</h3><p>passed</p><p>example</p><pre><code>assert room_daily_totals([{&#x27;id&#x27;: 10, &#x27;name&#x27;: &#x27;R&#x27;, &#x27;capacity&#x27;: 4}, {&#x27;id&#x27;: 20, &#x27;name&#x27;: &#x27;S&#x27;, &#x27;capacity&#x27;: 2}],[{&#x27;room_id&#x27;: 10, &#x27;day&#x27;: 1, &#x27;seats&#x27;: 3}, {&#x27;room_id&#x27;: 10, &#x27;day&#x27;: 1, &#x27;seats&#x27;: 3}, {&#x27;room_id&#x27;: 10, &#x27;day&#x27;: 2, &#x27;seats&#x27;: 1}, {&#x27;room_id&#x27;: 20, &#x27;day&#x27;: 1, &#x27;seats&#x27;: 2}],10) == {1:6,2:1}
+assert overloaded_room_days([{&#x27;id&#x27;: 10, &#x27;name&#x27;: &#x27;R&#x27;, &#x27;capacity&#x27;: 4}, {&#x27;id&#x27;: 20, &#x27;name&#x27;: &#x27;S&#x27;, &#x27;capacity&#x27;: 2}],[{&#x27;room_id&#x27;: 10, &#x27;day&#x27;: 1, &#x27;seats&#x27;: 3}, {&#x27;room_id&#x27;: 10, &#x27;day&#x27;: 1, &#x27;seats&#x27;: 3}, {&#x27;room_id&#x27;: 10, &#x27;day&#x27;: 2, &#x27;seats&#x27;: 1}, {&#x27;room_id&#x27;: 20, &#x27;day&#x27;: 1, &#x27;seats&#x27;: 2}]) == {&#x27;R&#x27;:[(1,2)],&#x27;S&#x27;:[]}
+</code></pre><p>boundaries</p><pre><code>assert room_daily_totals([], [], 10) is None
+assert overloaded_room_days([],[]) == {}
+assert overloaded_room_days([{&#x27;id&#x27;:1,&#x27;name&#x27;:&#x27;X&#x27;,&#x27;capacity&#x27;:4}],[]) == {&#x27;X&#x27;:[]}
+</code></pre><h2>הערות בקרת איכות</h2><ul><li>קושי וזמן הם הערכות פדגוגיות. יש לבדוק לפני חלוקה.</li><li>solution_code: כלים מזוהים שאינם מצוינים במושגי השאלה: lists</li><li>גרסאות מקבילות במבנה ובניקוד; לא כוילו על תלמידים.</li></ul></main></body></html>

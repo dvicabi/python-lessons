@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "issue-6",
+  "track": "university_write",
+  "title": "אקדמיה · מבחן כתיבת קוד במבנה ארבע שאלות",
+  "created_at": "2026-12-06T22:34:52.053349+00:00",
+  "publication": "practice",
+  "provider": "local",
+  "academic_format": true,
+  "profile": "university_core",
+  "topics": [
+    "recursion",
+    "strings",
+    "matrices",
+    "dicts"
+  ],
+  "difficulty": [
+    3,
+    4
+  ],
+  "question_count": 4,
+  "duration_minutes": 120,
+  "total_points": 100,
+  "validation": "passed",
+  "variants": [
+    {
+      "label": "A",
+      "exam": "exam_A.md",
+      "html": "exam_A.html",
+      "solution": "solution_A.md",
+      "guide": "guide_A.md",
+      "teacher": "teacher_A.html"
+    },
+    {
+      "label": "B",
+      "exam": "exam_B.md",
+      "html": "exam_B.html",
+      "solution": "solution_B.md",
+      "guide": "guide_B.md",
+      "teacher": "teacher_B.html"
+    }
+  ],
+  "path": "university_write/issue-6",
+  "request_hash": "944797360b3331d8154d307cead45b2a40cef9291db7378d0810ffa061001fe4"
+}

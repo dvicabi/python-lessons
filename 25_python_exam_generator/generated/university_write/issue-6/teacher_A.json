@@ -1,0 +1,456 @@
+{
+  "schema_version": 1,
+  "id": "f6682dec6dcf3a76e68cc923",
+  "title": "אקדמיה · מבחן כתיבת קוד במבנה ארבע שאלות",
+  "created_at": "2026-12-06T22:34:52.053349+00:00",
+  "config": {
+    "title": "אקדמיה · מבחן כתיבת קוד במבנה ארבע שאלות",
+    "profile": "university_core",
+    "topics": [
+      "recursion",
+      "strings",
+      "matrices",
+      "dicts"
+    ],
+    "learned_topics": [
+      "output",
+      "variables",
+      "arithmetic",
+      "input",
+      "strings",
+      "conditions",
+      "while",
+      "for",
+      "lists",
+      "nested_loops",
+      "matrices",
+      "functions",
+      "recursion",
+      "tuples",
+      "dicts",
+      "sets",
+      "comprehensions",
+      "lambda",
+      "scope",
+      "advanced_arguments",
+      "mutability",
+      "modules",
+      "files",
+      "exceptions",
+      "builtins",
+      "oop",
+      "inheritance"
+    ],
+    "kinds": [
+      "write"
+    ],
+    "difficulty_min": 3,
+    "difficulty_max": 4,
+    "question_count": 4,
+    "duration_minutes": 120,
+    "total_points": 100,
+    "seed": "github-university-write-demo",
+    "provider": "local",
+    "variants": 2,
+    "blocked_constructs": [],
+    "max_loop_depth": 3,
+    "avoid_history": false,
+    "context": ""
+  },
+  "variants": [
+    {
+      "label": "A",
+      "questions": [
+        {
+          "family_id": "academic_prefix_crossings",
+          "topic": "recursion",
+          "concepts": [
+            "recursion",
+            "lists",
+            "conditions",
+            "arithmetic",
+            "functions",
+            "variables"
+          ],
+          "kind": "write",
+          "difficulty": 4,
+          "title": "רקורסיה: קידומות החורגות מסף",
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nכתבו פונקציה count_prefix_excess המקבלת רשימת מספרים שלמים וסף שלם. קידומת היא מקטע לא ריק שמתחיל באינדקס 0. החזירו את מספר הקידומות שסכום איבריהן גדול ממש מהסף. הרשימה עשויה לכלול מספרים שליליים. אין לשנות את הקלט.\n\nחובה להשתמש ברקורסיה בלבד, ללא לולאות, חיתוך רשימות או sum. נדרש זמן O(n).\n\nדוגמה: עבור values=[6, -2, 3, -9, 10] ו־limit=5, התוצאה 3. רשימה ריקה מחזירה 0.",
+          "starter_code": "def count_prefix_excess(values, limit):\n    pass\n",
+          "solution_code": "def count_prefix_excess(values, limit):\n    def scan(i, total):\n        if i == len(values):\n            return 0\n        total += values[i]\n        return int(total > limit) + scan(i + 1, total)\n    return scan(0, 0)\n",
+          "sample_input": "",
+          "expected_stdout": "",
+          "check_stdout": false,
+          "answer": "מעבירים סכום קידומת מצטבר לכל קריאה. בודקים את הקידומת לאחר הוספת האיבר הנוכחי, ולכן אין סריקות חוזרות.",
+          "explanation": "מעבירים סכום קידומת מצטבר לכל קריאה. בודקים את הקידומת לאחר הוספת האיבר הנוכחי, ולכן אין סריקות חוזרות.",
+          "hints": [
+            "רק קידומות שמתחילות באפס נספרות.",
+            "שמרו אינדקס וסכום מצטבר.",
+            "הוסיפו את תרומת הקידומת החדשה לתוצאת הקריאה הבאה."
+          ],
+          "mistakes": [
+            "ספירת הקידומת הריקה.",
+            "עצירה כשסכום עובר את הסף למרות שייתכנו ירידות.",
+            "שימוש ב־sum בכל קריאה."
+          ],
+          "alternatives": [
+            "אפשר להעביר גם מונה מצטבר ולעדכן אותו בכל צעד במקום לחבר בזמן החזרה מהקריאות."
+          ],
+          "rubric": [
+            {
+              "criterion": "תנאי עצירה",
+              "weight": 20,
+              "points": 4
+            },
+            {
+              "criterion": "עדכון הקידומת",
+              "weight": 35,
+              "points": 7
+            },
+            {
+              "criterion": "ספירה נכונה",
+              "weight": 30,
+              "points": 6
+            },
+            {
+              "criterion": "סיבוכיות ומקרי קצה",
+              "weight": 15,
+              "points": 3
+            }
+          ],
+          "tests": [
+            {
+              "name": "example",
+              "code": "assert count_prefix_excess([6, -2, 3, -9, 10], 5) == 3\n"
+            },
+            {
+              "name": "boundaries",
+              "code": "assert count_prefix_excess([], -1) == 0\nassert count_prefix_excess([2, -2, 3], 2) == 1\nassert count_prefix_excess([0,0], -1) == 2\n"
+            }
+          ],
+          "estimated_minutes": 23,
+          "choices": [],
+          "correct_choice": -1,
+          "id": "A01",
+          "points": 20,
+          "fingerprint": "fb3781d1bae7583517496d9e612e4edf03e9bd01554e0d1f5f0ae4ce8b9d1995",
+          "validation": {
+            "status": "passed",
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "warnings": []
+          }
+        },
+        {
+          "family_id": "academic_mask_alternating_words",
+          "topic": "strings",
+          "concepts": [
+            "strings",
+            "functions",
+            "for",
+            "conditions",
+            "arithmetic",
+            "variables"
+          ],
+          "kind": "write",
+          "difficulty": 3,
+          "title": "מחרוזות: הסתרת אות בכל מילה",
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nכתבו mask_every_letter(text, step). בכל מילה (רצף מרבי של אותיות באנגלית) החליפו כל אות שמיקומה במילה מתחלק ב־step בכוכבית. המיקום הראשון הוא 1. כל מפריד נשמר בדיוק. step חיובי. אין לשנות אותיות אחרות או להשתמש בביטויים רגולריים.\n\nדוגמה: mask_every_letter('Abc, seven! XY', 4) מחזירה 'Abc, sev*n! XY'. נדרש זמן ליניארי באורך הטקסט.",
+          "starter_code": "def mask_every_letter(text, step):\n    pass\n",
+          "solution_code": "def mask_every_letter(text, step):\n    parts = []\n    position = 0\n    for char in text:\n        if 'a' <= char <= 'z' or 'A' <= char <= 'Z':\n            position += 1\n            if position % step == 0:\n                parts.append('*')\n            else:\n                parts.append(char)\n        else:\n            position = 0\n            parts.append(char)\n    return ''.join(parts)\n",
+          "sample_input": "",
+          "expected_stdout": "",
+          "check_stdout": false,
+          "answer": "מונה המיקום מתאפס בכל מפריד. לכל אות יש בדיוק תרומה אחת לפלט, ולכן האורך נשמר.",
+          "explanation": "מונה המיקום מתאפס בכל מפריד. לכל אות יש בדיוק תרומה אחת לפלט, ולכן האורך נשמר.",
+          "hints": [
+            "כל מילה מתחילה במיקום 1.",
+            "שמרו מונה נפרד מאינדקס הטקסט.",
+            "במפריד העתיקו את התו ואפסו את המונה."
+          ],
+          "mistakes": [
+            "המשך הספירה בין מילים.",
+            "פיצול הטקסט שמאבד מפרידים.",
+            "בדיקת אינדקס אפס במקום מיקום 1."
+          ],
+          "alternatives": [
+            "אפשר לאתר את תחילת וסוף כל מילה, ולבנות את חלקיה באמצעות היסט יחסי מתחילתה לפני חיבור המפרידים המקוריים."
+          ],
+          "rubric": [
+            {
+              "criterion": "זיהוי גבולות",
+              "weight": 30,
+              "points": 5
+            },
+            {
+              "criterion": "מיקום נכון",
+              "weight": 35,
+              "points": 5
+            },
+            {
+              "criterion": "שמירת מפרידים",
+              "weight": 25,
+              "points": 4
+            },
+            {
+              "criterion": "מקרי קצה",
+              "weight": 10,
+              "points": 1
+            }
+          ],
+          "tests": [
+            {
+              "name": "example",
+              "code": "assert mask_every_letter('Abc, seven! XY', 4) == 'Abc, sev*n! XY'\n"
+            },
+            {
+              "name": "boundaries",
+              "code": "assert mask_every_letter('', 2) == ''\nassert mask_every_letter('ABC-1de', 2) == 'A*C-1d*'\nassert mask_every_letter('a B', 1) == '* *'\n"
+            }
+          ],
+          "estimated_minutes": 17,
+          "choices": [],
+          "correct_choice": -1,
+          "id": "A02",
+          "points": 15,
+          "fingerprint": "678a8b8009d90db712430458f7f1d2ddd9616aeb56ac74948237f51bc2de9efd",
+          "validation": {
+            "status": "passed",
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "warnings": [
+              "solution_code: כלים מזוהים שאינם מצוינים במושגי השאלה: lists"
+            ]
+          }
+        },
+        {
+          "family_id": "academic_land_perimeter",
+          "topic": "matrices",
+          "concepts": [
+            "matrices",
+            "functions",
+            "lists",
+            "nested_loops",
+            "for",
+            "conditions",
+            "arithmetic",
+            "variables",
+            "tuples"
+          ],
+          "kind": "write",
+          "difficulty": 4,
+          "title": "מטריצות: היקף אזורי פעילות",
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nנתונה מטריצה מלבנית של אפסים ואחדות. אחד מייצג תא פעילות. צלע חשופה של תא פעילות היא צלע הגובלת באפס או מחוץ למטריצה. אלכסונים אינם צלעות.\n\nסעיף א (15 נקודות): כתבו exposed_edges(matrix, row, col). אם התא אינו תא פעילות החזירו 0, אחרת החזירו את מספר צלעותיו החשופות. row ו־col חוקיים.\n\nסעיף ב (20 נקודות): כתבו activity_perimeter(matrix). חובה להשתמש בסעיף א. החזירו זוג (total_edges, border_cells): סכום הצלעות החשופות ורשימת קואורדינטות של כל תאי הפעילות שלהם לפחות צלע חשופה, בסדר שורות ועמודות. אין לשנות את המטריצה. מטריצה ללא תאים מחזירה (0, []). נדרש O(rows*cols).\n\nדוגמה: עבור matrix=[[1, 1, 1], [1, 0, 0]], היקף הפעילות הוא 10.",
+          "starter_code": "def exposed_edges(matrix, row, col):\n    pass\n\n\ndef activity_perimeter(matrix):\n    pass\n",
+          "solution_code": "def exposed_edges(matrix, row, col):\n    if matrix[row][col] == 0:\n        return 0\n    count = 0\n    for dr, dc in [(-1,0),(1,0),(0,-1),(0,1)]:\n        r, c = row + dr, col + dc\n        if r < 0 or r >= len(matrix) or c < 0 or c >= len(matrix[0]):\n            count += 1\n        elif matrix[r][c] == 0:\n            count += 1\n    return count\n\ndef activity_perimeter(matrix):\n    total = 0\n    border = []\n    for r in range(len(matrix)):\n        for c in range(len(matrix[r])):\n            exposed = exposed_edges(matrix, r, c)\n            total += exposed\n            if exposed:\n                border.append((r, c))\n    return total, border\n",
+          "sample_input": "",
+          "expected_stdout": "",
+          "check_stdout": false,
+          "answer": "כל תא תורם צלע אחת לכל שכן מחוץ לאזור. סעיף ב מרכז את התרומות פעם אחת לכל תא, כולל קואורדינטות של תאים חשופים.",
+          "explanation": "כל תא תורם צלע אחת לכל שכן מחוץ לאזור. סעיף ב מרכז את התרומות פעם אחת לכל תא, כולל קואורדינטות של תאים חשופים.",
+          "hints": [
+            "חשבו על ארבעה כיוונים בלבד.",
+            "בדקו גבולות לפני גישה לשכן.",
+            "זמנו את סעיף א לכל תא וחברו תרומות."
+          ],
+          "mistakes": [
+            "ספירת אלכסונים.",
+            "אינדקס שלילי בפייתון.",
+            "ספירת תאי גבול במקום צלעות."
+          ],
+          "alternatives": [
+            "אפשר לבדוק ארבעה תנאים נפרדים במקום לולאת היסטים. בסעיף ב אפשר לצרף רק תאים שאינם אפס ולזמן את סעיף א עבורם."
+          ],
+          "rubric": [
+            {
+              "criterion": "סעיף א: טיפול בתא ובגבולות",
+              "weight": 25,
+              "points": 9
+            },
+            {
+              "criterion": "סעיף א: ספירת צלעות",
+              "weight": 18,
+              "points": 6
+            },
+            {
+              "criterion": "סעיף ב: זימון וסכימה",
+              "weight": 34,
+              "points": 12
+            },
+            {
+              "criterion": "סעיף ב: קואורדינטות וסדר",
+              "weight": 23,
+              "points": 8
+            }
+          ],
+          "tests": [
+            {
+              "name": "example",
+              "code": "assert activity_perimeter([[1, 1, 1], [1, 0, 0]]) == (10, [(0, 0), (0, 1), (0, 2), (1, 0)])\n"
+            },
+            {
+              "name": "edges",
+              "code": "assert exposed_edges([[1]], 0, 0) == 4\nassert exposed_edges([[0]], 0, 0) == 0\nassert activity_perimeter([]) == (0, [])\nassert activity_perimeter([[1,1],[1,1]]) == (8, [(0,0),(0,1),(1,0),(1,1)])\n"
+            }
+          ],
+          "estimated_minutes": 38,
+          "choices": [],
+          "correct_choice": -1,
+          "id": "A03",
+          "points": 35,
+          "fingerprint": "7a2f23ffea803b9c927217cce8fca4ce09b952d14ac5c4a92d69f56d02019a93",
+          "validation": {
+            "status": "passed",
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "warnings": []
+          }
+        },
+        {
+          "family_id": "academic_resource_quota",
+          "topic": "dicts",
+          "concepts": [
+            "dicts",
+            "functions",
+            "lists",
+            "for",
+            "nested_loops",
+            "conditions",
+            "arithmetic",
+            "variables",
+            "tuples"
+          ],
+          "kind": "write",
+          "difficulty": 4,
+          "title": "מילונים: ביקורת עומס יומי",
+          "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nנתונים rooms (מילונים עם id,name,capacity) ו־sessions (מילונים עם room_id,day,seats). כל מזהה חדר ייחודי, כל הפגישות משויכות לחדר קיים, day מספר שלם חיובי ו־seats חיובי. כל הפגישות באותו יום נסכמות יחד לפי חוזה השאלה.\n\nסעיף א (15 נקודות): כתבו room_daily_totals(rooms,sessions,room_id). החזירו מילון מיום לסך המקומות המבוקשים בחדר באותו יום. חדר שאינו קיים מחזיר None. חדר ללא פגישות מחזיר מילון ריק.\n\nסעיף ב (15 נקודות): כתבו overloaded_room_days(rooms,sessions). חובה להשתמש בסעיף א. החזירו מילון משם חדר לרשימת זוגות (day, excess) עבור ימים שבהם סך הביקוש גדול מהקיבולת. סדר הימים לפי הופעתם הראשונה בדיווחים. כל חדר מופיע, כולל חדרים ללא חריגות. אין לשנות קלט.\n\nדוגמה: rooms=[{'id': 10, 'name': 'R', 'capacity': 6}, {'id': 20, 'name': 'S', 'capacity': 2}]\n\nsessions=[{'room_id': 10, 'day': 1, 'seats': 5}, {'room_id': 10, 'day': 1, 'seats': 3}, {'room_id': 10, 'day': 2, 'seats': 1}, {'room_id': 20, 'day': 1, 'seats': 2}]\n\nהתוצאה היא {'R': [(1, 2)], 'S': []}.",
+          "starter_code": "def room_daily_totals(rooms, sessions, room_id):\n    pass\n\n\ndef overloaded_room_days(rooms, sessions):\n    pass\n",
+          "solution_code": "def room_daily_totals(rooms, sessions, room_id):\n    found = False\n    for room in rooms:\n        if room['id'] == room_id:\n            found = True\n    if not found:\n        return None\n    totals = {}\n    for session in sessions:\n        if session['room_id'] == room_id:\n            day = session['day']\n            totals[day] = totals.get(day, 0) + session['seats']\n    return totals\n\ndef overloaded_room_days(rooms, sessions):\n    report = {}\n    for room in rooms:\n        totals = room_daily_totals(rooms, sessions, room['id'])\n        days = []\n        for day in totals:\n            if totals[day] > room['capacity']:\n                days.append((day, totals[day] - room['capacity']))\n        report[room['name']] = days\n    return report\n",
+          "sample_input": "",
+          "expected_stdout": "",
+          "check_stdout": false,
+          "answer": "כל דיווח תורם לסכום של חדר ויום. החישוב אינו הערכת חפיפה בשעות, אלא סכימה יומית בהתאם לחוזה.",
+          "explanation": "כל דיווח תורם לסכום של חדר ויום. החישוב אינו הערכת חפיפה בשעות, אלא סכימה יומית בהתאם לחוזה.",
+          "hints": [
+            "סננו לפי חדר לפני קיבוץ לימים.",
+            "חברו את כל הדיווחים באותו יום.",
+            "הפרידו בין ביקוש לבין כמות החריגה."
+          ],
+          "mistakes": [
+            "ספירת פגישות במקום מושבים.",
+            "החזרת ביקוש מלא במקום חריגה.",
+            "מיון ימים במקום שמירת סדר הופעה."
+          ],
+          "alternatives": [
+            "אפשר לאסוף את ימי החדר הייחודיים ואז לחשב עבור כל יום את סכום הדיווחים במעבר נפרד. בסעיף ב אפשר לשמור את התוצאות של סעיף א לפני בניית רשימות החריגה."
+          ],
+          "rubric": [
+            {
+              "criterion": "סעיף א: סינון חדר",
+              "weight": 20,
+              "points": 6
+            },
+            {
+              "criterion": "סעיף א: צבירה",
+              "weight": 30,
+              "points": 9
+            },
+            {
+              "criterion": "סעיף ב: שימוש בעזר וחישוב",
+              "weight": 30,
+              "points": 9
+            },
+            {
+              "criterion": "סעיף ב: מבנה וסדר",
+              "weight": 20,
+              "points": 6
+            }
+          ],
+          "tests": [
+            {
+              "name": "example",
+              "code": "assert room_daily_totals([{'id': 10, 'name': 'R', 'capacity': 6}, {'id': 20, 'name': 'S', 'capacity': 2}],[{'room_id': 10, 'day': 1, 'seats': 5}, {'room_id': 10, 'day': 1, 'seats': 3}, {'room_id': 10, 'day': 2, 'seats': 1}, {'room_id': 20, 'day': 1, 'seats': 2}],10) == {1:8,2:1}\nassert overloaded_room_days([{'id': 10, 'name': 'R', 'capacity': 6}, {'id': 20, 'name': 'S', 'capacity': 2}],[{'room_id': 10, 'day': 1, 'seats': 5}, {'room_id': 10, 'day': 1, 'seats': 3}, {'room_id': 10, 'day': 2, 'seats': 1}, {'room_id': 20, 'day': 1, 'seats': 2}]) == {'R':[(1,2)],'S':[]}\n"
+            },
+            {
+              "name": "boundaries",
+              "code": "assert room_daily_totals([], [], 10) is None\nassert overloaded_room_days([],[]) == {}\nassert overloaded_room_days([{'id':1,'name':'X','capacity':4}],[]) == {'X':[]}\n"
+            }
+          ],
+          "estimated_minutes": 35,
+          "choices": [],
+          "correct_choice": -1,
+          "id": "A04",
+          "points": 30,
+          "fingerprint": "c1000baa18c5f8c407d26db06c4bbc85f0a5eed7476f9ff941da56d4a6729028",
+          "validation": {
+            "status": "passed",
+            "checks": [
+              "schema",
+              "curriculum",
+              "syntax",
+              "reference_tests"
+            ],
+            "warnings": []
+          }
+        }
+      ],
+      "estimated_minutes": 113
+    }
+  ],
+  "warnings": [
+    "קושי וזמן הם הערכות פדגוגיות. יש לבדוק לפני חלוקה.",
+    "solution_code: כלים מזוהים שאינם מצוינים במושגי השאלה: lists",
+    "גרסאות מקבילות במבנה ובניקוד; לא כוילו על תלמידים."
+  ],
+  "quality": {
+    "review_status": "draft",
+    "blueprint": [
+      {
+        "topic": "recursion",
+        "kind": "write",
+        "difficulty": 4,
+        "max_minutes": 23,
+        "points": 20
+      },
+      {
+        "topic": "strings",
+        "kind": "write",
+        "difficulty": 3,
+        "max_minutes": 17,
+        "points": 15
+      },
+      {
+        "topic": "matrices",
+        "kind": "write",
+        "difficulty": 4,
+        "max_minutes": 38,
+        "points": 35
+      },
+      {
+        "topic": "dicts",
+        "kind": "write",
+        "difficulty": 4,
+        "max_minutes": 35,
+        "points": 30
+      }
+    ],
+    "coverage": [
+      "recursion",
+      "strings",
+      "matrices",
+      "dicts"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "f6682dec6dcf3a76e68cc923",
+  "title": "אקדמיה · מבחן כתיבת קוד במבנה ארבע שאלות",
+  "variant": "A",
+  "duration_minutes": 120,
+  "total_points": 100,
+  "instructions": [
+    "קראו את כל ההוראות. יש להסביר בחירות ולבדוק מקרי קצה כאשר השאלה דורשת זאת.",
+    "עומק קינון לולאות מרבי: 3."
+  ],
+  "questions": [
+    {
+      "topic": "recursion",
+      "title": "רקורסיה: קידומות החורגות מסף",
+      "kind": "write",
+      "sample_input": "",
+      "choices": [],
+      "difficulty": 4,
+      "estimated_minutes": 23,
+      "starter_code": "def count_prefix_excess(values, limit):\n    pass\n",
+      "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nכתבו פונקציה count_prefix_excess המקבלת רשימת מספרים שלמים וסף שלם. קידומת היא מקטע לא ריק שמתחיל באינדקס 0. החזירו את מספר הקידומות שסכום איבריהן גדול ממש מהסף. הרשימה עשויה לכלול מספרים שליליים. אין לשנות את הקלט.\n\nחובה להשתמש ברקורסיה בלבד, ללא לולאות, חיתוך רשימות או sum. נדרש זמן O(n).\n\nדוגמה: עבור values=[6, -2, 3, -9, 10] ו־limit=5, התוצאה 3. רשימה ריקה מחזירה 0.",
+      "id": "A01",
+      "points": 20
+    },
+    {
+      "topic": "strings",
+      "title": "מחרוזות: הסתרת אות בכל מילה",
+      "kind": "write",
+      "sample_input": "",
+      "choices": [],
+      "difficulty": 3,
+      "estimated_minutes": 17,
+      "starter_code": "def mask_every_letter(text, step):\n    pass\n",
+      "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nכתבו mask_every_letter(text, step). בכל מילה (רצף מרבי של אותיות באנגלית) החליפו כל אות שמיקומה במילה מתחלק ב־step בכוכבית. המיקום הראשון הוא 1. כל מפריד נשמר בדיוק. step חיובי. אין לשנות אותיות אחרות או להשתמש בביטויים רגולריים.\n\nדוגמה: mask_every_letter('Abc, seven! XY', 4) מחזירה 'Abc, sev*n! XY'. נדרש זמן ליניארי באורך הטקסט.",
+      "id": "A02",
+      "points": 15
+    },
+    {
+      "topic": "matrices",
+      "title": "מטריצות: היקף אזורי פעילות",
+      "kind": "write",
+      "sample_input": "",
+      "choices": [],
+      "difficulty": 4,
+      "estimated_minutes": 38,
+      "starter_code": "def exposed_edges(matrix, row, col):\n    pass\n\n\ndef activity_perimeter(matrix):\n    pass\n",
+      "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nנתונה מטריצה מלבנית של אפסים ואחדות. אחד מייצג תא פעילות. צלע חשופה של תא פעילות היא צלע הגובלת באפס או מחוץ למטריצה. אלכסונים אינם צלעות.\n\nסעיף א (15 נקודות): כתבו exposed_edges(matrix, row, col). אם התא אינו תא פעילות החזירו 0, אחרת החזירו את מספר צלעותיו החשופות. row ו־col חוקיים.\n\nסעיף ב (20 נקודות): כתבו activity_perimeter(matrix). חובה להשתמש בסעיף א. החזירו זוג (total_edges, border_cells): סכום הצלעות החשופות ורשימת קואורדינטות של כל תאי הפעילות שלהם לפחות צלע חשופה, בסדר שורות ועמודות. אין לשנות את המטריצה. מטריצה ללא תאים מחזירה (0, []). נדרש O(rows*cols).\n\nדוגמה: עבור matrix=[[1, 1, 1], [1, 0, 0]], היקף הפעילות הוא 10.",
+      "id": "A03",
+      "points": 35
+    },
+    {
+      "topic": "dicts",
+      "title": "מילונים: ביקורת עומס יומי",
+      "kind": "write",
+      "sample_input": "",
+      "choices": [],
+      "difficulty": 4,
+      "estimated_minutes": 35,
+      "starter_code": "def room_daily_totals(rooms, sessions, room_id):\n    pass\n\n\ndef overloaded_room_days(rooms, sessions):\n    pass\n",
+      "prompt": "כתבו תוכנית המקיימת את הדרישות הבאות.\n\nנתונים rooms (מילונים עם id,name,capacity) ו־sessions (מילונים עם room_id,day,seats). כל מזהה חדר ייחודי, כל הפגישות משויכות לחדר קיים, day מספר שלם חיובי ו־seats חיובי. כל הפגישות באותו יום נסכמות יחד לפי חוזה השאלה.\n\nסעיף א (15 נקודות): כתבו room_daily_totals(rooms,sessions,room_id). החזירו מילון מיום לסך המקומות המבוקשים בחדר באותו יום. חדר שאינו קיים מחזיר None. חדר ללא פגישות מחזיר מילון ריק.\n\nסעיף ב (15 נקודות): כתבו overloaded_room_days(rooms,sessions). חובה להשתמש בסעיף א. החזירו מילון משם חדר לרשימת זוגות (day, excess) עבור ימים שבהם סך הביקוש גדול מהקיבולת. סדר הימים לפי הופעתם הראשונה בדיווחים. כל חדר מופיע, כולל חדרים ללא חריגות. אין לשנות קלט.\n\nדוגמה: rooms=[{'id': 10, 'name': 'R', 'capacity': 6}, {'id': 20, 'name': 'S', 'capacity': 2}]\n\nsessions=[{'room_id': 10, 'day': 1, 'seats': 5}, {'room_id': 10, 'day': 1, 'seats': 3}, {'room_id': 10, 'day': 2, 'seats': 1}, {'room_id': 20, 'day': 1, 'seats': 2}]\n\nהתוצאה היא {'R': [(1, 2)], 'S': []}.",
+      "id": "A04",
+      "points": 30
+    }
+  ]
+}
