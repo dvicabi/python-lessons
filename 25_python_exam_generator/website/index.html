@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#172d39">
+  <title>מחולל מבחנים בפייתון | דביר קבסה</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#workspace">דילוג לתצוגת המבחן</a>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="מחולל מבחנים בפייתון, דביר קבסה">
+      <span class="brand-mark" aria-hidden="true">py<span>.</span></span>
+      <span><strong>דביר קבסה</strong><small>סביבת ההוראה בפייתון</small></span>
+    </a>
+    <div class="topbar-meta"><span class="connection" id="connection-status" role="status"><i aria-hidden="true"></i>טוען את סביבת העבודה</span><span class="topbar-divider" aria-hidden="true"></span><span>מהתיכון לאקדמיה</span></div>
+    <button id="history-toggle" class="button button-light" type="button" aria-expanded="false" aria-controls="history-panel"><span aria-hidden="true">↶</span> המבחנים שלי <span id="history-count" class="count-pill">0</span></button>
+  </header>
+
+  <div id="fatal-error" class="fatal-error" role="alert" hidden></div>
+  <main class="app-shell">
+    <section class="intro" aria-labelledby="page-title">
+      <div><p class="eyebrow"><span aria-hidden="true"></span>מחולל מבחנים ותרגול</p><h1 id="page-title">שאלות מדויקות.<br><span>מקום לחשיבה.</span></h1><p class="intro-copy">בוחרים מה כבר נלמד, מגדירים את האתגר, ומקבלים מבחן עם פתרונות ומחוון למורה.</p></div>
+      <div class="intro-note"><span class="note-index" aria-hidden="true">01 / PY</span><p>מהשורה הראשונה<br>עד ניתוח נתונים ותכנון מערכות.</p><span class="note-line" aria-hidden="true"></span></div>
+    </section>
+
+    <section id="history-panel" class="history-panel" aria-labelledby="history-title" hidden>
+      <div class="section-heading"><div><p class="eyebrow">סביבת העבודה המקומית</p><h2 id="history-title">המבחנים שלי</h2></div><button type="button" class="text-button" id="refresh-history">רענון הרשימה</button></div>
+      <div id="history-list" class="history-list"></div>
+    </section>
+
+    <div class="workspace-grid">
+      <aside class="config-panel" aria-labelledby="config-title">
+        <div class="panel-heading"><div><p class="eyebrow">הגדרות המבחן</p><h2 id="config-title">מתחילים מהכיתה</h2></div><span class="small-index" aria-hidden="true">[ py ]</span></div>
+        <form id="generator-form">
+          <fieldset id="config-fields" disabled>
+            <section class="form-section">
+              <h3><span>01</span> מסלול ונושאים</h3>
+              <label class="field-label" for="exam-title">שם המבחן</label>
+              <input id="exam-title" name="title" type="text" maxlength="120" value="מבחן בפייתון" required autocomplete="off">
+              <label class="field-label" for="profile">מסלול לימוד</label>
+              <select id="profile" name="profile"></select>
+              <p id="profile-description" class="field-help"></p>
+              <div class="label-row"><span class="field-label">נושאים למבחן</span><span id="topics-count" class="muted-count"></span></div>
+              <div id="target-topics" class="topic-chips" role="group" aria-label="נושאים למבחן"></div>
+              <p class="field-help">המסלול הוא נקודת התחלה. דרגת הקושי נבחרת בנפרד.</p>
+              <details class="advanced-details" id="learned-details"><summary>התאמת החומר שכבר נלמד <span id="learned-count" class="count-pill"></span></summary><p class="field-help">סימון נושא מוסיף גם את דרישות הקדם שלו. הסרה מסירה נושאים שתלויים בו. השאלות יוגבלו לחומר המסומן.</p><div class="learned-search"><label class="sr-only" for="topic-search">חיפוש נושא</label><input type="search" id="topic-search" placeholder="חיפוש בחומרי הלימוד…" autocomplete="off"></div><div id="learned-topics" class="learned-topics"></div></details>
+            </section>
+
+            <section class="form-section">
+              <h3><span>02</span> אופי השאלות</h3>
+              <div class="field-label" id="kinds-label">סוגי שאלות מותרים</div>
+              <div id="question-kinds" class="kind-grid" role="group" aria-labelledby="kinds-label"></div>
+              <p class="field-help">המחולל יבחר מתוך הסוגים שסומנו. אין חובה שכל הסוגים יופיעו בכל מבחן.</p>
+              <div class="label-row"><span class="field-label">דרגת קושי בתוך החומר הנבחר</span><span id="difficulty-label" class="range-label">1–5</span></div>
+              <div class="two-fields difficulty-fields"><div><label for="difficulty-min">מקושי</label><select id="difficulty-min" name="difficulty_min"></select></div><div><label for="difficulty-max">עד קושי</label><select id="difficulty-max" name="difficulty_max"></select></div></div>
+              <p id="difficulty-description" class="field-help"></p>
+              <div class="three-fields"><div><label for="question-count">שאלות</label><input id="question-count" name="question_count" type="number" min="1" max="20" value="4" required></div><div><label for="duration">דקות</label><input id="duration" name="duration_minutes" type="number" min="5" max="360" step="5" value="60" required></div><div><label for="total-points">נקודות</label><input id="total-points" name="total_points" type="number" min="1" max="1000" value="100" required></div></div>
+              <label class="field-label" for="variants">גרסאות</label><select id="variants" name="variants"><option value="1">גרסה אחת</option><option value="2">שתי גרסאות · A ו־B</option></select>
+              <p class="field-help">לשתי גרסאות נשמר אותו מפרט. יש לבדוק שקילות קושי לפני חלוקה לכיתה.</p>
+            </section>
+
+            <section class="form-section">
+              <h3><span>03</span> יצירה וכללי עבודה</h3>
+              <div class="provider-options" role="group" aria-label="אופן יצירת שאלות">
+                <label class="provider-card"><input type="radio" name="provider" value="local" checked><span><strong>תרגול מקומי</strong><small>משפחות תרגילים חדשות שנכתבו עבור המחולל, ללא חיבור לשירות חיצוני.</small></span></label>
+                <label class="provider-card" id="openai-card"><input type="radio" name="provider" value="openai" id="openai-provider" disabled><span><strong>יצירה חדשה באמצעות מודל <span class="tiny-badge" id="openai-badge">לא הוגדר</span></strong><small>יצירה לפי מפרט ההוראה. נדרשת בדיקת מורה לפני שימוש.</small></span></label>
+              </div>
+              <div id="capacity-note" class="capacity-note" role="status"></div>
+              <details class="advanced-details authoring-bridge" id="authoring-details"><summary>כתיבת שאלות חדשות בצ׳אט וייבוא לכאן</summary><p class="field-help">מכינים בקשה עם מפרט המבחן, מדביקים אותה בצ׳אט ושומרים את השאלות שנכתבו כקובץ JSON. אין צורך במפתח API למסלול הזה.</p><button type="button" class="button button-small authoring-button" id="download-authoring-request">הורדת בקשה לכתיבת שאלות חדשות ↓</button><p id="authoring-status" class="field-help" role="status">קודם מכינים בקשה לפי ההגדרות הנוכחיות.</p><label class="field-label" for="authored-file">ייבוא השאלות שנכתבו</label><input id="authored-file" type="file" accept="application/json,.json" disabled><button type="button" class="button button-small authoring-button" id="import-questions" disabled>בדיקה וייבוא המבחן ←</button><p class="field-help">אחרי כתיבה בצ׳אט: טוענים כאן את קובץ ה־JSON, בודקים התאמה ומייצאים. קוד מיובא לא מורץ אוטומטית.</p></details>
+              <label class="check-line"><input id="avoid-history" type="checkbox" checked><span>לצמצם חזרות על שאלות ממבחנים קודמים</span></label>
+              <details class="advanced-details"><summary>מגבלות קוד והגדרות נוספות</summary>
+                <div class="restriction-grid"><label class="check-line"><input type="checkbox" id="no-break"><span>ללא <code>break</code></span></label><label class="check-line"><input type="checkbox" id="no-continue"><span>ללא <code>continue</code></span></label></div>
+                <label class="field-label" for="max-loop-depth">עומק קינון מרבי של לולאות</label><select id="max-loop-depth"><option value="0">ללא לולאות</option><option value="1">לולאה אחת, ללא קינון</option><option value="2">עד שתי לולאות מקוננות</option><option value="3">עד שלוש לולאות מקוננות</option></select>
+                <p id="profile-restrictions" class="field-help"></p>
+                <label class="field-label" for="seed">מזהה שחזור <span class="optional">רשות</span></label><input id="seed" name="seed" type="text" maxlength="80" dir="ltr" placeholder="class-10-december" autocomplete="off"><p class="field-help">בתרגול המקומי, אותו מפרט ומזהה משחזרים את הווריאציות; היסטוריית השימוש עשויה להשפיע על הבחירה.</p>
+                <label class="field-label" for="context">הקשר והנחיות ליצירה <span class="optional">רשות</span></label><textarea id="context" name="context" rows="3" maxlength="2000" placeholder="למשל: תרחישים מעולם התחבורה, דגש על מקרי קצה…"></textarea><p class="field-help" id="context-help">הנחיות חופשיות מועברות למודל בלבד. בתרגול המקומי נשמר המפרט המובנה.</p>
+                <div id="model-setup" class="setup-note"><strong>חיבור ליצירה באמצעות מודל</strong><p>יש להגדיר בשרת <code>OPENAI_API_KEY</code> ו־<code>OPENAI_MODEL</code>, ולהפעיל אותו מחדש. המפתח נשאר בשרת.</p></div>
+              </details>
+            </section>
+            <div class="generate-footer"><button type="submit" class="button button-primary" id="generate-button"><span>יצירת מבחן</span><span aria-hidden="true">←</span></button><p class="footer-note">נוסח לתלמיד · פתרונות למורה · מחוון</p></div>
+          </fieldset>
+        </form>
+      </aside>
+
+      <section id="workspace" class="exam-workspace" aria-labelledby="workspace-title" tabindex="-1">
+        <div class="workspace-top"><div><p class="eyebrow">סביבת המבחן</p><h2 id="workspace-title">תצוגת המבחן וחומרי ההוראה</h2></div><span id="draft-status" class="status-badge">עוד לא נוצר מבחן</span></div>
+        <div id="form-error" class="notice notice-error" role="alert" hidden></div>
+        <div id="loading-state" class="loading-state" role="status" aria-live="polite" hidden><div class="spinner" aria-hidden="true"></div><h3 id="loading-title">בונים את המבחן שלך</h3><p id="loading-message">בוחרים שאלות שמתאימות למפרט ובודקים את המבנה שלהן.</p><p class="field-help">אפשר להישאר כאן. התוצאה תופיע כשהפעולה תסתיים.</p></div>
+
+        <div id="empty-state" class="empty-state">
+          <div class="paper-illustration" aria-hidden="true"><div class="paper-tab"></div><span class="paper-kicker">PYTHON / EXAM</span><span class="paper-heading"></span><span class="paper-line"></span><span class="paper-line paper-line-short"></span><div class="paper-code"><span>for</span> idea <span>in</span> learning:<br>&nbsp;&nbsp;&nbsp;&nbsp;make_it_clear()</div><span class="paper-line"></span><div class="paper-check">✓</div></div>
+          <p class="eyebrow">כל מבחן מתחיל במטרה ברורה</p><h3>איזו חשיבה רוצים לבדוק?</h3><p>בחרו מסלול ונושאים בצד ימין.<br>כאן יופיעו השאלות, ולצדן הכלים שיעזרו לכם לבדוק וללמד.</p>
+          <div class="empty-steps"><div><span>1</span><strong>מגדירים גבולות</strong><small>רק מה שכבר נלמד</small></div><div><span>2</span><strong>מכוונים את האתגר</strong><small>סוגי שאלות וקושי</small></div><div><span>3</span><strong>בודקים ומוציאים לכיתה</strong><small>תלמיד ומורה בנפרד</small></div></div>
+          <div class="honesty-note"><strong>חומר חדש, עם גבולות ברורים.</strong><p>המחולל אינו שולף שאלות מהמבחנים הקיימים. התרגול המקומי נשען על משפחות תרגילים מוגדרות; יצירה באמצעות מודל מאפשרת ניסוח חופשי יותר ודורשת בדיקה מקצועית.</p></div>
+        </div>
+
+        <div id="exam-result" hidden>
+          <div class="exam-controls"><div class="segmented-control" role="group" aria-label="סוג תצוגה"><button type="button" class="active" id="student-view" aria-pressed="true">תצוגת תלמיד</button><button type="button" id="teacher-view" aria-pressed="false">תצוגת מורה</button></div><div id="variant-tabs" class="variant-tabs" role="group" aria-label="גרסת מבחן"></div></div>
+          <div id="exam-warnings" class="exam-warnings"></div>
+          <div class="export-bar"><span id="export-label">ייצוא גרסת תלמיד</span><div class="export-actions"><button type="button" class="text-button" data-export="html">הדפסה / PDF</button><button type="button" class="text-button" data-export="md">Markdown</button><button type="button" class="text-button" data-export="json">JSON</button><button type="button" class="button button-small" data-export="zip">הורדת חבילה ↓</button></div></div>
+          <article id="exam-paper" class="exam-paper"><header class="exam-paper-header"><div class="paper-eyebrow"><span id="paper-profile"></span><span id="paper-variant"></span></div><h2 id="paper-title"></h2><div id="exam-metadata" class="exam-metadata"></div><p id="student-instructions" class="student-instructions">יש לקרוא כל שאלה בעיון ולהיצמד לכלים ולהגבלות המופיעים בה. בשאלות מעקב יש להכין טבלת מעקב עצמאית.</p></header><div id="question-list"></div><footer class="paper-footer"><span>נוצר בסביבת ההוראה של דביר קבסה</span><span id="paper-id"></span></footer></article>
+          <div id="quality-summary" class="quality-summary"></div>
+        </div>
+      </section>
+    </div>
+    <footer class="app-footer"><span>קוד באנגלית. חשיבה בכל רמה.</span><span>מפת הנושאים מבוססת על חומרי ההוראה ב־<a href="https://github.com/dvicabi/python-lessons" target="_blank" rel="noopener noreferrer" dir="ltr">python-lessons ↗</a></span></footer>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

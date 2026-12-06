@@ -1,0 +1,170 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>מבחן Python: תכנון, רקורסיה וניהול נתונים</title><style>*{box-sizing:border-box}body{margin:0;background:#edf1f4;color:#152638;font:17px/1.75 Arial,sans-serif}main{max-width:900px;background:white;margin:28px auto;padding:48px}h1{line-height:1.3;font-size:32px}h2{font-size:22px;margin-top:2em;border-bottom:1px solid #dce5e8;padding-bottom:.5em}h3{font-size:17px;color:#235f64}pre{direction:ltr;text-align:left;unicode-bidi:embed;white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f8;padding:16px;border:1px solid #dce5e8;border-radius:8px;font:14px/1.55 monospace;break-inside:avoid}p{white-space:pre-wrap}table{width:100%;border-collapse:collapse}td,th{border:1px solid #dce5e8;padding:8px;text-align:right}.meta{color:#526c7e}.notice{padding:12px;border:1px solid #d4aa50;background:#fff9e8}.space{height:110px;border-bottom:1px dotted #ced7df}li{margin:.4em 0}@media print{body{background:white;font-size:12pt}main{margin:0;padding:0;max-width:none}.notice{background:white}pre{font-size:10pt}h2,h3{break-after:avoid}.space{height:100px}@page{size:A4;margin:17mm}}</style></head><body><main><h1>מבחן Python: תכנון, רקורסיה וניהול נתונים</h1><p class="meta">גרסה B · 150 דקות · 100 נקודות</p><p class="notice">עותק מורה: כולל פתרונות. יש לבדוק התאמה לכיתה לפני חלוקה.</p><p>קראו את כל ההוראות. יש להסביר בחירות ולבדוק מקרי קצה כאשר השאלה דורשת זאת.</p><p>עומק קינון לולאות מרבי: 3.</p><p>בשאלות מעקב בנו טבלת מעקב בעצמכם וכתבו פלט מדויק.</p><h2>שאלה 1: בדיקת סימטריה באמצעות גבולות <small>(19 נקודות)</small></h2><p>קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.
+
+כל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.</p><pre><code>def is_mirror(text, left, right):
+    if left &gt;= right:
+        return True
+    if text[left] != text[right]:
+        return False
+    return is_mirror(text, left + 1, right - 1)
+
+text = &#x27;radarx&#x27;
+result = is_mirror(text, 0, len(text) - 1)
+print(result)
+</code></pre><h3>פתרון והסבר</h3><p>False
+</p><pre><code>def is_mirror(text, left, right):
+    if left &gt;= right:
+        return True
+    if text[left] != text[right]:
+        return False
+    return is_mirror(text, left + 1, right - 1)
+
+text = &#x27;radarx&#x27;
+result = is_mirror(text, 0, len(text) - 1)
+print(result)
+</code></pre><p>בכל קריאה בודקים את שני הקצוות ומצמצמים את התחום. תנאי הבסיס מופיע לפני הגישה לאינדקסים, ולכן גם טקסט ריק מטופל. הזמן O(n), ומחסנית הקריאות O(n).</p><h3>רמזים מדורגים</h3><ol><li>טווח ריק או תו יחיד כבר סימטריים.</li><li>אי־התאמה בקצוות מאפשרת תשובה מיידית.</li><li>הזיזו את שני הגבולות פנימה.</li></ol><h3>טעויות נפוצות</h3><ol><li>בדיקת text[left] לפני תנאי הבסיס נכשלת בריק.</li><li>חיתוכים בכל קריאה מוסיפים הקצאות שאינן נדרשות.</li></ol><h3>דרך חלופית</h3><ol><li>אם נלמדו לולאות, אפשר להחזיק שני אינדקסים ולעדכנם בתוך while עד שהם נפגשים או עד שנמצא הבדל. הזמן נשאר ליניארי והזיכרון הנוסף קבוע, אך זו אינה תשובה לדרישת הרקורסיה המקורית.</li></ol><h3>מחוון</h3><table><thead><tr><th>קריטריון</th><th>נקודות</th></tr></thead><tbody><tr><td>הפלט המדויק וסדר השורות</td><td>7</td></tr><tr><td>מעקב נכון אחר מצב המשתנים</td><td>6</td></tr><tr><td>הסבר זרימת הבקרה</td><td>4</td></tr><tr><td>דיוק ברווחים ובסוגי הערכים</td><td>2</td></tr></tbody></table><h3>בדיקות פתרון</h3><p>passed</p><p>example</p><pre><code>assert result is False
+</code></pre><p>boundaries</p><pre><code>assert is_mirror(&#x27;&#x27;, 0, -1) is True
+assert is_mirror(&#x27;x&#x27;, 0, 0) is True
+assert is_mirror(&#x27;ab&#x27;, 0, 1) is False
+assert is_mirror(&#x27;xabax&#x27;, 1, 3) is True
+</code></pre><h2>שאלה 2: רצף התראות ממושך <small>(19 נקודות)</small></h2><p>כתבו תוכנית המקיימת את הדרישות הבאות.
+
+כתבו longest_alert(readings, threshold) המחזירה את אורך הרצף הרציף הארוך ביותר של ערכים שלפחות threshold. רשימה ריקה מחזירה 0. אין לשנות את הרשימה או להשתמש ב־max. חשבו result עבור readings=[9, 4, 6, 4, 5, 6, 5, 4], threshold=6, והדפיסו אותו.</p><h3>פתרון והסבר</h3><p>1
+</p><pre><code>def longest_alert(readings, threshold):
+    longest = 0
+    current = 0
+    for value in readings:
+        if value &gt;= threshold:
+            current = current + 1
+            if current &gt; longest:
+                longest = current
+        else:
+            current = 0
+    return longest
+
+readings = [9, 4, 6, 4, 5, 6, 5, 4]
+result = longest_alert(readings, 6)
+print(result)
+</code></pre><p>current מתאר רק את הרצף שמסתיים במיקום הנוכחי. longest שומר את השיא בכל הקידומת שכבר נסרקה.</p><h3>רמזים מדורגים</h3><ol><li>נדרשים שני מונים בעלי תפקידים שונים.</li><li>ערך נמוך מהסף מאפס רק את הרצף הנוכחי.</li><li>עדכנו את השיא בזמן הארכת רצף.</li></ol><h3>טעויות נפוצות</h3><ol><li>עדכון השיא רק לאחר סיום רצף מפספס רצף שמגיע לסוף.</li><li>ספירת כל הערכים המתאימים בלי דרישת רציפות.</li></ol><h3>דרך חלופית</h3><ol><li>אפשר לשמור את אינדקס הערך האחרון שהיה מתחת לסף. לכל ערך מתאים, ההפרש בין האינדקס הנוכחי לבין אותו אינדקס נותן את אורך הרצף הנוכחי, וממנו מעדכנים שיא.</li></ol><h3>מחוון</h3><table><thead><tr><th>קריטריון</th><th>נקודות</th></tr></thead><tbody><tr><td>הבנת הדרישות והקלט</td><td>4</td></tr><tr><td>פתרון נכון ונימוק השיטה</td><td>9</td></tr><tr><td>טיפול במקרי קצה ובדיקות</td><td>4</td></tr><tr><td>בהירות ושמות משתנים</td><td>2</td></tr></tbody></table><h3>בדיקות פתרון</h3><p>passed</p><p>example</p><pre><code>assert result == 1
+assert readings == [9, 4, 6, 4, 5, 6, 5, 4]
+</code></pre><p>edge_cases</p><pre><code>assert longest_alert([], 4) == 0
+assert longest_alert([4, 4, 4], 4) == 3
+assert longest_alert([2, 3], 4) == 0
+assert longest_alert([4, 1, 4, 4], 4) == 2
+</code></pre><h2>שאלה 3: תחום מותר כעצם <small>(16 נקודות)</small></h2><p>כתבו תוכנית המקיימת את הדרישות הבאות.
+
+ממשו AllowedRange(low, high), כאשר low&lt;=high. המתודה clamp(value) מחזירה low אם הערך קטן מהתחום, high אם הוא גדול ממנו, ואת הערך עצמו אחרת. המתודה אינה משנה את הגבולות. צרו תחום [16,25], חשבו result עבור 14 והדפיסו אותו.</p><h3>פתרון והסבר</h3><p>16
+</p><pre><code>class AllowedRange:
+    def __init__(self, low, high):
+        self.low = low
+        self.high = high
+
+    def clamp(self, value):
+        if value &lt; self.low:
+            return self.low
+        if value &gt; self.high:
+            return self.high
+        return value
+
+allowed = AllowedRange(16, 25)
+result = allowed.clamp(14)
+print(result)
+</code></pre><p>העצם מחזיק את הגבולות, והמתודה מחשבת תוצאה בהתאם להם. אין צורך לעדכן שום תכונה בעת הבדיקה.</p><h3>רמזים מדורגים</h3><ol><li>שמרו את הגבולות בבנאי.</li><li>טפלו בשני צדי התחום בנפרד.</li><li>שוויון לגבול הוא ערך תקף בתוך התחום.</li></ol><h3>טעויות נפוצות</h3><ol><li>שינוי low או high כדי להתאים לערך.</li><li>שימוש בשם low בלי self בתוך מתודה.</li></ol><h3>דרך חלופית</h3><ol><li>אפשר לאתחל result=value, לעדכן אותו ל־low או ל־high לפי הצורך, ולהחזיר פעם אחת בסוף. אין צורך לשנות שום תכונה של העצם.</li></ol><h3>מחוון</h3><table><thead><tr><th>קריטריון</th><th>נקודות</th></tr></thead><tbody><tr><td>הבנת הדרישות והקלט</td><td>3</td></tr><tr><td>פתרון נכון ונימוק השיטה</td><td>8</td></tr><tr><td>טיפול במקרי קצה ובדיקות</td><td>3</td></tr><tr><td>בהירות ושמות משתנים</td><td>2</td></tr></tbody></table><h3>בדיקות פתרון</h3><p>passed</p><p>example</p><pre><code>assert result == 16
+assert allowed.low == 16
+assert allowed.high == 25
+</code></pre><p>boundaries</p><pre><code>r = AllowedRange(2, 5)
+assert r.clamp(2) == 2
+assert r.clamp(5) == 5
+assert r.clamp(3) == 3
+assert r.clamp(9) == 5
+assert AllowedRange(4, 4).clamp(0) == 4
+</code></pre><h2>שאלה 4: המרה עם ברירת מחדל <small>(16 נקודות)</small></h2><p>בתוכנית שלפניכם יש תקלה. מצאו אותה, הסבירו כיצד היא משפיעה ותקנו את הקוד כך שיקיים את הדרישות.
+
+כתבו read_nonnegative(text, fallback). text היא מחרוזת. אם int(text) מצליחה והתוצאה אינה שלילית, החזירו אותה; אחרת החזירו fallback, מספר שלם לא שלילי. טפלו ב־ValueError במפורש. הדפיסו result עבור text=&#x27;0&#x27;, fallback=34.</p><pre><code>def read_nonnegative(text, fallback):
+    try:
+        value = int(text)
+    except ValueError:
+        return fallback
+    if value &lt;= 0:
+        return fallback
+    return value
+
+result = read_nonnegative(&#x27;0&#x27;, 34)
+print(result)
+</code></pre><h3>פתרון והסבר</h3><p>0
+</p><pre><code>def read_nonnegative(text, fallback):
+    try:
+        value = int(text)
+    except ValueError:
+        return fallback
+    if value &lt; 0:
+        return fallback
+    return value
+
+result = read_nonnegative(&#x27;0&#x27;, 34)
+print(result)
+</code></pre><p>התנאי &lt;=0 דוחה גם אפס, אף שהחוזה מתיר אותו.
+
+ההמרה והבדיקה העסקית נפרדות: חריגה מתארת טקסט שאינו מספר שלם, ושליליות היא ערך תקין תחבירית שאינו מותר בחוזה.</p><h3>רמזים מדורגים</h3><ol><li>שימו בתוך try רק את ההמרה שעלולה להיכשל.</li><li>האם מספר שלילי יוצר חריגה ב־int?</li><li>אפס אינו שלילי.</li></ol><h3>טעויות נפוצות</h3><ol><li>except ללא סוג חריגה מסתיר תקלות אחרות.</li><li>המרת 3.5 דרך float משנה את החוזה שדורש int(text).</li></ol><h3>דרך חלופית</h3><ol><li>אפשר לשים את בדיקת value&lt;0 בענף else של try/except. ענף else רץ רק אם ההמרה הצליחה, ומפריד בין כשל ההמרה לבין בדיקת התחום.</li></ol><h3>מחוון</h3><table><thead><tr><th>קריטריון</th><th>נקודות</th></tr></thead><tbody><tr><td>איתור מקור השגיאה</td><td>3</td></tr><tr><td>הסבר הכשל ודוגמה הממחישה אותו</td><td>4</td></tr><tr><td>תיקון תקין השומר על החוזה</td><td>7</td></tr><tr><td>בדיקה שהכשל לא חוזר</td><td>2</td></tr></tbody></table><h3>בדיקות פתרון</h3><p>passed</p><p>example</p><pre><code>assert result == 0
+</code></pre><p>edges</p><pre><code>assert read_nonnegative(&#x27;0&#x27;, 9) == 0
+assert read_nonnegative(&#x27;-1&#x27;, 9) == 9
+assert read_nonnegative(&#x27;4.5&#x27;, 9) == 9
+assert read_nonnegative(&#x27; 7 &#x27;, 9) == 7
+assert read_nonnegative(&#x27;&#x27;, 9) == 9
+</code></pre><h2>שאלה 5: סכימת קובץ טקסט בזיכרון <small>(15 נקודות)</small></h2><p>קראו את התוכנית וכתבו את הפלט המדויק, כולל סדר השורות והרווחים. נמקו את שינויי המשתנים. אם תבחרו בטבלת מעקב, בנו אותה בעצמכם.
+
+כל הנתונים והפעולות מופיעים בקוד. קלט הנדרש לתוכנית, אם ישנו, מוצג בנפרד.</p><pre><code>import io
+
+def sum_stream(stream):
+    total = 0
+    for line in stream:
+        cleaned = line.strip()
+        if cleaned != &quot;&quot;:
+            total = total + int(cleaned)
+    return total
+
+stream = io.StringIO(&#x27;17\n\n 10 \n9\n&#x27;)
+result = sum_stream(stream)
+print(result)
+</code></pre><h3>פתרון והסבר</h3><p>36
+</p><pre><code>import io
+
+def sum_stream(stream):
+    total = 0
+    for line in stream:
+        cleaned = line.strip()
+        if cleaned != &quot;&quot;:
+            total = total + int(cleaned)
+    return total
+
+stream = io.StringIO(&#x27;17\n\n 10 \n9\n&#x27;)
+result = sum_stream(stream)
+print(result)
+</code></pre><p>StringIO מממש ממשק קריאה דומה לקובץ בלי תלות בדיסק. strip מסירה רווחים וירידת שורה לפני בדיקת הריק וההמרה.</p><h3>רמזים מדורגים</h3><ol><li>כל איטרציה מחזירה שורה כולל אפשרות לירידת שורה.</li><li>בדקו ריק לפני int.</li><li>מי שיצר את המשאב אחראי על מחזור חייו.</li></ol><h3>טעויות נפוצות</h3><ol><li>int על שורה ריקה מעלה ValueError.</li><li>סגירת משאב של הקורא בלי שהחוזה מתיר זאת.</li></ol><h3>דרך חלופית</h3><ol><li>אפשר לקרוא את כל הטקסט, לפצל לשורות באמצעות splitlines ולסכום לאחר ניקוי. הדבר פשוט לקובץ קטן, אך דורש זיכרון לכל התוכן במקום מעבר שורה־שורה.</li></ol><h3>מחוון</h3><table><thead><tr><th>קריטריון</th><th>נקודות</th></tr></thead><tbody><tr><td>הפלט המדויק וסדר השורות</td><td>6</td></tr><tr><td>מעקב נכון אחר מצב המשתנים</td><td>5</td></tr><tr><td>הסבר זרימת הבקרה</td><td>3</td></tr><tr><td>דיוק ברווחים ובסוגי הערכים</td><td>1</td></tr></tbody></table><h3>בדיקות פתרון</h3><p>passed</p><p>example</p><pre><code>assert result == 36
+assert stream.closed is False
+</code></pre><p>empty_and_negative</p><pre><code>assert sum_stream(io.StringIO(&#x27;&#x27;)) == 0
+assert sum_stream(io.StringIO(&#x27; &#x27; + chr(10) + chr(9))) == 0
+assert sum_stream(io.StringIO(&#x27;-2&#x27; + chr(10) + &#x27;3&#x27;)) == 1
+</code></pre><h2>שאלה 6: איחוד כמויות בלי שינוי המקור <small>(15 נקודות)</small></h2><p>כתבו תוכנית המקיימת את הדרישות הבאות.
+
+כתבו combine_stock(current, incoming) שמחזירה מילון חדש המכיל את כל המוצרים וסכום הכמויות עבור מוצר המופיע בשני המילונים. אין לשנות אף קלט. כל הכמויות שלמות ולא שליליות. current={&#x27;pens&#x27;: 7, &#x27;pads&#x27;: 3}, incoming={&#x27;pens&#x27;: 5, &#x27;clips&#x27;: 9}. שמרו result והדפיסו אותו.</p><h3>פתרון והסבר</h3><p>{&#x27;pens&#x27;: 12, &#x27;pads&#x27;: 3, &#x27;clips&#x27;: 9}
+</p><pre><code>def combine_stock(current, incoming):
+    result = current.copy()
+    for product in incoming:
+        if product in result:
+            result[product] = result[product] + incoming[product]
+        else:
+            result[product] = incoming[product]
+    return result
+
+current = {&#x27;pens&#x27;: 7, &#x27;pads&#x27;: 3}
+incoming = {&#x27;pens&#x27;: 5, &#x27;clips&#x27;: 9}
+result = combine_stock(current, incoming)
+print(result)
+</code></pre><p>העתקה מפרידה את מילון התוצאה מהמקור. מוצר קיים מצריך חיבור, ומוצר חדש מצריך הכנסה. הערכים מספריים, ולכן העתקה רדודה מספיקה כאן.</p><h3>רמזים מדורגים</h3><ol><li>אל תתחילו ב־result = current.</li><li>בדקו אם המפתח כבר קיים.</li><li>בדקו גם שני מילונים ריקים.</li></ol><h3>טעויות נפוצות</h3><ol><li>update דורסת כמויות במקום לחבר.</li><li>שינוי מילון המקור כאשר החוזה מבטיח תוצאה חדשה.</li></ol><h3>דרך חלופית</h3><ol><li>אפשר לבנות מילון ריק, להעתיק אליו את current בסריקה ראשונה, ואז לצבור incoming בסריקה שנייה. כך התהליך מפורש גם ללא copy.</li></ol><h3>מחוון</h3><table><thead><tr><th>קריטריון</th><th>נקודות</th></tr></thead><tbody><tr><td>הבנת הדרישות והקלט</td><td>3</td></tr><tr><td>פתרון נכון ונימוק השיטה</td><td>8</td></tr><tr><td>טיפול במקרי קצה ובדיקות</td><td>3</td></tr><tr><td>בהירות ושמות משתנים</td><td>1</td></tr></tbody></table><h3>בדיקות פתרון</h3><p>passed</p><p>example</p><pre><code>assert result == {&#x27;pens&#x27;: 12, &#x27;pads&#x27;: 3, &#x27;clips&#x27;: 9}
+assert current == {&#x27;pens&#x27;: 7, &#x27;pads&#x27;: 3}
+assert incoming == {&#x27;pens&#x27;: 5, &#x27;clips&#x27;: 9}
+assert result is not current
+</code></pre><p>empty_and_overlap</p><pre><code>assert combine_stock({}, {}) == {}
+assert combine_stock({&#x27;x&#x27;: 0}, {&#x27;x&#x27;: 2}) == {&#x27;x&#x27;: 2}
+assert combine_stock({}, {&#x27;a&#x27;: 3}) == {&#x27;a&#x27;: 3}
+</code></pre><h2>הערות בקרת איכות</h2><ul><li>גרסאות א/ב תואמות בנושא, בסוג, בקושי ובניקוד. שקילות הקושי היא הערכת מחבר, ללא כיול על ביצועי תלמידים</li><li>דירוגי קושי וזמני פתרון הם הערכות הוראה; יש להתאים לכיתה לפני חלוקה</li></ul></main></body></html>

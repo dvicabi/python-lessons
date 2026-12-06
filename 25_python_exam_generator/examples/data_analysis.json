@@ -1,0 +1,15 @@
+{
+  "title": "מבחן ניתוח נתונים בפייתון",
+  "profile": "data_analysis",
+  "topics": ["numpy", "numpy_random", "numpy_ufunc", "pandas"],
+  "kinds": ["write", "trace", "explain", "improve"],
+  "difficulty_min": 2,
+  "difficulty_max": 5,
+  "question_count": 4,
+  "duration_minutes": 120,
+  "total_points": 100,
+  "seed": "dvir-data-v1",
+  "provider": "local",
+  "variants": 1,
+  "avoid_history": false
+}
