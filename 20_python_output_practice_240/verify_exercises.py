@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Run all 722 exercises and compare stdout with their embedded final answer."""
+"""Run all 740 exercises and compare stdout with their embedded final answer."""
 from pathlib import Path
 import subprocess
 import sys
@@ -20,7 +20,7 @@ def check(path: Path):
         or (path.parent.name == '07_nested_loops_challenges' and path.stem.split('_')[-1].isdigit()
             and int(path.stem.split('_')[-1]) >= 3)
     )
-    if new_multi_condition or path.parent.name == '08_nested_loops_no_break_continue' or '09_loops_with_lists' in path.parts or '10_functions_output_tracing' in path.parts or '11_classes_output_tracing' in path.parts:
+    if new_multi_condition or path.parent.name == '08_nested_loops_no_break_continue' or '09_loops_with_lists' in path.parts or '10_functions_output_tracing' in path.parts or '11_classes_output_tracing' in path.parts or '12_mixed_code_tracing' in path.parts:
         source = '\n'.join(lines) + '\n'
         tokens = tokenize.generate_tokens(io.StringIO(source).readline)
         if any(tok.type == tokenize.NAME and tok.string in {'break', 'continue'} for tok in tokens):
@@ -66,7 +66,7 @@ def main():
     for path, reason in failures:
         print(f"FAIL {path}: {reason}")
     print(f"Checked: {len(exercises)} | Passed: {len(exercises) - len(failures)} | Failed: {len(failures)}")
-    if len(exercises) != 722 or failures:
+    if len(exercises) != 740 or failures:
         raise SystemExit(1)
 
 if __name__ == "__main__":
