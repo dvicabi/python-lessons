@@ -377,7 +377,7 @@ print("FINAL", total, gate, marks)
 <div dir="ltr">
 
 ```python
-numbers = [5, 2, 7, 4, 3]
+numbers = [5, 2, 6, 4, 3]
 carry = 1
 for i in range(1, len(numbers)):
     v = numbers[i - 1] + numbers[i]
@@ -492,7 +492,7 @@ def adjust(x, step):
 a = 5
 b = adjust(a, 3)
 print("A", a, b)
-a = adjust(b + 1, 2)
+a = adjust(b + 2, 2)
 print("B", a, b)
 print(adjust(a + b, 1))
 print("FINAL", a, b)
@@ -527,7 +527,7 @@ def edit(items, n):
 first = [3, 8, 2]
 second = first
 third = edit(second, 1)
-third = edit(third, 2)
+third = edit(third, 1)
 print("FINAL", first, second, third)
 ```
 

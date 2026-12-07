@@ -17,13 +17,13 @@ def edit(items, n):
 first = [3, 8, 2]
 second = first
 third = edit(second, 1)
-third = edit(third, 2)
+third = edit(third, 1)
 print("FINAL", first, second, third)
 
 # --------------------------------------
 # פתרון סופי:
 # >>> EXPECTED OUTPUT
 # IN [4, 8, 2, 1] [4, 8, 1]
-# IN [6, 8, 1, 2] [6, 8, -1]
-# FINAL [4, 8, 2, 1] [4, 8, 2, 1] [6, 8, -1]
+# IN [5, 8, 1] [5, 8, 1, 5]
+# FINAL [4, 8, 2, 1] [4, 8, 2, 1] [5, 8, 1, 5]
 # <<< END EXPECTED OUTPUT
