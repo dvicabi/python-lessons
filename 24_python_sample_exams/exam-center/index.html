@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark"><title>Python Exam Center | המורה דביר</title>
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--ink:#17243b;--muted:#65738b;--border:#dce3ee;--accent:#176b68;--accent2:#d9f0ea;--bad:#a83f43;--good:#176b50;--code:#142438;--codefg:#e5f0f9;--shadow:0 8px 30px #13284b0a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,sans-serif;font-size:15px;line-height:1.6}button,input,select,textarea{font:inherit}button,select,input{border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink);padding:10px 12px}button{cursor:pointer;font-weight:bold}button:hover{border-color:var(--accent)}button:disabled{opacity:.45;cursor:wait}button.primary{background:var(--accent);color:white;border-color:var(--accent)}a{color:var(--accent)}header{background:#142b40;color:white;padding:24px max(20px,calc((100vw - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}header h1{font-size:25px;margin:0}header p{margin:3px 0 0;color:#bad1de;font-size:13px}header .tag{border:1px solid #56758b;border-radius:24px;padding:5px 13px;font-size:12px}main{max-width:1180px;margin:auto;padding:22px 18px 50px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px}.stat,.card{background:var(--card);border:1px solid var(--border);border-radius:13px;box-shadow:var(--shadow)}.stat{padding:15px 18px}.stat b{display:block;font-size:29px;line-height:1.2}.muted,small{color:var(--muted)}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 16px}.tabs button.active{background:var(--accent2);color:var(--accent);border-color:var(--accent)}.layout{display:grid;grid-template-columns:255px minmax(0,1fr);gap:16px}.card{padding:18px}.sidebar{align-self:start;position:sticky;top:12px}.field{display:grid;gap:6px;margin:10px 0}label{font-weight:bold;font-size:13px}select,input,textarea{width:100%}.buttons{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}h2,h3,h4{margin:0 0 12px}h2{font-size:22px}h3{font-size:18px}p{margin:8px 0}textarea,pre,.mono{direction:ltr;text-align:left;unicode-bidi:plaintext;font-family:Consolas,Monaco,monospace;tab-size:4}pre{padding:16px;background:var(--code);color:var(--codefg);border-radius:9px;overflow:auto;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 14px}textarea{display:block;resize:vertical;min-height:120px;background:var(--card);border:1px solid var(--border);border-radius:8px;color:var(--ink);padding:12px;font-size:14px}textarea.code{min-height:330px;line-height:1.6;background:var(--code);color:var(--codefg)}.notice{background:var(--accent2);border-radius:9px;padding:12px 14px;margin:10px 0}.warning{border:1px solid #c89153;background:#fff7e9;color:#744a20;padding:12px;border-radius:8px;margin:12px 0}.error{color:var(--bad)}.ok{color:var(--good)}.result{border-top:1px solid var(--border);margin-top:18px;padding-top:18px}.score{font-size:34px;font-weight:800;color:var(--accent);line-height:1.25}.progress{height:9px;border-radius:8px;background:var(--border);overflow:hidden;margin:8px 0 12px}.progress span{display:block;height:100%;background:var(--accent);border-radius:8px}.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px;text-align:right;border-bottom:1px solid var(--border);vertical-align:top}th{color:var(--muted);background:var(--bg)}td input{min-width:90px;padding:7px;direction:ltr;text-align:left;font-family:monospace}details{border:1px solid var(--border);padding:10px 13px;border-radius:8px;margin:10px 0}summary{cursor:pointer;font-weight:bold}.md p{white-space:pre-wrap;overflow-wrap:anywhere}.md h3{margin-top:20px}.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.hidden,[hidden]{display:none!important}.footer{margin-top:18px;color:var(--muted);font-size:12px}.line-numbers{white-space:pre;overflow-x:auto;max-height:450px;overflow-y:auto}.badge{display:inline-block;border-radius:20px;background:var(--bg);padding:3px 9px;font-size:12px}.item{padding:12px 0;border-bottom:1px solid var(--border)}.item:last-child{border:0}.filters{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.filters input{max-width:240px}@media(max-width:760px){.layout,.split{grid-template-columns:1fr}.sidebar{position:static}.stat{padding:12px}.stat b{font-size:22px}.card{padding:14px}header h1{font-size:21px}}@media(prefers-color-scheme:dark){:root{--bg:#101923;--card:#172532;--ink:#e5edf6;--muted:#a0b4c9;--border:#304456;--accent:#54b9a9;--accent2:#203e41;--bad:#ff9b9c;--good:#79d8b8;--code:#0b131d;--codefg:#e5f0f9;--shadow:none}.primary{color:#102a27!important}.warning{background:#342919;color:#ffd4a0}}
+</style>
+</head>
+<body>
+<header><div><h1>Python Exam Center</h1><p>מרכז תרגול ובדיקה אוטומטית · המורה דביר</p></div><span class="tag">תרגול עם משוב · גרסה 1.0</span></header>
+<main>
+<div class="stats"><div class="stat"><b id="trace-count">740</b><small>תרגילי חיזוי פלט במאגר</small></div><div class="stat"><b>61</b><small>מבחנים מתקדמים</small></div><div class="stat"><b id="attempt-count">0</b><small>בדיקות שמורות במכשיר</small></div></div>
+<nav class="tabs" aria-label="מצבי עבודה"><button id="tab-output" class="active">קריאת קוד</button><button id="tab-exams">כתיבת קוד ומבחנים</button><button id="tab-teacher">דוח מורה והתקדמות</button></nav>
+<div class="layout">
+<aside class="card sidebar">
+<h3>סביבת תרגול</h3>
+<div class="field"><label for="alias">מזהה תלמיד מקומי (רשות)</label><input id="alias" placeholder="למשל student-01" maxlength="60" autocomplete="off"></div>
+<div id="output-selector"><div class="field"><label for="topic">נושא</label><select id="topic"></select></div><div class="field"><label for="exercise">תרגיל</label><select id="exercise"></select></div><div class="buttons"><button id="load-output" class="primary">פתח תרגיל</button><button id="random-output">הגרל</button></div><small id="index-status" role="status">טוען את רשימת הקבצים…</small></div>
+<div id="exam-selector" hidden><div class="field"><label for="exam">מבחן</label><select id="exam"></select></div><div class="buttons"><button id="load-exam" class="primary">פתח מבחן</button><button id="random-exam">הגרל</button></div></div>
+<div class="notice"><strong>כללי עבודה</strong><p>פתרו בעצמכם. הפתרונות אינם מוצגים לפני הבדיקה. הציון הוא אומדן לתרגול בלבד.</p></div>
+<small>גרסת מאגר: <span class="mono" id="source-version"></span></small>
+</aside>
+<section>
+<div id="status" aria-live="polite"></div>
+<div id="output-panel" class="card"><div id="output-empty"><h2>קריאת קוד</h2><p>בחרו נושא ותרגיל מתוך המאגר. כתבו את הפלט המדויק בלי להריץ את הקוד.</p></div><div id="output-content" hidden>
+<div class="row"><h2 id="output-title"></h2><span class="badge" id="output-topic"></span></div><p>מה יודפס למסך? כתבו את כל השורות לפי סדר ההדפסה.</p><pre id="output-code" class="line-numbers"></pre>
+<div class="field"><label for="output-answer">הפלט שלכם</label><textarea id="output-answer" placeholder="Write the exact output here..." spellcheck="false"></textarea></div>
+<div class="buttons"><button id="grade-output" class="primary">בדיקת פלט וקבלת ציון</button><button id="next-output">תרגיל הבא</button></div><div id="output-result" class="result" hidden></div>
+<details id="trace-panel"><summary>טבלת מעקב אינטראקטיבית</summary><p>בחרו שורה בקוד ומשתנים. הטבלה בודקת את מצב המשתנים <strong>לפני</strong> כל ביצוע של אותה שורה (לא אחרי הביצוע). ייתכן שמשתנה עדיין לא קיים; כתבו ∅ במקרה כזה.</p><div class="split"><div class="field"><label for="trace-line">מספר שורה</label><input id="trace-line" type="number" min="1" step="1"></div><div class="field"><label for="trace-vars">משתנים (מופרדים בפסיק)</label><input id="trace-vars" class="mono" placeholder="i, total, numbers"></div></div><div class="buttons"><button id="prepare-trace">בנה טבלת מעקב</button></div><div id="trace-grid"></div><button id="grade-trace" class="primary" hidden>בדיקת טבלת מעקב</button><div id="trace-result" class="result" hidden></div></details>
+</div></div>
+<div id="exam-panel" class="card" hidden><div id="exam-empty"><h2>מבחני כתיבת קוד</h2><p>בחרו אחד מ־61 המבחנים. האתר משתמש בקובצי המבחן ובבדיקות הרשמיות של מאגר התרגול.</p></div><div id="exam-content" hidden>
+<div class="row"><h2 id="exam-title"></h2><span class="badge">100 נקודות</span></div><div id="exam-document" class="md"></div><div class="buttons"><button id="show-hints">פתח רמזים</button><button id="show-solution" disabled>פתרון מלא לאחר בדיקה</button></div><div id="supplement" class="md" hidden></div>
+<h3>הגשת הפתרון</h3><p class="muted">כל פונקציות המבחן בקובץ אחד. אפשר להדביק קוד, או להעלות קובץ Python מהמחשב.</p><div class="field"><label for="python-file">קובץ .py</label><input id="python-file" type="file" accept=".py,text/x-python,text/plain"></div><div class="field"><label for="exam-answer">עורך Python</label><textarea class="code" id="exam-answer" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea></div>
+<div class="buttons"><button id="grade-exam" class="primary">הרצת בדיקות וקבלת ציון</button><button id="reset-code">שלד פונקציות מחדש</button><button id="cancel-run" hidden>עצור הרצה</button></div><p class="muted" id="run-status" role="status">מנוע Python נטען רק בעת ההרצה הראשונה; נדרש חיבור לאינטרנט.</p><div id="exam-result" class="result" hidden></div></div></div>
+<div id="teacher-panel" class="card" hidden><div class="row"><h2>דוח מורה והתקדמות</h2><span class="badge">אחסון מקומי בלבד</span></div><p class="muted">הדוח מרכז את ניסיונות התרגול במכשיר הזה. אפשר לייצא CSV או JSON, ולייבא דוחות תרגול ממכשירים אחרים. תוצאות מיובאות אינן מאומתות.</p><div id="teacher-summary" class="stats"></div><div class="filters"><input id="history-filter" placeholder="חפש מזהה או תרגיל"><select id="history-type" style="max-width:180px"><option value="">כל סוגי הבדיקות</option><option value="output">קריאת קוד</option><option value="trace">טבלת מעקב</option><option value="exam">מבחן כתיבה</option></select></div><div class="buttons"><button id="export-csv" class="primary">ייצוא CSV</button><button id="export-json">ייצוא JSON</button><button id="import-button">ייבוא JSON</button><input id="import-json" type="file" accept=".json,application/json" hidden><button id="clear-history">נקה דוח מקומי</button></div><div class="table-wrap"><table><thead><tr><th>מזהה</th><th>תרגיל / מבחן</th><th>סוג</th><th>ציון</th><th>תאריך</th><th>מקור</th></tr></thead><tbody id="history-body"></tbody></table></div></div>
+<div class="warning"><strong>שקיפות בדיקה:</strong> המבחנים ופתרונותיהם ציבוריים. הציון מבוסס על פלט, תאי מעקב ובדיקות קיימות; הוא אינו מאמת באופן מלא סיבוכיות, איכות קוד או מגבלות אלגוריתמיות. אין מערכת הזדהות או שרת ציונים. אין להשתמש לתעודה או לציון בית ספרי מחייב ללא בדיקת מורה וסביבת הרצה מבודדת.</div>
+</section></div>
+<div class="footer">קובצי המקור נשמרים במאגר <a href="https://github.com/dvicabi/python-lessons" target="_blank" rel="noopener">python-lessons</a>. אין לשלוח פרטים מזהים. ההרצה מתבצעת בדפדפן של המשתמש, לא בשרת בית הספר.</div>
+</main>
+<script type="text/plain" id="grader-source">
+import ast, json, sys, re, contextlib, io
+
+class Quiet(io.TextIOBase):
+    def write(self, text):
+        return len(text)
+
+def source_env():
+    return {"__name__": "__exam_submission__"}
+
+def statements(main):
+    direct = [s for s in main.body if isinstance(s, ast.Assert)]
+    total = sum(isinstance(n, ast.Assert) for n in ast.walk(main))
+    if not direct or len(direct) != total:
+        raise ValueError("Unsupported test structure; requires manual review")
+    return main.body
+
+def compile_stmt(node):
+    return compile(ast.fix_missing_locations(ast.Module(body=[node], type_ignores=[])), "<test setup>", "exec")
+
+def compile_expr(node):
+    return compile(ast.fix_missing_locations(ast.Expression(body=node)), "<test assertion>", "eval")
+
+def run_tests(stmts, env, names):
+    rows, issues = [], []
+    last = None
+    for node in stmts:
+        calls = {n.func.id for n in ast.walk(node) if isinstance(n, ast.Call) and isinstance(n.func, ast.Name) and n.func.id in names}
+        if len(calls) == 1:
+            last = next(iter(calls))
+        elif len(calls) > 1:
+            last = None
+        if isinstance(node, ast.Assert):
+            owner = last
+            try:
+                passed = bool(eval(compile_expr(node.test), env))
+                message = "" if passed else "Assertion failed"
+            except BaseException as exc:
+                passed, message = False, type(exc).__name__ + ": " + str(exc)[:180]
+            rows.append({"name": owner, "passed": passed, "test": ast.unparse(node.test)[:400], "message": message})
+        else:
+            try:
+                exec(compile_stmt(node), env)
+            except BaseException as exc:
+                issues.append({"name": last, "message": type(exc).__name__ + ": " + str(exc)[:180]})
+    return rows, issues
+
+def find_cycles(tree, root):
+    graph = {}
+    for node in ast.walk(tree):
+        if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)):
+            graph[node.name] = {x.func.id for x in ast.walk(node) if isinstance(x, ast.Call) and isinstance(x.func, ast.Name)}
+    def visit(name, seen):
+        if name in seen:
+            return True
+        return any(visit(x, seen | {name}) for x in graph.get(name, set()) if x in graph)
+    return visit(root, set())
+
+def grade(payload):
+    reference = payload["reference"]
+    student = payload["student"]
+    items = payload["items"]
+    names = {x["name"] for x in items}
+    ref_tree = ast.parse(reference)
+    main = next((n for n in ref_tree.body if isinstance(n, ast.FunctionDef) and n.name == "main"), None)
+    if main is None:
+        raise ValueError("Missing reference main()")
+    stmts = statements(main)
+    base = source_env()
+    exec(compile(ref_tree, "<reference>", "exec"), base)
+    baseline, baseline_issues = run_tests(stmts, base, names)
+    if baseline_issues or any(not t["passed"] or t["name"] is None for t in baseline):
+        raise ValueError("Reference checks or test attribution failed. No grade calculated.")
+    for item in items:
+        if not any(t["name"] == item["name"] for t in baseline):
+            raise ValueError("No attributable checks for " + item["name"])
+    try:
+        st = ast.parse(student)
+    except SyntaxError as exc:
+        return {"error": "SyntaxError, line " + str(exc.lineno) + ": " + exc.msg, "reference_checks": len(baseline)}
+    funcs = {n.name: n for n in st.body if isinstance(n, ast.FunctionDef)}
+    warnings = []
+    illegal_top = []
+    for n in st.body:
+        if isinstance(n, (ast.FunctionDef, ast.Import, ast.ImportFrom)):
+            continue
+        if isinstance(n, ast.Expr) and isinstance(n.value, ast.Constant) and isinstance(n.value.value, str):
+            continue
+        if isinstance(n, ast.If) and ast.unparse(n.test) in ("__name__ == '__main__'", "'__main__' == __name__"):
+            continue
+        illegal_top.append(getattr(n, "lineno", 0))
+    if illegal_top:
+        warnings.append("קוד מחוץ לפונקציות בשורות " + ", ".join(map(str, illegal_top)) + " — יש לבדוק את הקנס לפי המבחן.")
+    results = []
+    for item in items:
+        name = item["name"]
+        checks = [t for t in baseline if t["name"] == name]
+        result = {"name": name, "max": item["points"], "question": item["question"], "total": len(checks), "passed": 0, "tests": [], "notes": []}
+        expected = ast.parse(item["signature"] + "\n    pass").body[0]
+        actual = funcs.get(name)
+        if actual is None or ast.dump(actual.args, include_attributes=False) != ast.dump(expected.args, include_attributes=False):
+            result["notes"].append("חסרה פונקציה או שחתימתה שונה מהנדרש")
+            results.append(result)
+            continue
+        # Fresh reference and student environments for each assessed function.
+        # Other required functions use reference implementations, preventing double punishment.
+        ref = source_env()
+        exec(compile(ref_tree, "<reference>", "exec"), ref)
+        env = source_env()
+        try:
+            exec(compile(st, "<student>", "exec"), env)
+            for other in names - {name}:
+                env[other] = ref[other]
+            testenv = dict(ref)
+            testenv[name] = env[name]
+            rows, setup = run_tests(stmts, testenv, names)
+            target = [t for t in rows if t["name"] == name]
+            result["tests"] = target
+            result["passed"] = sum(t["passed"] for t in target)
+            for issue in setup:
+                if issue["name"] == name or issue["name"] is None:
+                    result["notes"].append(issue["message"])
+        except BaseException as exc:
+            result["notes"].append(type(exc).__name__ + ": " + str(exc)[:180])
+        if item.get("recursion") and not find_cycles(st, name):
+            result["notes"].append("לא זוהתה רקורסיה סטטית; נדרשת בדיקת מורה.")
+        result["score"] = round(item["points"] * result["passed"] / result["total"], 4)
+        results.append(result)
+    score = sum(r.get("score", 0) for r in results)
+    return {"score": round(score, 2), "results": results, "warnings": warnings, "reference_checks": len(baseline)}
+
+def trace(payload):
+    code, target, variables = payload["code"], int(payload["line"]), payload["variables"]
+    compiled = compile(code, "<trace exercise>", "exec")
+    snapshots = []
+    def tracer(frame, event, arg):
+        if frame.f_code.co_filename != "<trace exercise>":
+            return None
+        if event == "line" and frame.f_lineno == target:
+            if len(snapshots) >= 100:
+                raise RuntimeError("More than 100 visits; choose a different line")
+            snapshots.append([repr(frame.f_locals[v])[:400] if v in frame.f_locals else "∅" for v in variables])
+        return tracer
+    sys.settrace(tracer)
+    try:
+        exec(compiled, source_env())
+    finally:
+        sys.settrace(None)
+    return {"rows": snapshots}
+
+def run_payload(raw):
+    try:
+        payload = json.loads(raw)
+        with contextlib.redirect_stdout(Quiet()), contextlib.redirect_stderr(Quiet()):
+            result = grade(payload) if payload["kind"] == "exam" else trace(payload)
+        return json.dumps(result, ensure_ascii=False)
+    except BaseException as exc:
+        return json.dumps({"error": type(exc).__name__ + ": " + str(exc)[:300]}, ensure_ascii=False)
+</script>
+<script>
+'use strict';
+const REPO='dvicabi/python-lessons';
+const REV='b2c374dd9361c1016dce831ec11782ad517ec825';
+const RAW='https://raw.githubusercontent.com/'+REPO+'/'+REV+'/';
+const ROOT='20_python_output_practice_240/';
+const EXAM='24_python_sample_exams/';
+const TOPICS=[
+['01_print_output','הדפסה ופלט'],['02_variables_strings','משתנים ומחרוזות'],['03_arithmetic','פעולות חשבון'],['04_conditions','תנאים'],['05_while','לולאות while'],['06_for','לולאות for'],['07_nested_loops_challenges','אתגרי לולאות מקוננות'],['08_nested_loops_no_break_continue','לולאות מקוננות ללא break/continue'],['09_loops_with_lists','רשימות ומטריצות'],['10_functions_output_tracing','פונקציות ורקורסיה'],['11_classes_output_tracing','מחלקות'],['12_mixed_code_tracing','אתגרי קריאת קוד מדורגים']];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const id3=n=>String(n).padStart(3,'0');
+const text=(id,s)=>$(id).textContent=s;
+const show=(id,yes=true)=>$(id).hidden=!yes;
+const status=(s,bad=false)=>{$('status').innerHTML=s?'<div class="'+(bad?'warning':'notice')+'" role="status">'+esc(s)+'</div>':'';};
+const safeStore=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value));return true}catch{return false}};
+const safeRead=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}};
+let attempts=safeRead('pec-v1-attempts',[]);if(!Array.isArray(attempts))attempts=[];
+let paths=[],currentOutput=null,currentExam=null,currentTrace=null,mode='output',worker=null,requestReject=null,requestId=0;
+const bank=new Map();
+async function getFile(path){
+ if(!bank.has(path)){const promise=fetch(RAW+path.split('/').map(encodeURIComponent).join('/')).then(r=>{if(!r.ok)throw Error('קובץ לא זמין: '+path+' ('+r.status+')');return r.text()});bank.set(path,promise);promise.catch(()=>bank.delete(path))}
+ return bank.get(path);
+}
+function setOptions(el,items){el.replaceChildren();for(const [value,label] of items){const o=document.createElement('option');o.value=value;o.textContent=label;el.append(o)}}
+function selectedTopic(){return TOPICS.find(x=>x[0]===$('topic').value)?.[1]||''}
+function fillExercises(){let list=paths.filter(p=>p.startsWith(ROOT+$('topic').value+'/'));setOptions($('exercise'),list.map(p=>[p,p.slice((ROOT+$('topic').value+'/').length).replace(/\.py$/,'').replaceAll('_',' ')]));$('load-output').disabled=!list.length;$('random-output').disabled=!list.length}
+async function loadIndex(){
+ text('index-status','מאתר תרגילים במאגר…');
+ try{
+  const cache=safeRead('pec-index-'+REV,null);
+  if(Array.isArray(cache)&&cache.length>=700){paths=cache}
+  else{
+   const res=await fetch('https://api.github.com/repos/'+REPO+'/git/trees/'+REV+'?recursive=1');
+   if(!res.ok)throw Error('GitHub API '+res.status);
+   const data=await res.json();if(data.truncated||!Array.isArray(data.tree))throw Error('רשימת קבצים לא מלאה');
+   paths=data.tree.filter(x=>x.type==='blob'&&x.path.startsWith(ROOT)&&/\/exercise_\d+[^/]*\.py$/.test(x.path)).map(x=>x.path).sort((a,b)=>a.localeCompare(b,'en',{numeric:true}));
+   if(!paths.length)throw Error('לא נמצאו תרגילים');
+   safeStore('pec-index-'+REV,paths);
+  }
+  text('trace-count',paths.length);text('index-status',paths.length+' תרגילים זמינים בגרסה זו');
+ }catch(e){
+  paths=Array.from({length:18},(_,i)=>ROOT+'12_mixed_code_tracing/exercise_'+String(i+1).padStart(2,'0')+'.py');
+  $('topic').value='12_mixed_code_tracing';text('trace-count','18');text('index-status','זמינות חלקית: 18 אתגרים. '+e.message);
+ }
+ fillExercises();
+}
+function parseOutput(raw){
+ const lines=raw.replace(/\r\n?/g,'\n').split('\n');
+ const start=lines.findIndex(x=>/^\s*#\s*>>>\s*EXPECTED OUTPUT\s*$/.test(x));
+ const end=lines.findIndex((x,i)=>i>start&&/^\s*#\s*<<<\s*END EXPECTED OUTPUT\s*$/.test(x));
+ if(start<0||end<=start)throw Error('אין מפתח פלט בפורמט הנתמך. אין להעניק ציון.');
+ const expected=lines.slice(start+1,end).map(l=>l.replace(/^\s*# ?/,'')).join('\n');
+ if(lines.slice(start+1,end).some(l=>!/^\s*#/.test(l)))throw Error('מפתח פלט לא תקין');
+ const before=lines.slice(0,start);while(before.length&&(/^\s*$/.test(before.at(-1))||/^\s*#/.test(before.at(-1))))before.pop();
+ return {code:before.join('\n'),expected};
+}
+function normalized(s){return String(s).replace(/\r\n?/g,'\n').replace(/\n$/,'')}
+function outputScore(actual,expected){
+ const a=normalized(actual).split('\n'),b=normalized(expected).split('\n');
+ if(normalized(actual)===normalized(expected))return {score:100,matched:b.length,total:b.length,extra:0};
+ if(normalized(actual)==='')return {score:0,matched:0,total:b.length,extra:0};
+ if(a.length*b.length>500000)throw Error('הפלט ארוך מדי לבדיקה');
+ let row=new Uint16Array(b.length+1);for(const x of a){let prev=0;for(let j=1;j<=b.length;j++){const saved=row[j];row[j]=x===b[j-1]?prev+1:Math.max(row[j],row[j-1]);prev=saved}}
+ const matched=row[b.length];return {score:Math.round(100*matched/Math.max(a.length,b.length)),matched,total:b.length,extra:Math.max(0,a.length-b.length)};
+}
+function lineCode(code){return code.split('\n').map((l,i)=>String(i+1).padStart(3,' ')+' │ '+l).join('\n')}
+function draftKey(kind,id){return 'pec-draft-'+REV+'-'+kind+'-'+id}
+function updateAttempts(){text('attempt-count',attempts.length);if(mode==='teacher')renderHistory()}
+function record(type,task,score,detail){const entry={id:crypto.randomUUID?crypto.randomUUID():String(Date.now())+'-'+Math.random(),alias:$('alias').value.trim()||'אנונימי',type,task,score,detail,at:new Date().toISOString(),source:'local',revision:REV};attempts.unshift(entry);attempts=attempts.slice(0,5000);if(!safeStore('pec-v1-attempts',attempts))status('הציון חושב אך לא נשמר בדפדפן.',true);updateAttempts()}
+function scoreHeader(score){return '<div class="score">'+esc(score)+' / 100</div><div class="progress"><span style="width:'+Math.max(0,Math.min(100,Number(score)))+'%"></span></div>'}
+async function openOutput(){
+ const path=$('exercise').value;if(!path)return;const token=++requestId;status('');show('output-content',false);show('output-empty');text('output-empty','טוען את התרגיל…');
+ try{const data=parseOutput(await getFile(path));if(token!==requestId)return;
+ currentOutput={...data,path};currentTrace=null;text('output-title',path.split('/').at(-1).replace('.py','').replaceAll('_',' '));text('output-topic',selectedTopic());text('output-code',lineCode(data.code));$('output-answer').value=safeRead(draftKey('output',path),'');$('trace-line').value='';$('trace-vars').value='';$('trace-grid').replaceChildren();show('grade-trace',false);show('trace-result',false);show('output-result',false);show('output-empty',false);show('output-content');
+ }catch(e){if(token===requestId){currentOutput=null;text('output-empty','לא ניתן לפתוח את התרגיל');status(e.message,true)}}
+}
+function gradeOutput(){if(!currentOutput)return;try{const answer=$('output-answer').value,r=outputScore(answer,currentOutput.expected);const div=$('output-result');div.innerHTML=scoreHeader(r.score)+'<p>'+r.matched+' מתוך '+r.total+' שורות נכונות לפי הסדר'+(r.extra?' · '+r.extra+' שורות עודפות':'')+'</p><div class="split"><div><h4>הפלט שלכם</h4><pre>'+esc(answer||'(ריק)')+'</pre></div><div><h4>הפלט הנכון</h4><pre>'+esc(currentOutput.expected)+'</pre></div></div><small>ניקוד חלקי לפי התאמה סדרתית; רווחים פנימיים נשמרים.</small>';show('output-result');record('output',currentOutput.path,r.score,r.matched+'/'+r.total+' lines');}catch(e){status(e.message,true)}}
+function markdown(container,source){
+ container.replaceChildren();
+ const parts=source.replace(/<\/?div[^>]*>/g,'').replace(/<span[^>]*><code>/g,'').replace(/<\/code><\/span>/g,'').split(/^\x60{3}[^\n]*\n([\s\S]*?)^\x60{3}[ \t]*$/m);
+ for(let i=0;i<parts.length;i++){if(i%2){const p=document.createElement('pre');p.textContent=parts[i].replace(/\n$/,'');container.append(p);continue}
+ for(let block of parts[i].split(/\n\s*\n/)){block=block.trim();if(!block||block==='---'||/^\[[^\]]+\]\(/.test(block))continue;const heading=block.match(/^#{1,5}\s+(.+)$/);const p=document.createElement(heading?'h3':'p');p.textContent=(heading?heading[1]:block).replace(/\*\*/g,'').replace(/<[^>]+>/g,'').replace(/\x60/g,'');container.append(p)}
+ }
+}
+function parseExam(md){
+ const sections=md.split(/(?=^## שאלה\s+\d+)/m).slice(1);let items=[],ambiguous=false,total=0;
+ for(const q of sections){
+  const header=q.split('\n')[0],qm=header.match(/^## שאלה\s+(\d+).*?\((\d+)\s*נקודות?\)/);
+  if(!qm)throw Error('ניקוד שאלה לא מזוהה: '+header);
+  const qnum=Number(qm[1]),qpoints=Number(qm[2]);total+=qpoints;
+  let groups=[{points:null,signatures:[]}],g=groups[0],inside=false;
+  for(const line of q.split('\n')){
+   if(/^\x60{3}/.test(line)){inside=!inside;continue}
+   if(!inside&&/^###\s+סעיף/.test(line)){const m=line.match(/\((\d+)\s*נקודות?\)/);g={points:m?Number(m[1]):null,signatures:[]};groups.push(g)}
+   if(inside&&/^def [A-Za-z_]\w*\([^\n]*\):\s*$/.test(line)){const sig=line.trim(),name=sig.match(/^def (\w+)/)[1];if(!groups.some(x=>x.signatures.some(y=>y.name===name)))g.signatures.push({name,signature:sig})}
+  }
+  groups=groups.filter(g=>g.signatures.length);if(!groups.length)throw Error('לא נמצאו חתימות בשאלה '+qnum);
+  let known=groups.reduce((s,g)=>s+(g.points??0),0),missing=groups.filter(g=>g.points===null);
+  if(groups.length===1&&groups[0].points===null)groups[0].points=qpoints;
+  else if(missing.length){if(qpoints-known<=0){groups.forEach(g=>g.points=qpoints/groups.length);ambiguous=true}else{missing.forEach(g=>g.points=(qpoints-known)/missing.length);if(missing.length>1)ambiguous=true}}
+  const sum=groups.reduce((s,g)=>s+g.points,0);if(Math.abs(sum-qpoints)>0.001){ambiguous=true;groups.forEach(g=>g.points=qpoints*g.points/sum)}
+  for(const group of groups){if(group.signatures.length>1)ambiguous=true;for(const sig of group.signatures)items.push({...sig,question:qnum,points:group.points/group.signatures.length,recursion:/רקורסי/.test(header)})}
+ }
+ if(sections.length!==4||Math.abs(total-100)>0.001||items.length<4||new Set(items.map(i=>i.name)).size!==items.length)throw Error('מבנה מבחן או ניקוד לא תקין');
+ return {items,ambiguous};
+}
+function referenceSource(md){const blocks=[...md.matchAll(/^\x60{3}python[ \t]*\n([\s\S]*?)^\x60{3}[ \t]*$/gm)].map(m=>m[1]);if(!blocks.length)throw Error('אין קוד פתרון');return blocks.join('\n\n')}
+function skeleton(){return currentExam.items.map(i=>i.signature+'\n    pass').join('\n\n')+'\n'}
+async function openExam(){
+ const id=$('exam').value,token=++requestId;status('');show('exam-content',false);show('exam-empty');text('exam-empty','טוען מבחן '+id+'…');
+ try{const md=await getFile(EXAM+'exam_'+id+'.md'),parsed=parseExam(md);if(token!==requestId)return;currentExam={id,md,...parsed};text('exam-title','מבחן דוגמה '+id);markdown($('exam-document'),md);$('exam-answer').value=safeRead(draftKey('exam',id),skeleton());$('show-solution').disabled=true;show('supplement',false);show('exam-result',false);show('exam-empty',false);show('exam-content');}
+ catch(e){if(token===requestId){currentExam=null;text('exam-empty','לא ניתן לפתוח מבחן');status(e.message,true)}}
+}
+function workerMain(){
+ let py=null;
+ self.onmessage=async event=>{
+  try{
+   if(!py){importScripts('https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js');py=await loadPyodide({indexURL:'https://cdn.jsdelivr.net/pyodide/v0.27.7/full/'});}
+   self.postMessage({ready:true});
+   py.runPython(event.data.grader);
+   py.globals.set('_pec_payload',JSON.stringify(event.data.payload));
+   const result=await py.runPythonAsync('run_payload(_pec_payload)');
+   self.postMessage({result:JSON.parse(result)});
+  }catch(e){self.postMessage({error:String(e).slice(0,500)})}
+ };
+}
+function runPython(payload){
+ if(worker)return Promise.reject(Error('כבר מתבצעת הרצה'));
+ return new Promise((resolve,reject)=>{
+  const blob=new Blob(['('+workerMain.toString()+')()'],{type:'text/javascript'}),url=URL.createObjectURL(blob);let w,timer;
+  function end(err,value){clearTimeout(timer);if(w)w.terminate();URL.revokeObjectURL(url);worker=null;requestReject=null;show('cancel-run',false);err?reject(err):resolve(value)}
+  try{w=new Worker(url);worker=w;requestReject=()=>end(Error('ההרצה הופסקה'));show('cancel-run');text('run-status','טוען Python ומכין בדיקות…');timer=setTimeout(()=>end(Error('טעינת Python חרגה מ-120 שניות')),120000);
+   w.onmessage=e=>{if(e.data.ready){clearTimeout(timer);text('run-status','מריץ בדיקות…');timer=setTimeout(()=>end(Error('זמן הרצה מרבי: 15 שניות')),15000)}else if(e.data.error){end(Error(e.data.error))}else if(e.data.result){end(null,e.data.result)}};
+   w.onerror=e=>end(Error(e.message||'שגיאת מנוע Python'));w.postMessage({grader:$('grader-source').textContent,payload});
+  }catch(e){end(e)}
+ });
+}
+async function gradeExam(){
+ if(!currentExam||worker)return;const exam=currentExam,student=$('exam-answer').value;
+ if(!student.trim()||student.length>100000){status('יש להזין קוד באורך של עד 100,000 תווים.',true);return}
+ $('grade-exam').disabled=true;show('exam-result',false);status('');
+ try{
+  const ref=referenceSource(await getFile(EXAM+'solution_'+exam.id+'.md'));
+  const r=await runPython({kind:'exam',reference:ref,student,items:exam.items});
+  if(r.error)throw Error(r.error);
+  if(currentExam!==exam)return;
+  const div=$('exam-result');div.innerHTML=scoreHeader(r.score)+'<p>'+r.reference_checks+' בדיקות ייחוס זוהו. כל פונקציה נבדקת בנפרד; פונקציות נדרשות אחרות מוחלפות בפתרון הייחוס למניעת כפל ענישה.</p>';
+  if(exam.ambiguous)div.insertAdjacentHTML('beforeend','<div class="warning">חלק מהסעיפים חסרים משקל נפרד. הניקוד חולק בתוך השאלה; נדרשת בדיקת מורה.</div>');
+  for(const warning of r.warnings||[])div.insertAdjacentHTML('beforeend','<div class="warning">'+esc(warning)+'</div>');
+  const questionScores=new Map();
+  for(const a of r.results){const q=questionScores.get(a.question)||[0,0];q[0]+=a.score||0;q[1]+=a.max;questionScores.set(a.question,q)}
+  div.insertAdjacentHTML('beforeend','<div class="table-wrap"><table><thead><tr><th>שאלה</th><th>ניקוד</th></tr></thead><tbody>'+Array.from(questionScores,([q,s])=>'<tr><td>'+q+'</td><td>'+s[0].toFixed(2)+' / '+s[1].toFixed(2)+'</td></tr>').join('')+'</tbody></table></div>');
+  for(const item of r.results){const tests=item.tests||[];div.insertAdjacentHTML('beforeend','<details><summary><span class="mono">'+esc(item.name)+'</span> · '+item.passed+'/'+item.total+' בדיקות · '+Number(item.score||0).toFixed(2)+' / '+item.max.toFixed(2)+'</summary>'+item.notes.map(n=>'<p class="warning">'+esc(n)+'</p>').join('')+tests.map(t=>'<div class="item"><strong class="'+(t.passed?'ok':'error')+'">'+(t.passed?'עבר':'נכשל')+'</strong><pre>'+esc(t.test)+'</pre>'+(t.message?'<small>'+esc(t.message)+'</small>':'')+'</div>').join('')+'</details>')}
+  show('exam-result');$('show-solution').disabled=false;record('exam','exam_'+exam.id,r.score,r.reference_checks+' reference assertions');text('run-status','הבדיקה הסתיימה. הציון הוא ציון בדיקות פונקציונלי.');
+ }catch(e){status('לא חושב ציון: '+e.message,true);text('run-status','ההרצה הסתיימה ללא ציון. תקנו ונסו שוב.')}
+ finally{$('grade-exam').disabled=false}
+}
+async function supplement(kind){if(!currentExam)return;try{const data=await getFile(EXAM+kind+'_'+currentExam.id+'.md');markdown($('supplement'),data);show('supplement');$('supplement').scrollIntoView({block:'nearest'});}catch(e){status(e.message,true)}}
+async function prepareTrace(){
+ if(!currentOutput||worker)return;const exercise=currentOutput,line=Number($('trace-line').value),variables=[...new Set($('trace-vars').value.split(',').map(x=>x.trim()).filter(Boolean))];
+ if(!Number.isInteger(line)||line<1||line>exercise.code.split('\n').length||!variables.length||variables.length>10||variables.some(v=>!/^[$A-Za-z_]\w*$/.test(v)||v.startsWith('$'))){status('בחרו מספר שורה תקין ו־1–10 שמות משתנים תקינים.',true);return}
+ $('prepare-trace').disabled=true;show('grade-trace',false);show('trace-result',false);$('trace-grid').textContent='מכין טבלת מעקב באמצעות Python…';currentTrace=null;
+ try{const r=await runPython({kind:'trace',code:exercise.code,line,variables});if(r.error)throw Error(r.error);if(currentOutput!==exercise)return;if(!r.rows.length)throw Error('השורה לא בוצעה. בחרו שורה אחרת.');currentTrace={line,variables,rows:r.rows};$('trace-grid').innerHTML='<div class="table-wrap"><table><thead><tr><th>ביצוע</th>'+variables.map(v=>'<th class="mono">'+esc(v)+'</th>').join('')+'</tr></thead><tbody>'+r.rows.map((row,i)=>'<tr><td>'+String(i+1)+'</td>'+row.map((v,j)=>'<td><input aria-label="'+esc(variables[j]+' '+(i+1))+'" id="cell-'+i+'-'+j+'" autocomplete="off" spellcheck="false"></td>').join('')+'</tr>').join('')+'</tbody></table></div><p class="muted">הערכים בפורמט Python repr, למשל True, [1, 2], \'abc\'.</p>';show('grade-trace');}
+ catch(e){$('trace-grid').textContent='לא נוצרה טבלה: '+e.message}finally{$('prepare-trace').disabled=false}
+}
+function gradeTrace(){if(!currentTrace||!currentOutput)return;const t=currentTrace;let pass=0,total=0;for(let i=0;i<t.rows.length;i++)for(let j=0;j<t.variables.length;j++){const el=$('cell-'+i+'-'+j);const correct=el.value.trim()===t.rows[i][j];total++;if(correct)pass++;el.style.borderColor=correct?'var(--good)':'var(--bad)';el.title=correct?'נכון':'צפוי: '+t.rows[i][j]}
+ const score=Math.round(100*pass/total);$('trace-result').innerHTML=scoreHeader(score)+'<p>'+pass+' מתוך '+total+' תאים נכונים</p><details><summary>טבלת פתרון</summary><div class="table-wrap"><table><thead><tr><th>ביצוע</th>'+t.variables.map(v=>'<th>'+esc(v)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map((row,i)=>'<tr><td>'+(i+1)+'</td>'+row.map(v=>'<td class="mono">'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div></details>';show('trace-result');record('trace',currentOutput.path+':'+t.line,score,pass+'/'+total+' cells')}
+const TYPES={output:'קריאת קוד',trace:'טבלת מעקב',exam:'מבחן כתיבה'};
+function renderHistory(){const query=$('history-filter').value.toLowerCase(),type=$('history-type').value;const filtered=attempts.filter(a=>(!type||a.type===type)&&String(a.alias+' '+a.task).toLowerCase().includes(query));
+ const average=filtered.length?Math.round(filtered.reduce((s,a)=>s+Number(a.score),0)/filtered.length):0;
+ $('teacher-summary').innerHTML='<div class="stat"><b>'+filtered.length+'</b><small>ניסיונות</small></div><div class="stat"><b>'+new Set(filtered.map(a=>a.alias)).size+'</b><small>מזהים מקומיים</small></div><div class="stat"><b>'+average+'</b><small>ממוצע ניסיונות</small></div>';
+ $('history-body').innerHTML=filtered.length?filtered.map(a=>'<tr><td>'+esc(a.alias)+'</td><td class="mono">'+esc(a.task.replace(ROOT,''))+'</td><td>'+esc(TYPES[a.type]||a.type)+'</td><td><b>'+esc(a.score)+'</b></td><td>'+esc(new Date(a.at).toLocaleString('he-IL'))+'</td><td>'+esc(a.source==='local'?'מקומי':'מיובא, לא מאומת')+'</td></tr>').join(''):'<tr><td colspan="6">אין בדיקות שמורות</td></tr>';
+}
+function download(content,name,mime){const url=URL.createObjectURL(new Blob([content],{type:mime})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),500)}
+function csvCell(value){let s=String(value??'');if(/^[\s]*[=+\-@]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'}
+function exportCSV(){const rows=[['מזהה','סוג','משימה','ציון','פרטים','תאריך','מקור','גרסת מאגר'],...attempts.map(a=>[a.alias,TYPES[a.type],a.task,a.score,a.detail,a.at,a.source,a.revision])];download('\uFEFF'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n'),'python-exam-results.csv','text/csv;charset=utf-8')}
+async function importHistory(file){if(!file)return;try{if(file.size>2000000)throw Error('קובץ גדול מדי');const data=JSON.parse(await file.text());if(!Array.isArray(data)||data.length>5000)throw Error('מבנה לא תקין');const seen=new Set(attempts.map(a=>a.id));let count=0;for(const a of data){if(!a||typeof a.id!=='string'||a.id.length>120||typeof a.alias!=='string'||a.alias.length>60||typeof a.task!=='string'||a.task.length>500||!Object.hasOwn(TYPES,a.type)||typeof a.score!=='number'||!Number.isFinite(a.score)||a.score<0||a.score>100||!Number.isFinite(Date.parse(a.at))||seen.has(a.id))continue;seen.add(a.id);attempts.push({id:a.id,alias:a.alias,task:a.task,type:a.type,score:a.score,at:a.at,detail:String(a.detail||'').slice(0,300),revision:String(a.revision||'').slice(0,80),source:'imported'});count++}attempts.sort((a,b)=>Date.parse(b.at)-Date.parse(a.at));attempts=attempts.slice(0,5000);if(!safeStore('pec-v1-attempts',attempts))throw Error('הדוח לא נשמר');updateAttempts();status('יובאו '+count+' ניסיונות לא מאומתים.')}catch(e){status(e.message,true)}}
+function switchMode(next){mode=next;for(const m of ['output','exams','teacher'])$('tab-'+m).classList.toggle('active',m===next);show('output-selector',next==='output');show('exam-selector',next==='exams');show('output-panel',next==='output');show('exam-panel',next==='exams');show('teacher-panel',next==='teacher');status('');if(next==='teacher')renderHistory()}
+function stepSelect(el,random=false){if(!el.options.length)return;el.selectedIndex=random?Math.floor(Math.random()*el.options.length):(el.selectedIndex+1)%el.options.length}
+setOptions($('topic'),TOPICS);$('topic').value='12_mixed_code_tracing';setOptions($('exam'),Array.from({length:61},(_,i)=>[id3(i+1),'מבחן '+id3(i+1)]));text('source-version',REV.slice(0,8));$('alias').value=safeRead('pec-alias','');$('alias').oninput=()=>safeStore('pec-alias',$('alias').value);
+$('tab-output').onclick=()=>switchMode('output');$('tab-exams').onclick=()=>switchMode('exams');$('tab-teacher').onclick=()=>switchMode('teacher');$('topic').onchange=fillExercises;
+$('load-output').onclick=openOutput;$('random-output').onclick=()=>{stepSelect($('exercise'),true);openOutput()};$('next-output').onclick=()=>{stepSelect($('exercise'));openOutput()};
+$('output-answer').oninput=()=>{if(currentOutput)safeStore(draftKey('output',currentOutput.path),$('output-answer').value)};$('grade-output').onclick=gradeOutput;$('prepare-trace').onclick=prepareTrace;$('grade-trace').onclick=gradeTrace;
+$('load-exam').onclick=openExam;$('random-exam').onclick=()=>{stepSelect($('exam'),true);openExam()};$('exam-answer').oninput=()=>{if(currentExam)safeStore(draftKey('exam',currentExam.id),$('exam-answer').value)};
+$('exam-answer').onkeydown=e=>{if(e.key==='Tab'){e.preventDefault();const el=e.currentTarget,start=el.selectionStart,end=el.selectionEnd;el.setRangeText('    ',start,end,'end');el.dispatchEvent(new Event('input'))}};
+$('python-file').onchange=async e=>{const f=e.target.files[0];if(!f)return;if(!f.name.toLowerCase().endsWith('.py')||f.size>100000){status('יש לבחור קובץ Python עד 100KB',true);return}try{$('exam-answer').value=await f.text();$('exam-answer').dispatchEvent(new Event('input'))}catch(err){status(err.message,true)}};
+$('reset-code').onclick=()=>{if(currentExam&&confirm('להחליף את הקוד בשלד הפונקציות?')){$('exam-answer').value=skeleton();$('exam-answer').dispatchEvent(new Event('input'))}};
+$('grade-exam').onclick=gradeExam;$('cancel-run').onclick=()=>requestReject?.();$('show-hints').onclick=()=>supplement('guide');$('show-solution').onclick=()=>supplement('solution');
+$('history-filter').oninput=renderHistory;$('history-type').onchange=renderHistory;$('export-csv').onclick=exportCSV;$('export-json').onclick=()=>download(JSON.stringify(attempts,null,2),'python-exam-results.json','application/json');$('import-button').onclick=()=>$('import-json').click();$('import-json').onchange=e=>importHistory(e.target.files[0]);$('clear-history').onclick=()=>{if(confirm('למחוק את כל ניסיונות התרגול המקומיים?')){attempts=[];safeStore('pec-v1-attempts',attempts);updateAttempts()}};
+updateAttempts();loadIndex();
+</script></body></html>
