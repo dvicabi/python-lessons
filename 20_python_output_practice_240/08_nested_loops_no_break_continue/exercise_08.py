@@ -7,7 +7,6 @@
 i = 2
 score = 8
 count = 0
-
 while i <= 5:
     j = i + 1
     while j >= 1:
