@@ -10,19 +10,15 @@ count = 0
 
 while i <= 5:
     j = i + 1
-
     while j >= 1:
         if (i * j + score) % 4 == 0:
             score += i + j
         else:
             score -= i
-
         count += 1
         j -= 2
-
     print(i, score, count)
     i += 1
-
 print("FINAL", score + count)
 
 # ---------------------------------------------------------------
