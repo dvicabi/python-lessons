@@ -1,3 +1,4 @@
+```pyton
 x = 1
 y = 14
 
@@ -17,3 +18,5 @@ while x < 11:
         print(x + y, end=" ")
     else:
         print(y - x, end=" ")
+
+```
