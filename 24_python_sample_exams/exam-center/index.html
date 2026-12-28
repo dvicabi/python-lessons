@@ -7,17 +7,23 @@
 :root{--bg:#f4f6fa;--card:#fff;--ink:#17243b;--muted:#65738b;--border:#dce3ee;--accent:#176b68;--accent2:#d9f0ea;--bad:#a83f43;--good:#176b50;--code:#142438;--codefg:#e5f0f9;--shadow:0 8px 30px #13284b0a}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,sans-serif;font-size:15px;line-height:1.6}button,input,select,textarea{font:inherit}button,select,input{border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink);padding:10px 12px}button{cursor:pointer;font-weight:bold}button:hover{border-color:var(--accent)}button:disabled{opacity:.45;cursor:wait}button.primary{background:var(--accent);color:white;border-color:var(--accent)}a{color:var(--accent)}header{background:#142b40;color:white;padding:24px max(20px,calc((100vw - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}header h1{font-size:25px;margin:0}header p{margin:3px 0 0;color:#bad1de;font-size:13px}header .tag{border:1px solid #56758b;border-radius:24px;padding:5px 13px;font-size:12px}main{max-width:1180px;margin:auto;padding:22px 18px 50px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px}.stat,.card{background:var(--card);border:1px solid var(--border);border-radius:13px;box-shadow:var(--shadow)}.stat{padding:15px 18px}.stat b{display:block;font-size:29px;line-height:1.2}.muted,small{color:var(--muted)}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 16px}.tabs button.active{background:var(--accent2);color:var(--accent);border-color:var(--accent)}.layout{display:grid;grid-template-columns:255px minmax(0,1fr);gap:16px}.card{padding:18px}.sidebar{align-self:start;position:sticky;top:12px}.field{display:grid;gap:6px;margin:10px 0}label{font-weight:bold;font-size:13px}select,input,textarea{width:100%}.buttons{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}h2,h3,h4{margin:0 0 12px}h2{font-size:22px}h3{font-size:18px}p{margin:8px 0}textarea,pre,.mono{direction:ltr;text-align:left;unicode-bidi:plaintext;font-family:Consolas,Monaco,monospace;tab-size:4}pre{padding:16px;background:var(--code);color:var(--codefg);border-radius:9px;overflow:auto;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 14px}textarea{display:block;resize:vertical;min-height:120px;background:var(--card);border:1px solid var(--border);border-radius:8px;color:var(--ink);padding:12px;font-size:14px}textarea.code{min-height:330px;line-height:1.6;background:var(--code);color:var(--codefg)}.notice{background:var(--accent2);border-radius:9px;padding:12px 14px;margin:10px 0}.warning{border:1px solid #c89153;background:#fff7e9;color:#744a20;padding:12px;border-radius:8px;margin:12px 0}.error{color:var(--bad)}.ok{color:var(--good)}.result{border-top:1px solid var(--border);margin-top:18px;padding-top:18px}.score{font-size:34px;font-weight:800;color:var(--accent);line-height:1.25}.progress{height:9px;border-radius:8px;background:var(--border);overflow:hidden;margin:8px 0 12px}.progress span{display:block;height:100%;background:var(--accent);border-radius:8px}.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px;text-align:right;border-bottom:1px solid var(--border);vertical-align:top}th{color:var(--muted);background:var(--bg)}td input{min-width:90px;padding:7px;direction:ltr;text-align:left;font-family:monospace}details{border:1px solid var(--border);padding:10px 13px;border-radius:8px;margin:10px 0}summary{cursor:pointer;font-weight:bold}.md p{white-space:pre-wrap;overflow-wrap:anywhere}.md h3{margin-top:20px}.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.hidden,[hidden]{display:none!important}.footer{margin-top:18px;color:var(--muted);font-size:12px}.line-numbers{white-space:pre;overflow-x:auto;max-height:450px;overflow-y:auto}.badge{display:inline-block;border-radius:20px;background:var(--bg);padding:3px 9px;font-size:12px}.item{padding:12px 0;border-bottom:1px solid var(--border)}.item:last-child{border:0}.filters{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.filters input{max-width:240px}@media(max-width:760px){.layout,.split{grid-template-columns:1fr}.sidebar{position:static}.stat{padding:12px}.stat b{font-size:22px}.card{padding:14px}header h1{font-size:21px}}@media(prefers-color-scheme:dark){:root{--bg:#101923;--card:#172532;--ink:#e5edf6;--muted:#a0b4c9;--border:#304456;--accent:#54b9a9;--accent2:#203e41;--bad:#ff9b9c;--good:#79d8b8;--code:#0b131d;--codefg:#e5f0f9;--shadow:none}.primary{color:#102a27!important}.warning{background:#342919;color:#ffd4a0}}
 </style>
+<link rel="stylesheet" href="intro.css">
 </head>
 <body>
-<header><div><h1>Python Exam Center</h1><p>מרכז תרגול ובדיקה אוטומטית · המורה דביר</p></div><span class="tag">תרגול עם משוב · גרסה 1.0</span></header>
+<header><div><h1>Python Exam Center</h1><p>מרכז תרגול ובדיקה אוטומטית · המורה דביר</p></div><span class="tag">תרגול עם משוב · גרסה 1.1</span></header>
 <main>
-<div class="stats"><div class="stat"><b id="trace-count">740</b><small>תרגילי חיזוי פלט במאגר</small></div><div class="stat"><b>61</b><small>מבחנים מתקדמים</small></div><div class="stat"><b id="attempt-count">0</b><small>בדיקות שמורות במכשיר</small></div></div>
-<nav class="tabs" aria-label="מצבי עבודה"><button id="tab-output" class="active">קריאת קוד</button><button id="tab-exams">כתיבת קוד ומבחנים</button><button id="tab-teacher">דוח מורה והתקדמות</button></nav>
+<div class="stats"><div class="stat"><b id="trace-count">740</b><small>תרגילי חיזוי פלט במאגר</small></div><div class="stat"><b>65</b><small>4 מבחני מבוא · 61 מתקדמים</small></div><div class="stat"><b id="attempt-count">0</b><small>בדיקות שמורות במכשיר</small></div></div>
+<nav class="tabs" aria-label="מצבי עבודה"><button id="tab-output" class="active">קריאת קוד</button><button id="tab-intro">מבחני מבוא</button><button id="tab-exams">מבחנים מתקדמים</button><button id="tab-teacher">דוח מורה והתקדמות</button></nav>
 <div class="layout">
 <aside class="card sidebar">
 <h3>סביבת תרגול</h3>
 <div class="field"><label for="alias">מזהה תלמיד מקומי (רשות)</label><input id="alias" placeholder="למשל student-01" maxlength="60" autocomplete="off"></div>
 <div id="output-selector"><div class="field"><label for="topic">נושא</label><select id="topic"></select></div><div class="field"><label for="exercise">תרגיל</label><select id="exercise"></select></div><div class="buttons"><button id="load-output" class="primary">פתח תרגיל</button><button id="random-output">הגרל</button></div><small id="index-status" role="status">טוען את רשימת הקבצים…</small></div>
+<div id="intro-selector" hidden>
+<div class="field"><label for="intro-form">מבוא לתכנות בפייתון</label><select id="intro-form"></select></div>
+<div class="buttons"><button id="intro-next-form">לנוסח הבא</button><button id="intro-share">העתקת קישור</button></div>
+<small id="intro-save" role="status"></small>
+</div>
 <div id="exam-selector" hidden><div class="field"><label for="exam">מבחן</label><select id="exam"></select></div><div class="buttons"><button id="load-exam" class="primary">פתח מבחן</button><button id="random-exam">הגרל</button></div></div>
 <div class="notice"><strong>כללי עבודה</strong><p>פתרו בעצמכם. הפתרונות אינם מוצגים לפני הבדיקה. הציון הוא אומדן לתרגול בלבד.</p></div>
 <small>גרסת מאגר: <span class="mono" id="source-version"></span></small>
@@ -30,11 +36,12 @@
 <div class="buttons"><button id="grade-output" class="primary">בדיקת פלט וקבלת ציון</button><button id="next-output">תרגיל הבא</button></div><div id="output-result" class="result" hidden></div>
 <details id="trace-panel"><summary>טבלת מעקב אינטראקטיבית</summary><p>בחרו שורה בקוד ומשתנים. הטבלה בודקת את מצב המשתנים <strong>לפני</strong> כל ביצוע של אותה שורה (לא אחרי הביצוע). ייתכן שמשתנה עדיין לא קיים; כתבו ∅ במקרה כזה.</p><div class="split"><div class="field"><label for="trace-line">מספר שורה</label><input id="trace-line" type="number" min="1" step="1"></div><div class="field"><label for="trace-vars">משתנים (מופרדים בפסיק)</label><input id="trace-vars" class="mono" placeholder="i, total, numbers"></div></div><div class="buttons"><button id="prepare-trace">בנה טבלת מעקב</button></div><div id="trace-grid"></div><button id="grade-trace" class="primary" hidden>בדיקת טבלת מעקב</button><div id="trace-result" class="result" hidden></div></details>
 </div></div>
-<div id="exam-panel" class="card" hidden><div id="exam-empty"><h2>מבחני כתיבת קוד</h2><p>בחרו אחד מ־61 המבחנים. האתר משתמש בקובצי המבחן ובבדיקות הרשמיות של מאגר התרגול.</p></div><div id="exam-content" hidden>
+<div id="intro-panel" class="card" hidden></div>
+<div id="exam-panel" class="card" hidden><div id="exam-empty"><h2>מבחני כתיבת קוד</h2><p>בחרו אחד מ־61 המבחנים המתקדמים. <a href="#intro-01">לארבעת מבחני המבוא</a>. האתר משתמש בקובצי המבחן ובבדיקות הרשמיות של מאגר התרגול.</p></div><div id="exam-content" hidden>
 <div class="row"><h2 id="exam-title"></h2><span class="badge">100 נקודות</span></div><div id="exam-document" class="md"></div><div class="buttons"><button id="show-hints">פתח רמזים</button><button id="show-solution" disabled>פתרון מלא לאחר בדיקה</button></div><div id="supplement" class="md" hidden></div>
 <h3>הגשת הפתרון</h3><p class="muted">כל פונקציות המבחן בקובץ אחד. אפשר להדביק קוד, או להעלות קובץ Python מהמחשב.</p><div class="field"><label for="python-file">קובץ .py</label><input id="python-file" type="file" accept=".py,text/x-python,text/plain"></div><div class="field"><label for="exam-answer">עורך Python</label><textarea class="code" id="exam-answer" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea></div>
 <div class="buttons"><button id="grade-exam" class="primary">הרצת בדיקות וקבלת ציון</button><button id="reset-code">שלד פונקציות מחדש</button><button id="cancel-run" hidden>עצור הרצה</button></div><p class="muted" id="run-status" role="status">מנוע Python נטען רק בעת ההרצה הראשונה; נדרש חיבור לאינטרנט.</p><div id="exam-result" class="result" hidden></div></div></div>
-<div id="teacher-panel" class="card" hidden><div class="row"><h2>דוח מורה והתקדמות</h2><span class="badge">אחסון מקומי בלבד</span></div><p class="muted">הדוח מרכז את ניסיונות התרגול במכשיר הזה. אפשר לייצא CSV או JSON, ולייבא דוחות תרגול ממכשירים אחרים. תוצאות מיובאות אינן מאומתות.</p><div id="teacher-summary" class="stats"></div><div class="filters"><input id="history-filter" placeholder="חפש מזהה או תרגיל"><select id="history-type" style="max-width:180px"><option value="">כל סוגי הבדיקות</option><option value="output">קריאת קוד</option><option value="trace">טבלת מעקב</option><option value="exam">מבחן כתיבה</option></select></div><div class="buttons"><button id="export-csv" class="primary">ייצוא CSV</button><button id="export-json">ייצוא JSON</button><button id="import-button">ייבוא JSON</button><input id="import-json" type="file" accept=".json,application/json" hidden><button id="clear-history">נקה דוח מקומי</button></div><div class="table-wrap"><table><thead><tr><th>מזהה</th><th>תרגיל / מבחן</th><th>סוג</th><th>ציון</th><th>תאריך</th><th>מקור</th></tr></thead><tbody id="history-body"></tbody></table></div></div>
+<div id="teacher-panel" class="card" hidden><div class="row"><h2>דוח מורה והתקדמות</h2><span class="badge">אחסון מקומי בלבד</span></div><p class="muted">הדוח מרכז את ניסיונות התרגול במכשיר הזה. אפשר לייצא CSV או JSON, ולייבא דוחות תרגול ממכשירים אחרים. תוצאות מיובאות אינן מאומתות.</p><div id="teacher-summary" class="stats"></div><div class="filters"><input id="history-filter" placeholder="חפש מזהה או תרגיל"><select id="history-type" style="max-width:180px"><option value="">כל סוגי הבדיקות</option><option value="output">קריאת קוד</option><option value="trace">טבלת מעקב</option><option value="intro">מבחן מבוא</option><option value="exam">מבחן כתיבה</option></select></div><div class="buttons"><button id="export-csv" class="primary">ייצוא CSV</button><button id="export-json">ייצוא JSON</button><button id="import-button">ייבוא JSON</button><input id="import-json" type="file" accept=".json,application/json" hidden><button id="clear-history">נקה דוח מקומי</button></div><div class="table-wrap"><table><thead><tr><th>מזהה</th><th>תרגיל / מבחן</th><th>סוג</th><th>ציון</th><th>תאריך</th><th>מקור</th></tr></thead><tbody id="history-body"></tbody></table></div></div>
 <div class="warning"><strong>שקיפות בדיקה:</strong> המבחנים ופתרונותיהם ציבוריים. הציון מבוסס על פלט, תאי מעקב ובדיקות קיימות; הוא אינו מאמת באופן מלא סיבוכיות, איכות קוד או מגבלות אלגוריתמיות. אין מערכת הזדהות או שרת ציונים. אין להשתמש לתעודה או לציון בית ספרי מחייב ללא בדיקת מורה וסביבת הרצה מבודדת.</div>
 </section></div>
 <div class="footer">קובצי המקור נשמרים במאגר <a href="https://github.com/dvicabi/python-lessons" target="_blank" rel="noopener">python-lessons</a>. אין לשלוח פרטים מזהים. ההרצה מתבצעת בדפדפן של המשתמש, לא בשרת בית הספר.</div>
@@ -189,11 +196,165 @@ def trace(payload):
         sys.settrace(None)
     return {"rows": snapshots}
 
+# The introductory forms combine four functions and a main program.
+def grade_intro(payload):
+    from copy import deepcopy
+    from inspect import signature
+    spec = payload["spec"]
+    tree = ast.parse(payload["student"], "<student>")
+    names = [s.split("(")[0] for s in spec["fn"]]
+    a, b, c, d = names
+    ref = source_env()
+    exec("\n\n".join(spec["solutions"][:4]), ref)
+    defs = (ast.FunctionDef, ast.AsyncFunctionDef, ast.Import, ast.ImportFrom)
+    helpers = [n for n in tree.body if isinstance(n, defs)]
+    main = [n for n in tree.body if not isinstance(n, defs)]
+    for node in tree.body:
+        if isinstance(node, (ast.Assign, ast.AnnAssign)) and node.value:
+            try:
+                ast.literal_eval(node.value)
+                helpers.append(node)
+            except (ValueError, TypeError):
+                pass
+    def execute(nodes, env):
+        exec(compile(ast.Module(body=nodes, type_ignores=[]), "<student>", "exec"), env)
+    def fail(exc):
+        return type(exc).__name__ + ": " + str(exc)[:160]
+    def same_dict(got, want):
+        return type(got) is dict and got == want and all(type(v) is int for v in got.values())
+    def same_list(got, want):
+        return type(got) is list and all(type(v) is str for v in got) and sorted(got) == sorted(want)
+    def event(op, val, who="A"):
+        return ([op, who] if spec["pos"] == 0 else [who, op]) + [val]
+    first, second = spec["opnames"]
+    good = event(first, 5)
+    bad = event("other", 3)
+    cases = [
+        [[v] for v in [[],good[:2],good+[0],bad,good,event(second,2),event(first,0),event(second,0),event(first,-1),event(second,-2),event(first,1,second)]],
+        [[state, event(op, n)] for state in ({"B":3},{"B":3,"A":5},{"A":0}) for op in (first, second) for n in (2,5,8) if state.get("A") != 0 or spec["id"] != "02"],
+        [[v] for v in [[],[bad, []],[good],spec["cdata"],spec["trial"],spec["edata"],[event(second,3),good,event(first,4),event(second,2)],[good,[],bad,event(second,8),event(first,2,"B")]]],
+        [[{},3],[spec["ddata"],spec["limit"]],[{"A":1,"B":2,"C":3},2],[{"A":4,"B":6},1],[{"A":7,"B":9},10],[{"A":0,"B":2},1],[ref[c](spec["trial"]),spec["limit"]]]
+    ]
+    results=[]
+    for i, key in enumerate(names):
+        row = {"name":key,"max":[10,15,10,10][i],"tests":[],"notes":[],"score":0,"total":len(cases[i]),"passed":0}
+        results.append(row)
+        try:
+            env=source_env()
+            execute(helpers,env)
+            if key not in env or not callable(env[key]):
+                row["notes"].append("חסרה הפונקציה " + key)
+                continue
+            def params(f):
+                return [(p.name,p.kind,p.default) for p in signature(f).parameters.values()]
+            if params(env[key]) != params(ref[key]):
+                row["notes"].append("בדקו את חתימת הפונקציה ואת שמות הפרמטרים מול השלד.")
+                continue
+            calls=[]
+            def monitor(k):
+                def call(*args,**kw):
+                    bound = signature(ref[k]).bind(*args,**kw)
+                    calls.append((k,deepcopy(bound.args[-1])))
+                    return ref[k](*args,**kw)
+                return call
+            for other in names:
+                if other!=key:
+                    env[other]=monitor(other)
+            for example in cases[i]:
+                args=deepcopy(example)
+                oracle=deepcopy(example)
+                want=ref[key](*oracle)
+                calls.clear()
+                msg=""
+                try:
+                    got=env[key](*args)
+                    if i==0:
+                        ok=got is want
+                    elif i==1:
+                        ok=got is want and same_dict(args[0],oracle[0])
+                        if not same_dict(args[0],oracle[0]):
+                            msg="מצב המילון הצפוי אחרי הקריאה " + repr(oracle[0])
+                    elif i==2:
+                        ok=same_dict(got,want)
+                        checked=[v for k,v in calls if k==a]
+                        updated=[v for k,v in calls if k==b]
+                        if any(x not in checked for x in example[0]) or updated!=[x for x in example[0] if ref[a](x)]:
+                            ok=False
+                            msg="קראו לפונקציית התקינות לכל פעולה ולפונקציית העדכון רק לפעולות תקינות, לפי הסדר."
+                    else:
+                        ok=same_list(got,want) and same_dict(args[0],example[0])
+                        if args[0]!=example[0]:
+                            msg="אין לשנות את מילון הקלט בסעיף ד."
+                    if not ok and not msg:
+                        msg="התקבל " + repr(got)[:180]
+                except BaseException as exc:
+                    ok=False
+                    msg=fail(exc)
+                row["tests"].append({"passed":ok,"test":key+"("+", ".join(map(repr,example))+") → "+repr(want),"message":msg})
+                row["passed"]+=int(ok)
+            row["score"]=round(row["max"]*row["passed"]/row["total"],2)
+        except BaseException as exc:
+            row["notes"].append(fail(exc))
+    class Capture(io.TextIOBase):
+        def __init__(self):
+            self.s=""
+        def write(self,text):
+            if len(self.s)+len(text)>8000:
+                raise ValueError("Output too long")
+            self.s+=text
+            return len(text)
+    info={"name":"main","max":5,"total":5,"passed":0,"notes":[],"tests":[]}
+    data,limit=spec["edata"],spec["limit"]
+    result=ref[c](data)
+    winners=ref[d](result,limit)
+    used,filtered=[],[]
+    def process(*args,**kw):
+        seq=signature(ref[c]).bind(*args,**kw).args[0]
+        value=ref[c](seq)
+        used.append((deepcopy(seq),value))
+        return value
+    def select(*args,**kw):
+        state,threshold=signature(ref[d]).bind(*args,**kw).args
+        filtered.append((state,threshold,any(seq==data and state is obj for seq,obj in used)))
+        return ref[d](state,threshold)
+    env={"__name__":"__main__"}
+    capture=Capture()
+    failed=False
+    try:
+        execute([n for n in helpers if isinstance(n,defs)], env)
+        env.update({a:ref[a],b:ref[b],c:process,d:select})
+        with contextlib.redirect_stdout(capture):
+            execute(main,env)
+    except BaseException as exc:
+        failed=True
+        info["notes"].append(fail(exc))
+    lines=capture.s.strip().splitlines()
+    def read(index):
+        try:
+            return ast.literal_eval(lines[index])
+        except (SyntaxError,ValueError,TypeError,IndexError):
+            return None
+    tests=[
+        ("העברת הרשימה הנתונה לפונקציית העיבוד",any(seq==data for seq,obj in used)),
+        ("הדפסת המילון בשורה הראשונה",same_dict(read(0),result)),
+        ("העברת המילון שהתקבל לפונקציית הסינון",any(flag for _,_,flag in filtered)),
+        ("שימוש בסף הנתון על המילון הנכון",any(th==limit and obj==result for obj,th,_ in filtered)),
+        ("הדפסת רשימת השמות בשורה השנייה וסיום תקין",not failed and len(lines)==2 and same_list(read(1),winners))
+    ]
+    info["tests"]=[dict(test=t,passed=ok,message="") for t,ok in tests]
+    info["passed"]=info["score"]=sum(ok for _,ok in tests)
+    info["output"]=capture.s[:1000]
+    results.append(info)
+    return {"results":results,"score":round(sum(row["score"] for row in results),2),
+            "warnings":["במבחן זה אין להשתמש במחלקות. נדרשת בדיקת מורה."] if any(isinstance(n,ast.ClassDef) for n in ast.walk(tree)) else []}
+
+
+
 def run_payload(raw):
     try:
         payload = json.loads(raw)
         with contextlib.redirect_stdout(Quiet()), contextlib.redirect_stderr(Quiet()):
-            result = grade(payload) if payload["kind"] == "exam" else trace(payload)
+            result = grade_intro(payload) if payload["kind"]=="intro" else grade(payload) if payload["kind"] == "exam" else trace(payload)
         return json.dumps(result, ensure_ascii=False)
     except BaseException as exc:
         return json.dumps({"error": type(exc).__name__ + ": " + str(exc)[:300]}, ensure_ascii=False)
@@ -267,7 +428,7 @@ function outputScore(actual,expected){
 function lineCode(code){return code.split('\n').map((l,i)=>String(i+1).padStart(3,' ')+' │ '+l).join('\n')}
 function draftKey(kind,id){return 'pec-draft-'+REV+'-'+kind+'-'+id}
 function updateAttempts(){text('attempt-count',attempts.length);if(mode==='teacher')renderHistory()}
-function record(type,task,score,detail){const entry={id:crypto.randomUUID?crypto.randomUUID():String(Date.now())+'-'+Math.random(),alias:$('alias').value.trim()||'אנונימי',type,task,score,detail,at:new Date().toISOString(),source:'local',revision:REV};attempts.unshift(entry);attempts=attempts.slice(0,5000);if(!safeStore('pec-v1-attempts',attempts))status('הציון חושב אך לא נשמר בדפדפן.',true);updateAttempts()}
+function record(type,task,score,detail){const entry={id:crypto.randomUUID?crypto.randomUUID():String(Date.now())+'-'+Math.random(),alias:$('alias').value.trim()||'אנונימי',type,task,score,detail,at:new Date().toISOString(),source:'local',revision:type==='intro'?INTRO_REV:REV};attempts.unshift(entry);attempts=attempts.slice(0,5000);if(!safeStore('pec-v1-attempts',attempts))status('הציון חושב אך לא נשמר בדפדפן.',true);updateAttempts()}
 function scoreHeader(score){return '<div class="score">'+esc(score)+' / 100</div><div class="progress"><span style="width:'+Math.max(0,Math.min(100,Number(score)))+'%"></span></div>'}
 async function openOutput(){
  const path=$('exercise').value;if(!path)return;const token=++requestId;status('');show('output-content',false);show('output-empty');text('output-empty','טוען את התרגיל…');
@@ -326,12 +487,13 @@ function workerMain(){
  };
 }
 function runPython(payload){
+ const runLabel=payload.kind==='intro'?'intro-run-status':'run-status';
  if(worker)return Promise.reject(Error('כבר מתבצעת הרצה'));
  return new Promise((resolve,reject)=>{
   const blob=new Blob(['('+workerMain.toString()+')()'],{type:'text/javascript'}),url=URL.createObjectURL(blob);let w,timer;
   function end(err,value){clearTimeout(timer);if(w)w.terminate();URL.revokeObjectURL(url);worker=null;requestReject=null;show('cancel-run',false);err?reject(err):resolve(value)}
-  try{w=new Worker(url);worker=w;requestReject=()=>end(Error('ההרצה הופסקה'));show('cancel-run');text('run-status','טוען Python ומכין בדיקות…');timer=setTimeout(()=>end(Error('טעינת Python חרגה מ-120 שניות')),120000);
-   w.onmessage=e=>{if(e.data.ready){clearTimeout(timer);text('run-status','מריץ בדיקות…');timer=setTimeout(()=>end(Error('זמן הרצה מרבי: 15 שניות')),15000)}else if(e.data.error){end(Error(e.data.error))}else if(e.data.result){end(null,e.data.result)}};
+  try{w=new Worker(url);worker=w;requestReject=()=>end(Error('ההרצה הופסקה'));show('cancel-run');text(runLabel,'טוען Python ומכין בדיקות…');timer=setTimeout(()=>end(Error('טעינת Python חרגה מ-120 שניות')),120000);
+   w.onmessage=e=>{if(e.data.ready){clearTimeout(timer);text(runLabel,'מריץ בדיקות…');timer=setTimeout(()=>end(Error('זמן הרצה מרבי: 15 שניות')),15000)}else if(e.data.error){end(Error(e.data.error))}else if(e.data.result){end(null,e.data.result)}};
    w.onerror=e=>end(Error(e.message||'שגיאת מנוע Python'));w.postMessage({grader:$('grader-source').textContent,payload});
   }catch(e){end(e)}
  });
@@ -366,7 +528,7 @@ async function prepareTrace(){
 }
 function gradeTrace(){if(!currentTrace||!currentOutput)return;const t=currentTrace;let pass=0,total=0;for(let i=0;i<t.rows.length;i++)for(let j=0;j<t.variables.length;j++){const el=$('cell-'+i+'-'+j);const correct=el.value.trim()===t.rows[i][j];total++;if(correct)pass++;el.style.borderColor=correct?'var(--good)':'var(--bad)';el.title=correct?'נכון':'צפוי: '+t.rows[i][j]}
  const score=Math.round(100*pass/total);$('trace-result').innerHTML=scoreHeader(score)+'<p>'+pass+' מתוך '+total+' תאים נכונים</p><details><summary>טבלת פתרון</summary><div class="table-wrap"><table><thead><tr><th>ביצוע</th>'+t.variables.map(v=>'<th>'+esc(v)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map((row,i)=>'<tr><td>'+(i+1)+'</td>'+row.map(v=>'<td class="mono">'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div></details>';show('trace-result');record('trace',currentOutput.path+':'+t.line,score,pass+'/'+total+' cells')}
-const TYPES={output:'קריאת קוד',trace:'טבלת מעקב',exam:'מבחן כתיבה'};
+const TYPES={intro:'מבחן מבוא',output:'קריאת קוד',trace:'טבלת מעקב',exam:'מבחן כתיבה'};
 function renderHistory(){const query=$('history-filter').value.toLowerCase(),type=$('history-type').value;const filtered=attempts.filter(a=>(!type||a.type===type)&&String(a.alias+' '+a.task).toLowerCase().includes(query));
  const average=filtered.length?Math.round(filtered.reduce((s,a)=>s+Number(a.score),0)/filtered.length):0;
  $('teacher-summary').innerHTML='<div class="stat"><b>'+filtered.length+'</b><small>ניסיונות</small></div><div class="stat"><b>'+new Set(filtered.map(a=>a.alias)).size+'</b><small>מזהים מקומיים</small></div><div class="stat"><b>'+average+'</b><small>ממוצע ניסיונות</small></div>';
@@ -376,7 +538,12 @@ function download(content,name,mime){const url=URL.createObjectURL(new Blob([con
 function csvCell(value){let s=String(value??'');if(/^[\s]*[=+\-@]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'}
 function exportCSV(){const rows=[['מזהה','סוג','משימה','ציון','פרטים','תאריך','מקור','גרסת מאגר'],...attempts.map(a=>[a.alias,TYPES[a.type],a.task,a.score,a.detail,a.at,a.source,a.revision])];download('\uFEFF'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n'),'python-exam-results.csv','text/csv;charset=utf-8')}
 async function importHistory(file){if(!file)return;try{if(file.size>2000000)throw Error('קובץ גדול מדי');const data=JSON.parse(await file.text());if(!Array.isArray(data)||data.length>5000)throw Error('מבנה לא תקין');const seen=new Set(attempts.map(a=>a.id));let count=0;for(const a of data){if(!a||typeof a.id!=='string'||a.id.length>120||typeof a.alias!=='string'||a.alias.length>60||typeof a.task!=='string'||a.task.length>500||!Object.hasOwn(TYPES,a.type)||typeof a.score!=='number'||!Number.isFinite(a.score)||a.score<0||a.score>100||!Number.isFinite(Date.parse(a.at))||seen.has(a.id))continue;seen.add(a.id);attempts.push({id:a.id,alias:a.alias,task:a.task,type:a.type,score:a.score,at:a.at,detail:String(a.detail||'').slice(0,300),revision:String(a.revision||'').slice(0,80),source:'imported'});count++}attempts.sort((a,b)=>Date.parse(b.at)-Date.parse(a.at));attempts=attempts.slice(0,5000);if(!safeStore('pec-v1-attempts',attempts))throw Error('הדוח לא נשמר');updateAttempts();status('יובאו '+count+' ניסיונות לא מאומתים.')}catch(e){status(e.message,true)}}
-function switchMode(next){mode=next;for(const m of ['output','exams','teacher'])$('tab-'+m).classList.toggle('active',m===next);show('output-selector',next==='output');show('exam-selector',next==='exams');show('output-panel',next==='output');show('exam-panel',next==='exams');show('teacher-panel',next==='teacher');status('');if(next==='teacher')renderHistory()}
+function switchMode(next){mode=next;
+ show('intro-selector',next==='intro');
+ show('intro-panel',next==='intro');
+ if(next!=='intro' && /^#intro-/.test(location.hash)) history.replaceState(null,'',location.pathname+location.search);
+ text('source-version',(next==='intro'?INTRO_REV:REV).slice(0,8));
+ for(const m of ['output','intro','exams','teacher'])$('tab-'+m).classList.toggle('active',m===next);show('output-selector',next==='output');show('exam-selector',next==='exams');show('output-panel',next==='output');show('exam-panel',next==='exams');show('teacher-panel',next==='teacher');status('');if(next==='teacher')renderHistory()}
 function stepSelect(el,random=false){if(!el.options.length)return;el.selectedIndex=random?Math.floor(Math.random()*el.options.length):(el.selectedIndex+1)%el.options.length}
 setOptions($('topic'),TOPICS);$('topic').value='12_mixed_code_tracing';setOptions($('exam'),Array.from({length:61},(_,i)=>[id3(i+1),'מבחן '+id3(i+1)]));text('source-version',REV.slice(0,8));$('alias').value=safeRead('pec-alias','');$('alias').oninput=()=>safeStore('pec-alias',$('alias').value);
 $('tab-output').onclick=()=>switchMode('output');$('tab-exams').onclick=()=>switchMode('exams');$('tab-teacher').onclick=()=>switchMode('teacher');$('topic').onchange=fillExercises;
@@ -389,4 +556,7 @@ $('reset-code').onclick=()=>{if(currentExam&&confirm('להחליף את הקוד
 $('grade-exam').onclick=gradeExam;$('cancel-run').onclick=()=>requestReject?.();$('show-hints').onclick=()=>supplement('guide');$('show-solution').onclick=()=>supplement('solution');
 $('history-filter').oninput=renderHistory;$('history-type').onchange=renderHistory;$('export-csv').onclick=exportCSV;$('export-json').onclick=()=>download(JSON.stringify(attempts,null,2),'python-exam-results.json','application/json');$('import-button').onclick=()=>$('import-json').click();$('import-json').onchange=e=>importHistory(e.target.files[0]);$('clear-history').onclick=()=>{if(confirm('למחוק את כל ניסיונות התרגול המקומיים?')){attempts=[];safeStore('pec-v1-attempts',attempts);updateAttempts()}};
 updateAttempts();loadIndex();
-</script></body></html>
+</script>
+<script src="intro-data.js"></script>
+<script src="intro.js"></script>
+</body></html>

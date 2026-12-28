@@ -1,0 +1,73 @@
+.layout>*{min-width:0}
+#intro-panel{--form:var(--accent);min-width:0;scroll-margin-top:14px}
+#intro-selector select{min-width:0}
+#intro-panel :is(p,h2,h3,label,summary),#intro-save{overflow-wrap:anywhere}
+#intro-panel h2{font-size:23px;margin:3px 0 4px}
+#intro-panel h3{margin:0;font-size:17px}
+#intro-panel .stepbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:18px 0}
+.stepbar button{font-size:14px;line-height:1.5;text-align:right;padding:9px 13px}
+.stepbar span{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.stepbar button[aria-current=step]{background:var(--accent2);color:var(--accent);border-color:var(--accent);box-shadow:inset 0 -3px var(--accent)}
+#intro-panel .form-name{font-size:13px;font-weight:bold;color:var(--accent)}
+#intro-panel .form-name b{font-weight:400;color:var(--muted)}
+#intro-panel code{font:0.94em Consolas,monospace;unicode-bidi:isolate;color:inherit;background:var(--bg);padding:1px 4px;border-radius:4px;white-space:pre-wrap;overflow-wrap:anywhere}
+#intro-panel .block{border-top:1px solid var(--border);margin:20px 0 0;padding:19px 0 0;scroll-margin-top:12px}
+#intro-panel .block:first-child{margin-top:0}
+#intro-panel .instructions{margin:0 0 14px;padding:11px 15px;border-inline-start:3px solid var(--accent);background:var(--bg);border-radius:7px}
+#intro-panel .instructions p{margin:3px 0}
+#intro-panel textarea:not(.code){min-height:74px}
+#intro-panel textarea[dir=rtl]{direction:rtl;text-align:right;font-family:inherit}
+#intro-panel .subcode{font-size:13px;line-height:1.6}
+#intro-panel .code{min-height:385px;white-space:pre;overflow:auto}
+#intro-panel .line-numbers{line-height:1.6}
+#intro-panel :is(input[type=checkbox],input[type=radio]){width:17px;height:17px;accent-color:var(--accent);flex:none;margin:0}
+#intro-panel .counted,#intro-panel .choice{display:flex;align-items:center;gap:10px;cursor:pointer;line-height:1.5}
+#intro-panel .counted{color:var(--accent)}
+#intro-panel .choice{border:1px solid var(--border);padding:10px 12px;border-radius:8px;font-weight:400;font-size:14px;min-width:0}
+#intro-panel .choice:is(:has(:checked),:hover){border-color:var(--accent);background:var(--accent2)}
+#intro-panel .options{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:10px 0}
+#intro-panel .choice .mono{flex:1;min-width:0;white-space:pre-wrap;overflow-wrap:anywhere}
+#intro-panel .options.wide{grid-template-columns:1fr}
+#intro-panel .pick-list{display:flex;flex-wrap:wrap;gap:8px}
+#intro-panel .pick-list button{padding:6px 14px;font-size:14px}
+#intro-panel .pick-list [aria-pressed=true]{color:var(--accent);border-color:var(--accent);background:var(--accent2)}
+#intro-panel .pick-list .marked{font-weight:bold}
+#intro-panel .aid{border:1px solid var(--border);border-radius:9px;margin:12px 0}
+#intro-panel .aid>summary{color:var(--accent)}
+#intro-panel .aid[open]{background:var(--bg)}
+#intro-panel .aid details{background:var(--card);margin:8px 0;padding:7px 12px}
+#intro-panel .aid li+li{margin-top:6px}
+#intro-panel .answer{border-inline-start:3px solid var(--accent);background:var(--bg);padding:10px 14px;border-radius:7px;margin:10px 0}
+#intro-panel .answer details{background:var(--card)}
+#intro-panel .score-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--border);padding:11px 0}
+#intro-panel .score-row button{font-size:14px;padding:6px 12px}
+#intro-panel .mark{font-weight:bold;font-variant-numeric:tabular-nums}
+#intro-panel .local-links{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;margin:12px 0}
+#intro-panel .micro{font-size:13px;padding:7px 11px}
+#intro-panel .hint-list li{margin-bottom:5px}
+#intro-panel table[dir=ltr] td,#intro-panel table[dir=ltr] th{text-align:left;white-space:pre;font-family:monospace}
+#intro-panel fieldset{padding:0;min-width:0;margin:14px 0;border:0}
+#intro-panel legend{font-weight:bold;font-size:14px}
+#intro-panel .trace input{min-width:65px}
+#intro-panel .trace td{padding:4px}
+#intro-panel .trace td:last-child input{min-width:130px}
+#intro-panel .trace [aria-invalid=true]{border-color:var(--bad)}
+#intro-panel .trace [aria-invalid=false]{border-color:var(--good)}
+#intro-panel .muted{font-size:14px}
+#intro-panel .sticky-actions{position:sticky;bottom:0;border-top:1px solid var(--border);background:var(--card);padding:8px 0;z-index:1;margin-bottom:0}
+#intro-panel .sticky-actions button{padding:8px 11px}
+#intro-panel :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:760px){
+ #intro-panel .stepbar{grid-template-columns:repeat(2,minmax(0,1fr));margin:12px 0}
+ #intro-panel .options{grid-template-columns:minmax(0,1fr)}
+ #intro-panel .row{gap:7px}
+ #intro-panel .block{padding-top:14px}
+ #intro-panel .sticky-actions{position:static}
+ #intro-panel pre{padding:12px;font-size:12px}
+ #intro-panel .code{font-size:13px}
+ #intro-panel :is(textarea,input[type=text]){font-size:16px}
+ #intro-panel .choice .mono{font-size:12px}
+ .tabs button{font-size:14px;padding:8px 10px}
+ .field,.field>select{min-width:0}
+}
+

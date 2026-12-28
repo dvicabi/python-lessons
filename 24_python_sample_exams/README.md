@@ -33,6 +33,8 @@
 
 ## מרכז הבחינות האינטראקטיבי
 
+[ארבעת מבחני המבוא באתר](https://python-exam-center.vercel.app/#intro-01) · [מבחנים, מדריכים ופתרונות להדפסה](../26_intro_python_exams/README.md)
+
 [פתיחת Python Exam Center](https://python-exam-center.vercel.app) | [קוד האתר](exam-center/index.html)
 
 האתר מציג תרגילי קריאת קוד, טבלאות מעקב ומבחני כתיבת קוד, ובודק אותם אוטומטית. אפשר להגיש קובצי Python, לקבל ציון בדיקות חלקי ולייצא דוחות תרגול ל־CSV או JSON.

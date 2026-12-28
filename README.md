@@ -22,7 +22,7 @@
 | [חשיבה הנדסית](21_engineering_thinking/README.md) | מעבר מדרישות לתכנון ולבדיקה |
 | [פרויקטים בצוות](22_team_engineering_projects/README.md) | ממשקים, אחריות ושילוב פתרונות |
 | [כתיבת קוד](23_python_code_writing_482/README.md) | מימוש מדורג לפי נושאים |
-| [מבוא לתכנות בפייתון](26_intro_python_exams/README.md) | ארבעה מבחנים עם רמזים מדורגים, טעויות נפוצות, דרכי פתרון חלופיות ופתרונות מלאים · [מדריכים להדפסה](26_intro_python_exams/all-guides.pdf) |
+| [מבוא לתכנות בפייתון](26_intro_python_exams/README.md) | [תרגול באתר ובדיקה אוטומטית](https://python-exam-center.vercel.app/#intro-01) · ארבעה מבחנים עם רמזים מדורגים, טעויות נפוצות, דרכי פתרון חלופיות ופתרונות מלאים · [מדריכים להדפסה](26_intro_python_exams/all-guides.pdf) |
 | [מבחנים לדוגמה](24_python_sample_exams/README.md) | מבחנים, פתרונות ומדריכי תרגול |
 | [מבחנים ויצירה בתוך GitHub](25_python_exam_generator/README.md) | 11 חבילות מקוריות, מדריכי תרגול ויצירת חבילות ישירות למאגר |
 
